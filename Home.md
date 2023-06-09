@@ -26,6 +26,12 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 * Two: Second cercle, tribal, harmonie.
 * Three: Troisième cercle, l'espace, toward infinity...
 
+### Géométrie dimensionnelle spatio-temporelle:
+* Zero: Référenciel, starting point.
+* One: Axe, segment, ligne.
+* Two: Plan (XY).
+* Three: Volume (m²)
+
 ### Tempo range:
 * Analyse -> Reading
 * Navigate -> Writing
