@@ -26,4 +26,5 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 ### Tempo range:
 1. Analyse -> Reading
 2. Navigate -> Writing
+3. Living -> Both
 
