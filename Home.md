@@ -49,5 +49,14 @@ Dans quel ordre ce posent les éléments avant de n'être qu'un et fonctionner e
 ### Pile ou face.
 On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants.
 
+## Le jeu de l'ours
+### _"Il ne faut pas tuer la peau de l'ours car il en a besoin pour vivre!"_
+Jeu de piste de +1 à +5
+###
+* L'homme qui à vu l'ours => +1
+* L'homme qui à vu l'homme qui à vu l'ours => +2
+* L'homme qui à vu l'homme qui à vu l'homme qui à vu l'ours => +3
+* L'homme qui à vu l'homme qui à vu l'homme qui à vu l'homme qui à vu l'ours => [carabistouille](https://www.google.com/search?q=carabistouille&sxsrf=APwXEdeRfAinGstathYp53r3H4HR96qkqw%3A1686330863224&ei=712DZKenDeaRkdUP3JanGA&ved=0ahUKEwjn2s2A2Lb_AhXmSKQEHVzLCQMQ4dUDCBA&uact=5&oq=carabistouille&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzINCAAQgAQQsQMQRhD5ATIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIjCAAQgAQQsQMQRhD5ARCXBRCMBRDdBBBGEPQDEPUDEPYDGAI6DwgAEIoFELADEEMQRhD5AToKCAAQigUQsAMQQzoICAAQgAQQsAM6CgguEIAEELADEAo6CggAEIAEELADEAo6DwguEIAEEMgDELADEAoYAToVCC4QgAQQxwEQrwEQyAMQsAMQChgBOiUIABCKBRCwAxBDEEYQ-QEQlwUQjAUQ3QQQRhD0AxD1AxD2AxgCOiMIABCABBCxAxBGEPkBEJcFEIwFEN0EEEYQ9AMQ9QMQ9gMYAkoECEEYAVC3BFi3BGC2C2gBcAB4AIABVIgBVJIBATGYAQCgAQHAAQHIARLaAQYIARABGAjaAQYIAhABGBM&sclient=gws-wiz-serp)
+* L'homme qui à vu l'homme qui à vu l'homme qui à vu l'homme qui à vu l'ours l'homme qui à vu => [tarabistouille](https://www.google.com/search?q=tarabistouille&oq=tarabistouille&aqs=chrome..69i57j0i10i433i512j0i10i512l2j46i10i512j0i10i512j46i10i512j0i10i512j46i10i175i199i512j0i10i512.1776j0j7&sourceid=chrome&ie=UTF-8)
 
 
