@@ -63,6 +63,14 @@ On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne pr
 [![Couv_24495](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/74f123aa-9503-49eb-8959-34983a623cb1)](https://www.bedetheque.com/serie-1070-BD-Ville-qui-n-existait-pas.html)
 ###
 Jeu de piste à cheval entre quotidien et apprentissage.
+###
+**Interface digitale pour aide au cheminement du protagoniste:**
+* Principe de déplacement:
+* * Avancer de +1 dans l'histoire.
+* * Mettre en pause (Priorité au réel).
+* * Faire un pas de côté quand on est bloqué(e) afin de trouvé une nouvelle voix.
+* * Autoréflexivité engagée.
+
 
 
 
