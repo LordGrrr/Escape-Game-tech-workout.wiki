@@ -6,7 +6,7 @@ _Euh, elle est où la porte d'entrée?_
 ### Un jeu basé sur la réduction conceptuelle faisant un parallèle entre culture, génération, tribu et société, ayant pour but de fabriquer la paix (PAX).
 **Escape Game à pour but d'emmener l'ego dans le réel...**
 ###
-_Le `LEGO(tm) / ego` est un jeu qui emmène l'enfant dans le monde adulte._
+_[LEGO](https://www.lego.com/) (l'ego) est un jeu qui emmène l'enfant dans le monde adulte._
 ###
 _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe pas...**_
 
@@ -37,7 +37,7 @@ Dans quel ordre ce posent les éléments avant de n'être qu'un et fonctionner e
 * Zero: Nodal point / Conscience de soi
 * One: Premier cercle, intensité maximal, love.
 * Two: Second cercle, tribal, harmonie.
-* Three: Troisième cercle, l'espace, toward infinity...
+* Three: Troisième cercle, l'espace, towards infinity...
 
 ### Géométrie dimensionnelle spatio-temporelle
 * Zero: Référenciel, starting point.
