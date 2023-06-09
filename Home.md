@@ -9,7 +9,7 @@ _Le `LEGO(tm) / ego` est un jeu qui emmène l'enfant dans le monde adulte._
 _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe pas...**_
 
 * Culture: Végétale / Connaissance
-* Génération: A partir de 20 ans, par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 50 ans (200 saisons).
+* Génération: A partir de 20 ans et par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 50 ans (200 saisons).
 * Tribu: Géométrie relationnelle.
 * Société: Cour de récréation / Échiquier
 
