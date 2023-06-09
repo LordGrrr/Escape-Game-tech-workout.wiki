@@ -9,14 +9,12 @@ _Le `LEGO(tm) / l'ego` est un jeu qui emmène l'enfant dans le monde adulte._
 _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe pas...**_
 
 * Culture: Végétale / Connaissance
-* Génération: A partir de 20 ans, par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 50 ans.
+* Génération: A partir de 20 ans, par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 50 ans (200 saisons).
 * Tribu: Géométrie relationnelle.
 * Société: Cour de récréation / Échiquier
 
 **Initiation au domaine [Scalaire](https://fr.wikipedia.org/wiki/Scalaire_(math%C3%A9matiques)).** Agrégation des générations au sein de la cité.
 
-
-###
 ### Géométrie temporelle / rythmique:
 * Zero: Ignition
 * One: Starting point
@@ -24,7 +22,7 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 * Three: Follow
 
 ### Tempo range:
-1. **Analyse **-> Reading
-2. **Navigate **-> Writing
-3. **Living **-> Both
+* Analyse -> Reading
+* Navigate -> Writing
+* Living -> Both
 
