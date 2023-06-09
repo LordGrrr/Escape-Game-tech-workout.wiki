@@ -41,7 +41,8 @@ _A chacun son tempo_
 * Three: Volume (m²)
 
 ## First-Game
-Pile ou face. On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdant.
+### Pile ou face.
+On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdant.
 
 
 
