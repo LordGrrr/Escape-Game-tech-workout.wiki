@@ -1,3 +1,5 @@
+**WIKI UNDER CONSTRUCTION (fr/en mixed)**
+***
 # Escape Game
 _Euh, elle est où la porte d'entrée?_
 
