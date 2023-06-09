@@ -15,11 +15,17 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 
 **Initiation au domaine [Scalaire](https://fr.wikipedia.org/wiki/Scalaire_(math%C3%A9matiques)).** Agrégation des générations au sein de la cité.
 
+### Tempo range:
+* Analyse -> Reading
+* Navigate -> Writing
+* Living -> Both
+
 ### Géométrie temporelle / rythmique:
 * Zero: Ignition
 * One: Starting point
 * Two: Recognize
 * Three: Follow
+
 ### Géométrie relationnelle et spatiale:
 * Zero: Nodal point / Conscience de soi
 * One: Premier cercle, intensité maximal, love.
@@ -31,11 +37,6 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 * One: Axe, segment, ligne.
 * Two: Plan (XY).
 * Three: Volume (m²)
-
-### Tempo range:
-* Analyse -> Reading
-* Navigate -> Writing
-* Living -> Both
 
 _Chacun son tempo_
 
