@@ -1,7 +1,7 @@
 # Escape Game
 _Euh, elle est où la porte d'entrée?_
 
-### Un jeu basé sur la réduction conceptuelle faisant un parallèle entre culture, génération, tribu et société.
+### Un jeu basé sur la réduction conceptuelle faisant un parallèle entre culture, génération, tribu et société. Ayant pour but de fabriquer la paix (PAX).
 **Escape Game à pour but d'emmener l'ego dans le réel...**
 ###
 _Le `LEGO(tm) / l'ego` est un jeu qui emmène l'enfant dans le monde adulte._
@@ -9,11 +9,13 @@ _Le `LEGO(tm) / l'ego` est un jeu qui emmène l'enfant dans le monde adulte._
 _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe pas...**_
 
 * Culture: Végétale / Connaissance
-* Génération: A partir de 20 ans, par tranche de 10 ans avec un inter de + ou - 5 ans.
+* Génération: A partir de 20 ans, par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 50 ans.
 * Tribu: Géométrie relationnelle.
 * Société: Cour de récréation / Échiquier
 
-**Initiation au domaine [Scalaire](https://fr.wikipedia.org/wiki/Scalaire_(math%C3%A9matiques))**
+**Initiation au domaine [Scalaire](https://fr.wikipedia.org/wiki/Scalaire_(math%C3%A9matiques)).** Agrégation des générations au sein de la cité.
+
+
 ###
 ### Géométrie temporelle / rythmique:
 * Zero: Ignition
@@ -24,3 +26,4 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 ### Tempo range:
 1. Analyse -> Reading
 2. Navigate -> Writing
+
