@@ -69,7 +69,7 @@ Jeu de piste à cheval entre quotidien et apprentissage.
 * * Avancer de +1 dans l'histoire.
 * * Mettre en pause (Priorité au réel).
 * * Faire un pas de côté quand on est bloqué(e) afin de trouvé une nouvelle voix.
-* * Autoréflexivité engagée.
+* * Génération de fils narratifs, autoréflexivité engagée, 
 
 
 
