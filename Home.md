@@ -2,6 +2,8 @@
 ***
 # Escape Game
 _Euh, elle est où la porte d'entrée?_
+###
+**Sauvons la jeunesse avant qu'il ne soit trop tard!**
 
 ### Un jeu basé sur la réduction conceptuelle faisant un parallèle entre culture, génération, tribu et société, ayant pour but de fabriquer la paix (PAX).
 **Escape Game à pour but d'emmener l'ego dans le réel...**
