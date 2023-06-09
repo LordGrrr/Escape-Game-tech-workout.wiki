@@ -51,7 +51,7 @@ On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne pr
 
 ## Le jeu de l'ours
 ### _"Il ne faut pas tuer la peau de l'ours car il en a besoin pour vivre!"_
-Jeu de piste de +1 à +5
+Jeu de piste de +1 à +5. [_"Une preuve est une histoire."_](http://cedric.cnam.fr/lab/en/author/courtieu/)
 ###
 * L'homme qui à vu l'ours => +1
 * L'homme qui à vu l'homme qui à vu l'ours => +2
