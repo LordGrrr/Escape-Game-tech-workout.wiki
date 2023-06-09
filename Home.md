@@ -14,6 +14,8 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 * Société: Cour de récréation / Échiquier
 
 **Initiation au domaine [Scalaire](https://fr.wikipedia.org/wiki/Scalaire_(math%C3%A9matiques)).** Agrégation des générations au sein de la cité.
+###
+_A chacun son tempo_
 
 ### Tempo range:
 * Analyse -> Reading
@@ -38,5 +40,5 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 * Two: Plan (XY).
 * Three: Volume (m²)
 
-_Chacun son tempo_
+
 
