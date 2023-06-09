@@ -26,3 +26,5 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 * Navigate -> Writing
 * Living -> Both
 
+_Chacun son tempo_
+
