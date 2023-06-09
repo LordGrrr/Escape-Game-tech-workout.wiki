@@ -40,6 +40,8 @@ _A chacun son tempo_
 * Two: Plan (XY).
 * Three: Volume (m²)
 
+### Ordination
+Dans quel ordre ce posent les éléments avant de n'être qu'un et fonctionner ensemble en même temps.
 ## First-Game
 ### Pile ou face.
 On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants.
