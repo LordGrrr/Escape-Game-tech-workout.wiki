@@ -7,6 +7,7 @@ _Si deux éléments ont des attributs commun, c'est probablement qu'ils ont une 
 
 
 ## Thalès, mise en relation
+[ABCD]
 
 ## Le triangle Amoureux
-Federica et LordGrrr
+**Federica et LordGrrr**
