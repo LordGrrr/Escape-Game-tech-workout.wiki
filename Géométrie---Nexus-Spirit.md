@@ -27,13 +27,13 @@ Dans quel ordre ce posent les éléments avant de n'être qu'un et fonctionner e
 * Three: Follow
 
 ## Géométrie relationnelle et spatiale
-* Zero: Nodal point / Conscience de soi
-* One: Premier cercle, intensité maximal, love.
-* Two: Second cercle, tribal, harmonie.
-* Three: Troisième cercle, l'espace, towards infinity...
+* Zero: 0 - Nodal point / Conscience de soi
+* One: +1 - Premier cercle, intensité maximal, love.
+* Two: +2 - Second cercle, tribal, harmonie.
+* Three: +3 - Troisième cercle, l'espace, towards infinity...
 
 ## Géométrie dimensionnelle spatio-temporelle
-* Zero: Référenciel, starting point.
-* One: Axe, segment, ligne.
-* Two: Plan (XY).
-* Three: Volume (m²)
+* Zero: Origin - Référenciel, starting point.
+* One: 1D - Axe, segment, ligne.
+* Two:2D - Plan (XY).
+* Three: 3D - Volume (m²)
