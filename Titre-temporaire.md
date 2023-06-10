@@ -14,7 +14,9 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
 * ]AB] segment **ouvert** in, début.
 * [AB] segment **fermé** in/out, début/fin.
 
-### "_Mettre la charrue avant les bœufs_"
+### [AB] "_Mettre la charrue avant les bœufs_"
+_**Sous-entendu, les bœufs ne voient pas ou ils vont.**_
+  
 Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure dit linéaire. _**Attention à la graine 22!**_
 
 Configuration implicite lors d'un engagement improvisé. Il convient donc d'envoyé l'espace de déblocage avant si possible (c'est là que la notion d'entrainement est importante), ou juste après l'engagement.
