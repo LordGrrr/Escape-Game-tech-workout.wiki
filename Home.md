@@ -11,7 +11,7 @@ Aidons les à crées leur [fil rouge](https://github.com/LordGrrr/Cube-Kicker/wi
 ### Un jeu basé sur la réduction conceptuelle faisant un parallèle entre culture, génération, collectif et société, ayant pour but de fabriquer la paix (PAX).
 **Escape Game à pour but d'emmener l'ego dans le réel...**
 ###
-_[LEGO](https://www.lego.com/) (l'ego) est un jeu qui emmène l'enfant dans le soi-même, dans monde adulte._
+_[LEGO](https://www.lego.com/) (l'ego) est un jeu qui emmène l'enfant dans le soi-même, qui l'emmène dans monde adulte._
 ###
 _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe pas...**_
 
