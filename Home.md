@@ -46,7 +46,7 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 ###
 **Interface digitale pour aide au cheminement du protagoniste:**
 * Principe de déplacement:
-* * Avancer de +1 dans l'histoire.
+* * Avancer de (+1) dans l'histoire.
 * * Analyser sa trajectoire (-1).
 * * Mettre en pause (Priorité au réel).
 * * Faire un pas de côté quand on est bloqué(e) afin de trouvé une nouvelle voix.
