@@ -9,6 +9,8 @@ Starting point, la Nature, le règne végétal.
 
 ## Thalès, mise en relation
 **[ABCD]**
+* A et D sont Conscience.
+* B e C sont Psyché.
 
 ## Le triangle Amoureux
 **Federica, LordGrrr et Laurent**
