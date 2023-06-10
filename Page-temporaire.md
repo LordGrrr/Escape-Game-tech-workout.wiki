@@ -1,4 +1,4 @@
-**"_Professeur Tounesol. Comment ça je n'ai pas de parasol_!"**
+**"_Professeur Tounesol? Comment ça je n'ai pas de parasol_!"**
 ## **Contexte topologique:**
 * (AB) ligne droite, contexte linéaire.
 * ]AB[ segment **ouvert** in/out, début/fin
