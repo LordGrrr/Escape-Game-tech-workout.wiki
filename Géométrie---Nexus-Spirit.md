@@ -5,6 +5,7 @@
   
 _Si deux éléments ont des attributs commun, c'est probablement qu'ils ont une substance commune._
 
+Starting point, la Nature, le règne végétal.
 
 ## Thalès, mise en relation
 **[ABCD]**
