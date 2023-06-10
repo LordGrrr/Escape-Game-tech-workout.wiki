@@ -9,7 +9,7 @@
 ### "_Mettre la charrue avant les bœufs_"
 Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure dit linéaire. _**Attention à la graine 22!**_
 
-Configuration implicite lors d'un engagement improvisé.
+Configuration implicite lors d'un engagement improvisé. Il convient donc d'envoyé l'espace de déblocage avant ou juste après l'engagement.
 
 
 ***
