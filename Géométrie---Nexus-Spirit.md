@@ -9,14 +9,14 @@ Starting point, la Nature, le règne végétal.
 
 ## Thalès, mise en relation
 **[ABCD]**
-* A et D sont Conscience.
-* B e C sont Psyché.
+* **A** et **D** sont Conscience.
+* **B** e **C** sont Psyché.
 
 ## Le triangle Amoureux
 **Federica, LordGrrr et Laurent**
 
 ## Ordination
-Dans quel ordre ce posent les éléments avant de n'être qu'un et fonctionner ensemble en même temps.
+Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble en même temps.
 
 ## Tempo range
 * Analyse -> Reading
@@ -31,9 +31,9 @@ Dans quel ordre ce posent les éléments avant de n'être qu'un et fonctionner e
 
 ## Géométrie relationnelle et spatiale
 * Zero: 0 - Nodal point / Conscience de soi
-* One: +1 - Premier cercle, intensité maximal, love.
-* Two: +2 - Second cercle, tribal, harmonie.
-* Three: +3 - Troisième cercle, l'espace, towards infinity...
+* One: +1 - Premier cercle, confiance maximale, love.
+* Two: +2 - Second cercle, tribal, collectif, harmonie.
+* Three: +3 - Troisième cercle, l'espace, Ethos, towards infinity...
 
 ## Géométrie dimensionnelle spatio-temporelle
 * Zero: Origin - Référenciel, starting point.
