@@ -1,6 +1,6 @@
 **WIKI UNDER CONSTRUCTION (fr/en mixed)**
 ***
-# Escape Game / Nexus Spirit
+# Escape Game
 _Euh, elle est où la porte d'entrée?_
 ###
 **Sauvons la jeunesse avant qu'il ne soit trop tard!**
