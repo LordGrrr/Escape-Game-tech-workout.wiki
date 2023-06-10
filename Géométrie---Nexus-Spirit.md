@@ -35,5 +35,5 @@ Dans quel ordre ce posent les éléments avant de n'être qu'un et fonctionner e
 ## Géométrie dimensionnelle spatio-temporelle
 * Zero: Origin - Référenciel, starting point.
 * One: 1D - Axe, segment, ligne.
-* Two:2D - Plan (XY).
+* Two: 2D - Plan (XY).
 * Three: 3D - Volume (m²)
