@@ -19,4 +19,4 @@ Configuration implicite lors d'un engagement improvisé. Il convient donc d'envo
 
 ***
 [NureaTv](https://www.youtube.com/@NUREATV) "_La chaine de l'imaginaire_"
-> Critique: "_Plus on en écoute, plus on en voie._" (LordGrrr)
+> Critique: "_Plus on en écoute, plus on en voie. Ou alors l'inverse..._" (LordGrrr)
