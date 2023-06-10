@@ -22,6 +22,7 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 **Initiation au domaine [Scalaire](https://fr.wikipedia.org/wiki/Scalaire_(math%C3%A9matiques)).** Agrégation des générations au sein de la cité.
 ###
 _A chacun son tempo_
+### Warning: "_Mettre la charrue avant les bœufs_" pose un problème sortie d'un contexte en ligne-droite (AB).
 
 ## First-Game
 ### Pile ou face.
