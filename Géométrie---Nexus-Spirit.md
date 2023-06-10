@@ -12,27 +12,27 @@ _Si deux éléments ont des attributs commun, c'est probablement qu'ils ont une 
 ## Le triangle Amoureux
 **Federica, LordGrrr et Laurent**
 
-### Ordination
+## Ordination
 Dans quel ordre ce posent les éléments avant de n'être qu'un et fonctionner ensemble en même temps.
 
-### Tempo range
+## Tempo range
 * Analyse -> Reading
 * Navigate -> Writing
 * Living -> Both
 
-### Géométrie temporelle / rythmique:
+## Géométrie temporelle / rythmique:
 * Zero: Ignition
 * One: Starting point
 * Two: Recognize
 * Three: Follow
 
-### Géométrie relationnelle et spatiale
+## Géométrie relationnelle et spatiale
 * Zero: Nodal point / Conscience de soi
 * One: Premier cercle, intensité maximal, love.
 * Two: Second cercle, tribal, harmonie.
 * Three: Troisième cercle, l'espace, towards infinity...
 
-### Géométrie dimensionnelle spatio-temporelle
+## Géométrie dimensionnelle spatio-temporelle
 * Zero: Référenciel, starting point.
 * One: Axe, segment, ligne.
 * Two: Plan (XY).
