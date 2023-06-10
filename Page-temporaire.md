@@ -11,3 +11,6 @@ Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure 
   
 Configuration implicite lors d'un engagement improvisé.
 
+
+***
+[NureaTv](https://www.youtube.com/@NUREATV) "_La chaine de l'imaginaire_"
