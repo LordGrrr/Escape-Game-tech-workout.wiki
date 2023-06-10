@@ -1,4 +1,10 @@
-**"_Professeur Tounesol? Comment ça je n'ai pas de parasol_!"**
+## Security par l'absurde:
+**"_Professeur Tournesol? Comment ça je n'ai pas de parasol_!"**
+  
+**"_Les toboggans se roule dans le vide d'un train roulant sans tutu alors qu'avant c'était plutôt en retard._"**
+
+***
+
 ## **Contexte topologique:**
 * (AB) ligne droite, contexte linéaire.
 * ]AB[ segment **ouvert** in/out, début/fin
