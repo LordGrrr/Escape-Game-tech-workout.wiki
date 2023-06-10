@@ -1,6 +1,12 @@
-**Contexte topologique:**
+**"_Professeur Tounesol. Comment ça je n'ai pas de parasol_!"**
+## **Contexte topologique:**
 * (AB) ligne droite.
-* ]AB[ segment ouvert in/out, début/fin
-* [AB[ segment demi-droite out, fin.
-* ]AB] segment ouvert in, début.
-* [AB] segment fermé in/out, début/fin.
+* ]AB[ segment **ouvert** in/out, début/fin
+* [AB[ segment **ouvert** out, fin.
+* ]AB] segment **ouvert** in, début.
+* [AB] segment **fermé** in/out, début/fin.
+
+### "_Mettre la charrue avant les bœufs_"
+Efficient dans le cas [AB] segment fermé in/out, début/fin. Cas de figure dit **linéaire**.
+Configuration implicite lors d'un engagement improvisé.
+
