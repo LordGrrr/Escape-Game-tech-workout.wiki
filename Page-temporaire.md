@@ -7,7 +7,7 @@
 * [AB] segment **fermé** in/out, début/fin.
 
 ### "_Mettre la charrue avant les bœufs_"
-Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure dit linéaire. _**Attention au 22!**_
+Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure dit linéaire. _**Attention à la graine 22!**_
 
 Configuration implicite lors d'un engagement improvisé.
 
