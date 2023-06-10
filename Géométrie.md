@@ -10,4 +10,4 @@ _Si deux éléments ont des attributs commun, c'est probablement qu'ils ont une 
 **[ABCD]**
 
 ## Le triangle Amoureux
-**Federica et LordGrrr**
+**Federica, LordGrrr et Laurent**
