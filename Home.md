@@ -50,7 +50,7 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 * * Analyser sa trajectoire (-1).
 * * Mettre en pause (Priorité au réel).
 * * Faire un pas de côté quand on est bloqué(e) afin de trouvé une nouvelle voix (latéral +1 et/ou -1).
-* * Génération de fils narratifs, avancer de (+1) sur un nouveau fil, autoréflexivité engagée 
+* * Génération de fils narratifs, avancer de (+1) sur un nouveau fil, autoréflexivité engagée.
 
 
 
