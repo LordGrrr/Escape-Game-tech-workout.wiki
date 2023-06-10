@@ -8,5 +8,6 @@
 
 ### "_Mettre la charrue avant les bœufs_"
 Efficient dans le cas [AB] segment fermé in/out, début/fin. Cas de figure dit **linéaire**.
+  
 Configuration implicite lors d'un engagement improvisé.
 
