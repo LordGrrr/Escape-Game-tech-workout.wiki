@@ -5,7 +5,7 @@ _Euh, elle est où la porte d'entrée?_
 ###
 **Sauvons la jeunesse avant qu'il ne soit trop tard!**
 ###
-Aidons les à crées leur [fil rouge](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0FUCK-THAT-SHIT-(SECURITY)#trame-temporelle) par eux même et à plusieurs (collectif)
+Aidons les à crées leur [fil rouge](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0FUCK-THAT-SHIT-(SECURITY)#trame-temporelle) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/))
 
 ### Un jeu basé sur la réduction conceptuelle faisant un parallèle entre culture, génération, tribu et société, ayant pour but de fabriquer la paix (PAX).
 **Escape Game à pour but d'emmener l'ego dans le réel...**
