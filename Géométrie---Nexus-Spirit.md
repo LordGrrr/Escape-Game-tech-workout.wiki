@@ -2,24 +2,26 @@
 
 # Epistémologie
 ## Spinoza, géométrie de Dieu
-**Substances et attributs.**
+_**Substances et attributs.**_
   
 _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont une substance commune._
 
 >**Indice:** _Observation de la Nature._
 
 ## Thalès, mise en relation (Principe)
+_**Mise en relation de et par Psyché.**_
+  
 **[ABCD]**
 * Les éléments **A** et **D** sont Conscience ou **A** est l'émetteur et **D** le récepteur. **A** émet de son contexte et **D** interprète en fonction du sien.
 * Le couple **B** et **C** est Psyché.
   
-Mise en relation de et par Psyché.
+
 
 > **Warning: Prendre en compte:**
 > * Vessie & lanterne <=> méli-mélo.
 > * Contexte de l'émetteur et interprétation du récepteur.
 > Comme au **téléphone Arabe** auquel nous jouions en école primaire, de la source à la sortie il n'y a que des distorsions.
-
+> "Quand tu émets, tu est **Contexte**. Quand tu reçois, tu es **Interprétation**.
 ***
 
 # Le Carré du Réel
