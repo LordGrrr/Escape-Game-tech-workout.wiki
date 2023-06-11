@@ -30,9 +30,8 @@ On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne pr
 
 ***
 ## Le jeu du Chat et de la Sourie et du Fromage
-
 Un jeu à trois ensembles ensemble.
-
+  dd
 ***
 ## Le jeu de l'ours
 ### _"Il ne faut pas tuer la peau de l'ours car il en a besoin pour vivre!"_
