@@ -30,7 +30,7 @@ _Federica_, **LordGrrr** (dit le Grand-Synchronisateur) et _Paula_
 _[Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)_, **Laurent Beysson ( alias LordGrrr)** et _Connard en chef (ancien lèche cul chez E.T.C.)_
 
 ### 5.Le triangle Administratif
-_Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA** (Creative Director) et _Darminichou_ Gérald (Ministre des DOM-TOM mais pas que)_
+_Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA** (Creative Director) et _Darminichou Gérald (Ministre des DOM-TOM mais pas que)_
 
 ### 6.Le Triangle Court de récré
 _Vincent Bolloré (Industriel)_, **Laurent BEYSSON** (Au revenu de solidarité active) et _Bernard Arnault (Chef d'entreprise)_
