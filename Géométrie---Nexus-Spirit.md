@@ -38,11 +38,15 @@ _[Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedi
 ### 5.Le triangle Administratif
 _Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (Creative Director)** et _Darminichou Gérald (Ministre des DOM-TOM mais pas que)_
 
-### 6.Le Triangle Court de récré
+### 6.Le Triangle de Garçons
+_Emmanuel Moreau, **Laurent Beysson (alias numéro 7, dit le solitaire)** et _Alexandre Kolinka_
+
+### 7.Le Triangle Court de récré
 _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au revenu de solidarité active)** et _Bernard Arnault (Chef d'entreprise)_
 
-### 7.Le Triangle de Garçons
-_Emmanuel Moreau, **Laurent Beysson (alias numéro 7, dit le solitaire)** et _Alexandre Kolinka_
+### 8.  Free slot
+### 9.  Free slot
+### 10. Free slot
 ***
 ## Paramètres du Réel
 * Conditions Initiales de Départ
