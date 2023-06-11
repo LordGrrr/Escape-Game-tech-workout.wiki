@@ -33,7 +33,7 @@ _[Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedi
 _Emmanuel Macron (Président de la République française)_, Paula GUASTELLA (creative Director) et _Darminichou Gérald (Ministre des DOM-TOM)_
 
 ### Le Triangle Court de récré
-_Vincent Bolloré (Industriel)_, Laurent (Maman d' Albert Einstein)_ et Bernard Arnault (Chef d'entreprise)_
+_Vincent Bolloré (Industriel)_, Laurent (Au revenu de solidarité active)_ et Bernard Arnault (Chef d'entreprise)_
 
 ***
 
