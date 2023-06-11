@@ -16,9 +16,9 @@ _[LEGO](https://www.lego.com/) (l'ego) est un jeu qui emmène l'enfant dans le s
 _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe pas...**_
 
 * Culture: Végétale / Connaissance
-* Génération: A partir de 20 ans et par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 50 ans (200 saisons).
-* Tribu / Collectif: [Géométrie relationnelle](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#g%C3%A9om%C3%A9trie-relationnelle-et-spatiale), [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit).
-* Société: Playground / Échiquier
+* Lecture Générationnel: A partir de 20 ans et par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 50 ans (200 saisons).
+* Groupe / Collectif: [Géométrie relationnelle](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#g%C3%A9om%C3%A9trie-relationnelle-et-spatiale), [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit).
+* Société / Capitale: Playground / Échiquier
 
 **Initiation au domaine [Scalaire](https://fr.wikipedia.org/wiki/Scalaire_(math%C3%A9matiques)).** Agrégation des générations au sein de la cité.
 ###
