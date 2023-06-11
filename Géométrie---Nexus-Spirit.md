@@ -65,7 +65,7 @@ Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionne
 * Two: 2D - Plan (XY).
 * Three: 3D - Volume (m²)
 
-## Paramètre du Réel
+## Paramètres du Réel
 * Conditions Initiales de Départ
 * Apprentissage, Outillage
 * Envie, Motivation
