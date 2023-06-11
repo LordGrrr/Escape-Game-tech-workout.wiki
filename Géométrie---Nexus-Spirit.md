@@ -18,25 +18,25 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 
 ## Heptagone de Trigramme
 ### 1.Le triangle Familiale
-_Laurent_, Virginie et _Thiphanie_
+_Laurent_, **Virginie** et _Thiphanie_
 
 ### 2.Le Triangle Sexo-Sensuel Professionnel
-_Adèle_, Laurent et _Corinna_
+_Adèle_, **Laurent** et _Corinna_
 
 ### 3.Le Triangle Amoureux et Professionnel
-_Federica_, LordGrrr (dit le Synchronisateur) et _Paula_
+_Federica_, **LordGrrr** (dit le Grand-Synchronisateur) et _Paula_
 
 ### 4.Le Triangle Professionnel
-_[Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)_, Laurent (LordGrrr) et _E.T.C. (Connard en chef)_
+_[Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)_, **Laurent Beysson** (LordGrrr) et _E.T.C. (Connard en chef)_
 
 ### 5.Le triangle Administratif
 _Emmanuel Macron (Président de la République française)_, Paula GUASTELLA (Creative Director) et _Darminichou Gérald (Ministre des DOM-TOM)_
 
 ### 6.Le Triangle Court de récré
-_Vincent Bolloré (Industriel)_, Laurent (Au revenu de solidarité active) et _Bernard Arnault (Chef d'entreprise)_
+_Vincent Bolloré (Industriel)_, **Laurent BEYSSON** (Au revenu de solidarité active) et _Bernard Arnault (Chef d'entreprise)_
 
 ### 7. Le Triangle de Garçons
-_Macron, Beysson (alias numéro 7, dit le solitaire) et _Hericord_
+_Macron_, **Beysson **(alias numéro 7, dit le solitaire) et _Hericord_
 ***
 
 ## Ordination
