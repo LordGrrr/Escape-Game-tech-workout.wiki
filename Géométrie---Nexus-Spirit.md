@@ -36,7 +36,7 @@ _Emmanuel Macron (Président de la République française)_, Paula GUASTELLA (Cr
 _Vincent Bolloré (Industriel)_, **Laurent BEYSSON** (Au revenu de solidarité active) et _Bernard Arnault (Chef d'entreprise)_
 
 ### 7. Le Triangle de Garçons
-_Macron_, **Beysson **(alias numéro 7, dit le solitaire) et _Hericord_
+_Emmanuel Macron_, **Laurent Beysson** (alias numéro 7, dit le solitaire) et _Renaud Hericord_
 ***
 
 ## Ordination
