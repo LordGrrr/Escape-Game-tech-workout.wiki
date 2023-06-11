@@ -5,6 +5,7 @@
 **Substances et attributs.**
   
 _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont une substance commune._
+
 >**Indice:** _Observation de la Nature._
 
 ## Thalès, mise en relation binaire
