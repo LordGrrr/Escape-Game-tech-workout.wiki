@@ -98,6 +98,6 @@ _Emmanuel Moreau, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A
 
 ## Géométrie dimensionnelle spatio-temporelle
 * Zero: Origin - Référenciel, starting point.
-* One: 1D - Axe, segment, ligne, temporel.
+* One: 1D - Axe, segment, **ligne temporel**.
 * Two: 2D - Plan (XY).
 * Three: 3D - Volume (m²)
