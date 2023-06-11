@@ -38,7 +38,7 @@ _[Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedi
 ### 5.Le triangle Administratif
 _Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (Creative Director)** et _Darminichou Gérald (Ministre des DOM-TOM mais pas que)_
 
-### 6.Le Triangle de Garçons
+### 6.Le Triangle maudit de Garçons
 _Emmanuel Moreau, **Laurent Beysson (alias numéro 7, dit le solitaire)** et _Alexandre Kolinka_
 
 ### 7.Le Triangle Court de récré
