@@ -8,7 +8,8 @@ _Euh, elle est où la porte d'entrée?_
 Aidons les à créés leur [fil rouge](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0FUCK-THAT-SHIT-(SECURITY)#trame-temporelle) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans le rose, dans la tendresse et la bienveillance.
 > _L'énergie du noir nous enrobe et nous répare_. L'énergie du noir, alias tout ce qui ne peut pas ce représenté en [proprioception](https://www.google.com/search?q=proprioception&oq=proprioception&aqs=chrome..69i57j0i433i512j0i512l8.4070j0j9&sourceid=chrome&ie=UTF-8). Tout ce qui est non-proprioceptif.
 
-### Un jeu basé sur la réduction conceptuelle de l'imagination, faisant un parallèle entre culture, génération, famille, collectif, trouple, couple et individu au sein de la cité, ayant pour but de fabriquer la paix (PAX) dans l'esprit des nouvelles générations.
+**Un jeu basé sur la réduction conceptuelle de l'imagination, faisant un parallèle entre culture, génération, famille, collectif, trouple, couple et individu au sein de la cité, ayant pour but de fabriquer la paix (PAX) dans l'esprit des nouvelles générations.**
+  
 **Escape Game à pour but d'emmener l'ego dans le réel...**
 ###
 _[LEGO](https://www.lego.com/) (l'ego) est un jeu qui emmène l'enfant dans le soi-même, qui l'emmène dans le monde adulte._
@@ -17,7 +18,7 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 
 * Culture: Végétale / Connaissance
 * Lecture Générationnelle: A partir de 20 ans et par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 50 ans (200 saisons).
-* Groupe / Collectif: [Géométrie relationnelle](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#g%C3%A9om%C3%A9trie-relationnelle-et-spatiale), [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit).
+* Groupe / Collectif / troupe / Couple: [Géométrie relationnelle](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#g%C3%A9om%C3%A9trie-relationnelle-et-spatiale), [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit).
 * Société / Capitale: Playground / Échiquier
 
 **Initiation au [domaine Scalaire](https://www.google.com/search?q=domaines+magn%C3%A9tique&tbm=isch&ved=2ahUKEwjl7s7r0Lr_AhVCpicCHUmaBzcQ2-cCegQIABAA&oq=domaines+magn%C3%A9tique&gs_lcp=CgNpbWcQAzIHCAAQGBCABDoFCAAQgARQmQxYmQxgxQ9oAHAAeACAATeIAWKSAQEymAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=S2-FZKWdBsLMnsEPybSeuAM&bih=792&biw=1346).** Agrégation des générations au sein de la cité.
