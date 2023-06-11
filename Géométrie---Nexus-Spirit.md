@@ -59,9 +59,9 @@ _Emmanuel Moreau, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A
 
 ## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble en même temps.**
-* Ordination **commutative**. C.a.d. peut importe l'ordre dans lequel les éléments s'agrège ensemble.
-* Ordination non-commutative. C.a.d qu'un ordre précis doit être respecter pour qu'un ensemble fonctionne.
-* Ordination mixte.
+* Ordination **commutative**. Peut importe l'ordre dans lequel les éléments s'agrège ensemble.
+* Ordination non-commutative. Un ordre précis doit être respecter pour qu'un ensemble fonctionne.
+* Ordination mixte. Mélange de séquence commutative et non-commutative.
 
 ## Tempo range
 * Analyze -> Reading
@@ -82,6 +82,6 @@ _Emmanuel Moreau, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A
 
 ## Géométrie dimensionnelle spatio-temporelle
 * Zero: Origin - Référenciel, starting point.
-* One: 1D - Axe, segment, ligne.
+* One: 1D - Axe, segment, ligne, temporel.
 * Two: 2D - Plan (XY).
 * Three: 3D - Volume (m²)
