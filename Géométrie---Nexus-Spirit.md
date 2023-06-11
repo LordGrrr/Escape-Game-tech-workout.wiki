@@ -17,13 +17,13 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 # Le Carré du Réel
 
 ## Heptagone de Trigramme
-### Le triangle Familiale
+### 1.Le triangle Familiale
 _Laurent_, Virginie et _Thiphanie_
 
-### Le Triangle Amoureux
+### 2.Le Triangle Sexo-Sensuel Professionnel
 _Adèle_, Laurent et _Corinna_
 
-### Le Triangle Amoureux Professionnel
+### 3.Le Triangle Amoureux et Professionnel
 _Federica_, LordGrrr (dit le Synchronisateur) et _Paula_
 
 ### Le Triangle Professionnel
