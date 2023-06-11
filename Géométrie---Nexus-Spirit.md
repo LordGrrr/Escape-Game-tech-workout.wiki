@@ -10,7 +10,7 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 
 ## Thalès, mise en relation binaire
 **[ABCD]**
-* Les élements **A** et **D** sont Conscience ou A est l'emetteur et D le récepteur.
+* Les éléments **A** et **D** sont Conscience ou **A** est l'émetteur et **D** le récepteur. **A** émet de son contexte et **D** interprète en fonction du sien.
 * Le couple **B** et **C** est Psyché.
 
 > **Warning: Prendre en compte:**
