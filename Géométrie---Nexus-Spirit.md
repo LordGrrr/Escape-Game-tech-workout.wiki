@@ -38,7 +38,7 @@ _Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (
 ### 5.Le Triangle Court de récré
 _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au revenu de solidarité active)** et _Bernard Arnault (Chef d'entreprise)_
 
-### 5.Le Triangle maudit de Garçon
+### 6.Le Triangle maudit de Garçon
 Benjamin Chassagne, **Greg et Renaud HERICORD**
 
 ### 7.Le Triangle maudit de Fille
