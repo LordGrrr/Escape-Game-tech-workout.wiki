@@ -16,7 +16,7 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 
 # Le Carré du Réel
 
-## Pentagone de Trigramme
+## Heptagone de Trigramme
 ### Le triangle Familiale
 _Laurent_, Virginie et _Thiphanie_
 
@@ -35,6 +35,8 @@ _Emmanuel Macron (Président de la République française)_, Paula GUASTELLA (Cr
 ### Le Triangle Court de récré
 _Vincent Bolloré (Industriel)_, Laurent (Au revenu de solidarité active)_ et Bernard Arnault (Chef d'entreprise)_
 
+### Le Triangle de Garçons
+_Macron, Beysson (alias numéro 7) et _Hericord_
 ***
 
 ## Ordination
