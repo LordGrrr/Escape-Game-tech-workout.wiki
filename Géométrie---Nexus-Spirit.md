@@ -32,21 +32,20 @@ _Adèle_, **Laurent** et _Corinna_
 ### 3.Le Triangle Amoureux et Professionnel
 _Federica_, **Laurent** et _Paula_
 
-### 4.Le Triangle Professionnel
-_[Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)_, **Laurent Beysson (alias LordGrrr)** et _Didier qql chose, Connard en chef (ancien lèche cul chez E.T.C.)_
-
-### 5.Le triangle Administratif
+### 4.Le triangle Administratif
 _Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (Creative Director)** et _Darminichou Gérald (Ministre des DOM-TOM mais pas que)_
 
-### 6.Le Triangle maudit de Garçons
-_Emmanuel Moreau, **Laurent Beysson (alias numéro 7, dit le solitaire)** et _Alexandre Kolinka_
+### 5.Le Triangle maudit de Garçons
+_Emmanuel Moreau, [Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11) et Alexandre Kolinka_
 
-### 7.Le Triangle Court de récré
+### 6.Le Triangle Court de récré
 _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au revenu de solidarité active)** et _Bernard Arnault (Chef d'entreprise)_
 
+### 7.Le Triangle maudit de Fille
+_Virginie Krief, Corentine Buron et Maud Siri_
 ### 8.  Free slot
-### 9.  Free slot
-### 10. Free slot
+### 9. Free slot
+### 10. Always Free
 ***
 ## Paramètres du Réel
 * Conditions Initiales de Départ
