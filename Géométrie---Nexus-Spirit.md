@@ -23,34 +23,43 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 # Le Carré du Réel
 
 ## Décagone de Trigramme relationnel
-### 1.Le triangle Familiale (100%)
+### 1.Le triangle Familiale 
 _Laurent (1971)_, **Virginie (1978)** et _Thiphanie (1981)_
+> (100%)
 
-### 2.Le Triangle Sexo-Sensuel Professionnel (50% + 50%) = 100%
+### 2.Le Triangle Sexo-Sensuel Professionnel 
 _Adèle_, **Laurent** et _Corinna_
+> (50% + 50%) = 100%
 
-### 3.Le Triangle Amoureux et Professionnel (33% + (**33%** + 33%)) = 99%
+### 3.Le Triangle Amoureux et Professionnel 
 _Federica_, **Laurent** et _Paula_
+> (33% + (**33%** + 33%)) = 99%
 
-### 4.Le triangle Administratif (16% + **33%** + 16%) = 65%
+### 4.Le triangle Administratif
 _Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (Creative Director)** et _Darminichou Gérald (Ministre des DOM-TOM mais pas que)_
+> (16% + **33%** + 16%) = 65%
 
-### 5.Le Triangle Court de récré ((16% + 33%) + **1%** + (16% + 33%)) = 99%
+### 5.Le Triangle Court de récré
 _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au revenu de solidarité active)** et _Bernard Arnault (Chef d'entreprise)_
+> ((16% + 33%) + **1%** + (16% + 33%)) = 99%
 
-### 6.Le Triangle maudit de Garçon (33.33333...% + 33.33333...% + 33.33333...%) = 100%
+### 6.Le Triangle maudit de Garçon 
 Benjamin Chassagne, **Greg et Renaud HERICORD**
+> (33.33333...% + **33.33333...% + 33.33333...%**) = 100%
 
-### 7.Le Triangle maudit de Fille (33.33333...% + 33.33333...% + 33.33333...%) = 100%
+### 7.Le Triangle maudit de Fille
 _Virginie Krief, **Corentine Buron** et Maud Siri_
+> (33.33333...% + **33.33333...%** + 33.33333...%) = 100%
 
-### 8.  Free slot (90% + (9% + 1%)) = 100%
+### 8.  Free slot 
+> (90% + (9% + 1%)) = 100%
 
-### 9. Le Triangle maudit du passé (33.33333...% + 33.33333...% + 33.33333...%) = 100%
+### 9. Le Triangle maudit du passé
 _Emmanuel Moreau, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)** et Alexandre Kolinka_
+> (33.33333...% + **33.33333...%** + 33.33333...%) = 100%
 
-### 10. Always Free ((3% * 3%) + 1%)
-
+### 10. Always Free 
+> ((3% * 3%) + 1%) = 10%
 ***
 
 ***
