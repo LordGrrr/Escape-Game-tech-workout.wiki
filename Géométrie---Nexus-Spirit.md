@@ -65,8 +65,8 @@ Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionne
 * Two: 2D - Plan (XY).
 * Three: 3D - Volume (m²)
 
-## Temp Title
+## Paramètre du Réel
 * Conditions Initiales de Départ
-* Apprentissage, outillage
-* Envie, motivation
+* Apprentissage, Outillage
+* Envie, Motivation
 * Sélection Naturelle
