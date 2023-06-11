@@ -66,7 +66,7 @@ Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionne
 * Three: 3D - Volume (m²)
 
 ## Temp Title
-* Consitions Initiales de Départ
+* Conditions Initiales de Départ
 * Apprentissage, outillage
 * Envie, motivation
 * Sélection Naturelle
