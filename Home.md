@@ -24,6 +24,13 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 ###
 _A chacun son tempo_
 
+## L'adolescence
+### 4 Pièges Conceptuels à éviter (Boy side)
+* Pied dans l'tapis. 
+* Peau de banane.
+* Louper la marche.
+* Tomber dans le trou.
+
 ## First-Game
 ### Pile ou face.
 On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants.
@@ -35,7 +42,7 @@ Un jeu à trois ensembles ensemble.
 ***
 ## Le jeu de l'ours
 ### _"Il ne faut pas tuer la peau de l'ours car il en a besoin pour vivre!"_
-[_"Une preuve est une histoire"_](http://cedric.cnam.fr/lab/en/author/courtieu/).
+[_"Une preuve est une histoire"_](https://inria.hal.science/hal-01333581) - [Pierre Courtieu](http://cedric.cnam.fr/~courtiep/index.fr.html) - [Maître de Conférences](http://cedric.cnam.fr/lab/en/author/courtieu/).
   
 Jeu de piste de +1 à +5. 
 ###
