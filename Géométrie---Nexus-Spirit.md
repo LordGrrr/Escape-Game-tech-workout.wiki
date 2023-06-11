@@ -14,24 +14,28 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 
 ***
 
-# §Le carré du réel§
+# Le Carré du Réel
 
 ## Pentagone de Trigramme
+### Le triangle Familiale
+_Laurent_, Virginie et _Thiphanie_
 
-### Le triangle Amoureux
+### Le Triangle Amoureux
 _Adèle_, Laurent et _Corinna_
 
-### Le triangle Amoureux Professionnel
+### Le Triangle Amoureux Professionnel
 _Federica_, LordGrrr (dit le Synchronisateur) et _Paula_
 
-### Le triangle professionnel
+### Le Triangle Professionnel
 _[Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)_, Laurent (LordGrrr) et _E.T.C. (Connard en chef)_
 
-### Le triangle administratif
+### Le triangle Administratif
 _Emmanuel Macron (Président de la République française)_, Paula GUASTELLA (creative Director) et _Darminichou Gérald (Ministre des DOM-TOM)_
 
-### Le triangle court de récré
+### Le Triangle Court de récré
 _Vincent Bolloré (Industriel)_, Laurent (Maman d' Albert Einstein)_ et Bernard Arnault (Chef d'entreprise)_
+
+***
 
 ## Ordination
 Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble en même temps.
