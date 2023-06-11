@@ -79,7 +79,7 @@ _Emmanuel Moreau, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A
 * Ordination non-commutative. Un ordre précis doit être respecter pour qu'un ensemble fonctionne.
 * Ordination mixte. Mélange de séquence commutative et non-commutative.
 
-## Tempo range
+## Tempo mode
 * Analyze -> Reading
 * Navigate -> Writing
 * Living -> Both
