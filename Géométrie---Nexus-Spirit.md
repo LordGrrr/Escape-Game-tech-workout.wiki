@@ -22,7 +22,7 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 
 # Le Carré du Réel
 
-## Décagone de Trigramme
+## Décagone de Trigramme relationnel
 ### 1.Le triangle Familiale
 _Laurent (1971)_, **Virginie (1978)** et _Thiphanie (1981)_
 
@@ -35,18 +35,21 @@ _Federica_, **Laurent** et _Paula_
 ### 4.Le triangle Administratif
 _Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (Creative Director)** et _Darminichou Gérald (Ministre des DOM-TOM mais pas que)_
 
-### 5.Le Triangle maudit de Garçons
-_Emmanuel Moreau, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)** et Alexandre Kolinka_
-
-### 6.Le Triangle Court de récré
+### 5.Le Triangle Court de récré
 _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au revenu de solidarité active)** et _Bernard Arnault (Chef d'entreprise)_
+
+### 5.Le Triangle maudit de Garçon
+Benjamin Chassagne, **Greg et Renaud HERICORD**
 
 ### 7.Le Triangle maudit de Fille
 _Virginie Krief, **Corentine Buron** et Maud Siri_
 
 ### 8.  Free slot
-### 9. Free slot
+
+### 9. Le Triangle maudit du passé
+_Emmanuel Moreau, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)** et Alexandre Kolinka_
 ### 10. Always Free
+
 ***
 ## Paramètres du Réel
 * Conditions Initiales de Départ
