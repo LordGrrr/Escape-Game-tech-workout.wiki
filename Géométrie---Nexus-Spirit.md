@@ -18,7 +18,7 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 
 ## Heptagone de Trigramme
 ### 1.Le triangle Familiale
-_Laurent (71)_, **Virginie (78)** et _Thiphanie (81)_
+_Laurent (1971)_, **Virginie (1978)** et _Thiphanie (1981)_
 
 ### 2.Le Triangle Sexo-Sensuel Professionnel
 _Adèle_, **Laurent** et _Corinna_
