@@ -12,7 +12,7 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 _**Mise en relation de et par Psyché.**_
   
 **[ABCD]**
-* Les éléments **A** et **D** sont Conscience ou **A** est l'émetteur et **D** le récepteur. **A** émet de son contexte et **D** interprète en fonction du sien.
+* Les éléments **A** et **D** sont Conscience.
 * Le couple **B** et **C** est Psyché.
   
 
