@@ -7,7 +7,7 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
 
 ***
 
-## **Contexte topologique:**
+## **Contexte topologique séquentiel:**
 * (AB) ligne droite, contexte linéaire.
 * ]AB[ segment **ouvert** in/out, début/fin
 * [AB[ segment **ouvert** out, fin.
@@ -19,7 +19,7 @@ _**Sous-entendu, les bœufs ne voient pas ou ils vont.**_
   
 Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure dit linéaire. _**Attention à la graine 22!**_
 
-Configuration implicite lors d'un engagement improvisé. Il convient donc d'envoyé l'espace de déblocage avant si possible (c'est là que la notion d'entrainement est importante), ou dès que possible après l'engagement.
+Configuration implicite lors d'un engagement improvisé. Il convient donc d'envoyé **l'espace de déblocage** (alias libre arbitre) avant si possible (c'est là que la notion d'entrainement est importante), ou dès que possible après l'engagement.
 
 ***
 [NureaTv](https://www.youtube.com/@NUREATV) "_La chaine de l'imaginaire_"
