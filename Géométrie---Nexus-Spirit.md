@@ -26,17 +26,17 @@ _Adèle_, Laurent et _Corinna_
 ### 3.Le Triangle Amoureux et Professionnel
 _Federica_, LordGrrr (dit le Synchronisateur) et _Paula_
 
-### Le Triangle Professionnel
+### 4.Le Triangle Professionnel
 _[Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)_, Laurent (LordGrrr) et _E.T.C. (Connard en chef)_
 
-### Le triangle Administratif
+### 5.Le triangle Administratif
 _Emmanuel Macron (Président de la République française)_, Paula GUASTELLA (Creative Director) et _Darminichou Gérald (Ministre des DOM-TOM)_
 
-### Le Triangle Court de récré
+### 6.Le Triangle Court de récré
 _Vincent Bolloré (Industriel)_, Laurent (Au revenu de solidarité active) et _Bernard Arnault (Chef d'entreprise)_
 
-### Le Triangle de Garçons
-_Macron, Beysson (alias numéro 7) et _Hericord_
+### 7. Le Triangle de Garçons
+_Macron, Beysson (alias numéro 7, dit le solitaire) et _Hericord_
 ***
 
 ## Ordination
