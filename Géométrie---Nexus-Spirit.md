@@ -29,10 +29,10 @@ _Laurent (1971)_, **Virginie (1978)** et _Thiphanie (1981)_
 ### 2.Le Triangle Sexo-Sensuel Professionnel (50% + 50%)
 _Adèle_, **Laurent** et _Corinna_
 
-### 3.Le Triangle Amoureux et Professionnel (33% + 33% + 33%)
+### 3.Le Triangle Amoureux et Professionnel (33% + (**33%** + 33%))
 _Federica_, **Laurent** et _Paula_
 
-### 4.Le triangle Administratif (16% + 33% + 16%)
+### 4.Le triangle Administratif (16% + **33%** + 16%)
 _Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (Creative Director)** et _Darminichou Gérald (Ministre des DOM-TOM mais pas que)_
 
 ### 5.Le Triangle Court de récré 
