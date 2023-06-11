@@ -30,7 +30,7 @@ _Federica_, LordGrrr (dit le Synchronisateur) et _Paula_
 _[Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)_, Laurent (LordGrrr) et _E.T.C. (Connard en chef)_
 
 ### Le triangle Administratif
-_Emmanuel Macron (Président de la République française)_, Paula GUASTELLA (creative Director) et _Darminichou Gérald (Ministre des DOM-TOM)_
+_Emmanuel Macron (Président de la République française)_, Paula GUASTELLA (Creative Director) et _Darminichou Gérald (Ministre des DOM-TOM)_
 
 ### Le Triangle Court de récré
 _Vincent Bolloré (Industriel)_, Laurent (Au revenu de solidarité active)_ et Bernard Arnault (Chef d'entreprise)_
