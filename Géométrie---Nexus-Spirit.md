@@ -9,8 +9,8 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 
 ## Thalès, mise en relation binaire
 **[ABCD]**
-* **A** et **D** sont Conscience.
-* **B** et **C** est Psyché.
+* Les élements **A** et **D** sont Conscience.
+* Le couple **B** et **C** est Psyché.
 
 ***
 
