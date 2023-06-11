@@ -19,7 +19,7 @@ _**Sous-entendu, les bœufs ne voient pas ou ils vont.**_
   
 Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure dit linéaire. _**Attention à la graine 22!**_
 
-Configuration implicite lors d'un engagement improvisé. Il convient donc d'envoyé l'espace de déblocage avant si possible (c'est là que la notion d'entrainement est importante), ou juste après l'engagement.
+Configuration implicite lors d'un engagement improvisé. Il convient donc d'envoyé l'espace de déblocage avant si possible (c'est là que la notion d'entrainement est importante), ou dès que possible après l'engagement.
 
 ***
 [NureaTv](https://www.youtube.com/@NUREATV) "_La chaine de l'imaginaire_"
