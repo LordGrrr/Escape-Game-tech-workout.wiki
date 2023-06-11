@@ -40,12 +40,17 @@ _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au revenu de solidarité act
 ### 7.Le Triangle de Garçons
 _Emmanuel Macron_, **Laurent Beysson (alias numéro 7, dit le solitaire)** et _Renaud Hericord_
 ***
+## Paramètres du Réel
+* Conditions Initiales de Départ
+* Apprentissage, Outillage
+* Envie, Motivation
+* Sélection Naturelle
 
 ## Ordination
 Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble en même temps.
 
 ## Tempo range
-* Analyse -> Reading
+* Analyze -> Reading
 * Navigate -> Writing
 * Living -> Both
 
@@ -66,9 +71,3 @@ Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionne
 * One: 1D - Axe, segment, ligne.
 * Two: 2D - Plan (XY).
 * Three: 3D - Volume (m²)
-
-## Paramètres du Réel
-* Conditions Initiales de Départ
-* Apprentissage, Outillage
-* Envie, Motivation
-* Sélection Naturelle
