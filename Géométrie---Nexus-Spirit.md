@@ -23,7 +23,7 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 # Le Carré du Réel
 
 ## Décagone de Trigramme relationnel
-### 1.Le triangle Familiale (10%)
+### 1.Le triangle Familiale (100%)
 _Laurent (1971)_, **Virginie (1978)** et _Thiphanie (1981)_
 
 ### 2.Le Triangle Sexo-Sensuel Professionnel (50% + 50%)
@@ -48,7 +48,8 @@ _Virginie Krief, **Corentine Buron** et Maud Siri_
 
 ### 9. Le Triangle maudit du passé (33.33333...% + 33.33333...% + 33.33333...%)
 _Emmanuel Moreau, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)** et Alexandre Kolinka_
-### 10. Always Free ((3x3)% + 1%)
+
+### 10. Always Free ((3% * 3%) + 1%)
 
 ***
 
