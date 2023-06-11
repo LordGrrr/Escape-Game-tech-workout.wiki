@@ -1,5 +1,5 @@
 ## Security par l'absurde:
-Psyché aime que conscience génère de la sémantique absurde. Cela est probablement plus aisée pour elle.
+Psyché aime que conscience génère de la sémantique absurde. Cela est probablement plus aisée pour elle de comprendre ce que l'on aime.
   
 **"_Professeur Tournesol? Comment ça je n'ai pas de parasol_!"**
   
