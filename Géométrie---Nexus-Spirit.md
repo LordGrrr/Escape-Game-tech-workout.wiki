@@ -49,11 +49,11 @@ _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au revenu de solidarité act
 
 ### 6.Le Triangle maudit de Garçon 
 Benjamin Chassagne, **Greg et Renaud HERICORD**
-> (33.33333...% + **33.33333...% + 33.33333...%**) = 100%
+> (33.33333...% + **66.66666...%**) = 100%
 
 ### 7.Le Triangle maudit de Fille
 _Virginie Krief, **Corentine Buron** et Maud Siri_
-> (33.33333...% + **33.33333...%** + 33.33333...%) = 100%
+> (25% + **50%** + 25%) = 100%
 
 ### 8.  Free slot 
 > (90% + (9% + 1%)) = 100%
