@@ -1,19 +1,36 @@
 ![150px-Insigne_régimentaire_du_74e_régiment_d'artillerie](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/4e71fec5-f181-461a-800a-ff0995195de3)
 
+# Epistémologie
 ## Spinoza, géométrie de Dieu
 **Substances et attributs.**
   
-_Si deux éléments ont des attributs commun, c'est probablement qu'ils ont une substance commune._
+_Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont une substance commune._
 
-Starting point, la Nature, le règne végétal.
+**Indice:** _Observation de la Nature._
 
-## Thalès, mise en relation
+## Thalès, mise en relation binaire
 **[ABCD]**
 * **A** et **D** sont Conscience.
-* **B** e **C** sont Psyché.
+* **B** et **C** est Psyché.
 
-## Le triangle Amoureux
-**Federica, LordGrrr et Laurent**
+# §Le carré du réel§
+
+## Pentagone de Trigramme
+
+### Le triangle Amoureux
+Adèle, Laurent et Corinna
+
+### Le triangle Amoureux Professionnel
+_Federica_, LordGrrr (dit le Synchronisateur) et _Paula_
+
+### Le triangle professionnel
+_[Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)_, Laurent (LordGrrr) et _E.T.C. (Connard en chef)_
+
+### Le triangle administratif
+_Emmanuel Macron (Président de la République française)_, Paula GUASTELLA (creative Director) et _Darminichou Gérald (Ministre des DOM-TOM)_
+
+### Le triangle court de récré
+_Vincent Bolloré (Industriel)_, Laurent (Maman d' Albert Einstein)_ et Bernard Arnault (Chef d'entreprise)_
 
 ## Ordination
 Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble en même temps.
