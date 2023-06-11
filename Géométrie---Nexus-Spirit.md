@@ -35,7 +35,7 @@ _Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (
 ### 6.Le Triangle Court de récré
 _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au revenu de solidarité active)** et _Bernard Arnault (Chef d'entreprise)_
 
-### 7. Le Triangle de Garçons
+### 7.Le Triangle de Garçons
 _Emmanuel Macron_, **Laurent Beysson (alias numéro 7, dit le solitaire)** et _Renaud Hericord_
 ***
 
@@ -64,3 +64,9 @@ Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionne
 * One: 1D - Axe, segment, ligne.
 * Two: 2D - Plan (XY).
 * Three: 3D - Volume (m²)
+
+# Temp
+* Consitions Initiales de Départ
+* Apprentissage, outillage
+* Envie, motivation
+* Sélection Naturelle
