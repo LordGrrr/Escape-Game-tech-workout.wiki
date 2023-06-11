@@ -24,19 +24,19 @@ _Laurent (71)_, **Virginie (78)** et _Thiphanie (81)_
 _Adèle_, **Laurent** et _Corinna_
 
 ### 3.Le Triangle Amoureux et Professionnel
-_Federica_, **LordGrrr** (dit le Grand-Synchronisateur) et _Paula_
+_Federica_, **LordGrrr (dit le Grand-Synchronisateur)** et _Paula_
 
 ### 4.Le Triangle Professionnel
 _[Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)_, **Laurent Beysson ( alias LordGrrr)** et _Connard en chef (ancien lèche cul chez E.T.C.)_
 
 ### 5.Le triangle Administratif
-_Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA** (Creative Director) et _Darminichou Gérald (Ministre des DOM-TOM mais pas que)_
+_Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (Creative Director)** et _Darminichou Gérald (Ministre des DOM-TOM mais pas que)_
 
 ### 6.Le Triangle Court de récré
 _Vincent Bolloré (Industriel)_, **Laurent BEYSSON** (Au revenu de solidarité active) et _Bernard Arnault (Chef d'entreprise)_
 
 ### 7. Le Triangle de Garçons
-_Emmanuel Macron_, **Laurent Beysson** (alias numéro 7, dit le solitaire) et _Renaud Hericord_
+_Emmanuel Macron_, **Laurent Beysson (alias numéro 7, dit le solitaire)** et _Renaud Hericord_
 ***
 
 ## Ordination
