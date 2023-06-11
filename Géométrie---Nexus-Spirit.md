@@ -33,7 +33,7 @@ _[Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedi
 _Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (Creative Director)** et _Darminichou Gérald (Ministre des DOM-TOM mais pas que)_
 
 ### 6.Le Triangle Court de récré
-_Vincent Bolloré (Industriel)_, **Laurent BEYSSON** (Au revenu de solidarité active) et _Bernard Arnault (Chef d'entreprise)_
+_Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au revenu de solidarité active)** et _Bernard Arnault (Chef d'entreprise)_
 
 ### 7. Le Triangle de Garçons
 _Emmanuel Macron_, **Laurent Beysson (alias numéro 7, dit le solitaire)** et _Renaud Hericord_
