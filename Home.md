@@ -29,7 +29,11 @@ _A chacun son tempo_
 On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants.
 
 ***
+## Le jeu du Chat et de la Sourie et du Fromage
 
+Un jeu à trois ensembles ensemble.
+
+***
 ## Le jeu de l'ours
 ### _"Il ne faut pas tuer la peau de l'ours car il en a besoin pour vivre!"_
 [_"Une preuve est une histoire"_](http://cedric.cnam.fr/lab/en/author/courtieu/).
