@@ -30,7 +30,7 @@ _Laurent (1971)_, **Virginie (1978)** et _Thiphanie (1981)_
 _Adèle_, **Laurent** et _Corinna_
 
 ### 3.Le Triangle Amoureux et Professionnel
-_Federica_, **Laurent (dit le Grand-Synchronisateur)** et _Paula_
+_Federica_, **Laurent** et _Paula_
 
 ### 4.Le Triangle Professionnel
 _[Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)_, **Laurent Beysson (alias LordGrrr)** et _Didier qql chose, Connard en chef (ancien lèche cul chez E.T.C.)_
