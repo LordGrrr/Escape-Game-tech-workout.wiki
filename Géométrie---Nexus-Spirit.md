@@ -36,7 +36,7 @@ _Federica_, **Laurent** et _Paula_
 _Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (Creative Director)** et _Darminichou Gérald (Ministre des DOM-TOM mais pas que)_
 
 ### 5.Le Triangle maudit de Garçons
-_Emmanuel Moreau, [Frédéric Bault (Vice-Président. Directeur de création)](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11) et Alexandre Kolinka_
+_Emmanuel Moreau, [Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11) et Alexandre Kolinka_
 
 ### 6.Le Triangle Court de récré
 _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au revenu de solidarité active)** et _Bernard Arnault (Chef d'entreprise)_
