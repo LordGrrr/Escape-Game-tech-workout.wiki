@@ -5,20 +5,21 @@
 **Substances et attributs.**
   
 _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont une substance commune._
-
-**Indice:** _Observation de la Nature._
+>**Indice:** _Observation de la Nature._
 
 ## Thalès, mise en relation binaire
 **[ABCD]**
 * **A** et **D** sont Conscience.
 * **B** et **C** est Psyché.
 
+***
+
 # §Le carré du réel§
 
 ## Pentagone de Trigramme
 
 ### Le triangle Amoureux
-Adèle, Laurent et Corinna
+_Adèle_, Laurent et _Corinna_
 
 ### Le triangle Amoureux Professionnel
 _Federica_, LordGrrr (dit le Synchronisateur) et _Paula_
