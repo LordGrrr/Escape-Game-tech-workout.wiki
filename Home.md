@@ -20,7 +20,7 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 * Groupe / Collectif: [Géométrie relationnelle](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#g%C3%A9om%C3%A9trie-relationnelle-et-spatiale), [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit).
 * Société / Capitale: Playground / Échiquier
 
-**Initiation au [domaine Scalaire](hhttps://www.google.com/search?q=domaine+magn%C3%A9tique&tbm=isch&sa=X&ved=2ahUKEwiMjeO70Lr_AhXQVKQEHZfXCGcQ0pQJegQIDRAB&biw=1346&bih=792&dpr=1).** Agrégation des générations au sein de la cité.
+**Initiation au [domaine Scalaire](https://www.google.com/search?q=domaine+magn%C3%A9tique&tbm=isch&sa=X&ved=2ahUKEwiMjeO70Lr_AhXQVKQEHZfXCGcQ0pQJegQIDRAB&biw=1346&bih=792&dpr=1).** Agrégation des générations au sein de la cité.
 ###
 _A chacun son tempo_
 
