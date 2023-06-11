@@ -3,7 +3,7 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
   
 **"_Professeur Tournesol? Comment ça je n'ai pas de parasol_!"**
   
-**"_Les toboggans se roulent dans le vide d'un train chantant sans tutu alors qu'avant c'était plutôt en retard d'être du jaune vers le cercle._"**
+**"_Les toboggans se roulent dans le vide d'un train chantant sans tutu alors qu'avant c'était plutôt en retard de demain d'être du jaune vers le cercle._"**
 
 ***
 
