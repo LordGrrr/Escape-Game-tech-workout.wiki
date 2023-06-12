@@ -75,9 +75,9 @@ _Emmanuel Moreau, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A
 
 ## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
-* Ordination **commutative**. Peut importe l'ordre dans lequel les éléments s'agrège ensemble.
-* Ordination non-commutative. Un ordre précis doit être respecter pour qu'un ensemble fonctionne.
-* Ordination mixte. Mélange de séquence commutative et non-commutative.
+* Ordination **commutative**. Peut importe l'ordre dans lequel les éléments s'agrègent ensemble.
+* Ordination non-commutative. Un ordre précis doit être respecté pour qu'un ensemble fonctionne.
+* Ordination mixte. Mélange de séquences commutatives et non-commutatives.
 
 ## Tempo mode
 * Analyze -> Reading
