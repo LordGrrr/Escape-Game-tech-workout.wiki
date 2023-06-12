@@ -61,7 +61,7 @@ Jeu de piste de +1 à +5.
 ###
 Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 ###
-**Interface digitale pour aide au cheminement du protagoniste:**
+**Interface digitale mémoire, cheminement et navigation du protagoniste:**
 * Principe de déplacement:
 * * Avancer de (+1) dans l'histoire.
 * * Analyser sa trajectoire parcourue (-1).
