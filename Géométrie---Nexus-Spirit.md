@@ -7,7 +7,7 @@ _**Substances et attributs.**_
 _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont une substance commune._
 
 >**Indice:** _Observation de la Nature._
-
+> * * To do: _Segmentation taxonomique_
 ## Thalès, mise en relation (Principe)
 _**Mise en relation de et par Psyché.**_
   
