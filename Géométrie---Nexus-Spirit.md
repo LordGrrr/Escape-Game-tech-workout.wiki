@@ -70,11 +70,12 @@ _Emmanuel Moreau_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 ## Paramètres du Réel
 * Conditions Initiales de Départ
 * Apprentissage, Outillage
-* Envie, Motivation
+* Envie, Motivation, altérité positive:
+* * Profil non-souhaité: démarche délétère.
 * **Sélection Naturelle:**
-* * **Cas d'exclusion principal: Forcer un accès consciemment.**
-* * **Cas d'exclusion majeur: L'ignorance.**
-* * **Cas d'exclusion: Usurpation d'identité.**
+* * **Cas d'exclusion/bannissement principal: Forcer un accès consciemment.**
+* * **Cas d'exclusion/bannissement majeur: L'ignorance.**
+* * **Cas d'exclusion/bannissement: Usurpation d'identité.**
 
 ## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
