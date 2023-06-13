@@ -21,7 +21,7 @@ _**Mise en relation de et par Psyché.**_
 > * Vessie & lanterne <=> méli-mélo.
 > * Contexte de l'émetteur et interprétation du récepteur.
 > Comme au **téléphone Arabe** auquel nous jouions en école primaire, de la source à la sortie il n'y a que des distorsions.
-> "Quand tu émets, tu est **Contexte**. Quand tu reçois, tu es **Interprétation**.
+> "Quand tu émets, tu est **Contexte**. Quand tu reçois, tu es **Interprétation**."
 ***
 
 # Le Carré du Réel
