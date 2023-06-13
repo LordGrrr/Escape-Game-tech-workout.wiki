@@ -16,10 +16,10 @@ _[LEGO](https://www.lego.com/) (l'ego) est un jeu qui emmène l'enfant dans le s
 ###
 _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe pas...**_
 
-* Culture: Végétale / Connaissance
-* Lecture Générationnelle: A partir de 20 ans et par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 50 ans (200 saisons).
-* Groupe / Collectif / troupe / Couple: [Géométrie relationnelle](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#g%C3%A9om%C3%A9trie-relationnelle-et-spatiale), [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit).
-* Société / Capitale (ici Paris): Le transparent, playground,  échiquier.
+* **Culture:** Végétale / Connaissance
+* **Lecture Générationnelle:** A partir de 20 ans et par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 50 ans (200 saisons).
+* **Groupe / Collectif / troupe / Couple:** [Géométrie relationnelle](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#g%C3%A9om%C3%A9trie-relationnelle-et-spatiale), [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit).
+* **Société / Capitale (ici Paris):** Le transparent, playground,  échiquier.
 
 **Initiation au [domaine Scalaire](https://www.google.com/search?q=domaines+magn%C3%A9tique&tbm=isch&ved=2ahUKEwjl7s7r0Lr_AhVCpicCHUmaBzcQ2-cCegQIABAA&oq=domaines+magn%C3%A9tique&gs_lcp=CgNpbWcQAzIHCAAQGBCABDoFCAAQgARQmQxYmQxgxQ9oAHAAeACAATeIAWKSAQEymAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=S2-FZKWdBsLMnsEPybSeuAM&bih=792&biw=1346).** Agrégation des générations au sein de la cité.
 ###
@@ -62,12 +62,12 @@ Jeu de piste de +1 à +5.
 Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 ###
 **Interface digitale mémoire, cheminement et navigation du protagoniste:**
-* Principe de déplacement:
+* **Principe de déplacement**:
 * * Avancer de (+1) dans l'histoire.
 * * Analyser sa trajectoire parcourue (-1).
 * * Mettre en pause (Priorité au réel).
 * * Faire un pas de côté quand on est bloqué(e) afin de trouvé une nouvelle voix (latéral +1 et/ou -1).
-* * Génération de fils narratifs, avancer de (+1) sur un nouveau fil, autoréflexivité engagée.
+* * Génération de fils narratifs, avancer de (+1) sur un nouveau fil, auto-réflexivité engagée.
 
 ***
 
