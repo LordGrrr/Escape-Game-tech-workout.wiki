@@ -5,7 +5,7 @@ _Euh, elle est où la porte d'entrée?_
 ###
 **Sauvons la jeunesse avant qu'il ne soit trop tard! Récréons le tissu générationnel fortement abimé par deux guerres mondiale.**
 ###
-Aidons les à créés leur [fil rouge](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0FUCK-THAT-SHIT-(SECURITY)#trame-temporelle) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans le rose, dans la tendresse et la bienveillance, avant tout pour eux-mêmes.
+Aidons les à créés leur [fil rouge](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Wires) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans le rose, dans la tendresse et la bienveillance, avant tout pour eux-mêmes.
 > _L'énergie du noir nous enrobe et nous répare_. L'énergie du noir, alias tout ce qui ne peut pas ce représenté en [proprioception](https://www.google.com/search?q=proprioception&oq=proprioception&aqs=chrome..69i57j0i433i512j0i512l8.4070j0j9&sourceid=chrome&ie=UTF-8). Tout ce qui est **non-proprioceptif**.
 
 **Un jeu basé sur la réduction conceptuelle de l'imagination, faisant un parallèle entre culture, génération, famille, collectif, trouple, couple et individu au sein de la cité, ayant pour but de fabriquer la paix (PAX) dans l'esprit des nouvelles générations.**
