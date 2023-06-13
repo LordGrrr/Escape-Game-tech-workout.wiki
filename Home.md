@@ -43,14 +43,14 @@ _A chacun son tempo_
 ## Le jeu du Chat et de la Sourie et du Fromage
 Un jeu à trois ensembles ensemble ou tout dépend des ***conditions initiales de départ***.
  
-**Exemple pour un ensemble de trois protagonistes [A,B,C]:**
-* Point de vue de A:
+Exemple pour un ensemble de trois protagonistes [A,B,C]:
+* **Point de vue de A:**
 * * A est le chat, B est la souris et C est le fromage.
 > Les compétences sont A > B > C.
-* Point de vue de B:
+* **Point de vue de B:**
 * * B est le chat, A est la souris et C est le fromage.
 > Les compétences sont B > A > C
-* Point de vue de C:
+* **Point de vue de C:**
 * * C est le chat, B est la souris et A est le fromage.
 > Les compétences sont C > B > A
 ***
