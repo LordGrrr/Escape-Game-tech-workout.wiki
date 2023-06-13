@@ -37,7 +37,8 @@ _A chacun son tempo_
 
 ## First-Game
 ### Pile ou face.
-On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants.
+**On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants.**
+  
 Exemple pour un ensemble de trois protagonistes [A,B,C]:
 
 * Point de vue de A:
