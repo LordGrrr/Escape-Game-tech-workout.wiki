@@ -6,6 +6,7 @@ _Euh, elle est où la porte d'entrée?_
 **Sauvons la jeunesse avant qu'il ne soit trop tard! Récréons le tissu générationnel fortement abimé par deux guerres mondiale.**
 ###
 >"L'avenir, tu n'as pas à le prévoir, mais à le permettre." [_Antoine de Saint Exupéry_](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
+  
 ![petit_prince](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/83946a5c-38d5-45c0-9146-ce1b4b73cf98)
 
 Aidons les à créés leur [fil rouge](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Wires) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans le rose, dans la tendresse et la bienveillance, avant tout pour eux-mêmes.
