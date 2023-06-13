@@ -46,9 +46,9 @@ Le jeu commence avec:
 
 et se sophistique en:
   
-* oui / autre-chose ou autre-chose / non
+* oui / autre-chose **ou** autre-chose / non
 * vrai / faux
-* j'aime / c'est bizarre ou c'est chouette / j'ai un biais sur ce truc
+* j'aime / c'est bizarre **ou** c'est chouette / j'ai un biais sur (ou avec) ce truc
 
 ***
 ## Le jeu du Chat et de la Sourie et du Fromage
