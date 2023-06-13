@@ -41,7 +41,7 @@ On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne pr
 
 ***
 ## Le jeu du Chat et de la Sourie et du Fromage
-Un jeu à trois ensembles ensemble.
+Un jeu à trois ensembles ensemble ou tout dépend des ***conditions initiales de départ***.
 
 ***
 ## Le jeu de l'ours
