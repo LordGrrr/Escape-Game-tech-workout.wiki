@@ -31,7 +31,7 @@ _A chacun son tempo_
 * Peau de banane.
 * Louper la marche.
 * Tomber dans le trou.
-* Peur primale, lié à l'absence d'expérience, et peur absolue, absence d'information [unicitaire](https://fr.wikipedia.org/wiki/Unicit%C3%A9_de_passage).
+* Peur primale, liér à l'absence d'expérience, et peur absolue, absence d'information [unicitaire](https://fr.wikipedia.org/wiki/Unicit%C3%A9_de_passage).
 
 ***
 
