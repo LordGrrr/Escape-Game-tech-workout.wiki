@@ -38,6 +38,10 @@ _A chacun son tempo_
 ## First-Game
 ### Pile ou face.
 **On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants.**
+  
+Le jeu commence avec oui/non, vrai/faux, j'aime/je n'aime pas, et se _sophistifi_ en:
+  
+oui/autre-chose, vrai/faux, j'aime/c'est bizarre.
 
 ***
 ## Le jeu du Chat et de la Sourie et du Fromage
