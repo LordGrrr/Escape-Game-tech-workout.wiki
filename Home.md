@@ -39,9 +39,16 @@ _A chacun son tempo_
 ### Pile ou face.
 **On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants.**
   
-Le jeu commence avec oui/non, vrai/faux, j'aime/je n'aime pas, et se _sophistifi_ en:
+Le jeu commence avec:
+* oui / non
+* vrai / faux
+* j'aime / je n'aime pas
+
+et se sophistique en:
   
-oui/autre-chose, vrai/faux, j'aime/c'est bizarre.
+* oui / autre-chose ou autre-chose / non
+* vrai / faux
+* j'aime / c'est bizarre ou c'est chouette / j'ai un biais sur ce truc
 
 ***
 ## Le jeu du Chat et de la Sourie et du Fromage
