@@ -74,6 +74,7 @@ _Emmanuel Moreau_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * **Sélection Naturelle:**
 * * **Cas d'exclusion principal: Forcer un accès consciemment.**
 * * **Cas d'exclusion majeur: l'ignorance.**
+* * **Cas d'exclusion: usurpation d'identité.**
 
 ## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
