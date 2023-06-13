@@ -40,7 +40,7 @@ _Federica_, **Laurent** et _Paula_
 > (33% + (**33%** + 33%)) = 99%
 
 ### 4.Le triangle Administratif
-_Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (Creative Director)** et _Darminichou Gérald (Ministre des DOM-TOM mais pas que)_
+_Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (Creative Director)** et _Gérald Darmanin (Ministre des DOM-TOM et de l'intérieur)_
 > (16% + **33%** + 16%) = 65%
 
 ### 5.Le Triangle Court de récré
@@ -48,18 +48,18 @@ _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au revenu de solidarité act
 > ((16% + 33%) + **1%** + (16% + 33%)) = 99%
 
 ### 6.Le Triangle maudit de Garçon 
-**Boris-Alexandre Kolinka_, Greg et Renaud HERICORD**
+_**Boris-Alexandre Kolinka, Greg et Renaud HERICORD**_
 > (33.33333...% + **66.66666...%**) = 100%
 
 ### 7.Le Triangle maudit de Fille
-_Virginie Krief, **Corentine Buron** et Maud Siri_
+_Virginie Krief_, **Corentine Buron** et _Maud Siri_
 > (25% + **50%** + 25%) = 100%
 
 ### 8.  Free slot 
 > (90% + (9% + 1%)) = 100%
 
 ### 9. Le Triangle maudit du passé toujours présent
-_Emmanuel Moreau, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)** et temp:Relique_
+_Emmanuel Moreau_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)** et _temp:relique_
 > (33.33333...% + **33.33333...%** + 33.33333...%) = 100%
 
 ### 10. Always Free 
