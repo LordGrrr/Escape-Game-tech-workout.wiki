@@ -5,7 +5,7 @@ _Euh, elle est où la porte d'entrée?_
 ###
 **Sauvons la jeunesse avant qu'il ne soit trop tard! Récréons le tissu générationnel fortement abimé par deux guerres mondiale.**
 ###
->**"L'avenir, tu n'as pas à le prévoir, mais à le permettre." [_Antoine de Saint Exupéry_](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)**
+>**"L'avenir, tu n'as pas à le prévoir, mais à le permettre."** [_Antoine de Saint Exupéry_](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
 
 Aidons les à créés leur [fil rouge](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Wires) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans le rose, dans la tendresse et la bienveillance, avant tout pour eux-mêmes.
 > _L'énergie du noir nous enrobe et nous répare_. L'énergie du noir, alias tout ce qui ne peut pas ce représenté en [proprioception](https://www.google.com/search?q=proprioception&oq=proprioception&aqs=chrome..69i57j0i433i512j0i512l8.4070j0j9&sourceid=chrome&ie=UTF-8). Tout ce qui est **non-proprioceptif**.
