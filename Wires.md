@@ -1,0 +1,6 @@
+### Trame temporelle générationnelle
+* **Fil noir = le privé / l'intime** _(Propriété privée. No trespassing / L'énergie du noir nous enrobe et nous répare)_.
+* **Fil transparent = le réel** (alias [42](https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy)).
+* **Fil blanc = l'officiel** (des spectacles dans mon cas).
+* **Fil rouge = chacun le sien.** Apprentissage unipersonnel (En biologie, le système sanguin est la seul chose qui n'appartient pas à maman. Sous-entendu à l'échelle cellulaire).
+* **Fil [Rose](https://fr.wikipedia.org/wiki/Rose_(fleur)) = Douceur, tendresse, sexualité avec l'adolescence...
