@@ -69,7 +69,7 @@ _Emmanuel Moreau_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 ***
 ## Paramètres du Réel
 * Conditions Initiales de Départ
-* Apprentissage, Outillage: Bi-gramme, tri-gramme, quadri-gramme.
+* Apprentissage, outillage: Bi-gramme, tri-gramme, quadri-gramme.
 * **Envie, motivation et altérité positive:**
 * * **Profil non-souhaité: Démarche [délétère](https://www.google.com/search?q=d%C3%A9l%C3%A9t%C3%A8re&oq=d%C3%A9l%C3%A9t%C3%A8re&aqs=chrome..69i57j0i433i512l2j0i512l7.727j1j7&sourceid=chrome&ie=UTF-8), absence de savoir-vivre**
 * **Sélection Naturelle:**
