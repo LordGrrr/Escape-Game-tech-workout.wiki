@@ -28,14 +28,14 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 _A chacun son tempo_
 
 ## Pré-adolescence & Adolescence 
-### 4 pièges Conceptuels à éviter: (Boy side)
+### 4 pièges Conceptuels à éviter (Boy side):
 * Pied dans l'tapis. 
 * Peau de banane.
 * Louper la marche.
 * Tomber dans le trou.
 * Peur primale, lier à l'absence d'expérience, et peur absolue, absence d'information [unicitaire](https://fr.wikipedia.org/wiki/Unicit%C3%A9_de_passage).
 
-### Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier: (Girl side)
+### Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier (Girl & boy side):
 * dialoguer
 * discuter
 * échanger naturellement
