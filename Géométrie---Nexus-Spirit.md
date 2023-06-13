@@ -48,7 +48,7 @@ _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au revenu de solidarité act
 > ((16% + 33%) + **1%** + (16% + 33%)) = 99%
 
 ### 6.Le Triangle maudit de Garçon 
-Benjamin Chassagne, **Greg et Renaud HERICORD**
+**Boris-Alexandre Kolinka_, Greg et Renaud HERICORD**
 > (33.33333...% + **66.66666...%**) = 100%
 
 ### 7.Le Triangle maudit de Fille
@@ -59,7 +59,7 @@ _Virginie Krief, **Corentine Buron** et Maud Siri_
 > (90% + (9% + 1%)) = 100%
 
 ### 9. Le Triangle maudit du passé toujours présent
-_Emmanuel Moreau, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)** et Alexandre Kolinka_
+_Emmanuel Moreau, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)** et temp:Relique_
 > (33.33333...% + **33.33333...%** + 33.33333...%) = 100%
 
 ### 10. Always Free 
