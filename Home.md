@@ -54,7 +54,7 @@ On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne pr
 ## Le jeu du Chat et de la Sourie et du Fromage
 Un jeu à trois ensembles ensemble ou tout dépend des ***conditions initiales de départ***.
  
-Exemple pour un ensemble de trois protagonistes [A,B,C]:
+Exemple pour un ensemble de trois protagonistes [A, B, C]:
   
 **Point de vue de A:**
 * A est le chat, B est la souris et C est le fromage.
