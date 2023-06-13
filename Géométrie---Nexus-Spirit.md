@@ -71,7 +71,9 @@ _Emmanuel Moreau_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * Conditions Initiales de Départ
 * Apprentissage, Outillage
 * Envie, Motivation
-* **Sélection Naturelle => Cas d'exclusion principal, l'ignorance.**
+* **Sélection Naturelle
+* * **Cas d'exclusion principal: Forcer un accès consciemment.**
+* * **Cas d'exclusion majeur: l'ignorance.**
 
 ## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
