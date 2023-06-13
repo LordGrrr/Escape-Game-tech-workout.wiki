@@ -33,6 +33,8 @@ _A chacun son tempo_
 * Tomber dans le trou.
 * Peur primale et peur absolue, absence d'information [unicitaire](https://fr.wikipedia.org/wiki/Unicit%C3%A9_de_passage).
 
+***
+
 ## First-Game
 ### Pile ou face.
 On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants.
