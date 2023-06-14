@@ -44,7 +44,7 @@ _Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (
 > (16% + **33%** + 16%) = 65%
 
 ### 5.Le Triangle Court de récré
-_Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au revenu de solidarité active)** et _Bernard Arnault (Chef d'entreprise)_
+_Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au Revenu de Solidarité Active)** et _Bernard Arnault (Chef d'entreprise)_
 > ((16% + 33%) + **1%** + (16% + 33%)) = 99%
 
 ### 6.Le Triangle maudit de Garçon 
