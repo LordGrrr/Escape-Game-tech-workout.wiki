@@ -32,7 +32,7 @@ _Laurent BEYSSON(1971)_, **Virginie BEYSSON(1978)** et _Thiphanie BEYSSON(1981)_
 > (100%)
 
 ### 2.Le Triangle Sexo-Sensuel Professionnel 
-_Adèle_, **Laurent** et _Corinna_
+_Adèle (nom d'artiste)_, **Laurent** et _Corinna (nom de naissance)_
 > (50% + 50%) = 100%
 
 ### 3.Le Triangle Amoureux et Professionnel 
