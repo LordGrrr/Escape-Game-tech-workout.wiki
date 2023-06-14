@@ -8,5 +8,5 @@
 _l'évidence_
 
 ***
-Enigme: _"Je suis très **lent** dans les **aigus **et très **rapide**dans les **graves**. Qui suis-je?"_
+Enigme: _"Je suis très **lent** dans les **aigus **et très **rapide** dans les **graves**. Qui suis-je?"_
 Réponse: _"Je suis **le Tempo**"_
