@@ -10,3 +10,7 @@ _l'évidence_
 ***
 Enigme: _"Je suis très **lent** dans les **aigus** et très **rapide** dans les **graves**. Qui suis-je?"_
 Réponse: _"Je suis **le Tempo**"_
+  
+
+Enigma: "I am very slow in the highs and very fast in the lows. Who am I?"_
+Answer: "I am the Tempo"
