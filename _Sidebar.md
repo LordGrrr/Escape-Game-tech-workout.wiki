@@ -9,7 +9,16 @@
 **Opinions** (+/-) do not go with **ideas** and even less with **concepts**.
 >_The Evidence_  
 
-
+* Opinions
+* Idéés
+* Concepts
+* Architecture
+* Divin (Concept des concepts)
+  
+* Maman
+* Maman de maman (Grand-mère)
+* Maman de grand-mère (arrière grand-mère)
+* La maman de toutes les mamans c'est la planète Terre (Gaïa)
 ***
 Enigme: _"Je suis très **lent** dans les **aigus** et très **rapide** dans les **graves**. Qui suis-je?"_
 > Réponse: _"Je suis **le Tempo**"_
