@@ -3,14 +3,18 @@
 
 ***
 
-**Les opinions  (+/-) ne vont pas avec le idées et encore moins avec les concepts.**
+*Les **opinions**  (+/-) ne vont pas avec le **idées** et encore moins avec les **concepts**.
+> _L'évidence_
   
-_l'évidence_
+**Opinions** (+/-) do not go with **ideas** and even less with **concepts**.
+>_The Evidence_  
+
 
 ***
 Enigme: _"Je suis très **lent** dans les **aigus** et très **rapide** dans les **graves**. Qui suis-je?"_
 > Réponse: _"Je suis **le Tempo**"_
   
+
 
 Enigma: "I am very **slow** in the **highs** and very **fast** in the **lows**. Who am I?"_
 > Answer: "I am **the Tempo**"
