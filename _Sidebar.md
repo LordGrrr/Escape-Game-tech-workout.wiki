@@ -3,5 +3,5 @@
 
 ***
 
-* Les opinions  (+/-) ne vont pas avec le idées et encore moins avec les concepts.*
+* **Les opinions  (+/-) ne vont pas avec le idées et encore moins avec les concepts.**
 _l'évidence_
