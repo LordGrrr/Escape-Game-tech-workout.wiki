@@ -49,6 +49,7 @@ _A chacun son tempo_
 ### III. Par Conscience (fil rouge)
 **[SECURITY]**
 > [_"il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
+  
 **[SECURITY]**
   
 Bi-gramme: **Tricoter-Protéger**
