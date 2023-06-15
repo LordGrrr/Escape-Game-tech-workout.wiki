@@ -52,7 +52,7 @@ _A chacun son tempo_
   
 **[SECURITY]**
   
-Bi-gramme: **Tricoter-Protéger**
+**Bi-gramme:** Tricoter-Protéger
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
 > * _"Si tu ne veux pas échouer, il va falloir que **tu** fasses quelque chose."_
 > * * _"Oui mais quoi?"_ [cf. III. Par Conscience](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Home/_edit#iii-par-conscience-fil-rouge) (!!!OOPS!!!)
