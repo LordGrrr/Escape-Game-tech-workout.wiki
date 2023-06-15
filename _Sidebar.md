@@ -24,7 +24,7 @@
 >  
 > Maman de grand-mère (arrière grand-mère)
 >  
-> La maman de toutes les mamans c'est la planète Terre (Gaïa)
+> La maman de toutes les mamans c'est la planète Terre (Gaïa, modèle des modèles)
 ***
 Enigme: _"Je suis très **lent** dans les **aigus** et très **rapide** dans les **graves**. Qui suis-je?"_
 > Réponse: _"Je suis **le Tempo**"_
