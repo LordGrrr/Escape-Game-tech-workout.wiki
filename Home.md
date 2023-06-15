@@ -28,7 +28,7 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 _A chacun son tempo_
 
 ## Pré-adolescence & Adolescence 
-### I. 4 pièges Conceptuels à éviter (Boy side):
+### I. Quatre pièges Conceptuels à éviter (Boy side):
 * Pied dans l'tapis. 
 * Peau de banane.
 * Louper la marche.
