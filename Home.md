@@ -27,7 +27,8 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 ###
 _A chacun son tempo_
 
-## Pré-adolescence & Adolescence 
+## Pré-adolescence & Adolescence
+### Apprendre à Naviguer
 ### I. Quatre pièges Conceptuels à éviter (Boy side):
 * Pied dans l'tapis. 
 * Peau de banane.
@@ -47,8 +48,14 @@ _A chacun son tempo_
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre.
 ### III. Par Conscience (fil rouge)
 > [_"il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
-**Tricoter et Protéger**
-
+  
+Bi-gramme: **Tricoter-Protéger**
+* [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
+> * _"Si tu ne veux pas échouer, il va falloir que **tu** fasses quelque chose."_
+> * * _"Oui mais quoi?"_
+* [savoir](https://fr.wiktionary.org/wiki/savoir#fr)
+* [raison](https://fr.wiktionary.org/wiki/raison#fr)
+* [garder](https://fr.wiktionary.org/wiki/garder#fr).
 ## IV. Synthèse
 bla-bla bla bla blablablabla, ..., ect (et non ect, ...).
 ***
