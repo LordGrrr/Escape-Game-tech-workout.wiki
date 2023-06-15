@@ -1,6 +1,6 @@
 **WIKI UNDER CONSTRUCTION (fr/en mixed)**
 ***
-Co-owner: `_Paula Guastella Onzari_` 
+Co-owner: `Paula Guastella Onzari` 
 ***
 # Escape Game
 _Euh, elle est où la porte d'entrée?_
