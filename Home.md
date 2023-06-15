@@ -28,14 +28,14 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 _A chacun son tempo_
 
 ## Pré-adolescence & Adolescence 
-### 4 pièges Conceptuels à éviter (Boy side):
+### I. 4 pièges Conceptuels à éviter (Boy side):
 * Pied dans l'tapis. 
 * Peau de banane.
 * Louper la marche.
 * Tomber dans le trou.
 * Peur primale, lier à l'absence d'expérience, et peur absolue, absence d'information [unicitaire](https://fr.wikipedia.org/wiki/Unicit%C3%A9_de_passage).
 
-### Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
+### II. Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
 * dialoguer
 * discuter
 * échanger naturellement
@@ -45,8 +45,9 @@ _A chacun son tempo_
 * vérifier
 * ...
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre.
-### Par Conscience
-[_"il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
+### III. Par Conscience (fil rouge)
+> [_"il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
+**Tricoter et Protéger**
 
 ## IV. Synthèse
 bla-bla bla bla blablablabla, ..., ect (et non ect, ...).
