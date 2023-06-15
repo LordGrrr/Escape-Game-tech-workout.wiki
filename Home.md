@@ -35,7 +35,7 @@ _A chacun son tempo_
 * Louper la marche.
 * Tomber dans le trou.
 * Peur primale, lier à l'absence d'expérience, et peur absolue, absence d'information [unicitaire](https://fr.wikipedia.org/wiki/Unicit%C3%A9_de_passage).
-> **Peur absolue:** D'ordre physiologique, donc Naturelle. Papa n'a pas les ovaires de maman..
+> **Peur absolue:** D'ordre physiologique, donc Naturelle. Rappel: Papa n'a pas les ovaires de maman.)
 
 ### II. Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
 * dialoguer
