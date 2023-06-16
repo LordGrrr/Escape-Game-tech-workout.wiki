@@ -12,6 +12,6 @@
 ***
 # Time-Binding
 ## Les Artefacts
-Objets manufacturés de la main de l'humain permettant une **extension mémorielle** de soi-même.
+Objets manufacturés de la main de l'humain permettant une **extension mémorielle** de soi-même, donc, au-delà de soi-même.
   
 Dans l'Escape-Game, les Artefacts sont tels des _**clous temporels**_ servants de repères de navigation aux joueurs.
