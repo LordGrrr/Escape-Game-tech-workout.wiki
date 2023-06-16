@@ -36,8 +36,11 @@ _A chacun son tempo_
 ## Apprendre à Naviguer
 ### I.a Quatre pièges Conceptuels à éviter (Boy side):
 * Fils qui se touchent.
+> _Psychotage dans l'action._
 * Pied dans l'tapis. 
+> _Maladresse dans le déplacement._
 * Peau de banane.
+> _Inattention dans la navigation._
 
 ### I.b Boys & Girls
 * Louper la marche.
