@@ -159,7 +159,7 @@ Set:
 * (-) repousse (-)
 * (+) attire (-)
 * (-) attire (+)
-***
+
 ### II. Les amants
 **Plus et moins à travers le temps**
   
@@ -168,7 +168,7 @@ Set:
 * (-) attire (-)
 * (+) repousse (-)
 * (-) repousse (+)
-***
+
 ### III. La passion
 **L'effet _runaway_.**
   
@@ -178,13 +178,18 @@ Set:
 * (+) attire (-)
 * (-) attire (-)
 
+***
+
 ## Le jeux de l'Offre et de la Demande
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
-### Contexte avec les Configurations polarisées
-I. fsdfsd
-II. sdfsdfs
-III. sdfsdfsd
+### Topologie: Contexte avec les Configurations polarisées
+**I. Magnétique**
+  
+**II. Sympathie**
+
+**III. HardCore**
+
 ***
 # Equipe
 ## Binôme
@@ -211,10 +216,20 @@ Exemple pour un ensemble de trois protagonistes [A, B, C]:
 ***
 # Les cercles relationnels
 ## Premier Cercle
+### Intime
+To do
 ## Deuxième Cercle
+### Relationnel / Privé
+To do
 ## Troisième Cercle
+### L'officiel / Structures
+To do
 ## Les autres
+### Prospection / Free Party
+To do
+
 ***
+
 # La Navigation
 [_"Une preuve est une histoire"_](https://inria.hal.science/hal-01333581) - [Maître de Conférences](http://cedric.cnam.fr/lab/en/author/courtieu/) - [Pierre Courtieu](http://cedric.cnam.fr/~courtiep/index.fr.html).
 ## Le jeu de l'ours
