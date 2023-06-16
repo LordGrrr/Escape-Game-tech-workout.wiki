@@ -67,7 +67,7 @@ _A chacun son tempo_
 * [raison](https://fr.wiktionary.org/wiki/raison#fr)
 > * Réfléchir, analyser, chercher, se questionner.
 * [garder](https://fr.wiktionary.org/wiki/garder#fr).
-> * Protéger, défendre, anticiper, agir.
+> * Protéger, défendre, anticiper, agir, patienter.
 ## IV. Synthèse
 ### Intimité
 **Passe par Conscience** et est donc de l' ordre de la subtilité, de la sophistication, de l'unicité.
