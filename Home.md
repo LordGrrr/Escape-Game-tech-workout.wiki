@@ -18,7 +18,9 @@ Aidons les à créés leur [fil rouge](https://github.com/LordGrrr/Escape-Game-t
 ###
 _[LEGO](https://www.lego.com/) (l'ego) est un jeu qui emmène l'enfant dans le soi-même, qui l'emmène dans le monde adulte._
 ###
-_**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe pas...**_
+## Réduction conceptuelle
+_**On ne peut pas réduire quelque chose qui n'existe pas...**_
+> * Tend vers redécouvrir, adapter et/ou créer.
 
 * **Culture:** Végétale / Connaissance
 * **Lecture Générationnelle:** A partir de 20 ans et par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 50 ans (200 saisons).
