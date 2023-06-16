@@ -1,4 +1,4 @@
-**WIKI UNDER CONSTRUCTION (fr/en mixed)**
+**WIKI UNDER CONSTRUCTION (fr)**
 ***
 Co-owner: `Paula Guastella Onzari` 
 ***
