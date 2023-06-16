@@ -171,9 +171,11 @@ Set:
 
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
+ 
 ***
 # Equipe
 ## Binôme
+To do
 ## Trinôme
 ### Le jeu du Chat et de la Sourie et du Fromage
 Un jeu à trois ensembles ensemble ou tout dépend des ***conditions initiales de départ***.
