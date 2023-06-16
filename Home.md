@@ -34,13 +34,13 @@ _A chacun son tempo_
 ***
 # Les Programmes de la Nature:
 ## Programme Principal
-### Dit le programme à Maman.
+### _Dit le programme à Maman._
 Mixe de Nature et de Culture.
 ## Programme Secondaire
-### Dit le programme à Papa.
+### _Dit le programme à Papa._
 Mixe de Culture et de Nature.
 ## Programme Primaire
-### Dit le programme à bébé.
+### _Dit le programme à bébé._
 From Cosmos.
 ***
 # Pré-adolescence & Adolescence
