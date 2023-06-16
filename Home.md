@@ -33,7 +33,13 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 _A chacun son tempo_
 ***
 # Les Programmes de la Nature:
-Un bébé est pure affecte, pure psyché
+Un bébé est pure affecte, pure rémanence, pure psyché. **Conscience** émerge au fil des empreintes vécues. Au fil des variations aussi bien de températures, d'environnements sonores et de chaleur visuelle que d'affecte à travers les relations Humaine à commencer par Maman.
+  
+En se complexifiant, **Conscience** prend le besoin de se concentrer littéralement. On appel cela **Ego** et le régulateur de cette faculté de concentration se nomme **Volonté**. Si quelque chose est linéaire dans ces concepts, c'est bel et bien **Volonté**. L'analogie technologique est une interface que l'on appel Slider et/ou Potard.
+
+![73622_3](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/4a79e82c-446b-45c0-b31c-9a7644baa964)
+
+
 ## Programme Principal
 ### _Dit le programme à Maman._
 Mixe de Nature et de Culture.
