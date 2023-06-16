@@ -114,8 +114,13 @@ Passe par Sensorielle et Proprioception
 ## IV. Synthèse
 ### Intimité
 **Passe par Conscience** et est donc de l' ordre de la subtilité, de la sophistication, de l'unicité.
+  
+L'intimité est par définition une combinaison UNIQUE et Scalaire (au moins de un à trois individus).
+
 ### Relié
 **Passe par Physiologie** et est donc d'ordre accumulatif, additif, Naturel.
+Par définition, la résultante est organique donc la même pour tout le monde.
+> Warning: Attention aux Catalyseurs chimiques (lsd, mdma, ecstasy, anxiolytiques, amphétamines, ...). Cela peut amener à une perception **Uniforme**, là ou la Nature doit-être **Hétérogène** vers un équilibre **Homogène**.
 ***
 
 # First-Game
