@@ -63,6 +63,8 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 > * Chez les mammifères, le système endocrinien femelle est bien plus sophistiqué que celui du mâle. Un chromosome sur 23 est structurellement altérer chez le mâle. Une femelle est équipée de 23 chromosomes XX alors que le mâle n'en à que 22. Le 23ème est dit XY chez le mâle car 2 pâtes sur 4 d'un X sont collés. Ont dit que le chromosome est inhibé, il forme un Y.
 > * **Le génome d'une espèce mammifère est rigoureusement le même chez le mâle et la femelle. La différence est d'ordre STRUCTURELLE.**
 
+***
+
 ### II. Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
 * dialoguer
 * discuter
@@ -73,6 +75,8 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 * vérifier
 * ...
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même.
+
+*** 
 
 ### III.a Par Conscience (fil transparent)
 **Contemplation, sensation, émerveillement.**
@@ -100,6 +104,8 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 ### III.c Par Conscience (fil blanc)
 **Héritage Culturelle.** Dépend des conditions Initiales de départ.
 > _Personne ne choisi de naître_
+
+*** 
 
 ## IV. Synthèse
 ### Intimité
