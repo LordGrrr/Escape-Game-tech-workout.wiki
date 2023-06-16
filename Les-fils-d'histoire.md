@@ -6,3 +6,8 @@ cf. ["Une preuve est une histoire"](https://inria.hal.science/hal-01333581) - [M
 * **Fil blanc: l'officiel** (des spectacles dans mon cas).
 * **Fil rouge: chacun le sien.** Apprentissage uni-personnel (En biologie, le système sanguin est la seul chose qui n'appartient pas à maman. Sous-entendu à l'échelle cellulaire).
 * **Fil [Rose](https://fr.wikipedia.org/wiki/Rose_(fleur)): Mammifère ([mamelle](https://www.google.com/search?q=poitrine&tbm=isch&sa=X&ved=2ahUKEwjPz9LK4MD_AhXBTKQEHaAUAIwQ0pQJegQICxAB&biw=1476&bih=849&dpr=1)), douceur, tendresse, sexualité venant avec l'adolescence...**
+
+***
+
+# Les Artefacts
+Objets manufacturés de la main de l'humain permettant une **extension mémorielle** de soi-même.
