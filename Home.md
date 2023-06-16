@@ -35,6 +35,7 @@ _A chacun son tempo_
 # Pré-adolescence & Adolescence
 ## Apprendre à Naviguer
 ### I.a Quatre pièges Conceptuels à éviter (Boy side):
+* Fils qui se touchent.
 * Pied dans l'tapis. 
 * Peau de banane.
 
