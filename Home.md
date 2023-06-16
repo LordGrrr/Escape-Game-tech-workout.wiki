@@ -31,13 +31,17 @@ _A chacun son tempo_
 
 ## Pré-adolescence & Adolescence
 ### Apprendre à Naviguer
-### I. Quatre pièges Conceptuels à éviter (Boy side):
+### I.a Quatre pièges Conceptuels à éviter (Boy side):
 * Pied dans l'tapis. 
 * Peau de banane.
 * Louper la marche.
 * Tomber dans le trou.
-* Peur primale, lier à l'absence d'expérience, et peur absolue, absence d'information [unicitaire](https://fr.wikipedia.org/wiki/Unicit%C3%A9_de_passage).
-> **Peur absolue:** D'ordre physiologique, donc Naturelle. Rappel: Papa n'a pas les ovaires de maman.)
+
+### I.b Boys & Girls
+* Peur primale, lier à l'absence d'expérience. et peur absolue, absence d'information [unicitaire](https://fr.wikipedia.org/wiki/Unicit%C3%A9_de_passage).
+* **Peur absolue**, absence d'information d'ordre physiologique, donc Naturelle.
+> * Chez les mammifères, le système endocrinien femelle est bien plus sophistiqué que celui du mâle. Un chromosome sur 23 est structurellement altérer chez le mâle. Une femelle est "équipé de 23 chromosomes XX alors que le mâle n'en à que 22. Le 23ème est dit XY car deux pâtes sur 4 du X sont collés. Ont dit qu'elles sont inhibé.
+> * **Le génome humain est rigoureusement le même chez l'homme et la femme. La différence est d'ordre STRUTURELLE.**
 
 ### II. Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
 * dialoguer
