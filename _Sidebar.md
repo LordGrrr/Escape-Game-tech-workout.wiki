@@ -16,21 +16,15 @@ Décagone de triangles
 >_The Evidence_ 
 
 *** 
-> Idéés
->  
-> Concepts
->  
-> Architecture
->  
-> Divin (Concept des concepts)
+> * Idéés
+> * Concepts 
+> * Architecture 
+> * Divin (Concept des concepts)
   
-> Maman
->  
-> Maman de maman (Grand-mère)
->  
-> Maman de grand-mère (arrière grand-mère)
->  
-> La maman de toutes les mamans c'est la planète Terre (Gaïa, modèle des modèles)
+> * Maman 
+> * Maman de maman (Grand-mère maternelle et paternelle) 
+> * Maman de grand-mère (arrière grand-mère) 
+> * La maman de toutes les mamans c'est la planète Terre (Gaïa, modèle des modèles)
 ***
 Enigme: _"Je suis très **lent** dans les **aigus** et très **rapide** dans les **graves**. Qui suis-je?"_
 > Réponse: _"Je suis **le Tempo**"_
