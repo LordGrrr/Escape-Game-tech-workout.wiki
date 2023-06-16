@@ -151,7 +151,7 @@ L'épaisseur de la tranche fait office de Timer.
 ***
 # Configurations polarisées
 ## Le jeu de je t'aime moi non-plus
-### I. Les aimants, le magnétisme
+### I. Les Aimants, le Magnétisme
 **Plus et moins à travers l'espace**
   
 Set:
@@ -160,7 +160,7 @@ Set:
 * (+) attire (-)
 * (-) attire (+)
 
-### II. Les amants
+### II. Les Amants, l'Amour
 **Plus et moins à travers le temps**
   
 Set:
@@ -169,7 +169,7 @@ Set:
 * (+) repousse (-)
 * (-) repousse (+)
 
-### III. La passion
+### III. La Passion, la Folie
 **L'effet _runaway_.**
   
 Set:
