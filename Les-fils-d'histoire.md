@@ -8,6 +8,6 @@ cf. ["Une preuve est une histoire"](https://inria.hal.science/hal-01333581) - [M
 * **Fil [Rose](https://fr.wikipedia.org/wiki/Rose_(fleur)): Mammifère ([mamelle](https://www.google.com/search?q=poitrine&tbm=isch&sa=X&ved=2ahUKEwjPz9LK4MD_AhXBTKQEHaAUAIwQ0pQJegQICxAB&biw=1476&bih=849&dpr=1)), douceur, tendresse, sexualité venant avec l'adolescence...**
 
 ***
-
-# Les Artefacts, Time-Binding
+# Time-Binding
+## Les Artefacts
 Objets manufacturés de la main de l'humain permettant une **extension mémorielle** de soi-même.
