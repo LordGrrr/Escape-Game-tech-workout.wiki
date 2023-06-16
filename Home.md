@@ -54,10 +54,7 @@ _A chacun son tempo_
 * ...
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même.
 ### III. Par Conscience (fil rouge)
-**[SECURITY]**
 > [_"il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
-  
-**[SECURITY]**
   
 **Bi-gramme:** Tricoter-Protéger
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
