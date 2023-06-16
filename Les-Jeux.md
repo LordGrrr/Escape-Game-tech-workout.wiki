@@ -90,7 +90,7 @@ Exemple pour un ensemble de trois protagonistes [A, B, C]:
 
 ## Quadrinôme
 ### 2 + 2 ou 1 + 3
-Ensemble de binôme contenant soit:
+Ensemble de 2 binôme contenant soit:
 * 2 binôme (22)
 * 1 individu et un trinôme (13) ou (31)
 ***
@@ -100,7 +100,7 @@ Ensemble de binôme contenant soit:
 _Mise en relation pouvant se représenter géométriquement autour d'un cercle. In facto, commence avec un minimum de Trois éléments._
 
 ## Premier Cercle
-### Intime / Confidentiel
+### Confidentiel / Intime 
 To do
 ## Deuxième Cercle
 ### Relationnel / Privé
@@ -142,3 +142,6 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 * * Génération de fils narratifs, avancer de (+1) sur un nouveau fil, auto-réflexivité engagée.
 
 ***
+
+# Le jeu de la Guerre
+## Deux Equipes, A et B
