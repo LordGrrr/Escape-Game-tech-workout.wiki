@@ -35,10 +35,13 @@ _A chacun son tempo_
 # Les Programmes de la Nature:
 ## Programme Principal
 ### Dit le programme à Maman.
+Mixe de Nature et de Culture.
 ## Programme Secondaire
 ### Dit le programme à Papa.
+Mixe de Culture et de Nature.
 ## Programme Primaire
 ### Dit le programme à bébé.
+From Cosmos.
 ***
 # Pré-adolescence & Adolescence
 > **Rappel:** En Biologie, une espèce animal se définie par sa compatibilité sexuelle (Eros) et sa psyché qui lui est rattachée (Pathos).
