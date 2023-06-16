@@ -46,7 +46,7 @@ _A chacun son tempo_
 * Louper la marche.
 * Tomber dans le trou.
 * **Peur primale**, lier à l'absence d'expérience. Accessible par Conscience.
-* **Peur absolue**, absence d'information d'ordre physiologique, donc Naturelle. Court-circuite Conscience et active les **Reflexes-Instinctifs**.
+* **Peur absolue**, absence d'information d'ordre physiologique, donc Naturelle. Court-circuite Conscience et active les **Reflexes-Instinctifs**. _Avantage au type femelle plus que mâle_.
 > * Chez les mammifères, le système endocrinien femelle est bien plus sophistiqué que celui du mâle. Un chromosome sur 23 est structurellement altérer chez le mâle. Une femelle est équipée de 23 chromosomes XX alors que le mâle n'en à que 22. Le 23ème est dit XY chez le mâle car 2 pâtes sur 4 d'un X sont collés. Ont dit que le chromosome est inhibé.
 > * **Le génome d'une espèce mammifère est rigoureusement le même chez le mâle et la femelle. La différence est d'ordre STRUCTURELLE.**
 
