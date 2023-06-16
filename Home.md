@@ -38,7 +38,7 @@ _A chacun son tempo_
 * Tomber dans le trou.
 
 ### I.b Boys & Girls
-* Peur primale, lier à l'absence d'expérience. et peur absolue, absence d'information [unicitaire](https://fr.wikipedia.org/wiki/Unicit%C3%A9_de_passage).
+* **Peur primale**, lier à l'absence d'expérience.
 * **Peur absolue**, absence d'information d'ordre physiologique, donc Naturelle.
 > * Chez les mammifères, le système endocrinien femelle est bien plus sophistiqué que celui du mâle. Un chromosome sur 23 est structurellement altérer chez le mâle. Une femelle est "équipé de 23 chromosomes XX alors que le mâle n'en à que 22. Le 23ème est dit XY car deux pâtes sur 4 du X sont collés. Ont dit qu'elles sont inhibé.
 > * **Le génome humain est rigoureusement le même chez l'homme et la femme. La différence est d'ordre STRUTURELLE.**
