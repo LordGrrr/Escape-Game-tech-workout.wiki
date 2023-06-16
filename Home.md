@@ -49,7 +49,42 @@ Mixe de Culture et de Nature.
 ## Programme Primaire
 ### _Dit le programme à bébé._
 From Cosmos.
-***
+
+*** 
+
+### I Par Conscience (fil transparent)
+**Contemplation, sensation, émerveillement.**
+  
+![a](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/57ce691c-1453-47cf-a939-53454330444a)
+![b](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a3a6f08d-8c8b-4f8b-afc3-2cfd0e984d66)
+![c](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/60bb1c77-d64a-4026-afd4-9d091baa81e5)
+![d](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/8947e6dd-2c91-4394-91e3-65a2c2ce1240)
+![e](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/00309038-0baa-43cd-bf72-248e87eb812b)
+![f](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f733a059-ddd2-4fb1-834f-5d9e0fb583b1)
+
+### II Par Conscience (fil rouge)
+**Tricoter-Protéger** 
+> [_"Il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
+* [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
+> * _"Si **tu** ne veux pas échouer, il va falloir que **tu** fasses quelque chose."_
+> * * _"Oui mais quoi?"_
+* [savoir](https://fr.wiktionary.org/wiki/savoir#fr)
+> * Relatif à l'expérience vécue.
+* [raison](https://fr.wiktionary.org/wiki/raison#fr)
+> * Réfléchir, analyser, chercher, se questionner.
+* [garder](https://fr.wiktionary.org/wiki/garder#fr).
+> * Protéger, défendre, anticiper, agir, patienter.
+
+### III Par Conscience (fil blanc)
+**Héritage Culturelle.** Dépend des conditions Initiales de départ.
+> _Personne ne choisi de naître._
+
+### IV Par Conscience (fil noir)
+Passe par Sensorielle et Proprioception
+> Warning: L'**ecstasy** procure des itérations blanches (absence de variation) au système nerveux. Cela empêche de _Time-Binder_ les émotions d'un avant à un après.
+> Le **mdma**, quand à lui amplifie la rémanence sensorielle. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant (l'**Expérience**). Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement.
+*** 
+
 # Pré-adolescence & Adolescence
 > **Rappel:** En Biologie, une espèce animal se définie par sa compatibilité sexuelle (Eros) et sa psyché qui lui est rattachée (Pathos).
 _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu'il y a autour (in facto **entre**). Le problème avec l'espèce humaine vient du faite que son environnement est rempli d'Artefacts issus d'elle-même."_
@@ -82,41 +117,6 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 * vérifier
 * ...
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même.
-
-*** 
-
-### III.a Par Conscience (fil transparent)
-**Contemplation, sensation, émerveillement.**
-  
-![a](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/57ce691c-1453-47cf-a939-53454330444a)
-![b](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a3a6f08d-8c8b-4f8b-afc3-2cfd0e984d66)
-![c](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/60bb1c77-d64a-4026-afd4-9d091baa81e5)
-![d](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/8947e6dd-2c91-4394-91e3-65a2c2ce1240)
-![e](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/00309038-0baa-43cd-bf72-248e87eb812b)
-![f](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f733a059-ddd2-4fb1-834f-5d9e0fb583b1)
-
-### III.b Par Conscience (fil rouge)
-**Tricoter-Protéger** 
-> [_"Il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
-* [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
-> * _"Si **tu** ne veux pas échouer, il va falloir que **tu** fasses quelque chose."_
-> * * _"Oui mais quoi?"_
-* [savoir](https://fr.wiktionary.org/wiki/savoir#fr)
-> * Relatif à l'expérience vécue.
-* [raison](https://fr.wiktionary.org/wiki/raison#fr)
-> * Réfléchir, analyser, chercher, se questionner.
-* [garder](https://fr.wiktionary.org/wiki/garder#fr).
-> * Protéger, défendre, anticiper, agir, patienter.
-
-### III.c Par Conscience (fil blanc)
-**Héritage Culturelle.** Dépend des conditions Initiales de départ.
-> _Personne ne choisi de naître._
-
-### III.d Par Conscience (fil noir)
-Passe par Sensorielle et Proprioception
-> Warning: L'**ecstasy** procure des itérations blanches (absence de variation) au système nerveux. Cela empêche de _Time-Binder_ les émotions d'un avant à un après.
-> Le **mdma**, quand à lui amplifie la rémanence sensorielle. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant (l'**Expérience**). Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement.
-*** 
 
 ## IV. Synthèse
 ### Intimité
