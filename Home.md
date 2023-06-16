@@ -119,15 +119,15 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 ### On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants.
   
 **Le jeu commence avec:**
-* oui / non
-* vrai / faux
-* j'aime / je n'aime pas
+* [oui, non]
+* [vrai, faux]
+* [j'aime, je n'aime pas]
 
 **et se sophistique en:**
   
-* oui / autre-chose **ou** autre-chose / non
-* vrai / faux **ou** vrai / je ne sais pas
-* j'aime / c'est bizarre **ou** c'est chouette / j'ai un biais sur (ou avec) ce truc
+* [oui, autre-chose] **ou** ]autre-chose, non].
+* [vrai, faux] **ou** [vrai, je ne sais pas]. **Warning: [je sais, faux] nécessité une vérification.**
+* [j'aime, c'est bizarre] **ou** [c'est chouette, j'ai un biais sur (**OU** avec) ce truc]
 
 ## Pile ou Face ou la Tranche
 ### Timer
