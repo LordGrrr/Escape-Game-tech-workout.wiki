@@ -67,9 +67,9 @@ _A chacun son tempo_
 > * Protéger, défendre, anticiper, agir.
 ## IV. Synthèse
 ### Intimité
-**Passe par Conscience**
+**Passe par Conscience** et est donc de l' ordre de la subtilité, de la sophistication, de l'unicité.
 ### Relié
-**Passe par Physiologie**
+**Passe par Physiologie** et est donc d'ordre accumulatif, additif, Naturel.
 ***
 
 # First-Game
