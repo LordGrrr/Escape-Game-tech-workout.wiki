@@ -29,8 +29,8 @@ _**Réduction conceptuelle: On ne peut pas réduire quelque chose qui n'existe p
 ###
 _A chacun son tempo_
 
-## Pré-adolescence & Adolescence
-### Apprendre à Naviguer
+# Pré-adolescence & Adolescence
+# Apprendre à Naviguer
 ### I.a Quatre pièges Conceptuels à éviter (Boy side):
 * Pied dans l'tapis. 
 * Peau de banane.
