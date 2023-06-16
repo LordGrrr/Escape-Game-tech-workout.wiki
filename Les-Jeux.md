@@ -144,4 +144,4 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 ***
 
 # Le jeu de la Guerre
-## Deux Equipes, A et B
+## Deux Equipes: A et B, au milieu des autres, les C 
