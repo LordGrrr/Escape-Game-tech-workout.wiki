@@ -213,7 +213,10 @@ Exemple pour un ensemble de trois protagonistes [A, B, C]:
 > Les compétences sont C > B > A
 
 ## Quadrinôme
-## 2 + 2 ou 1 + 3
+### 2 + 2 ou 1 + 3
+Ensemble de binôme contenant soit:
+* 2 binôme (22)
+* 1 individu et un trinôme (13) ou (31)
 ***
 # Les cercles relationnels
 ![cercles](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c3ee4576-f150-4ade-af47-094eaffb8273)
