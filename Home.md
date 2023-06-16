@@ -103,7 +103,7 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 
 ### III.c Par Conscience (fil blanc)
 **Héritage Culturelle.** Dépend des conditions Initiales de départ.
-> _Personne ne choisi de naître_
+> _Personne ne choisi de naître._
 
 *** 
 
