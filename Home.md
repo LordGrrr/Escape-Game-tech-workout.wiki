@@ -57,7 +57,7 @@ _A chacun son tempo_
 **Bi-gramme: Tricoter-Protéger** 
 > [_"il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
-> * _"Si tu ne veux pas échouer, il va falloir que **tu** fasses quelque chose."_
+> * _"Si **tu** ne veux pas échouer, il va falloir que **tu** fasses quelque chose."_
 > * * _"Oui mais quoi?"_
 * [savoir](https://fr.wiktionary.org/wiki/savoir#fr)
 > * Relatif à l'expérience vécue.
