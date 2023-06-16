@@ -3,7 +3,7 @@
 Co-owner: `Paula Guastella Onzari` 
 ***
 # Escape Game
-_Euh, elle est où la porte d'entrée?_
+[_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
 ###
 **Sauvons la jeunesse avant qu'il ne soit trop tard! Recréons le tissu générationnel fortement abimé par deux guerres mondiale.**
 ###
