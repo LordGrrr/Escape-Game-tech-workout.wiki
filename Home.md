@@ -100,7 +100,9 @@ bla-bla bla bla blablablabla, ..., ect (et non ect, ...).
 * La Demande est **Moins (-)**
 ***
 # Equipe
-## Le jeu du Chat et de la Sourie et du Fromage
+## Binôme
+## Trinôme
+### Le jeu du Chat et de la Sourie et du Fromage
 Un jeu à trois ensembles ensemble ou tout dépend des ***conditions initiales de départ***.
  
 Exemple pour un ensemble de trois protagonistes [A, B, C]:
@@ -116,6 +118,8 @@ Exemple pour un ensemble de trois protagonistes [A, B, C]:
 **Point de vue de C:**
 * C est le chat, B est la souris et A est le fromage.
 > Les compétences sont C > B > A
+## Quadrinôme
+## Collectif
 ***
 # La Navigation
 [_"Une preuve est une histoire"_](https://inria.hal.science/hal-01333581) - [Maître de Conférences](http://cedric.cnam.fr/lab/en/author/courtieu/) - [Pierre Courtieu](http://cedric.cnam.fr/~courtiep/index.fr.html).
