@@ -5,7 +5,7 @@ Co-owner: `Paula Guastella Onzari`
 # Escape Game
 _Euh, elle est où la porte d'entrée?_
 ###
-**Sauvons la jeunesse avant qu'il ne soit trop tard! Récréons le tissu générationnel fortement abimé par deux guerres mondiale.**
+**Sauvons la jeunesse avant qu'il ne soit trop tard! Recréons le tissu générationnel fortement abimé par deux guerres mondiale.**
 ###
 >**"L'avenir, tu n'as pas à le prévoir, mais à le permettre."** [_Antoine de Saint Exupéry_](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
 
