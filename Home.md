@@ -103,6 +103,18 @@ Exemple pour un ensemble de trois protagonistes [A, B, C]:
 * C est le chat, B est la souris et A est le fromage.
 > Les compétences sont C > B > A
 ***
+
+## Le jeu de je t'aime moi non-plus
+### Les aimants
+** plus et moins à travers le temps.**
+
+***
+## Le jeux de l'Offre et de la Demande
+# Configuration polarisée
+
+* Offre est Plus(+)
+* Demande est Moins(-)
+***
 ## Le jeu de l'ours
 ### _"Il ne faut pas tuer la peau de l'ours car il en a besoin pour vivre!"_
 [_"Une preuve est une histoire"_](https://inria.hal.science/hal-01333581) - [Maître de Conférences](http://cedric.cnam.fr/lab/en/author/courtieu/) - [Pierre Courtieu](http://cedric.cnam.fr/~courtiep/index.fr.html).
