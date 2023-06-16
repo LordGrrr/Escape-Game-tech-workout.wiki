@@ -34,10 +34,10 @@ _A chacun son tempo_
 ### I.a Quatre pièges Conceptuels à éviter (Boy side):
 * Pied dans l'tapis. 
 * Peau de banane.
-* Louper la marche.
-* Tomber dans le trou.
 
 ### I.b Boys & Girls
+* Louper la marche.
+* Tomber dans le trou.
 * **Peur primale**, lier à l'absence d'expérience.
 * **Peur absolue**, absence d'information d'ordre physiologique, donc Naturelle.
 > * Chez les mammifères, le système endocrinien femelle est bien plus sophistiqué que celui du mâle. Un chromosome sur 23 est structurellement altérer chez le mâle. Une femelle est équipée de 23 chromosomes XX alors que le mâle n'en à que 22. Le 23ème est dit XY chez le mâle car 2 pâtes sur 4 d'un X sont collés. Ont dit que le chromosome est inhibé.
