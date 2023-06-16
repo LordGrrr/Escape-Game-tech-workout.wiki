@@ -105,6 +105,10 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 **Héritage Culturelle.** Dépend des conditions Initiales de départ.
 > _Personne ne choisi de naître._
 
+### III.d Par Conscience (fil noir)
+Passe par Sensorielle et Proprioception
+> Warning: L'**ecstasy** procure des itérations blanches (absence de variation) au système nerveux. Cela empêche de _Time-Binder_ les émotions d'un avant à un après.
+> Le **mdma**, quand à lui amplifie la rémanence sensorielle. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant (l'**Expérience**). Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement.
 *** 
 
 ## IV. Synthèse
