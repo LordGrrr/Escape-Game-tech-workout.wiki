@@ -1,3 +1,6 @@
+[NureaTv](https://www.youtube.com/@NUREATV) "_La chaine de l'imaginaire_"
+> Critique: "_Plus on en écoute, plus on en voie. Ou alors l'inverse..._" (LordGrrr)
+
 ## Security par l'absurde:
 Psyché aime que conscience génère de la sémantique absurde. Cela est probablement plus aisée pour elle de comprendre ce que l'on aime.
   
@@ -21,5 +24,3 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre.
 
 ***
-[NureaTv](https://www.youtube.com/@NUREATV) "_La chaine de l'imaginaire_"
-> Critique: "_Plus on en écoute, plus on en voie. Ou alors l'inverse..._" (LordGrrr)
