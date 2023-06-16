@@ -60,7 +60,7 @@ _Virginie Krief_, **Corentine Buron** et _Maud Siri_
 > (90% + (9% + 1%)) = 100%
 
 ### 9. Le Triangle maudit du passé toujours présent
-_Emmanuel Moreau_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)** et _temp:Didier ???_
+_Emmanuel Moreau_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)** et Didier Connard_
 > (33.33333...% + **33.33333...%** + 33.33333...%) = 100%
 
 ### 10. Always Free 
