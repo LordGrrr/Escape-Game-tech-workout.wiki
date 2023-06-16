@@ -9,5 +9,5 @@ cf. ["Une preuve est une histoire"](https://inria.hal.science/hal-01333581) - [M
 
 ***
 
-# Les Artefacts
+# Les Artefacts, Time-Binding
 Objets manufacturés de la main de l'humain permettant une **extension mémorielle** de soi-même.
