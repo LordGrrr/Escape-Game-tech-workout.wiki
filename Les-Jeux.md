@@ -21,6 +21,7 @@
 **L'épaisseur de la tranche fait office de Timer.**
 
 * Si l'épaisseur est en _augmentation_, les probabilités vont vers la tranche.
+* * 
 * Si l'épaisseur est en _diminution_, les statistiques vont vers pile **OU** face.
 * * Si les probabilités du pile **OU** face **ne** sont **pas** de [50%, 50%], un phénomène se cache derrière...
 
