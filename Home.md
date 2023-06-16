@@ -70,9 +70,9 @@ _A chacun son tempo_
 bla-bla bla bla blablablabla, ..., ect (et non ect, ...).
 ***
 
-## First-Game
-### Pile ou face.
-On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants.
+# First-Game
+## Pile ou face.
+### On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants.
   
 **Le jeu commence avec:**
 * oui / non
@@ -86,6 +86,18 @@ On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne pr
 * j'aime / c'est bizarre **ou** c'est chouette / j'ai un biais sur (ou avec) ce truc
 
 ***
+# Configuration polarisée
+## Le jeu de je t'aime moi non-plus
+### Les aimants
+**Plus et moins à travers le temps, à travers l'espace**
+
+***
+## Le jeux de l'Offre et de la Demande
+
+* Offre est Plus(+)
+* Demande est Moins(-)
+***
+# Equipe
 ## Le jeu du Chat et de la Sourie et du Fromage
 Un jeu à trois ensembles ensemble ou tout dépend des ***conditions initiales de départ***.
  
@@ -104,16 +116,7 @@ Exemple pour un ensemble de trois protagonistes [A, B, C]:
 > Les compétences sont C > B > A
 ***
 
-## Le jeu de je t'aime moi non-plus
-### Les aimants
-**Plus et moins à travers le temps, à travers l'espace**
 
-***
-## Le jeux de l'Offre et de la Demande
-# Configuration polarisée
-
-* Offre est Plus(+)
-* Demande est Moins(-)
 ***
 ## Le jeu de l'ours
 ### _"Il ne faut pas tuer la peau de l'ours car il en a besoin pour vivre!"_
