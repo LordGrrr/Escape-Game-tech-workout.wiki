@@ -216,8 +216,12 @@ Exemple pour un ensemble de trois protagonistes [A, B, C]:
 ## 2 + 2 ou 1 + 3
 ***
 # Les cercles relationnels
+![cercles](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c3ee4576-f150-4ade-af47-094eaffb8273)
+  
+_Mise en relation pouvant se représenter géométriquement autour d'un cercle. In facto, commence avec un minimum de Trois éléments._
+
 ## Premier Cercle
-### Intime
+### Intime / Confidentiel
 To do
 ## Deuxième Cercle
 ### Relationnel / Privé
