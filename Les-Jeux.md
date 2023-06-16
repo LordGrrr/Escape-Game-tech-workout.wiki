@@ -91,8 +91,8 @@ Exemple pour un ensemble de trois protagonistes [A, B, C]:
 ## Quadrinôme
 ### 2 + 2 ou 1 + 3
 Ensemble de 2 binôme contenant soit:
-* 2 binôme (22)
-* 1 individu et un trinôme (13) ou (31)
+* 2 binôme [22] _symétrique tempo/plan_
+* 1 unité et un trinôme [13] si l'on est sur le _tempo_. [13, 31] si l'on est sur le _plan_.
 ***
 # Les cercles relationnels
 ![cercles](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c3ee4576-f150-4ade-af47-094eaffb8273)
