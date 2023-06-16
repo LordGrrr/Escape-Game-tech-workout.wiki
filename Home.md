@@ -62,7 +62,7 @@ _A chacun son tempo_
 **Bi-gramme:** Tricoter-Protéger
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
 > * _"Si tu ne veux pas échouer, il va falloir que **tu** fasses quelque chose."_
-> * * _"Oui mais quoi?"_ [cf. III. Par Conscience](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Home/_edit#iii-par-conscience-fil-rouge) (OOPS! Auto-réflexivity detected)
+> * * _"Oui mais quoi?"_ [cf. III. Par Conscience](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Home/_edit#iii-par-conscience-fil-rouge) (OOPS! Auto-reflexivity detected)
 * [savoir](https://fr.wiktionary.org/wiki/savoir#fr)
 * [raison](https://fr.wiktionary.org/wiki/raison#fr)
 * [garder](https://fr.wiktionary.org/wiki/garder#fr).
