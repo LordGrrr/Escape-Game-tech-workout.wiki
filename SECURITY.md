@@ -13,7 +13,6 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
 
 # Question Ouverte
 ## Où est donc passé le Principe-de-Réalité?
-[#Source](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#principes-%C3%A0-toujours-acqu%C3%A9rir-et-r%C3%A9-acqu%C3%A9rir-continuellement-et-a-ne-jamais-oublier)
 ### Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
 * dialoguer
 * discuter
