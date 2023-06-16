@@ -33,6 +33,7 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 _A chacun son tempo_
 ***
 # Les Programmes de la Nature:
+Un bébé est pure affecte, pure psyché
 ## Programme Principal
 ### _Dit le programme à Maman._
 Mixe de Nature et de Culture.
