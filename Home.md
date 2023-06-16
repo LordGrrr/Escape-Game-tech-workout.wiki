@@ -120,6 +120,12 @@ Exemple pour un ensemble de trois protagonistes [A, B, C]:
 ## Quadrinôme
 ## Collectif
 ***
+# Les cercles relationnels
+## Premier Cercle
+## Deuxième Cercle
+## Troisième Cercle
+## Les autres
+***
 # La Navigation
 [_"Une preuve est une histoire"_](https://inria.hal.science/hal-01333581) - [Maître de Conférences](http://cedric.cnam.fr/lab/en/author/courtieu/) - [Pierre Courtieu](http://cedric.cnam.fr/~courtiep/index.fr.html).
 ## Le jeu de l'ours
