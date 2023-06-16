@@ -99,7 +99,7 @@ _Emmanuel Moreau_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * Zero: 0 - Nodal point / Conscience de soi
 * One: +1 - Premier cercle, confiance maximale, love.
 * Two: +2 - Second cercle, tribal, collectif, harmonie.
-* Three: +3 - Troisième cercle, l'espace, Ethos, towards infinity...
+* Three: +3 - Troisième cercle, l'espace, vers Ethos.
 
 ## Géométrie dimensionnelle spatio-temporelle
 * Zero: Origin - Référenciel, starting point.
