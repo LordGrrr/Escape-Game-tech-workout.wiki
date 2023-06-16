@@ -151,7 +151,7 @@ L'épaisseur de la tranche fait office de Timer.
 ***
 # Configurations polarisées
 ## Le jeu de je t'aime moi non-plus
-### Les aimants, le magnétisme
+### I. Les aimants, le magnétisme
 **Plus et moins à travers l'espace**
   
 Set:
@@ -160,7 +160,7 @@ Set:
 * (+) attire (-)
 * (-) attire (+)
 ***
-### Les amants
+### II. Les amants
 **Plus et moins à travers le temps**
   
 Set:
@@ -169,7 +169,7 @@ Set:
 * (+) repousse (-)
 * (-) repousse (+)
 ***
-### La passion
+### III. La passion
 **L'effet _runaway_.**
   
 Set:
@@ -177,12 +177,14 @@ Set:
 * (-) repousse (+)
 * (+) attire (-)
 * (-) attire (-)
-***
-## Le jeux de l'Offre et de la Demande
 
+## Le jeux de l'Offre et de la Demande
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
- 
+### Contexte avec les Configurations polarisées
+I. fsdfsd
+II. sdfsdfs
+III. sdfsdfsd
 ***
 # Equipe
 ## Binôme
