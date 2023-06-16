@@ -89,7 +89,7 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 ![f](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f733a059-ddd2-4fb1-834f-5d9e0fb583b1)
 
 ### III.b Par Conscience (fil rouge)
-**Bi-gramme: Tricoter-Protéger** 
+**Tricoter-Protéger** 
 > [_"Il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
 > * _"Si **tu** ne veux pas échouer, il va falloir que **tu** fasses quelque chose."_
