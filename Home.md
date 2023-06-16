@@ -211,8 +211,9 @@ Exemple pour un ensemble de trois protagonistes [A, B, C]:
 **Point de vue de C:**
 * C est le chat, B est la souris et A est le fromage.
 > Les compétences sont C > B > A
+
 ## Quadrinôme
-## Collectif
+## 2 + 2 ou 1 + 3
 ***
 # Les cercles relationnels
 ## Premier Cercle
