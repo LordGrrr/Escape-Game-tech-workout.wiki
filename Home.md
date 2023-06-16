@@ -101,7 +101,7 @@ _A chacun son tempo_
 * j'aime / c'est bizarre **ou** c'est chouette / j'ai un biais sur (ou avec) ce truc
 
 ***
-# Configuration polarisée
+# Configurations polarisées
 ## Le jeu de je t'aime moi non-plus
 ### Les aimants
 **Plus et moins à travers l'espace**
