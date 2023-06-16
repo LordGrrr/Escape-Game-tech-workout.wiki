@@ -40,7 +40,7 @@ _A chacun son tempo_
 ### I.b Boys & Girls
 * **Peur primale**, lier à l'absence d'expérience.
 * **Peur absolue**, absence d'information d'ordre physiologique, donc Naturelle.
-> * Chez les mammifères, le système endocrinien femelle est bien plus sophistiqué que celui du mâle. Un chromosome sur 23 est structurellement altérer chez le mâle. Une femelle est équipée de 23 chromosomes XX alors que le mâle n'en à que 22. Le 23ème est dit XY chez le mâle car 2 pâtes sur 4 du X sont collés. Ont dit que le chromosome est inhibé.
+> * Chez les mammifères, le système endocrinien femelle est bien plus sophistiqué que celui du mâle. Un chromosome sur 23 est structurellement altérer chez le mâle. Une femelle est équipée de 23 chromosomes XX alors que le mâle n'en à que 22. Le 23ème est dit XY chez le mâle car 2 pâtes sur 4 d'un X sont collés. Ont dit que le chromosome est inhibé.
 > * **Le génome humain est rigoureusement le même chez l'homme et la femme. La différence est d'ordre STRUCTURELLE.**
 
 ### II. Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
