@@ -135,7 +135,9 @@ Par définition, la résultante est organique donc la même pour tout le monde.
 **et se sophistique en:**
   
 * [oui, autre-chose] **ou** [autre-chose, non].
-* [vrai, faux] **ou** [vrai, je ne sais pas]. **Warning: [je ne sais pas, faux] nécessité une vérification.**
+* [je sais, faux] **ou** [vrai, je ne sais pas].
+* * **Warning: [je ne sais pas, faux] nécessité une vérification.**
+* * **Warning: [Je sais, vrai] nécessite un baffe dans la tronche par un copain.**
 * [j'aime, c'est bizarre] **ou** [c'est chouette, j'ai un biais sur (**OU** avec) ce truc]
 
 ## Pile ou Face ou la Tranche
