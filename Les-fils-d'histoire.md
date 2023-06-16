@@ -1,4 +1,6 @@
-cf. ["Une preuve est une histoire"](https://inria.hal.science/hal-01333581) - [Maître de Conférences](http://cedric.cnam.fr/lab/en/author/courtieu/) - [Pierre Courtieu](http://cedric.cnam.fr/~courtiep/index.fr.html)
+# [CNAM](https://www.cnam.fr/)
+## ["Une preuve est une histoire"](https://inria.hal.science/hal-01333581)
+[Maître de Conférences](http://cedric.cnam.fr/lab/en/author/courtieu/) - [Pierre Courtieu](http://cedric.cnam.fr/~courtiep/index.fr.html)
 ***
 ### Trame temporelle générationnelle
 * **Fil noir: le privé / l'intime** _(Propriété privée. No trespassing / L'énergie du noir nous enrobe et nous répare)_.
@@ -11,3 +13,5 @@ cf. ["Une preuve est une histoire"](https://inria.hal.science/hal-01333581) - [M
 # Time-Binding
 ## Les Artefacts
 Objets manufacturés de la main de l'humain permettant une **extension mémorielle** de soi-même.
+  
+Dans l'Escape-Game, les Artefacts sont tels des _**clous temporels**_ servants de repères de navigation aux joueurs.
