@@ -25,7 +25,7 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 ## Environnement 
 * **Culture:** Végétale / Connaissance
 * **Lecture Générationnelle:** A partir de 20 ans et par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 50 ans (200 saisons).
-* **Collectif / Groupe / troupe / Couple / Individu:** [Géométrie relationnelle vivante](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#g%C3%A9om%C3%A9trie-relationnelle-et-spatiale), [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit).
+* **Collectif / Groupe / troupe / Couple / Individu:** [Géométrie relationnelle vivante](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#g%C3%A9om%C3%A9trie-relationnelle-et-spatiale) alias [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit).
 * **Société / Capitale (ici Paris):** Le réel, le transparent, playground, échiquier.
 
 **Initiation au [domaine Scalaire](https://www.google.com/search?q=domaines+magn%C3%A9tique&tbm=isch&ved=2ahUKEwjl7s7r0Lr_AhVCpicCHUmaBzcQ2-cCegQIABAA&oq=domaines+magn%C3%A9tique&gs_lcp=CgNpbWcQAzIHCAAQGBCABDoFCAAQgARQmQxYmQxgxQ9oAHAAeACAATeIAWKSAQEymAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=S2-FZKWdBsLMnsEPybSeuAM&bih=792&biw=1346).** Agrégation des générations au sein de la cité.
