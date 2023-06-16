@@ -56,7 +56,7 @@ _A chacun son tempo_
 * vérifier
 * ...
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même.
-### III. Par Conscience (fil rouge)
+### III.a Par Conscience (fil rouge)
 **Bi-gramme: Tricoter-Protéger** 
 > [_"il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
@@ -68,6 +68,16 @@ _A chacun son tempo_
 > * Réfléchir, analyser, chercher, se questionner.
 * [garder](https://fr.wiktionary.org/wiki/garder#fr).
 > * Protéger, défendre, anticiper, agir, patienter.
+### III.b Par Conscience (fil transparent)
+**Contemplation, sensation, émerveillement.**
+  
+![a](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/57ce691c-1453-47cf-a939-53454330444a)
+![b](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a3a6f08d-8c8b-4f8b-afc3-2cfd0e984d66)
+![c](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/60bb1c77-d64a-4026-afd4-9d091baa81e5)
+![d](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/8947e6dd-2c91-4394-91e3-65a2c2ce1240)
+![e](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/00309038-0baa-43cd-bf72-248e87eb812b)
+![f](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f733a059-ddd2-4fb1-834f-5d9e0fb583b1)
+
 ## IV. Synthèse
 ### Intimité
 **Passe par Conscience** et est donc de l' ordre de la subtilité, de la sophistication, de l'unicité.
