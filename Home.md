@@ -119,9 +119,27 @@ L'épaisseur de la tranche fait office de Timer.
 ## Le jeu de je t'aime moi non-plus
 ### Les aimants
 **Plus et moins à travers l'espace**
+Set:
+* + repousse +
+* - repousse -
+* + attire -
+* - attire +
+***
 ### Les amants
 **Plus et moins à travers le temps**
-
+Set:
+* + attire +
+* - attire -
+* + repousse -
+* - repousse +
+***
+### La passion
+**L'effet _runaway_.**
+Set:
+* + repousse +
+* - repousse +
+* + attire -
+* - attire -
 ***
 ## Le jeux de l'Offre et de la Demande
 
