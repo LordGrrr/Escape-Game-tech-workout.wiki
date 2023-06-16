@@ -100,6 +100,14 @@ _A chacun son tempo_
 * vrai / faux **ou** vrai / je ne sais pas
 * j'aime / c'est bizarre **ou** c'est chouette / j'ai un biais sur (ou avec) ce truc
 
+## Pile ou Face ou la Tranche
+### Timer
+L'épaisseur de la tranche fait office de Timer.
+
+* Si l'épaisseur est en augmentation, les probabilités vont vers la tranche.
+* Si l'épaisseur est en diminution, les statistiques vont vers pile **ou** face.
+** Si les probabilité du pile **ou** face ne sont pas de 50%-50%, un phénomène se cache derrière...
+
 ***
 # Configurations polarisées
 ## Le jeu de je t'aime moi non-plus
