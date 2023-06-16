@@ -96,8 +96,8 @@ bla-bla bla bla blablablabla, ..., ect (et non ect, ...).
 ***
 ## Le jeux de l'Offre et de la Demande
 
-* Offre est Plus(+)
-* Demande est Moins(-)
+* L'Offre est **Plus (+)**
+* La Demande est **Moins (-)**
 ***
 # Equipe
 ## Le jeu du Chat et de la Sourie et du Fromage
