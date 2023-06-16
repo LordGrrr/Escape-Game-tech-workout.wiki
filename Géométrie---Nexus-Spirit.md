@@ -7,7 +7,7 @@ _**Substances et attributs,**_ alias **Rétro-ingénierie**
 _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont une substance commune._
 
 >**Indice:** _Observation de la Nature._
-> * cf. _Segmentation taxonomique appliquée Botanique._
+> * cf. _Segmentation taxonomique appliquée à la Botanique._
 ## Thalès, mise en relation (Principe)
 _**Mise en relation de et par Psyché.**_
   
