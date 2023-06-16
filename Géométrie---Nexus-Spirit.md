@@ -38,7 +38,7 @@ _Adèle (nom d'artiste)_, **Laurent** et _Corinna (nom de naissance)_
 
 ### 3.Le Triangle Amoureux et Professionnel 
 _Federica_, **Laurent** et _Paula_
-> (33% + (**33%** + 33%)) = 99%
+> (33% + (**33.33333...%** + 33.33333...%)) = 99.66666...%
 
 ### 4.Le triangle Administratif
 _Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (Creative Director)** et _Gérald Darmanin (Ministre des DOM-TOM et de l'intérieur)_
