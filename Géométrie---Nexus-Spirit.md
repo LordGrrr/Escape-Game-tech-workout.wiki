@@ -2,7 +2,7 @@
 
 # Epistémologie
 ## Spinoza, géométrie de Dieu
-_**Substances et attributs.**_
+_**Substances et attributs.**_ alis **Rétro-ingénierie**
   
 _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont une substance commune._
 
