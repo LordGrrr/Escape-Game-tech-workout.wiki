@@ -1,6 +1,4 @@
-
-[![couleur-nurea-logo](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/cd4daacf-8912-4f96-a3cb-2fd3dbb4d8c8)](https://nurea.tv/)
-
+[![couleur-nurea-logo](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/78889774-3efd-4242-a9b8-81600b267916)](https://nurea.tv/)
 [NureaTv](https://www.youtube.com/@NUREATV) "_La chaine de l'imaginaire_"
 > Critique: "_Plus on en écoute, plus on en voie. Ou alors l'inverse._" (LordGrrr)
 
