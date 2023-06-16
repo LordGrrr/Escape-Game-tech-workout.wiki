@@ -54,9 +54,8 @@ _A chacun son tempo_
 * ...
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même.
 ### III. Par Conscience (fil rouge)
+**Bi-gramme: Tricoter-Protéger** 
 > [_"il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
-  
-**Bi-gramme:** Tricoter-Protéger
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
 > * _"Si tu ne veux pas échouer, il va falloir que **tu** fasses quelque chose."_
 > * * _"Oui mais quoi?"_ [cf. III. Par Conscience (OOPS! Auto-reflexivity detected)](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Home/_edit#iii-par-conscience-fil-rouge)
