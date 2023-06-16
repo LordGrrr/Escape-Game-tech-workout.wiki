@@ -84,8 +84,8 @@ _Emmanuel Moreau_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * Ordination mixte. Mélange de séquences commutatives et non-commutatives.
 
 ## Tempo mode
-* Analyze -> Reading
-* Navigate -> Writing
+* Analyze / Ecouter-> Reading
+* Navigate / Parler -> Writing
 * Living -> Both
 
 ## Géométrie temporelle / rythmique:
