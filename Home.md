@@ -89,7 +89,9 @@ bla-bla bla bla blablablabla, ..., ect (et non ect, ...).
 # Configuration polarisée
 ## Le jeu de je t'aime moi non-plus
 ### Les aimants
-**Plus et moins à travers le temps, à travers l'espace**
+**Plus et moins à travers l'espace**
+### Les amants
+**Plus et moins à travers le temps**
 
 ***
 ## Le jeux de l'Offre et de la Demande
