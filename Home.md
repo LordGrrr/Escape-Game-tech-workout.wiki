@@ -33,7 +33,7 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 _A chacun son tempo_
 
 # Pré-adolescence & Adolescence
-> **Rappel:** En Biologie, une espèce animal se défini par sa compatibilité sexuelle (Eros) et sa psyché qui lui est rattachée (Pathos).
+> **Rappel:** En Biologie, une espèce animal se définie par sa compatibilité sexuelle (Eros) et sa psyché qui lui est rattachée (Pathos).
 _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu'il y a autour (in facto _entre_). Le problème avec l'espèce humaine vient du faite que son environnement est rempli d'Artefacts issus d'elle-même."_
 ## Apprendre à Naviguer
 ### I.a Trois pièges Conceptuels à éviter (Boy side):
