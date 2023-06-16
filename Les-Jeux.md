@@ -18,7 +18,7 @@
 
 ## Pile ou Face ou la Tranche
 ### Timer
-L'épaisseur de la tranche fait office de Timer.
+**L'épaisseur de la tranche fait office de Timer.**
 
 * Si l'épaisseur est en _augmentation_, les probabilités vont vers la tranche.
 * Si l'épaisseur est en _diminution_, les statistiques vont vers pile **OU** face.
