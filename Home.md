@@ -125,7 +125,7 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 
 **et se sophistique en:**
   
-* [oui, autre-chose] **ou** ]autre-chose, non].
+* [oui, autre-chose] **ou** [autre-chose, non].
 * [vrai, faux] **ou** [vrai, je ne sais pas]. **Warning: [je ne sais pas, faux] nécessité une vérification.**
 * [j'aime, c'est bizarre] **ou** [c'est chouette, j'ai un biais sur (**OU** avec) ce truc]
 
