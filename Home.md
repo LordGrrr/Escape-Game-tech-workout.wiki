@@ -106,7 +106,7 @@ Exemple pour un ensemble de trois protagonistes [A, B, C]:
 
 ## Le jeu de je t'aime moi non-plus
 ### Les aimants
-** plus et moins à travers le temps.**
+**Plus et moins à travers le temps, à travers l'espace**
 
 ***
 ## Le jeux de l'Offre et de la Demande
