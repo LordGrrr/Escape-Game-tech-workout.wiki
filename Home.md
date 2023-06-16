@@ -66,7 +66,10 @@ _A chacun son tempo_
 * [garder](https://fr.wiktionary.org/wiki/garder#fr).
 > * Protéger, défendre, anticiper, agir.
 ## IV. Synthèse
-bla-bla bla bla blablablabla, ..., ect (et non ect, ...).
+### Intimité
+**Passe par Conscience**
+### Relié
+**Passe par Physiologie**
 ***
 
 # First-Game
