@@ -1,5 +1,5 @@
 > * _"Un puce qui attend une bête à poil au bout de sa branche"_
-> * _"Il ne faut pas se demander qui control les médias, les médias sont un système de control."_
+> * _"Il ne faut pas se demander qui contrôle les médias, les médias sont un système de contrôle."_
   
 [Gilles DELEUZE](https://fr.wikipedia.org/wiki/Gilles_Deleuze)
   
