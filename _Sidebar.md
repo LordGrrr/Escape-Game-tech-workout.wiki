@@ -26,10 +26,10 @@ Les **opinions**  (+/-) ne sont pas des **idées** et encore moins des **concept
 > * Maman de grand-mère (arrière grand-mère) 
 > * La maman de toutes les mamans c'est la planète Terre (Gaïa, modèle des modèles)
 ***
-Enigme: _"Je suis très **lent** dans les **aigus** et très **rapide** dans les **graves**. Qui suis-je?"_
+Enigme: _"Je peux être **lent** dans les **aigus** et **rapide** dans les **graves**. Qui suis-je?"_
 > Réponse: _"Je suis **le Tempo**"_
   
 
 
-Enigma: "I am very **slow** in the **highs** and very **fast** in the **lows**. Who am I?"_
+Enigma: "I can be **slow** in the **highs** and **fast** in the **lows**. Who am I?"_
 > Answer: "I am **the Tempo**"
