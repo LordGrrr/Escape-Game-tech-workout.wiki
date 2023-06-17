@@ -66,7 +66,7 @@ Hommes et femmes Génèrent et Amortissent. On par d'un [50%, 50%] en référenc
   
 Dans ce contexte, c'est la partie _"lecture-de-l'instant"_ de Conscience qui est sollicité.
   
-Par rémanence, un fil **topologique** atant passé par Conscience se tisse.
+Par rémanence, un fil **topologique** étant passé par Conscience se tisse.
 *** 
 
 ### I Par Conscience (fil transparent)
