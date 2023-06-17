@@ -26,10 +26,6 @@ _**Mise en relation de et par Psyché.**_
 > * * {Pierre: [Postule]} > {Paul: [Interprète]} > {Jacques:[Interprète]} > {Jean:[Exprime]} > {Pierre: [Ecoute & Compare]}
   
 ***
-Dans un **Nexus-Humain**, chaque individu est un **point Nodal**. C.à.d. à géométrie variable. Sous l'effet de la pression, du stress et de la sédentarité, **Volonté** concentre la **Conscience** en _une position_ (à travers **Ego**) formant un point, un nœud. La géométrie du collectif devient de plus en plus _statique_ et sa représentation s'assimile plus à un _filet de pêche_ au maille plus ou moins dense ayant une résultante de type _fourmilière_, qu'à un **banc de poisson** et/ou un **essaim d'oiseau**.
-  
-Chaque individus finis par se croiser sur sa propre Trajectoire sans se voir. L'un devient pour l'autre un référenciel spatial, un élément de l'environnement. Le Collectif est alors peu réactif. Il manque de variations dans ses habitudes et l'autre n'est plus qu'une inconnue supplémentaire parmi d'autre.
-***
 # Le Carré du Réel
 ![Square](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/92a95169-9f24-492d-9618-ba28f3ee2def)
 
