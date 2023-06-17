@@ -1,6 +1,13 @@
+Un projet de développement informatique de **Laurent Beysson** et **Paula Guastella Onzari**.
+  
 **WIKI UNDER CONSTRUCTION**
+  
+Main Subject: **Pédagogie** et [**Algorithmie**](https://fr.wiktionary.org/wiki/p%C3%A9dagogue)
+  
+Didactique de 7 à 77 ans.
+  
+Domaine d'étude de la résolution de **problèmes** par la **mise en œuvre** de suites d’opérations élémentaires selon un **processus défini** aboutissant à une **solution**.
 ***
-**Co-owner:** `Paula Guastella Onzari` 
 ***
 # Escape Game
 [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
