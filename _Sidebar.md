@@ -10,7 +10,7 @@ Décagone de triangles
 > * Eros
 ***
 Les **opinions**  (+/-) ne sont pas des **idées** et encore moins des **concepts**.
-> _L'évidence_
+> _L'Evidence_
   
 **Opinions** (+/-) are not **ideas** and even less **concepts**.
 >_The Evidence_ 
