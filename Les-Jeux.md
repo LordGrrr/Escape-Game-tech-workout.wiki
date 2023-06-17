@@ -25,6 +25,9 @@
 * Si l'épaisseur est en _diminution_, les statistiques vont vers pile **OU** face.
 * * Si les probabilités du pile **OU** face **ne** sont **pas** de [50%, 50%], un phénomène se cache derrière...
 ***
+# Biais-Esthétiques vs Tout-ce-que-j'aime 
+L'équipe Biais-Esthétiques défend  Tout-ce-que-j'aime 
+***
 # Le jeux de l'Offre et de la Demande
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
