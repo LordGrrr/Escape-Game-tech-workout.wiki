@@ -26,37 +26,6 @@
 * * Si les probabilités du pile **OU** face **ne** sont **pas** de [50%, 50%], un phénomène se cache derrière...
 
 ***
-# Configurations polarisées
-## Le jeu de je t'aime moi non-plus
-### I. Les Aimants, le Magnétisme
-**Plus et moins à travers l'espace**
-  
-Set:
-* (+) repousse (+)
-* (-) repousse (-)
-* (+) attire (-)
-* (-) attire (+)
-
-### II. Les Amants, l'Amour
-**Plus et moins à travers le temps**
-  
-Set:
-* (+) attire (+)
-* (-) attire (-)
-* (+) repousse (-)
-* (-) repousse (+)
-
-### III. La Passion, la Folie
-**L'effet _runaway_.**
-  
-Set:
-* (+) repousse (+)
-* (-) repousse (+)
-* (+) attire (-)
-* (-) attire (-)
-
-***
-
 ## Le jeux de l'Offre et de la Demande
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
