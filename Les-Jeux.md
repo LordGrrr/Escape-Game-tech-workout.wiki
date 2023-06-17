@@ -4,17 +4,17 @@
 ### On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants.
   
 **Le jeu commence avec:**
-* [oui, non]
-* [vrai, faux]
-* [j'aime, je n'aime pas]
+* [ oui, non ]
+* [ vrai, faux ]
+* [ j'aime, je n'aime pas ]
 
 **et se sophistique en:**
   
-* [oui, autre-chose] **ou** [autre-chose, non].
-* [je sais, faux] **ou** [vrai, je ne sais pas].
-* * **Warning: [je ne sais pas, faux] nécessité une vérification.**
-* * **Warning: [Je sais, vrai] nécessite un baffe dans la tronche par un copain.**
-* [j'aime, c'est bizarre] **ou** [c'est chouette, j'ai un biais sur (**OU** avec) ce truc]
+* [ oui, autre-chose ] **ou** [ autre-chose, non ].
+* [ je sais, faux ] **ou** [ vrai, je ne sais pas ].
+* * **Warning: [ je ne sais pas, faux ] nécessité une vérification.**
+* * **Warning: [ Je sais, vrai ] nécessite un baffe dans la tronche par un copain.**
+* [ j'aime, c'est bizarre ] **ou** [c'est chouette, j'ai un biais sur (**OU** avec) ce truc ]
 
 ## Pile ou Face ou la Tranche
 ### Timer
