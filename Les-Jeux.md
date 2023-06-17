@@ -92,7 +92,7 @@ Exemple pour un ensemble de trois protagonistes [A, B, C]:
 ## Quadrinôme
 ### 2 + 2 ou 1 + 3
 Ensemble de 2 binôme contenant soit:
-* 2 binôme [22] **symétrique** dans le _tempo _et le _plan_
+* 2 binôme [22] **symétrique** dans le _tempo_ et le _plan_
 * 1 unité et un trinôme [13] si l'on est sur le _tempo_. [13, 31] si l'on est sur le _plan_.
 
 ***
