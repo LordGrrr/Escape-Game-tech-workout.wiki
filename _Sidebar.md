@@ -9,14 +9,14 @@ Décagone de triangles
 > * Pathos
 > * Eros
 ***
-*Les **opinions**  (+/-) ne vont pas avec le **idées** et encore moins avec les **concepts**.
+*Les **opinions**  (+/-) ne sont pas avec le **idées** et encore moins des **concepts**.
 > _L'évidence_
   
-**Opinions** (+/-) do not go with **ideas** and even less with **concepts**.
+**Opinions** (+/-) are not **ideas** and even less **concepts**.
 >_The Evidence_ 
 
 *** 
-> * Idéés
+> * Idées
 > * Concepts 
 > * Architecture 
 > * Divin (Concept des concepts)
