@@ -94,7 +94,7 @@ En se complexifiant, **Conscience** prend le besoin de se concentrer littéralem
 > _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, alias tout ce qui ne peut pas ce représenter en [proprioception](https://www.google.com/search?q=proprioception&oq=proprioception&aqs=chrome..69i57j0i433i512j0i512l8.4070j0j9&sourceid=chrome&ie=UTF-8). Tout ce qui est **non-proprioceptif**, tout ce qui est indicible.
   
 Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**.
-> **Warning:** L'**ecstasy** procure des itérations blanches (absence de variation) au système nerveux. Cela empêche de _Time-Binder_ les émotions d'un avant à un après.
+> **Warning:** L'**ecstasy** procure des itérations blanches (Invariant, absence de variation) au système nerveux. Cela empêche de _Time-Binder_ les émotions d'un avant à un après.
 > Le **mdma**, quand à lui amplifie la rémanence sensorielle. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant (l'**Expérience**). Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement.
 *** 
 
