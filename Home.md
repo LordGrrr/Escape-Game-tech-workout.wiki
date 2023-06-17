@@ -119,6 +119,7 @@ La résultante des paramètres émergeants est unique.
 > * **Time-Buffer.**
 * [raison](https://fr.wiktionary.org/wiki/raison#fr)
 > * Réfléchir, analyser, chercher, se questionner.
+> * **Genèse de l'Algorithmie.** 
 * [garder](https://fr.wiktionary.org/wiki/garder#fr).
 > * **Protéger**, défendre, anticiper, agir, patienter.
 
