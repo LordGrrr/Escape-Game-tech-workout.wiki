@@ -31,6 +31,8 @@ Dans un **Nexus-Humain**, chaque individu est un **point Nodal**. C.à.d. à gé
 Chaque individus finis par se croiser sur sa propre Trajectoire sans se voir. L'un devient pour l'autre un référenciel spatial, un élément de l'environnement. Le Collectif est alors peu réactif. Il manque de variations dans ses habitudes et l'autre n'est plus qu'une inconnue supplémentaire parmi d'autre.
 ***
 # Le Carré du Réel
+![Square](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/92a95169-9f24-492d-9618-ba28f3ee2def)
+
 ## Décagone de Trigramme relationnel
 ### 1.Le triangle Familiale 
 _Laurent BEYSSON (1971)_, **Virginie BEYSSON (1978)** et _Thiphanie BEYSSON (1981)_
@@ -93,7 +95,7 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * Ordination **non-commutative**. Un ordre précis doit être respecté pour qu'un ensemble fonctionne.
 * Ordination **mixte**. Mélange de séquences commutatives et non-commutatives.
 
-
+## Référentielles
 ### Géométrie [T] Temporelle:
 * **Zéro:** Allumage
 * **Un:** Départ
@@ -113,7 +115,7 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * **Deux:** 2D - Plan (XY).
 * **Trois**: 3D - Volume (m*m*m)_
 
-# Configurations polarisées
+## Configurations polarisées
 ## Le jeu de je t'aime moi non-plus
 ### I. Les Aimants, le Magnétisme
 **Plus et moins à travers l'espace**
