@@ -19,7 +19,11 @@ Un projet de déploiement informatique de **Laurent Beysson(Fr)**, **Paula Guast
   
 >**"L'avenir, tu n'as pas à le prévoir, mais à le permettre."** [_Antoine de Saint Exupéry_](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
   
+## Réduction conceptuelle
+_**On ne peut pas réduire quelque chose qui n'existe pas...**_
+> * Tend vers redécouvrir, adapter et/ou créer.
 
+## Intentions
 **Sauvons la jeunesse avant qu'il ne soit trop tard! Recréons le tissu générationnel fortement abimé par deux guerres mondiale.**
 Aidons les à créés leur [fil rouge](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans le rose, dans la tendresse et la bienveillance, avant tout pour eux-mêmes.
   
@@ -29,9 +33,6 @@ Un jeu basé sur la réduction conceptuelle de l'imagination, faisant un parall�
 ###
 > _[LEGO](https://www.lego.com/) (l'ego) est un jeu qui emmène l'enfant dans le soi-même, qui l'emmène dans le monde adulte._
 ###
-## Réduction conceptuelle
-_**On ne peut pas réduire quelque chose qui n'existe pas...**_
-> * Tend vers redécouvrir, adapter et/ou créer.
 
 ## Environnement 
 * **Culture:** Végétale / Connaissance
