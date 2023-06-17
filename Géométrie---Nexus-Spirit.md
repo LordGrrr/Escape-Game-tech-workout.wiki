@@ -134,7 +134,7 @@ Set:
 * (-) repousse (+)
 
 ### III. La Passion, la Folie
-**L'effet _runaway_.**
+**L'effet _Run-Away_.**
   
 Set:
 * (+) repousse (+)
