@@ -92,7 +92,8 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * Ordination **non-commutative**. Un ordre précis doit être respecté pour qu'un ensemble fonctionne.
 * Ordination **mixte**. Mélange de séquences commutatives et non-commutatives.
 
-## Référentielles
+# Référentielles & Configurations
+## Référentielles 
 ### Géométrie [T] Temporelle:
 * **Zéro:** Allumage
 * **Un:** Départ
@@ -113,7 +114,7 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * **Trois**: 3D - Volume.
 
 ## Configurations polarisées
-## _Le jeu de je t'aime moi non-plus_
+## _Je t'aime moi non-plus_
 ### I. Les Aimants, le Magnétisme
 **Plus et moins à travers l'espace**
   
