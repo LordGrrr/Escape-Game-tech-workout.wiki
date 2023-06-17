@@ -9,7 +9,7 @@ Décagone de triangles
 > * Pathos
 > * Eros
 ***
-*Les **opinions**  (+/-) ne sont pas des **idées** et encore moins des **concepts**.
+Les **opinions**  (+/-) ne sont pas des **idées** et encore moins des **concepts**.
 > _L'évidence_
   
 **Opinions** (+/-) are not **ideas** and even less **concepts**.
