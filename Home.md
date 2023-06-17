@@ -169,12 +169,12 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même.
 
 ## IV. Synthèse
-### Intimité
+### Intimité, Linking
 **Passe par Conscience** et est donc de l' ordre de l'interaction humaine, de la sophistication, de la Lucidité.
   
 L'intimité est par définition une rémanence de combinaisons uniques.
 
-### Relié
+### Relié, Binding
 **Passe par Physiologie** et est donc d'ordre accumulatif, additif, Naturel.
 Par définition, la résultante est organique donc la même pour tout le monde.
 > Warning: Attention aux Catalyseurs chimiques dit _de synthèse_ (lsd, mdma, ecstasy, anxiolytiques, amphétamines, ...). Cela peut amener à une perception **Uniforme**, là ou la Nature doit-être **Hétérogène** vers un équilibre **Homogène**.
