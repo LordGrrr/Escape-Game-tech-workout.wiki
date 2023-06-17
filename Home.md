@@ -116,6 +116,7 @@ La résultante des paramètres émergeants est unique.
 > * * _"Oui mais quoi?"_
 * [savoir](https://fr.wiktionary.org/wiki/savoir#fr)
 > * Relatif à l'expérience vécue.
+> * **Time-Buffer.**
 * [raison](https://fr.wiktionary.org/wiki/raison#fr)
 > * Réfléchir, analyser, chercher, se questionner.
 * [garder](https://fr.wiktionary.org/wiki/garder#fr).
