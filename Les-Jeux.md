@@ -21,19 +21,28 @@
 * Si l'épaisseur est en _diminution_, **les statistiques** vont vers pile **OU** face.
 * * Si les **probabilités** du pile **OU** face **ne** sont **pas** de [50%, 50%], un phénomène se cache derrière...
 ***
-## Biais-Esthétiques vs Tout-ce-que-j'aime 
+## Naviguation affective
+### Biais-Esthétiques > Tout-ce-que-j'aime 
 L'équipe **Biais-Esthétiques** défend  **Tout-ce-que-j'aime** et l'équipe **Tout-ce-que-j'aime** navigue dans le réel.
+  
+**Vecteur de dedans à dehors et de dedans à dedans.**
+### Tout-ce-que-j'aime > Biais-Esthétiques 
+L'équipe **Tout-ce-que-j'aime** défend  **Biais-Esthétiques** et l'équipe **Biais-Esthétiques** navigue dans le réel. _**(oh boy)**_
+  
+**Vecteur de dehors à dedans et de dedans à dedans.**
 ***
 ## Le jeux de l'Offre et de la Demande
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
 ### Topologie selon les Configurations polarisées
 **I. [Magnétique](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#i-les-aimants-le-magn%C3%A9tisme)**
+> Les déplacements sont 3D.
   
 **II. [Amour](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#ii-les-amants-lamour)**
-
+> Les déplacements sont 2D.
+  
 **III. [Folie](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#iii-la-passion-la-folie)**
-
+> Les déplacements sont Vectoriels.
 ***
 # Equipe
 ## Binôme **(22)**
