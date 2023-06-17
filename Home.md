@@ -1,14 +1,17 @@
-Un projet de développement informatique de **Laurent Beysson** et **Paula Guastella Onzari**, qui ne serait rien sans **Federica Marroni**.
+Un projet de développement informatique de **Laurent Beysson(Fr)** et **Paula Guastella Onzari(Ar)**, qui ne serait rien sans **Federica Marroni(It)**.
   
 **WIKI UNDER CONSTRUCTION**
   
-Main Subject: **Géométrie Rythmique**
+### Main Subject: Géométrie Rythmique et Ethnographie
   
 * **Pédagogie:**
 > [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.
   
 * [**Algorithmie:**](https://fr.wiktionary.org/wiki/p%C3%A9dagogue)
 > Domaine d'étude de la résolution de **problèmes** par la **mise en œuvre** de suites d’opérations élémentaires selon un **processus défini** aboutissant à une **solution**.
+
+* [**Ethnographie:**](https://www.google.com/search?q=Ethnographie&sxsrf=APwXEde8KuxxohgfM4wKBwxKMF3r9Azixw%3A1686970360427&ei=-B-NZPbeGainkdUP176h0Ak&ved=0ahUKEwj2utGopsn_AhWoU6QEHVdfCJoQ4dUDCBA&uact=5&oq=Ethnographie&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIICAAQgAQQsQMyBQguEIAEMgUIABCABDIFCC4QgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYKQFaABwAXgAgAFFiAFFkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp)
+> Étude descriptive des activités d'un groupe humain déterminé (techniques matérielles, organisation sociale, croyances religieuses, mode de transmission des instruments de travail, d'exploitation du sol, structures de la parenté).
 ***
 ***
 # Escape Game
