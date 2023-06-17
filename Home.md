@@ -77,13 +77,13 @@ Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La
 
 *** 
 ## Les fils de Conscience
-# I. Vecteur Passif
+### I. Vecteur Passif
 
-# II. Vecteur Actif
+### II. Vecteur Actif
 
-# III. Vecteur D'Entrée
+### III. Vecteur D'Entrée
 
-# IV. Vecteur de Sortie
+### IV. Vecteur de Sortie
 ***
 ## I. Par Conscience (fil transparent, _Passif_)
 **Contemplation, sensation, émerveillement.**
