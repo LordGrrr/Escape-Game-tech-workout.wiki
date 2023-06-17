@@ -22,7 +22,7 @@
 * * Si les **probabilités** du pile **OU** face **ne** sont **pas** de [50%, 50%], un phénomène se cache derrière...
 ***
 ## Biais-Esthétiques vs Tout-ce-que-j'aime 
-L'équipe Biais-Esthétiques défend  Tout-ce-que-j'aime et l'équipe Tout-ce-que-j'aime navigue dans le réel.
+L'équipe **Biais-Esthétiques** défend  **Tout-ce-que-j'aime** et l'équipe **Tout-ce-que-j'aime** navigue dans le réel.
 ***
 ## Le jeux de l'Offre et de la Demande
 * L'Offre est **Plus (+)**
