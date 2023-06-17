@@ -24,17 +24,16 @@
 * * 
 * Si l'épaisseur est en _diminution_, les statistiques vont vers pile **OU** face.
 * * Si les probabilités du pile **OU** face **ne** sont **pas** de [50%, 50%], un phénomène se cache derrière...
-
 ***
-## Le jeux de l'Offre et de la Demande
+# Le jeux de l'Offre et de la Demande
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
-### Topologie: Contexte avec les Configurations polarisées
+### Topologie: Contexte selon les Configurations polarisées
 **I. Magnétique**
   
-**II. Sympathie**
+**II. Amour**
 
-**III. HardCore**
+**III. Folie**
 
 ***
 # Equipe
