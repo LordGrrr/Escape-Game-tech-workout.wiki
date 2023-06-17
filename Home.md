@@ -67,7 +67,7 @@ En se complexifiant, **Conscience** prend le besoin de se concentrer littéralem
 * Mixe de Culture et de Nature. Amortie L'instant
 
 ## Programme Résultant
-Hommes et femmes Génèrent et Amortissent. On par d'un [50%, 50%] en référenciel et on **mesure** la variation au fil des interactions Naturelles au sein de la **Bulle-Relationnelle**.
+Hommes et femmes Génèrent et Amortissent. On par d'un **[50%, 50%]** en référenciel et on **mesure** la variation au fil des interactions Naturelles au sein de la **Bulle-Relationnelle**.
   
 Dans ce contexte, c'est la partie _"lecture-de-l'instant"_ par agrégation de Conscience qui est sollicité.
   
