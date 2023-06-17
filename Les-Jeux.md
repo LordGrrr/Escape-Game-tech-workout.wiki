@@ -69,9 +69,9 @@ Set:
 
 ***
 # Equipe
-## Binôme
+## Binôme (22)
 To do
-## Trinôme
+## Trinôme (33)
 ### Le jeu du Chat et de la Sourie et du Fromage
 Un jeu à trois ensembles ensemble ou tout dépend des ***conditions initiales de départ***.
  
