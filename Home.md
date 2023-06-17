@@ -1,4 +1,4 @@
-Un projet de développement informatique de **Laurent Beysson(Fr)** et **Paula Guastella Onzari(Ar)**, qui ne serait rien sans **Federica Marroni(It)**.
+Un projet de développement informatique de **Laurent Beysson(Fr)**, **Paula Guastella Onzari(Ar)** et de **Federica Marroni(It)**.
   
 **WIKI UNDER CONSTRUCTION**
   
@@ -43,7 +43,7 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 ###
 _A chacun son tempo_
 ***
-## Les Programmes de la Nature:
+## Les Programmes de la Nature
 Bébé est pure affecte, pure rémanence, pure psyché. **Conscience** émerge au fil des empreintes vécues. Au fil des variations aussi bien de températures, d'environnements sonores, de chaleur visuelle que d'affecte à travers les relations Humaines à commencer par et avec Maman.
   
 En se complexifiant, **Conscience** prend le besoin de se concentrer littéralement. On appel cela **Ego** et le régulateur de cette faculté de concentration se nomme **Volonté**. Si quelque chose est linéaire dans ces concepts, c'est bel et bien **Volonté**. L'analogie technologique est une interface que l'on appel **Slider**.
