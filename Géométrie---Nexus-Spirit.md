@@ -26,7 +26,9 @@ _**Mise en relation de et par Psyché.**_
 > * * {Pierre: [Postule]} > {Paul: [Interprète]} > {Jacques:[Interprète]} > {Jean:[Exprime]} > {Pierre: [Ecoute & Compare]}
   
 ***
-Dans un **Nexus-Humain**, chaque individu est un **point Nodal**. C.à.d. à géométrie variable. Sous l'effet de la pression, du stress et de la sédentarité, **Volonté** concentre la **Conscience** en _une position_ (à travers **Ego**) formant un point, un nœud. La géométrie du collectif devient de plus en plus _statique_ et sa représentation s'assimile plus à un _filet de pêche_ au maille plus ou moins dense ayant une résultante de type _fourmilière_, qu'à un **banc de poisson** et/ou un **essaim d'oiseau**. 
+Dans un **Nexus-Humain**, chaque individu est un **point Nodal**. C.à.d. à géométrie variable. Sous l'effet de la pression, du stress et de la sédentarité, **Volonté** concentre la **Conscience** en _une position_ (à travers **Ego**) formant un point, un nœud. La géométrie du collectif devient de plus en plus _statique_ et sa représentation s'assimile plus à un _filet de pêche_ au maille plus ou moins dense ayant une résultante de type _fourmilière_, qu'à un **banc de poisson** et/ou un **essaim d'oiseau**.
+  
+Chaque individus finis par se croiser sur sa propre Trajectoire sans se voir. L'un devient pour l'autre un référenciel spatial, un élément de l'environnement.
 ***
 # Le Carré du Réel
 ## Décagone de Trigramme relationnel
@@ -61,7 +63,7 @@ _Virginie Krief_, **Corentine Buron** et _Maud Siri_
 ### 8.  Free slot 
 > (90% + (9% + 1%)) = 100%
 
-### 9. Le Triangle maudit du passé toujours présent
+### 9. Le Triangle maudit du passé toujours présent alias _le Bouchon_
 _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)** et _Maurice Godelier_
 > (33.33333...% + **33.33333...%** + 33.33333...%) = 100%
 
