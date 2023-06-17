@@ -1,4 +1,4 @@
-Un projet de développement informatique de **Laurent Beysson(Fr)**, **Paula Guastella Onzari(Ar)** et de **Federica Marroni(It)**.
+Un projet de déploiement informatique de **Laurent Beysson(Fr)**, **Paula Guastella Onzari(Ar)** et de **Federica Marroni(It)**.
   
 **WIKI UNDER CONSTRUCTION**
   
