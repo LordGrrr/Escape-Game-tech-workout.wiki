@@ -71,7 +71,7 @@ Hommes et femmes Génèrent et Amortissent. On par d'un [50%, 50%] en référenc
   
 Dans ce contexte, c'est la partie _"lecture-de-l'instant"_ par agrégation de Conscience qui est sollicité.
   
-Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence devient une combinaison unique (équivalemment d'une clef de cryptage en informatique), permettant à Psyché de renvoyer l'information de l'instant le cas échéant.
+Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence devient une combinaison unique (équivalemment d'une clef de cryptage en informatique), permettant à Psyché de renvoyer l'information de l'instant à Conscience le cas échéant.
 *** 
 
 ### I Par Conscience (fil transparent)
