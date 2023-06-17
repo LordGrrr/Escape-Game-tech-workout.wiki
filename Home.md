@@ -51,15 +51,15 @@ En se complexifiant, **Conscience** prend le besoin de se concentrer littéralem
 ![73622_3](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/4a79e82c-446b-45c0-b31c-9a7644baa964)
 
 
+### Programme Primaire
+> _Dit le programme à bébé._
+* From Cosmos.
 ### Programme Principal
 > _Dit le programme à Maman._
 * Mixe de Nature et de Culture.
 ### Programme Secondaire
 > _Dit le programme à Papa._
 * Mixe de Culture et de Nature.
-### Programme Primaire
-> _Dit le programme à bébé._
-* From Cosmos.
 
 *** 
 
