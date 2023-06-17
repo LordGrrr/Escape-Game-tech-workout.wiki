@@ -91,19 +91,19 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * **Naviguer/Parler** -> Ecrire
 * **Vivre** -> Les deux en même temps.
 
-## Géométrie temporelle / rythmique:
+## Géométrie [RT] Rythmique/Temporelle:
 * **Zéro:** Allumage
 * **Un:** Départ
 * **Deux:** Reconnaitre
 * **Trois:** Suivre
 
-## Géométrie relationnelle et spatiale
+## Géométrie [RS] Relationnelle et Spatiale
 * **Zéro:** 0 - Point Nodal, Conscience de soi
 * **Un:** +1 - Premier cercle, confiance maximale, love.
 * **Deux:** +2 - Second cercle, tribal, collectif, harmonie.
 * **Trois:** +3 - Troisième cercle, l'espace, vers Ethos.
 
-## Géométrie dimensionnelle spatio-temporelle
+## Géométrie [DS-T] Dimensionnelle Spatio-Temporelle
 * **Zéro:** Origin - Référenciel, starting point.
 * **Un:** 1D - Axe, segment, **fil temporel**.
 * **Deux:** 2D - Plan (XY).
