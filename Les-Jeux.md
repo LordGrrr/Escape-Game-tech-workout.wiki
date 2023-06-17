@@ -29,11 +29,11 @@
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
 ### Topologie: Contexte selon les Configurations polarisées
-**I. Magnétique**
+**I. [Magnétique](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#i-les-aimants-le-magn%C3%A9tisme)**
   
-**II. Amour**
+**II. [Amour](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#ii-les-amants-lamour)**
 
-**III. Folie**
+**III. [Folie](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#iii-la-passion-la-folie)**
 
 ***
 # Equipe
