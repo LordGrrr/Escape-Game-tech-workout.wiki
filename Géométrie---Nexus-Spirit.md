@@ -101,10 +101,10 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * **Trois:** Suivre
 
 ### Géométrie [S] Relationnelle et Spatiale
-* **Zéro:** 0 - Point Nodal, Conscience de soi
-* **Un:** +1 - Premier cercle, confiance implicite, love.
-* **Deux:** +2 - Second cercle, tribal, collectif, harmonie.
-* **Trois:** +3 - Troisième cercle, l'espace, vers Ethos.
+* **Zéro:** 0 - Point Nodal, Responsable de Soi
+* **Un:** +1 - Premier cercle, confiance implicite.
+* **Deux:** +2 - Second cercle, le Groupe.
+* **Trois:** +3 - Troisième cercle, l'Espace.
 > [**Modèle des épicycles**](https://www.google.com/search?q=spirograph&tbm=isch&ved=2ahUKEwjh6rCy-8r_AhUMmicCHSOWBeEQ2-cCegQIABAA&oq=spirograph&gs_lcp=CgNpbWcQAzIHCAAQigUQQzIFCAAQgAQyBwgAEIoFEEMyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEOgQIIxAnUKELWNwVYLMcaAFwAHgAgAE_iAFzkgEBMpgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=Zf-NZKGkJYy0nsEPo6yWiA4&bih=967&biw=1242&hl=fr).
 
 ### Géométrie [D] Dimensionnelle Spatio-Temporelle
