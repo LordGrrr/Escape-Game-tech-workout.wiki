@@ -78,36 +78,67 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * **Envie, motivation et altérité positive:**
 * * **Profil non-souhaité: Démarche [délétère](https://www.google.com/search?q=d%C3%A9l%C3%A9t%C3%A8re&oq=d%C3%A9l%C3%A9t%C3%A8re&aqs=chrome..69i57j0i433i512l2j0i512l7.727j1j7&sourceid=chrome&ie=UTF-8), absence de savoir-vivre.**
 * **Sélection Naturelle:**
-* * **Cas d'exclusion/bannissement principal: Forcer un accès consciemment.**
-* * **Cas d'exclusion/bannissement majeur: L'ignorance.**
-* * **Cas d'exclusion/bannissement: Usurpation d'identité.**
+* * **Cas d'exclusion/bannissement principal: Forcer un accès délibérément.**
+* * **Cas d'exclusion/bannissement majeur: L'ignorance comme argument.**
+* * **Cas d'exclusion/bannissement: Usurpation d'identité afin de forcer l'accès.**
 
-## Tempo mode
+### Tempo mode
 * **Analyser/Ecouter** -> Réfléchir/Lire
 * **Naviguer/Parler** -> Agir/Ecrire
 * **Vivre** -> Les deux en même temps.
 
-## Ordination dans le tempo
+### Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
 * Ordination **commutative**. Peut importe l'ordre dans lequel les éléments s'agrègent ensemble.
 * Ordination **non-commutative**. Un ordre précis doit être respecté pour qu'un ensemble fonctionne.
 * Ordination **mixte**. Mélange de séquences commutatives et non-commutatives.
 
 
-## Géométrie [T] Temporelle:
+### Géométrie [T] Temporelle:
 * **Zéro:** Allumage
 * **Un:** Départ
 * **Deux:** Reconnaitre
 * **Trois:** Suivre
 
-## Géométrie [S] Relationnelle et Spatiale
+### Géométrie [S] Relationnelle et Spatiale
 * **Zéro:** 0 - Point Nodal, Conscience de soi
 * **Un:** +1 - Premier cercle, confiance maximale, love.
 * **Deux:** +2 - Second cercle, tribal, collectif, harmonie.
 * **Trois:** +3 - Troisième cercle, l'espace, vers Ethos.
 
-## Géométrie [D] Dimensionnelle Spatio-Temporelle
+### Géométrie [D] Dimensionnelle Spatio-Temporelle
 * **Zéro:** Origin - Référenciel, starting point.
 * **Un:** 1D - Axe, segment, **fil temporel**.
 * **Deux:** 2D - Plan (XY).
 * **Trois**: 3D - Volume (m²)
+
+# Configurations polarisées
+## Le jeu de je t'aime moi non-plus
+### I. Les Aimants, le Magnétisme
+**Plus et moins à travers l'espace**
+  
+Set:
+* (+) repousse (+)
+* (-) repousse (-)
+* (+) attire (-)
+* (-) attire (+)
+
+### II. Les Amants, l'Amour
+**Plus et moins à travers le temps**
+  
+Set:
+* (+) attire (+)
+* (-) attire (-)
+* (+) repousse (-)
+* (-) repousse (+)
+
+### III. La Passion, la Folie
+**L'effet _runaway_.**
+  
+Set:
+* (+) repousse (+)
+* (-) repousse (+)
+* (+) attire (-)
+* (-) attire (-)
+
+***
