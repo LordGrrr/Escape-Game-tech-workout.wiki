@@ -53,13 +53,13 @@ En se complexifiant, **Conscience** prend le besoin de se concentrer littéralem
 
 ### Programme Primaire
 > _Dit le programme à bébé._
-* From Cosmos.
+* From Cosmos. Préserver la notion d'Infini.
 ### Programme Principal
 > _Dit le programme à Maman._
-* Mixe de Nature et de Culture.
+* Mixe de Nature et de Culture. Génère l'instant.
 ### Programme Secondaire
 > _Dit le programme à Papa._
-* Mixe de Culture et de Nature.
+* Mixe de Culture et de Nature. Amortie L'instant
 
 *** 
 
