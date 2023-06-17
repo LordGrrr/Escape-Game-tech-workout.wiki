@@ -102,16 +102,16 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 
 ### Géométrie [S] Relationnelle et Spatiale
 * **Zéro:** 0 - Point Nodal, Conscience de soi
-* **Un:** +1 - Premier cercle, confiance maximale, love.
+* **Un:** +1 - Premier cercle, confiance implicite, love.
 * **Deux:** +2 - Second cercle, tribal, collectif, harmonie.
 * **Trois:** +3 - Troisième cercle, l'espace, vers Ethos.
 > [**Modèle des épicycles**](https://www.google.com/search?q=spirograph&tbm=isch&ved=2ahUKEwjh6rCy-8r_AhUMmicCHSOWBeEQ2-cCegQIABAA&oq=spirograph&gs_lcp=CgNpbWcQAzIHCAAQigUQQzIFCAAQgAQyBwgAEIoFEEMyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEOgQIIxAnUKELWNwVYLMcaAFwAHgAgAE_iAFzkgEBMpgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=Zf-NZKGkJYy0nsEPo6yWiA4&bih=967&biw=1242&hl=fr).
 
 ### Géométrie [D] Dimensionnelle Spatio-Temporelle
-* **Zéro:** Origin - Référenciel, starting point.
-* **Un:** 1D - Axe (Invariant), segment (Information), **fil temporel** (Time-Buffer).
+* **Zéro:** Origin - Référenciel -, Time-Stamp.
+* **Un:** 1D - Axe (Invariant), segment (Vecteur), **fil temporel (Time-BUFFER)**.
 * **Deux:** 2D - Plan (XY).
-* **Trois**: 3D - Volume (m²)
+* **Trois**: 3D - Volume (m*m*m)_
 
 # Configurations polarisées
 ## Le jeu de je t'aime moi non-plus
