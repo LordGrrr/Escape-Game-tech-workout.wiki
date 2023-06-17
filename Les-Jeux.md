@@ -41,8 +41,9 @@ L'équipe Biais-Esthétiques défend  Tout-ce-que-j'aime
 ***
 # Equipe
 ## Binôme (22)
-To do
+2 éléments dans deux configurations sur **quatre**
 ## Trinôme (33)
+3 éléments dans **trois** configurations différentes sur **six**.
 ### Le jeu du Chat et de la Sourie et du Fromage
 Un jeu à trois ensembles ensemble ou tout dépend des ***conditions initiales de départ***.
  
@@ -73,12 +74,12 @@ Ensemble de 2 binôme contenant soit:
   
 _Mise en relation pouvant se représenter géométriquement autour d'un cercle. In facto, commence avec un minimum de Trois éléments._
 
-## Premier Cercle
-### Confidentiel / Intime 
-To do
-## Deuxième Cercle
-### Relationnel / Privé
-To do
+### Premier Cercle
+**Confidentiel / Intime**
+> La fluctuassions des Invariants y est faible et amortie.
+### Deuxième Cercle
+**Relationnel / Privé**
+> 
 ## Troisième Cercle
 ### L'officiel / Structures
 To do
