@@ -48,6 +48,15 @@ Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans ce
   
 _**Laurent BEYSSON**_
 ***
+## Les fils de Conscience
+### I. Vecteur Passif
+
+### II. Vecteur Actif
+
+### III. Vecteur d'Entrée
+
+### IV. Vecteur de Sortie
+***
 ## Les Programmes de la Nature
 Bébé est pure affecte, pure rémanence, pure psyché. **Conscience** émerge au fil des empreintes vécues. Au fil des variations aussi bien de températures, d'environnements sonores, de chaleur visuelle que d'affecte à travers les relations Humaines à commencer par et avec Maman.
   
@@ -75,15 +84,6 @@ Dans ce contexte, c'est la partie _"lecture-de-l'instant"_ par agrégation de Co
   
 Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence devient une combinaison unique (équivalemment d'une clef de cryptage en informatique), permettant à Psyché de renvoyer l'information de l'instant à Conscience le cas échéant.
 
-*** 
-## Les fils de Conscience
-### I. Vecteur Passif
-
-### II. Vecteur Actif
-
-### III. Vecteur D'Entrée
-
-### IV. Vecteur de Sortie
 ***
 ## I. Par Conscience (fil transparent, _Passif_)
 **Contemplation, sensation, émerveillement.**
