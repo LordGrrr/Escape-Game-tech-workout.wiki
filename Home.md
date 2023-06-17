@@ -133,9 +133,9 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 
 ## IV. Synthèse
 ### Intimité
-**Passe par Conscience** et est donc de l' ordre de la subtilité, de la sophistication, de l'unicité.
+**Passe par Conscience** et est donc de l' ordre de l'interaction humaine, de la sophistication, de la Lucidité.
   
-L'intimité est par définition une combinaison UNIQUE et Scalaire (au moins de un à trois individus).
+L'intimité est par définition une rémanence de combinaisons unique.
 
 ### Relié
 **Passe par Physiologie** et est donc d'ordre accumulatif, additif, Naturel.
