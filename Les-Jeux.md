@@ -120,7 +120,8 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 # Le jeu de la Guerre
 ## Deux Equipes
 ### A et B
-Ensemble de deux groupe dans le jeu, A et B
+* Ensemble de deux groupe dans le jeu, A et B
+* Le jeu s'arrête quand un des deux groupe à perdu.
 ### Non-(A et B)
 Le groupe C = non-(A et B), représente tout les autres éléments n'étant pas ni dans A, ni dans B.
 
