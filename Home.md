@@ -74,11 +74,11 @@ Dans ce contexte, c'est la partie _"lecture-de-l'instant"_ par agrégation de Co
 Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence devient une combinaison unique (équivalemment d'une clef de cryptage en informatique), permettant à Psyché de renvoyer l'information de l'instant à Conscience le cas échéant.
 *** 
 
-## I Par Conscience (fil transparent)
+## I. Par Conscience (fil transparent, passif)
 **Contemplation, sensation, émerveillement.**
 > _"Lecture-de-l'instant."_
   
-**Passif (+): _Se laisser aller._**
+**Passif (+):** _Se laisser aller._
   
 ![a](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/57ce691c-1453-47cf-a939-53454330444a)
 ![b](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a3a6f08d-8c8b-4f8b-afc3-2cfd0e984d66)
@@ -87,14 +87,14 @@ Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La
 ![e](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/00309038-0baa-43cd-bf72-248e87eb812b)
 ![f](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f733a059-ddd2-4fb1-834f-5d9e0fb583b1)
   
-**Passif (-): _Naviguer dans la lecture._**
+**Passif (-):** _Naviguer dans la lecture._
   
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f6f6fce8-b75f-4f32-92b5-69290817857d)
 
-## II Par Conscience (fil rouge)
-**Actif (+): _Tricoter-Protéger_** 
+## II. Par Conscience (fil rouge, actif)
+**Actif (+):** _Agir_,**_Protéger_** 
   
-**Actif (-): _Débrouille toi garçon._**
+**Actif (-):** _What-ever_,**_Protéger_** 
 
 > [_"Il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
@@ -105,13 +105,13 @@ Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La
 * [raison](https://fr.wiktionary.org/wiki/raison#fr)
 > * Réfléchir, analyser, chercher, se questionner.
 * [garder](https://fr.wiktionary.org/wiki/garder#fr).
-> * Protéger, défendre, anticiper, agir, patienter.
+> * **Protéger**, défendre, anticiper, agir, patienter.
 
-### III Par Conscience (fil blanc)
+## III. Par Conscience (fil blanc, "_Trico_")
 **Héritage Culturelle.** Dépend des conditions Initiales de départ.
 > _Personne ne choisi de naître._
 
-### IV Par Conscience (fil noir)
+## IV. Par Conscience (fil noir, intimité)
 > _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, alias tout ce qui ne peut pas ce représenter en [proprioception](https://www.google.com/search?q=proprioception&oq=proprioception&aqs=chrome..69i57j0i433i512j0i512l8.4070j0j9&sourceid=chrome&ie=UTF-8). Tout ce qui est **non-proprioceptif**, tout ce qui est indicible.
   
 Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**.
