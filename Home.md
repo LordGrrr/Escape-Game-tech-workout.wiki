@@ -1,18 +1,17 @@
-**WIKI UNDER CONSTRUCTION (fr)**
+**WIKI UNDER CONSTRUCTION**
 ***
-Co-owner: `Paula Guastella Onzari` 
+**Co-owner:** `Paula Guastella Onzari` 
 ***
 # Escape Game
 [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
-###
-**Sauvons la jeunesse avant qu'il ne soit trop tard! Recréons le tissu générationnel fortement abimé par deux guerres mondiale.**
-###
+  
 >**"L'avenir, tu n'as pas à le prévoir, mais à le permettre."** [_Antoine de Saint Exupéry_](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
+  
 
+**Sauvons la jeunesse avant qu'il ne soit trop tard! Recréons le tissu générationnel fortement abimé par deux guerres mondiale.**
 Aidons les à créés leur [fil rouge](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans le rose, dans la tendresse et la bienveillance, avant tout pour eux-mêmes.
-> _L'énergie du noir nous enrobe et nous répare_. L'énergie du noir, alias tout ce qui ne peut pas ce représenté en [proprioception](https://www.google.com/search?q=proprioception&oq=proprioception&aqs=chrome..69i57j0i433i512j0i512l8.4070j0j9&sourceid=chrome&ie=UTF-8). Tout ce qui est **non-proprioceptif**.
-
-Un jeu basé sur la réduction conceptuelle de l'imagination, faisant un parallèle entre culture, génération, famille, collectif, trouple, couple et individu au sein de la cité, ayant pour but de **fabriquer** la paix **(PAX)** dans l'esprit des **nouvelles générations**.
+  
+Un jeu basé sur la réduction conceptuelle de l'imagination, faisant un parallèle entre génération, famille, collectif, culture, trouple, couple et individu au sein de la cité, ayant pour but de **fabriquer** la paix **(PAX)** dans l'esprit des **nouvelles générations**.
   
 **Escape Game à pour but d'emmener l'ego dans le réel...**
 ###
@@ -25,14 +24,14 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 ## Environnement 
 * **Culture:** Végétale / Connaissance
 * **Lecture Générationnelle:** A partir de 20 ans et par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 50 ans (200 saisons).
-* **Collectif / Groupe / troupe / Couple / Individu:** [Géométrie relationnelle vivante](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#g%C3%A9om%C3%A9trie-relationnelle-et-spatiale) alias [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit).
+* **Collectif / Groupe / Troupe / Couple / Individu:** [Géométrie relationnelle vivante](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#g%C3%A9om%C3%A9trie-relationnelle-et-spatiale) alias [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit).
 * **Société / Capitale (ici Paris):** Le réel, le transparent, playground, échiquier.
 
 **Initiation au [domaine Scalaire](https://www.google.com/search?q=domaines+magn%C3%A9tique&tbm=isch&ved=2ahUKEwjl7s7r0Lr_AhVCpicCHUmaBzcQ2-cCegQIABAA&oq=domaines+magn%C3%A9tique&gs_lcp=CgNpbWcQAzIHCAAQGBCABDoFCAAQgARQmQxYmQxgxQ9oAHAAeACAATeIAWKSAQEymAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=S2-FZKWdBsLMnsEPybSeuAM&bih=792&biw=1346).** Agrégation des générations au sein de la cité.
 ###
 _A chacun son tempo_
 ***
-# Les Programmes de la Nature:
+## Les Programmes de la Nature:
 Un bébé est pure affecte, pure rémanence, pure psyché. **Conscience** émerge au fil des empreintes vécues. Au fil des variations aussi bien de températures, d'environnements sonores et de chaleur visuelle que d'affecte à travers les relations Humaine à commencer par Maman.
   
 En se complexifiant, **Conscience** prend le besoin de se concentrer littéralement. On appel cela **Ego** et le régulateur de cette faculté de concentration se nomme **Volonté**. Si quelque chose est linéaire dans ces concepts, c'est bel et bien **Volonté**. L'analogie technologique est une interface que l'on appel Slider et/ou Potard.
@@ -40,15 +39,15 @@ En se complexifiant, **Conscience** prend le besoin de se concentrer littéralem
 ![73622_3](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/4a79e82c-446b-45c0-b31c-9a7644baa964)
 
 
-## Programme Principal
-### _Dit le programme à Maman._
-Mixe de Nature et de Culture.
-## Programme Secondaire
-### _Dit le programme à Papa._
-Mixe de Culture et de Nature.
-## Programme Primaire
-### _Dit le programme à bébé._
-From Cosmos.
+### Programme Principal
+> _Dit le programme à Maman._
+* Mixe de Nature et de Culture.
+### Programme Secondaire
+> _Dit le programme à Papa._
+* Mixe de Culture et de Nature.
+### Programme Primaire
+> _Dit le programme à bébé._
+* From Cosmos.
 
 *** 
 
@@ -80,7 +79,9 @@ From Cosmos.
 > _Personne ne choisi de naître._
 
 ### IV Par Conscience (fil noir)
-Passe par Sensorielle et Proprioception
+> _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, alias tout ce qui ne peut pas ce représenter en [proprioception](https://www.google.com/search?q=proprioception&oq=proprioception&aqs=chrome..69i57j0i433i512j0i512l8.4070j0j9&sourceid=chrome&ie=UTF-8). Tout ce qui est **non-proprioceptif**, tout ce qui est indicible.
+  
+Le fil noir émerge par Sensorielle et la Proprioception
 > **Warning:** L'**ecstasy** procure des itérations blanches (absence de variation) au système nerveux. Cela empêche de _Time-Binder_ les émotions d'un avant à un après.
 > Le **mdma**, quand à lui amplifie la rémanence sensorielle. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant (l'**Expérience**). Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement.
 *** 
