@@ -72,10 +72,10 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 ***
 # Paramètres du Réel
 ## _Club Spirit_
-* Conditions Initiales de Départ
+* Conditions Initiales de Départ. **Droits d'Entrée**
 * Apprentissage, outillage: Bi-gramme, tri-gramme, quadri-gramme.
-* **Envie, motivation et altérité positive:**
-* * **Profil non-souhaité: Démarche [délétère](https://www.google.com/search?q=d%C3%A9l%C3%A9t%C3%A8re&oq=d%C3%A9l%C3%A9t%C3%A8re&aqs=chrome..69i57j0i433i512l2j0i512l7.727j1j7&sourceid=chrome&ie=UTF-8), absence de savoir-vivre défini par le groupe.**
+* Envie, motivation et **altérité positive:**
+* * Profil non-souhaité: Démarche [délétère](https://www.google.com/search?q=d%C3%A9l%C3%A9t%C3%A8re&oq=d%C3%A9l%C3%A9t%C3%A8re&aqs=chrome..69i57j0i433i512l2j0i512l7.727j1j7&sourceid=chrome&ie=UTF-8), absence de savoir-vivre **défini** par le groupe.
 * **Sélection Naturelle:**
 * * **Cas d'exclusion/bannissement principal: Forcer un accès délibérément.**
 * * **Cas d'exclusion/bannissement majeur: L'ignorance comme argument.**
@@ -109,8 +109,8 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 ### Géométrie [D] Dimensionnelle Spatio-Temporelle
 * **Zéro:** Origin - Référenciel -, Time-Stamp.
 * **Un:** 1D - Axe (Invariant), segment (Vecteur), **fil temporel (Time-BUFFER)**.
-* **Deux:** 2D - Plan (XY).
-* **Trois**: 3D - Volume (m*m*m)_
+* **Deux:** 2D - Plan.
+* **Trois**: 3D - Volume.
 
 ## Configurations polarisées
 ## _Le jeu de je t'aime moi non-plus_
