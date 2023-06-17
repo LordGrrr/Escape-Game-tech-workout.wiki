@@ -137,7 +137,7 @@ Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**.
 
 # Pré-adolescence & Adolescence
 > **Rappel:** En Biologie, une espèce animal se définie par sa compatibilité sexuelle (Eros) et sa psyché qui lui est rattachée (Pathos).
-_"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu'il y a autour (in facto **entre**). Le problème avec l'espèce humaine vient du faite que son environnement est rempli d'Artefacts issus d'elle-même et se faisant, l'éloigne de la Nature."_
+_"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu'il y a autour (in facto **entre**). Le problème avec l'espèce humaine vient du faite que son environnement est rempli d'Artefacts issus d'elle-même et se faisant, l'éloigne de la Nature a travers son Imagination."_
 ## Apprendre à Naviguer
 ### I.a Trois pièges Conceptuels à éviter (Boy side):
 * Fils qui se touchent.
