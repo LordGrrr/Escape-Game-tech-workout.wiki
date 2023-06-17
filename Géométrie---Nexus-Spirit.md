@@ -116,7 +116,7 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * **Trois**: 3D - Volume (m*m*m)_
 
 ## Configurations polarisées
-## Le jeu de je t'aime moi non-plus
+## _Le jeu de je t'aime moi non-plus_
 ### I. Les Aimants, le Magnétisme
 **Plus et moins à travers l'espace**
   
