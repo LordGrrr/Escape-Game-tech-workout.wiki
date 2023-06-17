@@ -23,7 +23,7 @@ _**Mise en relation de et par Psyché.**_
 > Comme au **téléphone Arabe** auquel nous jouions en école primaire, de la source à la sortie il n'y a que des distorsions.
 > "Quand tu émets une interprétation, tu est **Contexte**. Quand tu reçois, tu es **Interprétation** dans ton propre contexte". On dit alors qu'il y a eu **distorsions**.
 > * D'un point de vue algorithmique, on peut noter la séquence comme suit:
-> * * {Pierre: [Postule]} > {Paul: [Interprète]} > {Jacques:[Interprète]} > {Jean:[Exprime]} > {Pierre: [Ecoute]}
+> * * {Pierre: [Postule]} > {Paul: [Interprète]} > {Jacques:[Interprète]} > {Jean:[Exprime]} > {Pierre: [Ecoute & Compare]}
   
 ***
 Dans un **Nexus-Humain**, chaque individu est un **point Nodal**. C.à.d. à géométrie variable. Sous l'effet de la pression, du stress et de la sédentarité, **Volonté** concentre la **Conscience** en _une position_ (à travers **Ego**) formant un point, un nœud. La géométrie du collectif devient de plus en plus _statique_ et sa représentation s'assimile plus à un _filet de pêche_ au maille plus ou moins dense ayant une résultante de type _fourmilière_, qu'à un **banc de poisson** et/ou un **essaim d'oiseau**. 
