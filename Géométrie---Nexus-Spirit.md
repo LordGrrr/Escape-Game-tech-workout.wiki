@@ -21,7 +21,7 @@ _**Mise en relation de et par Psyché.**_
 > * Vessie & lanterne <=> méli-mélo.
 > * Contexte de l'émetteur et interprétation du récepteur.
 > Comme au **téléphone Arabe** auquel nous jouions en école primaire, de la source à la sortie il n'y a que des distorsions.
-> "Quand tu émets une interprétation, tu est **Contexte**. Quand tu reçois, tu es **Interprétation** dans ton propre contexte."
+> "Quand tu émets une interprétation, tu est **Contexte**. Quand tu reçois, tu es **Interprétation** dans ton propre contexte". On dit alors qu'il y a eu **distorsions**.
 > * * Les harpi(e)s, celles et ceux qui ce mêlent de ce qui ne les concernent pas, sont **Interprétation** de leur **Contexte** qui émettent leur interprétation de leur contexte **(distorsion dans la redondance)**.
 ***
 
@@ -85,24 +85,24 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * Ordination **mixte**. Mélange de séquences commutatives et non-commutatives.
 
 ## Tempo mode
-* Analyze / Ecouter -> Reading / Lire
-* Navigate / Parler -> Writing / Ecrire
-* Living -> Both
+* **Analyser/Ecouter** -> Lire
+* **Naviguer/Parler** -> Ecrire
+* **Vivre** -> Les deux en même temps.
 
 ## Géométrie temporelle / rythmique:
-* Zero: Ignition
-* One: Starting point
-* Two: Recognize
-* Three: Follow
+* **Zéro:** Allumage
+* **Un:** Départ
+* **Deux:** Reconnaitre
+* **Trois:** Suivre
 
 ## Géométrie relationnelle et spatiale
-* Zero: 0 - Nodal point / Conscience de soi
-* One: +1 - Premier cercle, confiance maximale, love.
-* Two: +2 - Second cercle, tribal, collectif, harmonie.
-* Three: +3 - Troisième cercle, l'espace, vers Ethos.
+* **Zéro:** 0 - Point Nodal, Conscience de soi
+* **Un:** +1 - Premier cercle, confiance maximale, love.
+* **Deux:** +2 - Second cercle, tribal, collectif, harmonie.
+* **Trois:** +3 - Troisième cercle, l'espace, vers Ethos.
 
 ## Géométrie dimensionnelle spatio-temporelle
-* Zero: Origin - Référenciel, starting point.
-* One: 1D - Axe, segment, **ligne temporel**.
-* Two: 2D - Plan (XY).
-* Three: 3D - Volume (m²)
+* **Zéro:** Origin - Référenciel, starting point.
+* **Un:** 1D - Axe, segment, **fil temporel**.
+* **Deux:** 2D - Plan (XY).
+* **Trois**: 3D - Volume (m²)
