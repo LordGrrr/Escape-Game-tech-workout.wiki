@@ -75,7 +75,7 @@ Dans ce contexte, c'est la partie _"lecture-de-l'instant"_ par agrégation de Co
 Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence devient une combinaison unique (équivalemment d'une clef de cryptage en informatique), permettant à Psyché de renvoyer l'information de l'instant à Conscience le cas échéant.
 *** 
 
-## I. Par Conscience (fil transparent, passif)
+## I. Par Conscience (fil transparent, _Passif_)
 **Contemplation, sensation, émerveillement.**
 > _"Lecture-de-l'instant."_
   
@@ -92,7 +92,7 @@ Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La
   
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f6f6fce8-b75f-4f32-92b5-69290817857d)
 
-## II. Par Conscience (fil rouge, actif)
+## II. Par Conscience (fil rouge, _Actif_)
 **Actif (+):** _Agir_,**_Protéger_** 
   
 **Actif (-):** _What-ever_,**_Protéger_** 
@@ -108,11 +108,11 @@ Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La
 * [garder](https://fr.wiktionary.org/wiki/garder#fr).
 > * **Protéger**, défendre, anticiper, agir, patienter.
 
-## III. Par Conscience (fil blanc, "_Trico_")
+## III. Par Conscience (fil blanc, _Tricos_)
 **Héritage Culturelle.** Dépend des conditions Initiales de départ.
 > _Personne ne choisi de naître._
 
-## IV. Par Conscience (fil noir, intimité)
+## IV. Par Conscience (fil noir, _Intimité_)
 > _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, alias tout ce qui ne peut pas ce représenter en [proprioception](https://www.google.com/search?q=proprioception&oq=proprioception&aqs=chrome..69i57j0i433i512j0i512l8.4070j0j9&sourceid=chrome&ie=UTF-8). Tout ce qui est **non-proprioceptif**, tout ce qui est indicible.
   
 Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**.
