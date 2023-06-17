@@ -117,8 +117,8 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 # Le jeu de la Guerre
 ## Deux Equipes
 ### A et B
-Ensemble de deux éléments dans jeu, A et B
+Ensemble de deux groupe dans le jeu, A et B
 ### Non-(A et B)
-le groupe C = non-(A et B), représente tout les autres éléments n'étant pas ni dans A, ni dans B.
+Le groupe C = non-(A et B), représente tout les autres éléments n'étant pas ni dans A, ni dans B.
 
 **Le référentiel est donné au groupe C**
