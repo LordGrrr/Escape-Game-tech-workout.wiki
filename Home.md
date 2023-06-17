@@ -44,7 +44,9 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 _A chacun son tempo_
 ***
 ## Avant-Propos
-Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cette esprit, que j'exprime mes idées, ou l'inverse.
+Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cette esprit, que j'exprime mes idées, ou que mes idées viennent à mon Esprit.
+  
+_**Laurent BEYSSON**_
 ***
 ## Les Programmes de la Nature
 Bébé est pure affecte, pure rémanence, pure psyché. **Conscience** émerge au fil des empreintes vécues. Au fil des variations aussi bien de températures, d'environnements sonores, de chaleur visuelle que d'affecte à travers les relations Humaines à commencer par et avec Maman.
