@@ -69,7 +69,7 @@ En se complexifiant, **Conscience** prend le besoin de se concentrer littéralem
 ## Programme Résultant
 Hommes et femmes Génèrent et Amortissent. On par d'un [50%, 50%] en référenciel et on **mesure** la variation au fil des interactions Naturelles au sein de la **Bulle-Relationnelle**.
   
-Dans ce contexte, c'est la partie _"lecture-de-l'instant"_ de Conscience qui est sollicité.
+Dans ce contexte, c'est la partie _"lecture-de-l'instant"_ par agrégation de Conscience qui est sollicité.
   
 Par rémanence, un fil **topologique** étant passé par Conscience se tisse.
 *** 
