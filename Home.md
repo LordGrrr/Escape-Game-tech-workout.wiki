@@ -1,12 +1,14 @@
-Un projet de développement informatique de **Laurent Beysson** et **Paula Guastella Onzari**.
+Un projet de développement informatique de **Laurent Beysson** et **Paula Guastella Onzari**, qui ne serait rien sans **Federica Marroni**.
   
 **WIKI UNDER CONSTRUCTION**
   
-Main Subject: **Pédagogie** et [**Algorithmie**](https://fr.wiktionary.org/wiki/p%C3%A9dagogue)
+Main Subject: **Géométrie Rythmique**
   
-Didactique de 7 à 77 ans.
+* **Pédagogie:**
+> [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.
   
-Domaine d'étude de la résolution de **problèmes** par la **mise en œuvre** de suites d’opérations élémentaires selon un **processus défini** aboutissant à une **solution**.
+* [**Algorithmie:**](https://fr.wiktionary.org/wiki/p%C3%A9dagogue)
+> Domaine d'étude de la résolution de **problèmes** par la **mise en œuvre** de suites d’opérations élémentaires selon un **processus défini** aboutissant à une **solution**.
 ***
 ***
 # Escape Game
