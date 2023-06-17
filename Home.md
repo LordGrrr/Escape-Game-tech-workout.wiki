@@ -80,7 +80,7 @@ Hommes et femmes Génèrent et Amortissent. On part d'une conscience de l'autre 
   
 Chacun se voit muni de 2 vecteurs conscient. L'un vers l'autre et l'autre sur autre.
   
-Dans ce contexte, c'est la partie _"lecture-de-l'instant"_ par agrégation de Conscience qui est sollicité. Un Vecteur _différentielle_ est généré.
+Dans ce contexte, c'est la partie _"lecture-de-l'instant"_ par agrégation de Conscience qui est sollicité. _**Un Vecteur différentielle**_ **des vecteurs II et IV est généré.**
   
 Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence devient une combinaison unique (équivalemment d'une clef de cryptage en informatique), permettant à Psyché de renvoyer l'information de l'instant à Conscience le cas échéant.
 
