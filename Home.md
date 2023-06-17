@@ -2,7 +2,7 @@ Un projet de développement informatique de **Laurent Beysson(Fr)**, **Paula Gua
   
 **WIKI UNDER CONSTRUCTION**
   
-### Main Subject: Géométrie Rythmique et Ethnographie
+### Sujet Principal: Concept Game autour de la Géométrie Rythmique et Ethnographie
   
 * **Pédagogie:**
 > [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.
