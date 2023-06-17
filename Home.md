@@ -74,8 +74,11 @@ Dans ce contexte, c'est la partie _"lecture-de-l'instant"_ par agrégation de Co
 Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence devient une combinaison unique (équivalemment d'une clef de cryptage en informatique), permettant à Psyché de renvoyer l'information de l'instant à Conscience le cas échéant.
 *** 
 
-### I Par Conscience (fil transparent)
+## I Par Conscience (fil transparent)
 **Contemplation, sensation, émerveillement.**
+> _"Lecture-de-l'instant."_
+  
+**Positif-Passif: _Se laisser aller._**
   
 ![a](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/57ce691c-1453-47cf-a939-53454330444a)
 ![b](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a3a6f08d-8c8b-4f8b-afc3-2cfd0e984d66)
@@ -83,9 +86,16 @@ Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La
 ![d](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/8947e6dd-2c91-4394-91e3-65a2c2ce1240)
 ![e](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/00309038-0baa-43cd-bf72-248e87eb812b)
 ![f](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f733a059-ddd2-4fb1-834f-5d9e0fb583b1)
+  
+**Négatif-Passif: _Naviguer dans la lecture._**
+  
+![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f6f6fce8-b75f-4f32-92b5-69290817857d)
 
-### II Par Conscience (fil rouge)
-**Tricoter-Protéger** 
+## II Par Conscience (fil rouge)
+**Positif-Actif: _Tricoter-Protéger_** 
+  
+**Négatif-Actif: _Débrouille toi garçon._**
+
 > [_"Il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
 > * _"Si **tu** ne veux pas échouer, il va falloir que **tu** fasses quelque chose."_
