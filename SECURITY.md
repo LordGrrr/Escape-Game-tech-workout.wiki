@@ -22,6 +22,6 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
 * débriefer
 * vérifier
 * ...
-* Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre.
+* Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même.
 
 ***
