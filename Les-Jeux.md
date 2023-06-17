@@ -1,36 +1,30 @@
 
-# First-Game
-## Pile ou face.
-**On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants.**
+## First-Game
+### Pile ou face.
+**On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants et commence alors à perdre.**
   
 **Le jeu commence avec:**
-* [ (oui, non) ]
-* [ (vrai, faux) ]
-* [ (j'aime, je n'aime pas) ]
+* [ oui, non ]
+* [ vrai, faux ]
+* [ j'aime, je-n'aime-pas ]
 
-> Interjections d'un ensemble de 3 vers une nouvelle transformation 
+> Interjections d'un ensemble de 3 vers une nouvelle transformation.
   
-* [ (oui, autre-chose),  (autre-chose, non) ].
-* [ (je sais, faux), (vrai, je ne sais pas) ].
-* * **Warning: [ (je ne sais pas, faux) ] nécessité une vérification.**
-* * **Warning: [ (Je sais, vrai) ] nécessite un baffe dans la tronche par un copain.**
-* [ (j'aime, c'est bizarre) ] **ou** [ (c'est chouette, j'ai un biais avec ce truc) ]
+* [ oui,  non-non ] et [ non-oui, ,non ]
+* [ vrai, non-faux ] et [ non-vrai, faux) ].
+* [ j'aime, non-je-n'aime-pas ] et [ non-j'aime, je-n'aime-pas) ]
   
-
-
-## Pile ou Face ou la Tranche
-### Timer
+### Pile ou Face ou la Tranche
 **L'épaisseur de la tranche fait office de Timer.**
 
-* Si l'épaisseur est en _augmentation_, les probabilités vont vers la tranche.
-* * 
-* Si l'épaisseur est en _diminution_, les statistiques vont vers pile **OU** face.
-* * Si les probabilités du pile **OU** face **ne** sont **pas** de [50%, 50%], un phénomène se cache derrière...
+* Si l'épaisseur est en _augmentation_, **les probabilités** vont vers la tranche.
+* Si l'épaisseur est en _diminution_, **les statistiques** vont vers pile **OU** face.
+* * Si les **probabilités** du pile **OU** face **ne** sont **pas** de [50%, 50%], un phénomène se cache derrière...
 ***
-# Biais-Esthétiques vs Tout-ce-que-j'aime 
-L'équipe Biais-Esthétiques défend  Tout-ce-que-j'aime 
+## Biais-Esthétiques vs Tout-ce-que-j'aime 
+L'équipe Biais-Esthétiques défend  Tout-ce-que-j'aime et l'équipe Tout-ce-que-j'aime navigue dans le réel.
 ***
-# Le jeux de l'Offre et de la Demande
+## Le jeux de l'Offre et de la Demande
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
 ### Topologie selon les Configurations polarisées
