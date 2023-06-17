@@ -76,14 +76,17 @@ En se complexifiant, **Conscience** prend le besoin de se concentrer littéralem
 * Mixe de Culture et de Nature. Amortie L'instant
 
 ## Programme Résultant, le Couple
-Hommes et femmes Génèrent et Amortissent. On part d'une conscience de l'autre à **[50%, 50%] _(pour les vecteurs I et II)_** en référenciel et on **mesure**, on **lit** la variation au fil des interactions Naturelles au sein de la **Bulle-Relationnelle**.
+Hommes et Femmes Génèrent et Amortissent. On part d'une conscience de l'autre à **[50%, 50%] _(pour les vecteurs I et II)_** en référenciel et on **mesure**, on **lit** la variation au fil des interactions Naturelles au sein de la **Bulle-Relationnelle**.
   
 Chacun se voit muni de 2 vecteurs conscient. L'un vers l'autre et l'autre sur autre.
   
-Dans ce contexte, c'est la partie _"lecture-de-l'instant"_ par agrégation de Conscience qui est sollicité. _**Un Vecteur différentielle**_ **des vecteurs II et IV est généré.**
+Dans ce contexte, c'est la partie _"lecture-de-l'instant"_ par agrégation de Conscience qui est sollicité. _**Un Vecteur différentielle**_ **des vecteurs III et IV est généré.**
   
 Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence devient une combinaison unique (équivalemment d'une clef de cryptage en informatique), permettant à Psyché de renvoyer l'information de l'instant à Conscience le cas échéant.
 
+La résultante des paramètres émergeants est unique.
+* Vecteur Homme et Femme I inter II
+* Vecteur Homme et Femme III inter IV
 ***
 ## I. Par Conscience (fil transparent, _Passif_)
 **Contemplation, sensation, émerveillement.**
