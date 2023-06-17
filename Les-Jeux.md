@@ -28,7 +28,7 @@
 # Le jeux de l'Offre et de la Demande
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
-### Topologie: Contexte selon les Configurations polarisées
+### Topologie selon les Configurations polarisées
 **I. [Magnétique](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#i-les-aimants-le-magn%C3%A9tisme)**
   
 **II. [Amour](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#ii-les-amants-lamour)**
