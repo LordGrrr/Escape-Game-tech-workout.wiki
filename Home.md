@@ -61,6 +61,12 @@ En se complexifiant, **Conscience** prend le besoin de se concentrer littéralem
 > _Dit le programme à Papa._
 * Mixe de Culture et de Nature. Amortie L'instant
 
+## Programme Résultant
+Hommes et femmes Génèrent et Amortissent. On par d'un [50%, 50%] en référenciel et on **mesure** la variation au fil des interactions Naturelles au sein de la **Bulle-Relationnelle**.
+  
+Dans ce contexte, c'est la partie _"lecture-de-l'instant"_ de Conscience qui est sollicité.
+  
+Par rémanence, un fil **topologique** atant passé par Conscience se tisse.
 *** 
 
 ### I Par Conscience (fil transparent)
