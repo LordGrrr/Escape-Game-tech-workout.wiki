@@ -109,7 +109,7 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 
 ### Géométrie [D] Dimensionnelle Spatio-Temporelle
 * **Zéro:** Origin - Référenciel, starting point.
-* **Un:** 1D - Axe, segment, **fil temporel**.
+* **Un:** 1D - Axe (Invariant), segment (Information), **fil temporel** (Time-Buffer).
 * **Deux:** 2D - Plan (XY).
 * **Trois**: 3D - Volume (m²)
 
