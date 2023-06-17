@@ -27,7 +27,7 @@
 > **Observation:** La présence de Conditionnelle **Si** implique une temporalité.
 ***
 ## Naviguation affective
-**Tout-ce-que-j'aime est dehors** et **Biais-Esthétiques** est dedans.
+**Tout-ce-que-j'aime** est dehors et **Biais-Esthétiques** est dedans.
 ### Biais-Esthétiques > Tout-ce-que-j'aime 
 L'équipe **Biais-Esthétiques** défend  **Tout-ce-que-j'aime** et l'équipe **Tout-ce-que-j'aime** navigue dans le réel.
   
