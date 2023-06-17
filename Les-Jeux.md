@@ -4,32 +4,40 @@
 **On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants et commence alors à perdre.**
   
 **Le jeu commence avec:**
+* [ j'aime, je-n'aime-pas ]
 * [ oui, non ]
 * [ vrai, faux ]
-* [ j'aime, je-n'aime-pas ]
+
 
 > Interjections d'un ensemble de 3 vers une nouvelle transformation.
   
+* [ j'aime, non-je-n'aime-pas ] et [ non-j'aime, je-n'aime-pas) ]
 * [ oui,  non-non ] et [ non-oui, ,non ]
 * [ vrai, non-faux ] et [ non-vrai, faux) ].
-* [ j'aime, non-je-n'aime-pas ] et [ non-j'aime, je-n'aime-pas) ]
+
   
 ### Pile ou Face ou la Tranche
 **L'épaisseur de la tranche fait office de Timer.**
+  
 
-* Si l'épaisseur est en _augmentation_, **les probabilités** vont vers la tranche.
-* Si l'épaisseur est en _diminution_, **les statistiques** vont vers pile **OU** face.
-* * Si les **probabilités** du pile **OU** face **ne** sont **pas** de [50%, 50%], un phénomène se cache derrière...
+* **Si** l'épaisseur est en _augmentation_, **les probabilités** vont vers la tranche.
+* **Si** l'épaisseur est en _diminution_, **les statistiques** vont vers pile **OU** face.
+* * **Si** les **probabilités** du pile **OU** face **ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière...
+
+> **Observation:** La présence de Conditionnelle **Si** implique une temporalité.
 ***
 ## Naviguation affective
+**Tout-ce-que-j'aime est dehors** et **Biais-Esthétiques** est dedans.
 ### Biais-Esthétiques > Tout-ce-que-j'aime 
 L'équipe **Biais-Esthétiques** défend  **Tout-ce-que-j'aime** et l'équipe **Tout-ce-que-j'aime** navigue dans le réel.
   
-**Vecteur de dedans à dehors et de dedans à dedans.**
+* **Vecteur de dedans à dehors et de dedans à dehors.**
+* **Vecteur de dedans à dehors et de dedans à dedans.**
 ### Tout-ce-que-j'aime > Biais-Esthétiques 
 L'équipe **Tout-ce-que-j'aime** défend  **Biais-Esthétiques** et l'équipe **Biais-Esthétiques** navigue dans le réel. _**(oh boy)**_
   
-**Vecteur de dehors à dedans et de dedans à dedans.**
+* Vecteur de **dehors** à **dedans** et de **dedans** à **dehors**.
+* Vecteur de **dehors** à **dedans** et de **dedans** à dedans**.
 ***
 ## Le jeux de l'Offre et de la Demande
 * L'Offre est **Plus (+)**
