@@ -27,7 +27,7 @@ _**Mise en relation de et par Psyché.**_
 > * * Paul: [Reçoit Pierre, Interprète et Emet à Jacques]
 > * * Jacques:[Reçoit Paul, Interprète et  Emet à Jean]
 > * * Jean:[Reçoit Jacques, Interprète et  Emet à **Pierre**]
-> * * **Pierre**: [Ecoute Jean & Compare avec son Postulat]
+> * * **Pierre**: [Reçoit Jean & Compare avec son Postulat]
   
 ***
 # Le Carré du Réel
