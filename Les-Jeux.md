@@ -44,7 +44,7 @@ A et B peuvent s'auto-défendre et peuvent s'auto-attaquer.
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
 ### Topologie selon les Configurations polarisées
-**I. [Le Magnétique](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#i-les-aimants-le-magn%C3%A9tisme)**
+**I. [Le Magnétisme](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#i-les-aimants-le-magn%C3%A9tisme)**
 > Déplacement par Attraction par complémentarité et Répulsion par identité
   
 **II. [La Passion](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#ii-les-amants-la-passion)**
