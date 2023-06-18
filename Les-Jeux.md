@@ -7,22 +7,6 @@ _"On ne prend que ce que l'on aime."_
   
 ** Une serie d'éléments (+) ou (-) se présente au joueur.**
 
-**Le joueur choisi son mode de sélection:**
-* [ j'aime, je-n'aime-pas ] [ j'aime, non ] [ j'aime, faux ] 
-* * [ oui , je-n'aime-pas ] [ vrai, je-n'aime-pas ] 
-* [ oui, non ] [ oui, je-n'aime-pas ] [ oui, faux ] 
-* * [ j'aime, non ] [ vrai, non 
-* [ vrai, faux ] [ vrai, je-n'aime-pas ] [ vrai, non ] 
-* * [ j'aime, faux ] [ oui, faux ]
-
-
-> Interjections d'un ensemble vers une nouvelle transformation.
-  
-* [ j'aime, non-je-n'aime-pas ] et [ non-j'aime, je-n'aime-pas) ]
-* [ oui,  non-non ] et [ non-oui, ,non ]
-* [ vrai, non-faux ] et [ non-vrai, faux) ].
-
-  
 ### Pile ou Face ou la Tranche
 **L'épaisseur de la tranche fait office de Timer.**
   
