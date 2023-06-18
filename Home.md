@@ -18,7 +18,16 @@ _Par le cœur, agrégateur de saveur._
 [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
   
 >**"L'avenir, tu n'as pas à le prévoir, mais à le permettre."** [_Antoine de Saint Exupéry_](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
+## Postulat Maître
+_**"Un présent constant dans lequel il y a tous les mouvements."**_
+  
+Que ce soit ici ou à l'autre bout de l'Univers, c'est un présent constant. Tout à lieu en même temps. Le présent constant n'est ni plus ni moins que l'Espace.
+  
+Pourtant quelque chose se déplace, à commencer par Soi-même.
 
+> * **Pourquoi un Postulat?**
+> * En Conception, un Postulat sert de Référenciel, de point de départ à une construction plus en amont. En cas d'échec de cheminement, la construction est Entropié et l'on recommence depuis le Postulat.
+ 
 ## Intentions
 **Sauvons la jeunesse avant qu'il ne soit trop tard! Recréons le tissu générationnel fortement abimé par deux guerres mondiale.**
 Aidons les à créés leur [fil rouge](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans le rose, dans la tendresse et la bienveillance, avant tout pour eux-mêmes.
