@@ -124,7 +124,7 @@ Set:
 * (+) attire (-)
 * (-) attire (+)
 
-### II. Les Amants, l'Amour
+### II. Les Amants, la Passion
 **Plus et moins à travers le temps**
   
 Set:
@@ -133,7 +133,7 @@ Set:
 * (+) repousse (-)
 * (-) repousse (+)
 
-### III. La Passion, la Folie
+### III. Le Flux, la Folie
 **L'effet _Run-Away_.**
   
 Set:
