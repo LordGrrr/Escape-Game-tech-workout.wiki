@@ -1,5 +1,3 @@
-Un projet de déploiement informatique de **Laurent Beysson(Fr)**, **Paula Guastella Onzari(Ar)** et de **Federica Marroni(It)**.
-  
 **WIKI UNDER CONSTRUCTION**
   
 ### Sujet Principal
