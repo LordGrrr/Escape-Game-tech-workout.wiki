@@ -140,7 +140,7 @@ Set:
 * (-) repousse (+)
 
 ### III. Le Flux, la Folie
-La _Trajectoire_.**L'effet _Run-Away_.**
+La _Trajectoire_. **L'effet _Run-Away_.**
   
 Set:
 * (+) attire (+)
