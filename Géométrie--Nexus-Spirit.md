@@ -11,7 +11,7 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 ## Mise en relation (Principe)
 _**Mise en relation de et par Psyché.**_
   
-**[ABCD]**
+**[A<>B-C<>D]**
 * Les éléments **A** et **D** sont Conscience.
 * Le couple **B** et **C** sont Psyché.
   
