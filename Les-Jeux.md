@@ -27,17 +27,31 @@
 > **Observation:** La présence de Conditionnelle **Si** implique une temporalité.
 ***
 ## Naviguation affective
-**Tout-ce-que-j'aime** est dehors et **Biais-Esthétiques** est dedans.
-### Biais-Esthétiques > Tout-ce-que-j'aime 
-L'équipe **Biais-Esthétiques** défend  **Tout-ce-que-j'aime** et l'équipe **Tout-ce-que-j'aime** navigue dans le réel.
- 
-> * Dedans défend Dehors et Dehors défend Dehors (+2)
-> * (-1) + (+1) + (+1) + (+1) = (+2)
-### Tout-ce-que-j'aime > Biais-Esthétiques 
-L'équipe **Tout-ce-que-j'aime** défend  **Biais-Esthétiques** et l'équipe **Biais-Esthétiques** navigue dans le réel. _**(oh boy)**_
+_Tout-ce-que-j'aime_ est **dehors** et _Biais-Esthétique_ est **dedans**.
+
+### Tout-ce-que-j'aime > Biais-Esthétique 
+L'équipe **Tout-ce-que-j'aime** défend  **Biais-Esthétique** et l'équipe **Biais-Esthétique** navigue dans le réel.
  
 > * Dehors défend Dedans et Dedans Défend Dehors. (0)
 > * (+1) + (-1) + (-1) + (+1) = (0)
+
+### Biais-Esthétiques > Tout-ce-que-j'aime 
+L'équipe **Biais-Esthétique** défend  **Tout-ce-que-j'aime** et l'équipe **Tout-ce-que-j'aime** navigue dans le réel.
+ 
+> * Dedans défend Dehors et Dehors défend Dehors (+2)
+> * (-1) + (+1) + (+1) + (+1) = (+2)
+
+### Biais-Esthétique > Biais-Esthétiques
+L'équipe **Biais-Esthétiques** défend  **Biais-Esthétiques** et l'équipe **Biais-Esthétiques** navigue dans le réel. _**(oh boy)**_
+ 
+> * Dehors défend Dehors et Dehors Défend Dehors. (-3)
+> * (-1) + (-1) + (-1) + (+1) = (-3)
+
+### Tout-ce-que-j'aime > Tout-ce-que-j'aime 
+L'équipe **Tout-ce-que-j'aime** défend  **Tout-ce-que-j'aime** et l'équipe **Tout-ce-que-j'aime** navigue dans le réel. _**(oh boy)**_
+ 
+> * Dehors défend Dehors et Dehors Défend Dehors. (+4)
+> * (+1) + (+1) + (+1) + (+1) = (+4)
 ***
 ## Le jeux de l'Offre et de la Demande
 * L'Offre est **Plus (+)**
