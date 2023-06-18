@@ -73,13 +73,13 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 # Paramètres du Réel
 ## _Club Spirit_
 * Conditions Initiales de Départ. **Droits d'Entrée**
-* Apprentissage, outillage: Bi-gramme, tri-gramme, quadri-gramme.
+* Configuration: **Quadrigramme (2+2), (1+3), (3+1)**.
 * Envie, motivation et **altérité positive:**
 * * Profil non-souhaité: Démarche [délétère](https://www.google.com/search?q=d%C3%A9l%C3%A9t%C3%A8re&oq=d%C3%A9l%C3%A9t%C3%A8re&aqs=chrome..69i57j0i433i512l2j0i512l7.727j1j7&sourceid=chrome&ie=UTF-8), absence de savoir-vivre **défini** par le groupe.
 * **Sélection Naturelle:**
-* * **Cas d'exclusion/bannissement principal: Forcer un accès délibérément.**
-* * **Cas d'exclusion/bannissement majeur: L'ignorance comme argument.**
-* * **Cas d'exclusion/bannissement: Usurpation d'identité afin de forcer l'accès.**
+* * Cas d'exclusion/bannissement principal: **Forcer un accès délibérément.**
+* * Cas d'exclusion/bannissement majeur: **L'ignorance comme argument.**
+* * Cas d'exclusion/bannissement: **Usurpation d'identité afin de forcer l'accès.**
 
 ### Tempo mode
 * **Analyser/Ecouter** -> Réfléchir/Lire
@@ -91,6 +91,8 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * Ordination **commutative**. Peut importe l'ordre dans lequel les éléments s'agrègent ensemble.
 * Ordination **non-commutative**. Un ordre précis doit être respecté pour qu'un ensemble fonctionne.
 * Ordination **mixte**. Mélange de séquences commutatives et non-commutatives.
+* * Ordination mixte avec une amorce commutative.
+* * Ordination mixte avec une amorce non-commutative.
 
 # Référentiels & Configurations
 ## Référentielles 
