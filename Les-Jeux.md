@@ -30,14 +30,14 @@
 **Tout-ce-que-j'aime** est dehors et **Biais-Esthétiques** est dedans.
 ### Biais-Esthétiques > Tout-ce-que-j'aime 
 L'équipe **Biais-Esthétiques** défend  **Tout-ce-que-j'aime** et l'équipe **Tout-ce-que-j'aime** navigue dans le réel.
-  
-* Vecteur de **dedans** à **dehors** et de **dedans** à **dehors**.
-* Vecteur de **dedans** à **dehors** et de **dedans** à **dedans**.
+ 
+> * Dedans défend Dehors et Dehors défend Dehors (+2)
+> * (-1) + (+1) + (+1) + (+1) = (+2)
 ### Tout-ce-que-j'aime > Biais-Esthétiques 
 L'équipe **Tout-ce-que-j'aime** défend  **Biais-Esthétiques** et l'équipe **Biais-Esthétiques** navigue dans le réel. _**(oh boy)**_
-  
-* Vecteur de **dehors** à **dedans** et de **dedans** à **dehors**.
-* Vecteur de **dehors** à **dedans** et de **dedans** à **dedans**.
+ 
+> * Dehors défend Dedans et Dedans Défend Dehors. (0)
+> * (+1) + (-1) + (-1) + (+1) = (0)
 ***
 ## Le jeux de l'Offre et de la Demande
 * L'Offre est **Plus (+)**
