@@ -147,5 +147,11 @@ Set:
 * (+) attire (-)
 * (-) repousse (+)
 * (-) repousse (-)
+  
+Set (bis):
+* (-) attire (-)
+* (+) attire (-)
+* (-) repousse (+)
+* (+) repousse (+)
 
 ***
