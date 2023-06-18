@@ -83,7 +83,7 @@ En se complexifiant, **Conscience** prend le besoin de se dédier. On appel cela
 * Mixe de Culture et de Nature. Amortie L'instant
 
 ## Programme Résultant
-Mâle et Femmes Femelle et Amortissent. On ne garde ici que la fonction **Générer** et **Amortir**
+Mâle et Femelle et Amortissent. On ne garde ici que la fonction **Générer** et **Amortir**.
 * Vecteur Couple **Générer** inter **Amortir**
   
 Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence est une combinaison unique (équivalemment d'une clef de cryptage en informatique), servant à Psyché de renvoyer l'information de la Chrono-sphère à Conscience le cas échéant.
