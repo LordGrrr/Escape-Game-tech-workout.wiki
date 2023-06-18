@@ -13,8 +13,8 @@ _"On ne prend que ce que l'on aime."_
 **L'épaisseur de la tranche fait office d'inconnue.**
   
 
-* **Si** l'épaisseur est en _augmentation_, **les probabilités** vont vers la tranche.
-* **Si** l'épaisseur est en _diminution_, **les statistiques** vont vers pile **OU** face.
+* **Si** l'épaisseur est _élévée_, **les probabilités** vont vers la tranche.
+* **Si** l'épaisseur est _faible_, **les statistiques** vont vers une probabilité pile **OU** face.
 * * **Si** les **probabilités** du pile **OU** face **ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière...
 
 > **Observation:** La présence de Conditionnelle **Si** implique une temporalité. Une temporalité implique un Contexte en transformation.
