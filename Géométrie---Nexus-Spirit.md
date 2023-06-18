@@ -113,8 +113,8 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * **Deux:** 2D - Plan.
 * **Trois**: 3D - Volume.
 
-# Configurations polarisées (Topologie)
-## _Je t'aime moi non-plus_
+## Configurations polarisées (Topologie)
+ _**Je t'aime moi non-plus.**_
 ### I. Les Aimants, le Magnétisme
 **Plus et moins à travers l'espace**
   
@@ -137,9 +137,9 @@ Set:
 **L'effet _Run-Away_.**
   
 Set:
-* (+) repousse (+)
+* (+) attire (+)
 * (-) repousse (+)
 * (+) attire (-)
-* (-) attire (-)
+* (-) repousse (-)
 
 ***
