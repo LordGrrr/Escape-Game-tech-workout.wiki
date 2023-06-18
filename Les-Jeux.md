@@ -59,13 +59,13 @@ L'équipe **Tout-ce-que-j'aime** défend  **Tout-ce-que-j'aime** et l'équipe **
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
 ### Topologie selon les Configurations polarisées
-**I. [Le Magnétique](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#i-les-aimants-le-magn%C3%A9tisme)**
+**I. [Le Magnétique](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit/_edit#i-les-aimants-le-magn%C3%A9tisme)**
 > Déplacement par Attraction par complémentarité et Répulsion par identité
   
-**II. [Les Amants](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#ii-les-amants-lamour)**
+**II. [La Passion](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit/_edit#ii-les-amants-la-passion)**
 > Les déplacements par Symétrie.
   
-**III. [Folie](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#iii-la-passion-la-folie)**
+**III. [Le Flux](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit/_edit#iii-le-flux-la-folie)**
 > Les déplacements sont Vectoriels.
 ***
 # Equipe
