@@ -3,7 +3,7 @@
 ## ["Une preuve est une histoire"](https://inria.hal.science/hal-01333581)
 [Maître de Conférences](http://cedric.cnam.fr/lab/en/author/courtieu/) - [Pierre Courtieu](http://cedric.cnam.fr/~courtiep/index.fr.html)
 ***
-# Se Time_Linking à Time-Binding
+# Time_Linking et Time-Binding
 ## Les Artefacts
 > Objets manufacturés de la main de l'humain permettant une **extension mémorielle** de soi-même, donc, au-delà de soi-même indépendamment d'une autre chaire que la sienne.
   
