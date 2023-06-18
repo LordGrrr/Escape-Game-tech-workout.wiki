@@ -23,7 +23,7 @@ _**Mise en relation de et par Psyché.**_
 > Comme au **téléphone Arabe** auquel nous jouions en école primaire, de la source à la sortie il n'y a que des distorsions.
 > "Quand tu émets une interprétation, tu es **Contexte**. Quand tu reçois, tu es **Interprétation** dans ton propre contexte". On dit alors qu'il y a eu **distorsions**.
 > * D'un point de vue **algorithmique**, on peut noter la séquence comme suit:
-> * * { Pierre: [Postule & Exprime] } >ping> { Paul: [Interprète & Exprime] } >ping> { Jacques:[Interprète & Exprime] } >ping> { Jean:[Exprime & Ecrit] } >feedback> { Pierre: [Ecoute & Compare] }
+> * * { Pierre: [Postule & Exprime] } **>>** { Paul: [Interprète & Exprime] } **>>** { Jacques:[Interprète & Exprime] } **>>** { Jean:[Exprime & Ecrit] } **>feedback>** { Pierre: [Ecoute & Compare] }
   
 ***
 # Le Carré du Réel
