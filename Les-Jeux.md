@@ -1,7 +1,7 @@
 
 ## First-Game
 ### Pile ou face.
-On ne prend que ce que l'on aime.
+_"On ne prend que ce que l'on aime."_
   
 **On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants et commence alors à perdre.**
   
