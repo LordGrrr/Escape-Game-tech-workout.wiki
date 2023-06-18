@@ -121,7 +121,7 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 
 ## Configurations polarisées (Topologie)
  _**Je t'aime moi non-plus.**_
-### I. Les Aimants, le Magnétisme
+### I. Par le Magnétisme. Les Aimants.
 **Plus et moins à travers l'espace**
   
 Set:
@@ -130,7 +130,7 @@ Set:
 * (+) repousse (+)
 * (-) repousse (-)
 
-### II. Les Amants, la Passion
+### II. Par similitude. Qui se ressemble s'assemble.
 **Plus et moins à travers le temps**
   
 Set:
