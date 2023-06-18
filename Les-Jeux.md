@@ -24,9 +24,7 @@
 * **Si** l'épaisseur est en _diminution_, **les statistiques** vont vers pile **OU** face.
 * * **Si** les **probabilités** du pile **OU** face **ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière...
 
-> **Observation:** La présence de Conditionnelle **Si** implique une temporalité.
->  
-> Un temporalité implique un Contexte en transformation.
+> **Observation:** La présence de Conditionnelle **Si** implique une temporalité. Une temporalité implique un Contexte en transformation.
 ***
 ## Naviguation affective
 _Tout-ce-que-j'aime_ est **dehors** et _Biais-Esthétique_ est **dedans**.
