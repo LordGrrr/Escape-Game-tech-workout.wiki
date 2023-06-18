@@ -8,7 +8,7 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 
 >**Indice:** _Observation de la Nature._
 > * cf. _Segmentation taxonomique appliquée à la Botanique._
-## Thalès, mise en relation (Principe)
+## Mise en relation (Principe)
 _**Mise en relation de et par Psyché.**_
   
 **[ABCD]**
