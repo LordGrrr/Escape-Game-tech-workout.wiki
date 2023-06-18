@@ -13,9 +13,9 @@
 * Fil [Rose](https://fr.wikipedia.org/wiki/Rose_(fleur)): **Mammifère ([mamelle](https://www.google.com/search?q=poitrine&tbm=isch&sa=X&ved=2ahUKEwjPz9LK4MD_AhXBTKQEHaAUAIwQ0pQJegQICxAB&biw=1476&bih=849&dpr=1)), douceur, tendresse, sexualité venant avec l'adolescence...**
 
 ### Trame Générationnelle
-L'ensemble des fils forment une Trame plus ou moins dense par les Générations.
+L'ensemble des fils forment une Trame plus ou moins dense répartie à travers les Générations.
   
-L'ainesse représente un ensemble Invariant et Versatile alors que la jeunesse est plus de l'ordre du Fluctuant et en Mouvement.
+L'ainesse représente un ensemble **Invariant** _de façon_ **Versatile**. Alors que la jeunesse est plus de l'ordre du **Fluctuant** _de façon_ **Statique**.
 ## Les Artefacts
 > Objets manufacturés de la main de l'humain permettant une **extension mémorielle** de soi-même, donc, au-delà de soi-même indépendamment d'une autre chaire que la sienne.
   
