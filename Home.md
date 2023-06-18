@@ -75,7 +75,7 @@ En se complexifiant, **Conscience** prend le besoin de se concentrer littéralem
 > _Dit le programme à Papa._
 * Mixe de Culture et de Nature. Amortie L'instant
 
-## Programme Résultant, le Couple
+## Programme Résultant, le fil du Couple
 Hommes et Femmes Génèrent et Amortissent. On part d'une conscience de l'autre à **[50%, 50%] _(pour les vecteurs I et II)_** en référenciel et on **mesure**, on **lit** la variation au fil des interactions Naturelles au sein de la **Bulle-Relationnelle**.
   
 Chacun se voit muni de 2 vecteurs conscient. L'un vers l'autre et l'autre sur autre.
