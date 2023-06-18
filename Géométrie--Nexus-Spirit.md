@@ -123,8 +123,6 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
  _**Je t'aime moi non-plus.**_
 ### I. Par le Magnétisme. Les Aimants.
 **Regroupement par différence**
-##
-Set **I**:
 * (+) attire (-)
 * (-) attire (+)
 * (+) repousse (+)
@@ -132,8 +130,6 @@ Set **I**:
 
 ### II. Par similitude. Qui se ressemble s'assemble.
 **Regroupement par Similitude**
-##
-Set **II**:
 * (+) attire (+)
 * (-) attire (-)
 * (+) repousse (-)
@@ -141,14 +137,12 @@ Set **II**:
 
 ### III. Le Flux, la Folie
 **L'effet _Run-Away_.**
- ##
-Set **III.a**:
+### A
 * (+) attire (+)
 * (+) attire (-)
 * (-) repousse (+)
 * (-) repousse (-)
-##
-Set **III.b**:
+### B
 * (-) attire (-)
 * (+) attire (-)
 * (-) repousse (+)
