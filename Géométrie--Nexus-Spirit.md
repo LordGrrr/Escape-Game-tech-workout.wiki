@@ -12,7 +12,7 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 _**Mise en relation de et par Psyché.**_
   
 **[A-B-C-D]**
-* Les éléments **A** et **D** sont Conscience.
+* Le couple **A** et **D** sont Conscience.
 * Le couple **B** et **C** sont Psyché.
   
 
