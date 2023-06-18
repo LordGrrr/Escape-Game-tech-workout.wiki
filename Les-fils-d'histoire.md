@@ -4,15 +4,19 @@
 [Maître de Conférences](http://cedric.cnam.fr/lab/en/author/courtieu/) - [Pierre Courtieu](http://cedric.cnam.fr/~courtiep/index.fr.html)
 ***
 # Time-Linking et Time-Binding
-## Les Artefacts
-> Objets manufacturés de la main de l'humain permettant une **extension mémorielle** de soi-même, donc, au-delà de soi-même indépendamment d'une autre chaire que la sienne.
-  
-Dans l'Escape-Game, les Artefacts sont tels des _**"clous temporels"**_ du présent, servants de repères spatiales à la navigation des joueurs.
-
 ## Fils Temporels et Trame Générationnelle
-## les Fils Temporels
+### les Fils Temporels
 * Fil noir: **le Privé, l'Intime**.
 * Fil transparent: **L'Espace**
 * Fil blanc: **Les structures du transparent.**
 * Fil rouge: **Apprentissage unicitaire.**
 * Fil [Rose](https://fr.wikipedia.org/wiki/Rose_(fleur)): **Mammifère ([mamelle](https://www.google.com/search?q=poitrine&tbm=isch&sa=X&ved=2ahUKEwjPz9LK4MD_AhXBTKQEHaAUAIwQ0pQJegQICxAB&biw=1476&bih=849&dpr=1)), douceur, tendresse, sexualité venant avec l'adolescence...**
+
+### Trame Générationnelle
+L'ensemble des fils forment une Trame plus ou moins dense par les Générations.
+  
+L'ainesse représente un ensemble Invariant et Versatile alors que la jeunesse est plus de l'ordre du Fluctuant et en Mouvement.
+## Les Artefacts
+> Objets manufacturés de la main de l'humain permettant une **extension mémorielle** de soi-même, donc, au-delà de soi-même indépendamment d'une autre chaire que la sienne.
+  
+Dans l'Escape-Game, les Artefacts sont tels des _**"clous temporels"**_ du présent, servants de repères spatiales à la navigation des joueurs.
