@@ -14,5 +14,5 @@ Dans l'Escape-Game, les Artefacts sont tels des _**"clous temporels"**_ du prés
 * Fil noir: **le Privé, l'Intime**.
 * Fil transparent: **L'Espace**
 * Fil blanc: **Les structures du transparent.**
-* Fil rouge: **Apprentissage unicitaire** (En biologie, le système sanguin est la seul chose qui n'appartient pas à maman. Sous-entendu à l'échelle cellulaire).**
+* Fil rouge: **Apprentissage unicitaire.**
 * Fil [Rose](https://fr.wikipedia.org/wiki/Rose_(fleur)): **Mammifère ([mamelle](https://www.google.com/search?q=poitrine&tbm=isch&sa=X&ved=2ahUKEwjPz9LK4MD_AhXBTKQEHaAUAIwQ0pQJegQICxAB&biw=1476&bih=849&dpr=1)), douceur, tendresse, sexualité venant avec l'adolescence...**
