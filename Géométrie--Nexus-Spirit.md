@@ -23,10 +23,10 @@ _**Mise en relation de et par Psyché.**_
 > Comme au **téléphone Arabe** auquel nous jouions en école primaire, de la source à la sortie il n'y a que des distorsions.
 > _"Quand tu émets une interprétation, tu es **Contexte**. Quand tu reçois, tu es **Interprétation** dans ton propre contexte"_. On dit alors qu'il y a eu **distorsions** d'un contexte à l'autre.
 > * D'un point de vue **algorithmique**, on peut noter la séquence comme suit:
-> * * **Pierre**: [Postule & Ecrit à Paul]
-> * * Paul: [Interprète Pierre & Ecrit à Jacques]
-> * * Jacques:[Interprète Paul & Ecrit à Jean]
-> * * Jean:[Interprète Jacques & Ecrit à Pierre]
+> * * **Pierre**: [Postule & Emet à Paul]
+> * * Paul: [Reçoit Pierre, Interprète et Emet à Jacques]
+> * * Jacques:[Reçoit Paul, Interprète et  Emet à Jean]
+> * * Jean:[Reçoit Jacques, Interprète et  Emet à **Pierre**]
 > * * **Pierre**: [Ecoute Jean & Compare avec son Postulat]
   
 ***
