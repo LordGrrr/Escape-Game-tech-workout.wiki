@@ -1,14 +1,16 @@
 
-## First-Game
+# First-Game
+## Probabilités et Statistiques
 ### Pile ou face.
 _"On ne prend que ce que l'on aime."_
-  
+
+* I. Choisir pile ou face.
+* II. Attendre le résultat voulu.
+
 **On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants et commence alors à perdre.**
-  
-**Une serie d'éléments (+) ou (-) se présente au joueur.**
 
 ### Pile ou Face ou la Tranche
-**L'épaisseur de la tranche fait office de Timer.**
+**L'épaisseur de la tranche fait office d'inconnue.**
   
 
 * **Si** l'épaisseur est en _augmentation_, **les probabilités** vont vers la tranche.
