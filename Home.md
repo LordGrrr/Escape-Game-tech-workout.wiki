@@ -72,9 +72,9 @@ _**Laurent BEYSSON**_
 ### IV. Vecteur de Sortie
 
 ### V. Vecteurs Résultants
-Vecteur **Volonté** et Vecteur **Sensations**.
+Vecteur **Volonté** et Vecteur **Sensationnel**.
 * Vecteur **Volonté** est égale à Passif **inter** Actif.
-* Vecteur **Sensations** est égale à Stream-A **Sans** Stream-B **union** Stream-B **Sans** Stream-A.
+* Vecteur **Sensationnel** est égale à Stream-A **Sans** Stream-B **union** Stream-B **Sans** Stream-A.
 * * Vecteur Stream-A: Entrée **Sans** Volonté **union** Volonté **Sans** Entrée.
 * * Vecteur Stream-B: Sortie **Sans** Volonté **union** Volonté **Sans** Sortie.
 ***
