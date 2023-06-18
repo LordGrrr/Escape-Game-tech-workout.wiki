@@ -59,11 +59,11 @@ L'équipe **Tout-ce-que-j'aime** défend  **Tout-ce-que-j'aime** et l'équipe **
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
 ### Topologie selon les Configurations polarisées
-**I. [Magnétique](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#i-les-aimants-le-magn%C3%A9tisme)**
-> Les déplacements sont 3D.
+**I. [Le Magnétique](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#i-les-aimants-le-magn%C3%A9tisme)**
+> Déplacement par Attraction par complémentarité et Répulsion par identité
   
-**II. [Amour](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#ii-les-amants-lamour)**
-> Les déplacements sont 2D.
+**II. [Les Amants](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#ii-les-amants-lamour)**
+> Les déplacements par Symétrie.
   
 **III. [Folie](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#iii-la-passion-la-folie)**
 > Les déplacements sont Vectoriels.
