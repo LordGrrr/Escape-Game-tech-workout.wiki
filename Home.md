@@ -59,10 +59,10 @@ _**Laurent BEYSSON**_
 ### IV. Vecteur de Sortie
 
 ## Fils Résultants
-* Vecteur **Volonté** Passif **inter** Actif
-* * Vecteur Continuum Stream-A Volonté / Entrée
-* * Vecteur Continuum Stream-B Volonté / Sortie
-* * * Vecteur Sensations Stream-A / Stream-B
+* Vecteur **Volonté:** Passif **inter** Actif. Gradient entre Contempler **[0%]**, Naviguer **[50%]**, Dédier **[100%]**.
+* * Vecteur Continuum Stream-A: Volonté / Entrée
+* * Vecteur Continuum Stream-B: Volonté / Sortie
+* * * Vecteur **Sensations** Stream-A / Stream-B, la **Chrono-sphère**
 ***
 ## Les Programmes de la Nature
 Bébé est pure affecte, pure rémanence, pure psyché. **Conscience** émerge au fil des empreintes vécues. Au fil des variations aussi bien de températures, d'environnements sonores, de chaleur visuelle que d'affecte à travers les relations Humaines à commencer par et avec Maman.
