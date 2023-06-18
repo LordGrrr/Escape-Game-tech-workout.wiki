@@ -80,10 +80,14 @@ Exemple pour un ensemble de deux protagonistes [A, B] avec un set de deux foncti
 **Point de vue de A:**
 * A est le chat, B est la souris.
 > Les compétences sont A > B.
+* A est la sourie, B est le chat.
+> Les compétences sont A < B.
   
 **Point de vue de B:**
 * B est la sourie, A est le chat.
 > Les compétences sont B < A
+* B est le chat, A est la sourie.
+> Les compétences sont B > A
  
 ## Trinôme (33)
 3 éléments dans **trois** configurations différentes sur **six**.
