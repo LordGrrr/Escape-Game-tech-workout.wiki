@@ -42,7 +42,7 @@ _Laurent BEYSSON (1971)_, **Virginie BEYSSON (1978)** et _Thiphanie BEYSSON (198
 _Adèle (nom d'artiste)_, **Laurent** et _Corinna (nom de naissance)_
 > (50% + 50%) = 100%
 
-### 3.Le Triangle Amoureux et Professionnel, _la Dream-Team without dreams :(_
+### 3.Le Triangle Dream-Team without dream :(_
 _Federica (IT)_, **Laurent (FR)** et _Paula (AR)_
 > (33% + (**33.33333...%** + 33.33333...%)) = 99.66666...%
 
