@@ -20,35 +20,24 @@ _"On ne prend que ce que l'on aime."_
 > **Observation:** La présence de Conditionnelle **Si** implique une temporalité. Une temporalité implique un Contexte en transformation.
 ***
 ## Naviguation affective
-_Tout-ce-que-j'aime_ est **dehors (+1)** et _Biais-Esthétique_ est **dedans (-1)**.
+* **A** = _Tout-ce-que-j'aime_
+* **B** = _Biais-Esthétique_
+* A est **dehors (+1)**
+* B est **dedans (-1)**.
   
-Défendre est (+) et Attaquer est (-)
+Défendre est [+] et Attaquer est [-]
+### Règles;
+A et B peuvent s'auto-défendre et peuvent s'auto-attaquer.
 
-### Biais-Esthétique défend Biais-Esthétiques > Output (-3)
-L'équipe **Biais-Esthétiques** défend  **Biais-Esthétiques** et l'équipe **Biais-Esthétiques** navigue dans le réel. _**(oh boy)**_
- 
-> * Dehors défend Dehors et Dehors Défend Dehors.
-> * (-1) + (-1) + (-1) + (+1) = (-3)
-
-### Tout-ce-que-j'aime défend Biais-Esthétique > Output (0)
-L'équipe **Tout-ce-que-j'aime** défend  **Biais-Esthétique** et l'équipe **Biais-Esthétique** navigue dans le réel.
- 
-> * Dehors défend Dedans et Dedans Défend Dehors.
-> * (+1) + (-1) + (-1) + (+1) = (0)
-
-### Biais-Esthétiques défend Tout-ce-que-j'aime > Output (+2)
-L'équipe **Biais-Esthétique** défend  **Tout-ce-que-j'aime** et l'équipe **Tout-ce-que-j'aime** navigue dans le réel.
- 
-> * Dedans défend Dehors et Dehors défend Dehors 
-> * (-1) + (+1) + (+1) + (+1) = (+2)
-
-
-
-### Tout-ce-que-j'aime défend Tout-ce-que-j'aime > Output (+4)
-L'équipe **Tout-ce-que-j'aime** défend  **Tout-ce-que-j'aime** et l'équipe **Tout-ce-que-j'aime** navigue dans le réel. _**(oh boy)**_
- 
-> * Dehors défend Dehors et Dehors Défend Dehors. 
-> * (+1) + (+1) + (+1) + (+1) = (+4)
+### A défend B qui Attaque A 
+> (+1) [+] (-1) [-] (+1) = (-1)
+### A attaque B qui défend A
+> (+1) [-] (-1) [+] (+1) = (+3)
+### A attaque B qui attaque A
+> (+1) [-] (-1) [-] (+1) = (+2)
+### A défend B qui défend A
+> (+1) [+] (-1) [+] (+1) = (+1)
+###  
 ***
 
 ## Le jeux de l'Offre et de la Demande
