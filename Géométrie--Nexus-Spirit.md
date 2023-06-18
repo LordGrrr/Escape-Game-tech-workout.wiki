@@ -27,7 +27,7 @@ _**Mise en relation de et par Psyché.**_
 > * * Paul: [Interprète Pierre & Ecrit à Jacques]
 > * * Jacques:[Interprète Paul & Ecrit à Jean]
 > * * Jean:[Interprète Jacques & Ecrit à Pierre]
-> * * **Pierre**: [Ecoute & Compare]
+> * * **Pierre**: [Ecoute Jean & Compare avec son Postulat]
   
 ***
 # Le Carré du Réel
