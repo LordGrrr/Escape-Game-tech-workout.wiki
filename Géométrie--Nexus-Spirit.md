@@ -138,8 +138,8 @@ La _Trajectoire_.**L'effet _Run-Away_.**
   
 Set:
 * (+) attire (+)
-* (-) repousse (+)
 * (+) attire (-)
+* (-) repousse (+)
 * (-) repousse (-)
 
 ***
