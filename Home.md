@@ -20,7 +20,7 @@ _Par le cœur, agrégateur de saveur._
 
 ## Intentions
 **Sauvons la jeunesse avant qu'il ne soit trop tard! Recréons le tissu générationnel fortement abimé par deux guerres mondiale.**
-Aidons les à créés leur [fil rouge](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans le rose, dans la tendresse et la bienveillance, avant tout pour eux-mêmes.
+Aidons les à créés leur [fil rouge](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans la Cité autant que dans le rose, dans la tendresse et la bienveillance, avant tout pour eux-mêmes.
   
 Un jeu basé sur la réduction conceptuelle de l'imagination, faisant un parallèle entre génération, famille, collectif, culture, trouple, couple et individu au sein de la cité, ayant pour but de **fabriquer** la paix **(PAX)** dans l'esprit des **nouvelles générations**.
   
