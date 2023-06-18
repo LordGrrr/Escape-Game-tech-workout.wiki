@@ -82,18 +82,12 @@ En se complexifiant, **Conscience** prend le besoin de se dédier. On appel cela
 > _Dit le programme à Papa._
 * Mixe de Culture et de Nature. Amortie L'instant
 
-## Programme Résultant, le fil du Couple
-Hommes et Femmes Génèrent et Amortissent. On part d'une conscience de l'autre à **[50%, 50%]dans la **Chrono-sphère** et on **mesure**, on **lit** la variation au fil des interactions Naturelles au sein de la **Bulle-Relationnelle**.
+## Programme Résultant
+Mâle et Femmes Femelle et Amortissent. On ne garde ici que la fonction **Générer** et **Amortir**
+* Vecteur Couple **Générer** inter **Amortir**
   
-Chacun se voit muni de 2 vecteurs conscient. L'un vers l'autre et l'autre sur autre.
-  
-Dans ce contexte, c'est la partie _"lecture-de-l'instant"_ par agrégation de Conscience qui est sollicité. _**Un Vecteur différentielle**_ **des vecteurs III et IV est généré.**
-  
-Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence devient une combinaison unique (équivalemment d'une clef de cryptage en informatique), permettant à Psyché de renvoyer l'information de l'instant à Conscience le cas échéant.
+Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence est une combinaison unique (équivalemment d'une clef de cryptage en informatique), servant à Psyché de renvoyer l'information de la Chrono-sphère à Conscience le cas échéant.
 
-La résultante des paramètres émergeants est unique.
-* Vecteur Homme et Femme I inter II
-* Vecteur Homme et Femme III inter IV
 ***
 # _Escape Game's Wires_
 ## I. Par Conscience (fil transparent, _Passif_)
