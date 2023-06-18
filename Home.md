@@ -4,6 +4,7 @@ Un projet de déploiement informatique de **Laurent Beysson(Fr)**, **Paula Guast
   
 ### Sujet Principal: Concept Game autour de la Géométrie Rythmique et Ethnographie
   
+_Par le cœur, agrégateur de saveur._
 * **Pédagogie:**
 > [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.
   
