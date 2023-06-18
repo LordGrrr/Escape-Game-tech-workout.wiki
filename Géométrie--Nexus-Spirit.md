@@ -39,7 +39,7 @@ _Adèle (nom d'artiste)_, **Laurent** et _Corinna (nom de naissance)_
 > (50% + 50%) = 100%
 
 ### 3.Le Triangle Amoureux et Professionnel
-_Junky Federica (IT)_, **Laurent (FR)** et _Cervelle fondue Paula (AR)_
+_Junky Federica (IT)_, **Laurent (FR)** et _cervelle fondue Paula (AR)_
 > (33% + (**33.33333...%** + 33.33333...%)) = 99.66666...%
 
 ### 4.Le triangle Administratif
