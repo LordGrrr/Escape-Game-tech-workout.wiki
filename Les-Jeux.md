@@ -78,11 +78,11 @@ L'équipe **Tout-ce-que-j'aime** défend  **Tout-ce-que-j'aime** et l'équipe **
 Exemple pour un ensemble de deux protagonistes [A, B]:
   
 **Point de vue de A:**
-* A est le chat, B est la souris et C est le fromage.
+* A est le chat, B est la souris.
 > Les compétences sont A > B.
   
 **Point de vue de B:**
-* B est le chat, A est la souris et C est le fromage.
+* B est le chat, A est la souris.
 > Les compétences sont B > A
  
 ## Trinôme (33)
