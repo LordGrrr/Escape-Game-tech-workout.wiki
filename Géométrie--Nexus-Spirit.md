@@ -51,7 +51,7 @@ _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au Revenu de Solidarité Act
 > ((16% + 33%) + **1%** + (16% + 33%)) = 99%
 
 ### 6.Le Triangle maudit de Garçon 
-_**Boris-Alexandre Kolinka, Greg et Renault HERICORD (alias verd Bakar)**_
+_**Boris-Alexandre Kolinka, Renault HERICORD (alias verd Bakar) et son pote Greg**_
 > )100%(  (oops) (oh boy)
 
 ### 7.Le Triangle maudit de Fille
