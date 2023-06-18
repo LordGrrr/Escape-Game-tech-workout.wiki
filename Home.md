@@ -47,7 +47,7 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 _A chacun son tempo_
 ***
 ## Avant-Propos
-Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cette esprit, que j'exprime mes idées, ou que mes idées viennent à mon Esprit.
+Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cette esprit, que j'exprime mes idées, ou que les idées viennent à mon Esprit.
   
 _**Laurent BEYSSON**_
 ***
