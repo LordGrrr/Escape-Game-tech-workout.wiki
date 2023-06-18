@@ -29,28 +29,30 @@
 ## Naviguation affective
 _Tout-ce-que-j'aime_ est **dehors** et _Biais-Esthétique_ est **dedans**.
 
-### Tout-ce-que-j'aime > Biais-Esthétique 
-L'équipe **Tout-ce-que-j'aime** défend  **Biais-Esthétique** et l'équipe **Biais-Esthétique** navigue dans le réel.
- 
-> * Dehors défend Dedans et Dedans Défend Dehors. (0)
-> * (+1) + (-1) + (-1) + (+1) = (0)
-
-### Biais-Esthétiques > Tout-ce-que-j'aime 
-L'équipe **Biais-Esthétique** défend  **Tout-ce-que-j'aime** et l'équipe **Tout-ce-que-j'aime** navigue dans le réel.
- 
-> * Dedans défend Dehors et Dehors défend Dehors (+2)
-> * (-1) + (+1) + (+1) + (+1) = (+2)
-
-### Biais-Esthétique > Biais-Esthétiques
+### Biais-Esthétique > Biais-Esthétiques > Output (-3)
 L'équipe **Biais-Esthétiques** défend  **Biais-Esthétiques** et l'équipe **Biais-Esthétiques** navigue dans le réel. _**(oh boy)**_
  
-> * Dehors défend Dehors et Dehors Défend Dehors. (-3)
+> * Dehors défend Dehors et Dehors Défend Dehors.
 > * (-1) + (-1) + (-1) + (+1) = (-3)
 
-### Tout-ce-que-j'aime > Tout-ce-que-j'aime 
+### Tout-ce-que-j'aime > Biais-Esthétique > Output (0)
+L'équipe **Tout-ce-que-j'aime** défend  **Biais-Esthétique** et l'équipe **Biais-Esthétique** navigue dans le réel.
+ 
+> * Dehors défend Dedans et Dedans Défend Dehors.
+> * (+1) + (-1) + (-1) + (+1) = (0)
+
+### Biais-Esthétiques > Tout-ce-que-j'aime  > Output (+2)
+L'équipe **Biais-Esthétique** défend  **Tout-ce-que-j'aime** et l'équipe **Tout-ce-que-j'aime** navigue dans le réel.
+ 
+> * Dedans défend Dehors et Dehors défend Dehors 
+> * (-1) + (+1) + (+1) + (+1) = (+2)
+
+
+
+### Tout-ce-que-j'aime > Tout-ce-que-j'aime > Output (+4)
 L'équipe **Tout-ce-que-j'aime** défend  **Tout-ce-que-j'aime** et l'équipe **Tout-ce-que-j'aime** navigue dans le réel. _**(oh boy)**_
  
-> * Dehors défend Dehors et Dehors Défend Dehors. (+4)
+> * Dehors défend Dehors et Dehors Défend Dehors. 
 > * (+1) + (+1) + (+1) + (+1) = (+4)
 ***
 ## Le jeux de l'Offre et de la Demande
