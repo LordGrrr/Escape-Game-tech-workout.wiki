@@ -61,11 +61,11 @@ _**Laurent BEYSSON**_
 ### IV. Vecteur de Sortie
 
 ### V. Vecteurs Résultants
-* Vecteur **Volonté:** Passif **inter** Actif.
-> Gradient entre Contempler **[0%]**, Naviguer **[50%]**, Dédier à l'Action**[100%]**.
-* * Vecteur Continuum Stream-A: Entrée **Sans** Volonté **et** Volonté **Sans** Entrée.
-* * Vecteur Continuum Stream-B: Sortie **Sans** Volonté **et** Volonté **Sans** Entrée.
-* * * **Chrono-sphère**.Add( Vecteur **Sensations** Stream-A / Stream-B). 
+Vecteur **Volonté** et Vecteur **Sensations**.
+* Vecteur **Volonté** est égale à Passif **inter** Actif.
+* Vecteur **Sensations** est égale à Stream-A **Sans** Stream-B **union** Stream-B **Sans** Stream-A.
+* * Vecteur Stream-A: Entrée **Sans** Volonté **union** Volonté **Sans** Entrée.
+* * Vecteur Stream-B: Sortie **Sans** Volonté **union** Volonté **Sans** Sortie.
 ***
 ## Les Programmes de la Nature
 Bébé est pure affecte, pure rémanence, pure psyché. **Conscience** émerge au fil des empreintes vécues. Au fil des variations aussi bien de températures, d'environnements sonores, de chaleur visuelle que d'affecte à travers les relations Humaines à commencer par et avec Maman.
@@ -178,7 +178,7 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 
 ## IV. Synthèse
 ### Intimité, Linking
-**Passe par Conscience** et est donc de l' ordre de l'interaction humaine, de la sophistication, de la Lucidité.
+**Passe par Conscience** et est donc de l' ordre de l'interaction humaine, de la sophistication, de la Lucidité des sens. C.à.d. qui prédomine à la physiologie.
   
 L'intimité est par définition une rémanence de combinaisons uniques.
 
