@@ -29,7 +29,7 @@
 ## Naviguation affective
 _Tout-ce-que-j'aime_ est **dehors (+1)** et _Biais-Esthétique_ est **dedans (-1)**.
   
-Défendre = (+) et Attaquer = (-)
+Défendre est (+) et Attaquer est (-)
 
 ### Biais-Esthétique défend Biais-Esthétiques > Output (-3)
 L'équipe **Biais-Esthétiques** défend  **Biais-Esthétiques** et l'équipe **Biais-Esthétiques** navigue dans le réel. _**(oh boy)**_
