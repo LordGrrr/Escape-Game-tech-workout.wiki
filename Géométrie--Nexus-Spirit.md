@@ -13,7 +13,7 @@ _**Mise en relation de et par Psyché.**_
   
 **[ABCD]**
 * Les éléments **A** et **D** sont Conscience.
-* Le couple **B** et **C** est Psyché.
+* Le couple **B** et **C** sont Psyché.
   
 
 
