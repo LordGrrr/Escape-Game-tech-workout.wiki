@@ -38,8 +38,8 @@ _Laurent BEYSSON (1971)_, **Virginie BEYSSON (1978)** et _Thiphanie BEYSSON (198
 _Adèle (nom d'artiste)_, **Laurent** et _Corinna (nom de naissance)_
 > (50% + 50%) = 100%
 
-### 3.Le Triangle Amoureux et Professionnel 
-_Federica (IT)_, **Laurent (FR)** et _Paula (AR)_
+### 3.Le Triangle Amoureux et Professionnel
+_Junky Federica (IT)_, **Laurent (FR)** et _Junky Paula (AR)_
 > (33% + (**33.33333...%** + 33.33333...%)) = 99.66666...%
 
 ### 4.Le triangle Administratif
@@ -51,7 +51,7 @@ _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au Revenu de Solidarité Act
 > ((16% + 33%) + **1%** + (16% + 33%)) = 99%
 
 ### 6.Le Triangle maudit de Garçon 
-_**Boris-Alexandre Kolinka, Renault HERICORD (alias verd Bakar) et son pote Greg**_
+_**Boris-Alexandre Kolinka, Renaud HERICORD et son pote Greg**_
 > )100%( 
 
 ### 7.Le Triangle maudit de Fille
