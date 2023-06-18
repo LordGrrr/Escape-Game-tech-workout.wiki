@@ -39,7 +39,7 @@ _Adèle (nom d'artiste)_, **Laurent** et _Corinna (nom de naissance)_
 > (50% + 50%) = 100%
 
 ### 3.Le Triangle Amoureux et Professionnel 
-_Federica_, **Laurent** et _Paula_
+_Federica (IT)_, **Laurent (FR)** et _Paula (AR)_
 > (33% + (**33.33333...%** + 33.33333...%)) = 99.66666...%
 
 ### 4.Le triangle Administratif
