@@ -9,7 +9,7 @@
 * [ vrai, faux ]
 
 
-> Interjections d'un ensemble de 3 vers une nouvelle transformation.
+> Interjections d'un ensemble vers une nouvelle transformation.
   
 * [ j'aime, non-je-n'aime-pas ] et [ non-j'aime, je-n'aime-pas) ]
 * [ oui,  non-non ] et [ non-oui, ,non ]
