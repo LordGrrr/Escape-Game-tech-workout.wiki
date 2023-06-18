@@ -1,7 +1,6 @@
 **WIKI UNDER CONSTRUCTION**
   
 ### Sujet Principal
-Concept Game autour de la Géométrie et l'Ethnographie , autour de la Conception et de la Culture.
   
 _Par le cœur, agrégateur de saveur._
 
