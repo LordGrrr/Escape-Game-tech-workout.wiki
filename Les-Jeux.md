@@ -48,7 +48,7 @@ A et B peuvent s'auto-défendre et peuvent s'auto-attaquer.
 > Déplacement par Attraction par complémentarité et Répulsion par identité
   
 **II. [La Passion](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#ii-les-amants-la-passion)**
-> Regroupement par similitude. Les différence sont repoussées.
+> Regroupement par similitude. Les différences sont repoussées.
   
 **III. [Le Flux](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#iii-le-flux-la-folie)**
 > Le cheminement.
