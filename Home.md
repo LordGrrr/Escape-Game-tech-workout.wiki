@@ -56,6 +56,11 @@ _**Laurent BEYSSON**_
 ### III. Vecteur d'Entrée
 
 ### IV. Vecteur de Sortie
+
+## Fils Résultants
+* Vecteur Volonté Passif **inter** Actif
+* * Vecteur Continuum Volonté / Entrée
+* * Vecteur Continuum Volonté / Sortie
 ***
 ## Les Programmes de la Nature
 Bébé est pure affecte, pure rémanence, pure psyché. **Conscience** émerge au fil des empreintes vécues. Au fil des variations aussi bien de températures, d'environnements sonores, de chaleur visuelle que d'affecte à travers les relations Humaines à commencer par et avec Maman.
