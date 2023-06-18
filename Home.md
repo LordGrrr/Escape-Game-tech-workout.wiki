@@ -2,10 +2,12 @@ Un projet de déploiement informatique de **Laurent Beysson(Fr)**, **Paula Guast
   
 **WIKI UNDER CONSTRUCTION**
   
-### Sujet Principal: Concept Game autour de la Géométrie Rythmique et Ethnographie
+### Sujet Principal
+Concept Game autour de la Géométrie et l'Ethnographie , autour de la Conception et de la Culture.
   
 _Par le cœur, agrégateur de saveur._
-* **Pédagogie:**
+
+* [**Pédagogie:**](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#p%C3%A9dagogie-fr-didactique)
 > [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.
   
 * [**Algorithmie:**](https://fr.wiktionary.org/wiki/p%C3%A9dagogue)
@@ -18,6 +20,18 @@ _Par le cœur, agrégateur de saveur._
 [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
   
 >**"L'avenir, tu n'as pas à le prévoir, mais à le permettre."** [_Antoine de Saint Exupéry_](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
+
+## Intentions
+**Sauvons la jeunesse avant qu'il ne soit trop tard! Recréons le tissu générationnel fortement abimé par deux guerres mondiale.**
+Aidons les à créés leur [fil rouge](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans le rose, dans la tendresse et la bienveillance, avant tout pour eux-mêmes.
+  
+Un jeu basé sur la réduction conceptuelle de l'imagination, faisant un parallèle entre génération, famille, collectif, culture, trouple, couple et individu au sein de la cité, ayant pour but de **fabriquer** la paix **(PAX)** dans l'esprit des **nouvelles générations**.
+  
+**Escape Game à pour but d'emmener l'ego dans le réel...**
+###
+> _[LEGO](https://www.lego.com/) (l'ego) est un jeu qui emmène l'enfant dans le soi-même, qui l'emmène dans le monde adulte._
+
+***
 ## Postulat Maître
 _**"Un présent constant dans lequel il y a tous les mouvements."**_
   
@@ -30,17 +44,6 @@ Pourtant quelque chose se déplace, à commencer par Soi-même.
   
 Sur le plan pédagogique, L'approche du temps par l'espace et le mouvement est bien plus intuitif que de l'aborder par des lois et/ou des règles, car elle passe par la [proprioception](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#propriocetion-fr-physiologique).
  
-## Intentions
-**Sauvons la jeunesse avant qu'il ne soit trop tard! Recréons le tissu générationnel fortement abimé par deux guerres mondiale.**
-Aidons les à créés leur [fil rouge](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans le rose, dans la tendresse et la bienveillance, avant tout pour eux-mêmes.
-  
-Un jeu basé sur la réduction conceptuelle de l'imagination, faisant un parallèle entre génération, famille, collectif, culture, trouple, couple et individu au sein de la cité, ayant pour but de **fabriquer** la paix **(PAX)** dans l'esprit des **nouvelles générations**.
-  
-**Escape Game à pour but d'emmener l'ego dans le réel...**
-###
-> _[LEGO](https://www.lego.com/) (l'ego) est un jeu qui emmène l'enfant dans le soi-même, qui l'emmène dans le monde adulte._
-
-***
 ## Réduction conceptuelle
 _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 > * Tend vers redécouvrir, adapter et/ou créer.
