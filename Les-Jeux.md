@@ -90,20 +90,26 @@ Exemple pour un ensemble de deux protagonistes [A, B] avec un set de deux foncti
 > Les compétences sont B > A
  
 ## Trinôme (33)
-3 éléments dans **trois** configurations différentes sur **six**.
+**3** éléments dans **trois** configurations sur **six**.
 ### Le jeu du Chat et de la Sourie et du Fromage
  
-Exemple pour un ensemble de trois protagonistes [A, B, C]:
+Exemple pour un ensemble de trois protagonistes [A, B, C] avec un set de trois fonctions [chat, sourie, fromage]:
   
-**Point de vue de A:**
+**A est le chat:**
 * A est le chat, B est la souris et C est le fromage.
 > Les compétences sont A > B > C.
-  
-**Point de vue de B:**
+* A est le chat, C est la souris et B est le fromage.
+> Les compétences sont A > C > B.
+ 
+**B est le chat:**
 * B est le chat, A est la souris et C est le fromage.
 > Les compétences sont B > A > C
+* B est le chat, C est la souris et D est le fromage.
+> Les compétences sont B > C > D
   
-**Point de vue de C:**
+**C est le chat:**
+* C est le chat, A est la souris et B est le fromage.
+> Les compétences sont C > A > B
 * C est le chat, B est la souris et A est le fromage.
 > Les compétences sont C > B > A
 
