@@ -5,10 +5,15 @@ _"On ne prend que ce que l'on aime."_
   
 **On gagne à tous les coups jusqu'à ce que le joueur se rende compte qu'il ne prend pas en compte les coups perdants et commence alors à perdre.**
   
-**Le jeu commence avec:**
-* [ j'aime, je-n'aime-pas ]
-* [ oui, non ]
-* [ vrai, faux ]
+** Une serie d'éléments (+) ou (-) se présente au joueur.**
+
+**Le joueur choisi son mode de sélection:**
+* [ j'aime, je-n'aime-pas ] [ j'aime, non ] [ j'aime, faux ] 
+* * [ oui , je-n'aime-pas ] [ vrai, je-n'aime-pas ] 
+* [ oui, non ] [ oui, je-n'aime-pas ] [ oui, faux ] 
+* * [ j'aime, non ] [ vrai, non 
+* [ vrai, faux ] [ vrai, je-n'aime-pas ] [ vrai, non ] 
+* * [ j'aime, faux ] [ oui, faux ]
 
 
 > Interjections d'un ensemble vers une nouvelle transformation.
