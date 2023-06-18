@@ -52,7 +52,7 @@ _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au Revenu de Solidarité Act
 
 ### 6.Le Triangle maudit de Garçon 
 _**Boris-Alexandre Kolinka, Renault HERICORD (alias verd Bakar) et son pote Greg**_
-> )100%(  (oops) (oh boy)
+> )100%( 
 
 ### 7.Le Triangle maudit de Fille
 _Virginie Krief_, **Corentine Buron** et _Maud Siri_
