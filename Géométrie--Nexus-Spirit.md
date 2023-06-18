@@ -122,33 +122,33 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 ## Configurations polarisées (Topologie)
  _**Je t'aime moi non-plus.**_
 ### I. Par le Magnétisme. Les Aimants.
-**Plus et moins à travers l'espace**
-  
-Set:
+**Regroupement par différence**
+##
+Set **I**:
 * (+) attire (-)
 * (-) attire (+)
 * (+) repousse (+)
 * (-) repousse (-)
 
 ### II. Par similitude. Qui se ressemble s'assemble.
-**Plus et moins à travers le temps**
-  
-Set:
+**Regroupement par Similitude**
+##
+Set **II**:
 * (+) attire (+)
 * (-) attire (-)
 * (+) repousse (-)
 * (-) repousse (+)
 
 ### III. Le Flux, la Folie
-La _Trajectoire_. **L'effet _Run-Away_.**
-  
-Set:
+**L'effet _Run-Away_.**
+ ##
+Set **III.a**:
 * (+) attire (+)
 * (+) attire (-)
 * (-) repousse (+)
 * (-) repousse (-)
-  
-Set (bis):
+##
+Set **III.b**:
 * (-) attire (-)
 * (+) attire (-)
 * (-) repousse (+)
