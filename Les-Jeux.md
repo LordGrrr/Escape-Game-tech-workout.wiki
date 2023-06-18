@@ -82,8 +82,8 @@ Exemple pour un ensemble de deux protagonistes [A, B]:
 > Les compétences sont A > B.
   
 **Point de vue de B:**
-* B est le chat, A est la souris.
-> Les compétences sont B > A
+* B est la sourie, A est le chat.
+> Les compétences sont B < A
  
 ## Trinôme (33)
 3 éléments dans **trois** configurations différentes sur **six**.
