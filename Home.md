@@ -60,7 +60,7 @@ _**Laurent BEYSSON**_
 
 ### IV. Vecteur de Sortie
 
-## Fils Résultants
+### V. Vecteurs Résultants
 * Vecteur **Volonté:** Passif **inter** Actif.
 > Gradient entre Contempler **[0%]**, Naviguer **[50%]**, Dédier à l'Action**[100%]**.
 * * Vecteur Continuum Stream-A: Entrée **Sans** Volonté **et** Volonté **Sans** Entrée.
