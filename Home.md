@@ -18,10 +18,6 @@ _Par le cœur, agrégateur de saveur._
 [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
   
 >**"L'avenir, tu n'as pas à le prévoir, mais à le permettre."** [_Antoine de Saint Exupéry_](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
-  
-## Réduction conceptuelle
-_**On ne peut pas réduire quelque chose qui n'existe pas...**_
-> * Tend vers redécouvrir, adapter et/ou créer.
 
 ## Intentions
 **Sauvons la jeunesse avant qu'il ne soit trop tard! Recréons le tissu générationnel fortement abimé par deux guerres mondiale.**
@@ -32,7 +28,13 @@ Un jeu basé sur la réduction conceptuelle de l'imagination, faisant un parall�
 **Escape Game à pour but d'emmener l'ego dans le réel...**
 ###
 > _[LEGO](https://www.lego.com/) (l'ego) est un jeu qui emmène l'enfant dans le soi-même, qui l'emmène dans le monde adulte._
-###
+
+***
+## Réduction conceptuelle
+_**On ne peut pas réduire quelque chose qui n'existe pas...**_
+> * Tend vers redécouvrir, adapter et/ou créer.
+  
+**Le Support c'est soi-même.**
 
 ## Environnements
 * **Culture:** Végétale / Connaissance
@@ -83,7 +85,7 @@ En se complexifiant, **Conscience** prend le besoin de se dédier. On appel cela
 * Mixe de Culture et de Nature. Amortie L'instant
 
 ## Programme Résultant
-Mâle et Femelle et Amortissent. On ne garde ici que la fonction **Générer** et **Amortir**.
+Mâle et Femelle et Génère et Amortissent. On ne garde ici que la fonction **Générer** et **Amortir**.
 * Vecteur Couple **Générer** inter **Amortir**
   
 Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence est une combinaison unique (équivalemment d'une clef de cryptage en informatique), servant à Psyché de renvoyer l'information de la Chrono-sphère à Conscience le cas échéant.
