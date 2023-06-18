@@ -27,6 +27,8 @@ Pourtant quelque chose se déplace, à commencer par Soi-même.
 
 > * **Pourquoi un Postulat?**
 > * En Conception, un Postulat sert de Référenciel, de point de départ à une construction plus en amont. En cas d'échec de cheminement, la construction est [Entropié](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#entropie-fr-concept) et l'on recommence depuis le Postulat.
+  
+Sur le plan pédagogique, L'approche du temps par l'espace et le mouvement est bien plus intuitif que de l'aborder par des lois et/ou des règles.
  
 ## Intentions
 **Sauvons la jeunesse avant qu'il ne soit trop tard! Recréons le tissu générationnel fortement abimé par deux guerres mondiale.**
