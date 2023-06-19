@@ -7,7 +7,7 @@ _"On ne prend que ce que l'on aime."_
 * I. Choisir pile ou face.
 * II. Attendre le résultat voulu.
 
-**On gagne à tous les coups car on ne retient que les coups gagnants. En voulant optimiser les coups gagnants, le joueur commence à perdre...**
+**On gagne à tous les coups car on ne retient que les coups gagnants. En voulant optimiser les coups gagnants, le joueur commence à perdre contre lui-même...**
 
 ### Pile ou Face ou la Tranche
 **L'épaisseur de la tranche fait office d'inconnue.**
