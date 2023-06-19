@@ -1,5 +1,6 @@
 **WIKI UNDER CONSTRUCTION**
   
+Writer: **Laurent Beysson**
 ### Sujet Principal
   
 _Par le cœur, agrégateur de saveur._
