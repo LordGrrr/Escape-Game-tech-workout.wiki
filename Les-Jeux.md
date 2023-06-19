@@ -1,4 +1,4 @@
-# Les Equipes
+# Les Équipes
 ## Binôme **(22)**, _Équipe A vs B_
 **2** éléments dans **deux** configurations sur **quatre**
 ### Le jeu du Chat et de la Sourie
@@ -86,7 +86,7 @@ _"On ne prend que ce que l'on aime."_
 * **Si** l'épaisseur est _faible_, **les statistiques** vont vers une probabilité pile **OU** face.
 * * **Si** les **probabilités** du pile **OU** face **ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. **Dans ce jeu, la pièce est probablement truquée**...
 
-> **Observation:** La présence de Conditionnelle **Si** implique une temporalité. Une temporalité implique un Contexte en transformation( de l'étape A à l'étape B).
+> **Observation:** La présence de Conditionnelle **Si** implique une temporalité. Une temporalité implique un Contexte en transformation (de l'étape Avant à l'étape Maintenant).
 
 ## Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.
 ***
