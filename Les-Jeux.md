@@ -169,11 +169,12 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 
 ***
 
-# Le jeu de la Guerre
+# Le Jeu de la Guerre
+Le **Jeu de la Guerre** est un jeu qui commence contre Soi-même et fini avec la **vitrification **de la Planète Terre.
 ## Deux Equipes
-### A et B
-* Ensemble de deux groupe dans le jeu, A et B
-* Le jeu s'arrête quand un des deux groupe à perdu.
+### A et B, _les équipes adverses_
+* Ensemble de deux groupes dans le jeu, A et B
+* Le jeu s'arrête quand un ou les deux groupes ont perdu.
 ### Non-(A et B) alias le groupe C
 Le groupe C = non-(A et B), représente tout les autres éléments n'étant pas ni dans A, ni dans B.
 
