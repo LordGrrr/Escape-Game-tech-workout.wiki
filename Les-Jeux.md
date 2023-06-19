@@ -21,7 +21,8 @@ _"On ne prend que ce que l'on aime."_
 
 ## Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.
 ***
-## Naviguation affective
+## Navigation affective
+** Set: [-1, 1, 3]
 * **A** = _Tout-ce-que-j'aime_
 * **B** = _Biais-Esthétique_
 * A est **dehors (+1)**
@@ -29,30 +30,41 @@ _"On ne prend que ce que l'on aime."_
   
 [Défendre est [+] et Attaquer est [-]](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#iii-le-flux-la-folie)
 
-### A défend B qui attaque A 
+### A défend B qui attaque A  [-+]
 **(+1) [+] (-1) [-] (+1)**
 > * III.A: 1 + 1 - 1 = **1**
 > * III.B: 1 - 1 + 1 = **1**
 > * III.C: 1 - 1 + 1 = **1**
 > * III.D: 1 - 1 + 1 = **1**
-### A attaque B qui défend A
+
+Égale 4. Tend vers l'équilibre.
+
+### A attaque B qui défend A [+-]
 **(+1) [-] (-1) [+] (+1)**
 > * III.A: 1 - 1 + 1 = **1**
 > * III.B: 1 + 1 - 1 = **1**
 > * III.C: 1 - 1 + 1 = **1**
 > * III.D: 1 + 1 - 1 = **1**
-### A attaque B qui attaque A
+  
+ Tend vers l'équilibre.
+
+### A attaque B qui attaque A [++]
 **(+1) [-] (-1) [-] (+1)**
 > * III.A: 1 - 1 - 1 = **-1**
 > * III.B: 1 + 1 - 1 = **1**
 > * III.C: 1 - 1 + 1 = **1**
 > * III.D: 1 + 1 + 1 = **3**
-### A défend B qui défend A
+  
+Tend vers Dehors.
+
+### A défend B qui défend A [--]
 **(+1) [+] (-1) [+] (+1)**
 > * III.A: 1 + 1 + 1 = **3**
 > * III.B: 1 + 1 - 1 = **1**
 > * III.C: 1 - 1 + 1 = **1**
 > * III.D: 1 - 1 - 1 = **-1**
+Tend vers Dedans [-]
+
 ###  
 ***
 
