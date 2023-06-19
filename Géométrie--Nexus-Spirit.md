@@ -124,7 +124,7 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * Attire [+] Défend
 * Repousse [-] Attaque
 ### I. Par le Magnétisme. Les Aimants.
-**Regroupement par différence**
+**Regroupement par Différence**
 * (+) attire (-)
 * (-) attire (+)
 * (+) repousse (+)
@@ -138,7 +138,7 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * (-) repousse (+)
 
 ### III. Le Flux, la Folie
-**L'effet _Run-Away_.**
+**L'effet _Run-Away_. Le Cheminement**
 ### A
 * (+) attire (+)
 * (+) attire (-)
