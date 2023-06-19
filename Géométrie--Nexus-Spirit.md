@@ -121,6 +121,8 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 
 ## Configurations polarisées (Topologie)
  _**Je t'aime moi non-plus.**_
+* Attire [+] Défend
+* Repousse [-] Attaque
 ### I. Par le Magnétisme. Les Aimants.
 **Regroupement par différence**
 * (+) attire (-)
