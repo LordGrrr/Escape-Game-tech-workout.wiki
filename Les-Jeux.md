@@ -131,7 +131,7 @@ _Mise en relation pouvant se représenter géométriquement autour d'un cercle. 
 ### Troisième Cercle
 **L'officiel / Structures**
 
-### Les autres
+### Les autres, _le Transparent_
 **Prospection / Free Party**
   
 Porte d'entrée de l'Escape-Game
