@@ -77,7 +77,7 @@ Vecteur **Volonté** et Vecteur **Sensationnel**.
 * Vecteur **Sensationnel** est égale à Stream-A **Sans** Stream-B **union** Stream-B **Sans** Stream-A.
 * * Vecteur Stream-A: Entrée **Sans** Volonté **union** Volonté **Sans** Entrée.
 * *
-* * Vecteur Stream-B1: Sortie **Sans** Volonté **union** Volonté **Sans** Sortie.
+* * Vecteur Stream-B: Sortie **Sans** Volonté **union** Volonté **Sans** Sortie.
 * *
 ***
 ## Les Programmes de la Nature
