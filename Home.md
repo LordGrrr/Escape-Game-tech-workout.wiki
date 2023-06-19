@@ -48,7 +48,7 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 **Le Support c'est Soi-même.**
 
 ## Environnements
-* **Culture:** Végétale / Connaissance
+* **Culture:** Végétal / Social
 * **Lecture Générationnelle:** A partir de 20 ans et par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 50 ans (200 saisons).
 * **Collectif / Groupe / Troupe / Couple / Individu:** [Géométrie relationnelle vivante](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#g%C3%A9om%C3%A9trie-relationnelle-et-spatiale) alias [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit).
 * **Société / Capitale (ici Paris):** Le réel, le transparent. Le playground où l'ensemble _générateur-diffuseur_ ventile la Culture.
