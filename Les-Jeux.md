@@ -71,7 +71,7 @@ _"On ne prend que ce que l'on aime."_
 ## Binôme **(22)**
 **2** éléments dans **deux** configurations sur **quatre**
 ### Le jeu du Chat et de la Sourie
-Exemple pour un ensemble de deux protagonistes [A, B] avec un set de deux fonctions [chat, sourie]:
+Exemple pour un ensemble de deux protagonistes [A, B] avec un set de deux fonctions [chat (++), sourie (+)]:
   
 **Point de vue de A:**
 * A est le chat, B est la souris.
@@ -89,7 +89,7 @@ Exemple pour un ensemble de deux protagonistes [A, B] avec un set de deux foncti
 **3** éléments dans **trois** configurations sur **six**.
 ### Le jeu du Chat et de la Sourie et du Fromage
  
-Exemple pour un ensemble de trois protagonistes [A, B, C] avec un set de trois fonctions [chat, sourie, fromage]:
+Exemple pour un ensemble de trois protagonistes [A, B, C] avec un set de trois fonctions [chat (++), sourie (+), fromage (-)]:
   
 **A est le chat:**
 * A est le chat, B est la souris et C est le fromage.
