@@ -45,7 +45,7 @@ Sur le plan **pédagogique**, L'approche du temps par l'espace et le mouvement e
 _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 > * Tend vers redécouvrir, adapter et/ou créer.
   
-**Le Support c'est soi-même.**
+**Le Support c'est Soi-même.**
 
 ## Environnements
 * **Culture:** Végétale / Connaissance
