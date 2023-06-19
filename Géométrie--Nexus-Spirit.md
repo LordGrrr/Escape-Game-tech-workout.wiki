@@ -149,5 +149,14 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * (+) attire (-)
 * (-) repousse (+)
 * (+) repousse (+)
-
+### C
+* (+) attire (+)
+* (-) attire (+)
+* (+) repousse (-)
+* (-) repousse (-)
+### D
+* (-) attire (-)
+* (-) attire (+)
+* (+) repousse (-)
+* (+) repousse (+)
 ***
