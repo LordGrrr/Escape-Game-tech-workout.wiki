@@ -41,7 +41,7 @@ Soit **[A, B, C, D]**
 # Le Carré du Réel
 ![Square](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/92a95169-9f24-492d-9618-ba28f3ee2def)
 
-## Décagone de Trigramme relationnel
+## Décagone de Trigramme [13] Relationnel
 ### 1.Le triangle Familiale 
 _Laurent BEYSSON (1971)_, **Virginie BEYSSON (1978)** et _Thiphanie BEYSSON (1981)_
 > (100%)
