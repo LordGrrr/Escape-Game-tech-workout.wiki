@@ -1,6 +1,6 @@
-# Mise en relation et Traçage
+# Mise en Relation et Traçage
 
 # Représentation et Visualisation
 
-# Historique et Contexte
+# Histoires et Contextes
 
