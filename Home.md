@@ -180,7 +180,7 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 * **Peur primale**, lier à l'absence d'expérience. Accessible par Conscience.
 * **Peur absolue**, absence d'information d'ordre physiologique, donc Naturelle. Court-circuite Conscience et active les **Reflexes-Instinctifs**. _Avantage au type femelle plus que mâle_.
 > * Chez les mammifères, le système endocrinien femelle est bien plus sophistiqué que celui du mâle. Un chromosome sur 23 est structurellement altérer chez le mâle. Une femelle est équipée de 23 chromosomes XX alors que le mâle n'en à que 22. Le 23ème est dit XY chez le mâle car 2 pâtes sur 4 d'un X sont collés. Ont dit que le chromosome est inhibé, il forme un Y.
-> * **Le génome d'une espèce mammifère est rigoureusement le même chez le mâle et la femelle. La différence est d'ordre STRUCTURELLE et ce sur ((1/2) chromosome / 23) chromosomes.**
+> * **Le génome d'une espèce mammifère est rigoureusement le même chez le mâle et la femelle. La différence est d'ordre STRUCTURELLE et ce sur ((1/2) chromosome / 23) chromosomes. Soit une différence structurelle entre Mâle et Femelles de 0.02173913043%**
 
 ***
 
