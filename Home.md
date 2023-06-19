@@ -102,7 +102,7 @@ En se complexifiant, **Conscience** prend le besoin de se dédier. On appel cela
 * Mixe de Nature et de Culture. Génère l'instant.
 ### Programme Secondaire
 > _Dit le programme à Papa._
-* Mixe de Culture et de Nature. Amortie L'instant
+* Mixe de Culture et de Nature. Amortie l'instant
 
 ## Programme Résultant
 Mâle et Femelle et Génère et Amortissent. On ne garde ici que la fonction **Générer** et **Amortir**.
