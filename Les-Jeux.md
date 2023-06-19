@@ -1,4 +1,4 @@
-__# Les Équipes
+# Les Équipes
 ## Binôme **(22)**, _Équipe A vs B_
 **2** éléments dans **deux** configurations sur **quatre**
 ### Le jeu du Chat et de la Sourie
