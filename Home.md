@@ -48,9 +48,9 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 **Le Support c'est Soi-même.**
 
 ## Environnements
-* **Culture:** Végétal / Social
+* **Culture:** Végétal et Social
 * **Lecture Générationnelle:** A partir de 20 ans et par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 51 ans (>200 saisons).
-* **Collectif / Groupe / Troupe / Couple / Individu:** [Géométrie relationnelle vivante](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#d%C3%A9cagone-de-trigramme-relationnel) alias [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit).
+* **Collectif, Groupe, Troupe, Couple, Individu:** [Géométrie relationnelle vivante](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#d%C3%A9cagone-de-trigramme-relationnel) alias [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit).
 * **Société / Capitale (ici Paris):** Le réel, le transparent. Le playground où l'ensemble _générateur-diffuseur_ ventile la Culture.
 
 **Initiation au [domaine Scalaire](https://www.google.com/search?q=domaines+magn%C3%A9tique&tbm=isch&ved=2ahUKEwjl7s7r0Lr_AhVCpicCHUmaBzcQ2-cCegQIABAA&oq=domaines+magn%C3%A9tique&gs_lcp=CgNpbWcQAzIHCAAQGBCABDoFCAAQgARQmQxYmQxgxQ9oAHAAeACAATeIAWKSAQEymAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=S2-FZKWdBsLMnsEPybSeuAM&bih=792&biw=1346).** Agrégation des générations au sein de la cité.
