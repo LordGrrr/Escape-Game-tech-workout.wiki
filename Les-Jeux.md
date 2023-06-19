@@ -81,7 +81,7 @@ Tend vers Dedans [-]
 > Attraction par complémentarité et Répulsion par similitude. L'Offre attire la Demande et la Demande attire l'Offre.
   
 **II. [La Passion](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#ii-les-amants-la-passion)**
-> Attraction par similitude et Répulsion par complémentarité. L'Offre attire l'Offre et la Demande attire la Demande.
+> Attraction par similitude et Répulsion par complémentarité. L'Offre attire l'Offre et la Demande attire la Demande. L'Offre et la Demande se repoussent.
   
 **III. [Le Flux](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#iii-le-flux-la-folie)**
 > Le cheminement. 4 configurations possibles.
