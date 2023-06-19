@@ -8,8 +8,8 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 
 >**Indice:** _Observation de la Nature._
 > * cf. _Segmentation taxonomique appliquée à la Botanique._
-## Mise en relation (Principe)
-_**Mise en relation de et par Psyché.**_
+# Mise en relation (Principe)
+## _Mise en relation de et par Psyché._
   
 **[A-B-C-D]**
 * Le couple **A** et **D** sont Conscience.
