@@ -83,7 +83,7 @@ Vecteur **Volonté** et Vecteur **Sensationnel**.
 * * Stream-B: Sortie **Sans** Volonté
 * * Stream-C: Volonté **Sans** Entrée
 * * Stream-D: Volonté **Sans** Sortie
-* Les combinaisons possibles des 4 flux Résultants sont de 4! = **24 (Hardware needed)**.
+* * Les combinaisons possibles des 4 flux Résultants sont de 4! = **24 (Hardware needed)**.
 
 ***
 ## Les Programmes de la Nature
