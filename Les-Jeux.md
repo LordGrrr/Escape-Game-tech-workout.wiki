@@ -170,7 +170,7 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 ***
 
 # Le Jeu de la Guerre
-Le **Jeu de la Guerre** est un jeu qui commence contre Soi-même et fini avec la **vitrification **de la Planète Terre.
+Le **Jeu de la Guerre** est un jeu qui commence contre Soi-même et fini avec la **vitrification** de la Planète Terre.
 ## Deux Equipes
 ### A et B, _les équipes adverses_
 * Ensemble de deux groupes dans le jeu, A et B
