@@ -78,10 +78,10 @@ _**Laurent BEYSSON**_
 ### V. Vecteurs Résultants
 Vecteur **Volonté** et Vecteur **Sensationnel**.
 * Vecteur **Volonté** est égale à Passif **inter** Actif.
-* Vecteur **Sensationnel** est égale à un mixe **union**:
+* Vecteur **Sensationnel** est égale à un mixe **union** de:
 * * **inter** Stream-A: Entrée **Sans** Volonté
 * * **inter** Stream-B: Sortie **Sans** Volonté
-* * *inter** Stream-C: Volonté **Sans** Entrée
+* * **inter** Stream-C: Volonté **Sans** Entrée
 * * **inter** Stream-D: Volonté **Sans** Sortie
 * * Les combinaisons possibles des 4 flux Résultants sont de 4! = **24 (Hardware needed)**.
 
