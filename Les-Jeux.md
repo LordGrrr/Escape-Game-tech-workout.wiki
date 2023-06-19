@@ -1,91 +1,3 @@
-
-# First-Game
-## Probabilités et Statistiques
-### Pile ou face.
-_"On ne prend que ce que l'on aime."_
-
-* I. Choisir pile ou face.
-* II. Attendre le résultat voulu.
-
-**On gagne à tous les coups car on ne retient que les coups gagnants. En voulant optimiser les coups gagnants, le joueur commence à perdre contre lui-même...**
-
-### Pile ou Face ou la Tranche
-**L'épaisseur de la tranche fait office d'inconnue.**
-  
-
-* **Si** l'épaisseur est _élévée_, **les probabilités** vont vers la tranche.
-* **Si** l'épaisseur est _faible_, **les statistiques** vont vers une probabilité pile **OU** face.
-* * **Si** les **probabilités** du pile **OU** face **ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. **Dans ce jeu, la pièce est probablement truquée**...
-
-> **Observation:** La présence de Conditionnelle **Si** implique une temporalité. Une temporalité implique un Contexte en transformation( de l'étape A à l'étape B).
-
-## Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.
-***
-## Navigation affective
-
-* **A** = _Tout-ce-que-j'aime_
-* **B** = _Biais-Esthétique_
-* A est **dehors (+1)**
-* B est **dedans (-1)**.
-  
-[Défendre est [+] et Attaquer est [-]](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#iii-le-flux-la-folie)
-
-### A défend B qui attaque A  [-+]
-**(+1) [+] (-1) [-] (+1)**
-> * III.A: 1 + 1 - 1 = **1**
-> * III.B: 1 - 1 + 1 = **1**
-> * III.C: 1 - 1 + 1 = **1**
-> * III.D: 1 - 1 + 1 = **1**
-> * **Égale 4**
-  
-Tend vers l'équilibre.
-
-### A attaque B qui défend A [+-]
-**(+1) [-] (-1) [+] (+1)**
-> * III.A: 1 - 1 + 1 = **1**
-> * III.B: 1 + 1 - 1 = **1**
-> * III.C: 1 - 1 + 1 = **1**
-> * III.D: 1 + 1 - 1 = **1**
-> * **Égale 4**
-  
-Tend vers l'équilibre.
-
-### A attaque B qui attaque A [++]
-**(+1) [-] (-1) [-] (+1)**
-> * III.A: 1 - 1 - 1 = **-1**
-> * III.B: 1 + 1 - 1 = **1**
-> * III.C: 1 - 1 + 1 = **1**
-> * III.D: 1 + 1 + 1 = **3**
-> * **Égale 4**
-  
-Tend vers Dehors.
-
-### A défend B qui défend A [--]
-**(+1) [+] (-1) [+] (+1)**
-> * III.A: 1 + 1 + 1 = **3**
-> * III.B: 1 + 1 - 1 = **1**
-> * III.C: 1 - 1 + 1 = **1**
-> * III.D: 1 - 1 - 1 = **-1**
-> * **Égale 4**
-  
-Tend vers Dedans [-]
-
-###  
-***
-
-## Le jeux de l'Offre et de la Demande
-* L'Offre est **Plus (+)**
-* La Demande est **Moins (-)**
-### Topologie selon les Configurations polarisées
-**I. [Le Magnétisme](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#i-les-aimants-le-magn%C3%A9tisme)**
-> Attraction par complémentarité et Répulsion par similitude. L'Offre attire la Demande et la Demande attire l'Offre.
-  
-**II. [La Passion](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#ii-les-amants-la-passion)**
-> Attraction par similitude et Répulsion par complémentarité. L'Offre attire l'Offre et la Demande attire la Demande. L'Offre et la Demande se repoussent.
-  
-**III. [Le Flux](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#iii-le-flux-la-folie)**
-> Le cheminement. 4 configurations possibles.
-***
 # Equipe
 ## Binôme **(22)**
 **2** éléments dans **deux** configurations sur **quatre**
@@ -156,8 +68,95 @@ _Mise en relation pouvant se représenter géométriquement autour d'un cercle. 
 Porte d'entrée de l'Escape-Game
 
 ***
+# First-Game
+## Probabilités et Statistiques
+### Pile ou face.
+_"On ne prend que ce que l'on aime."_
 
+* I. Choisir pile ou face.
+* II. Attendre le résultat voulu.
+
+**On gagne à tous les coups car on ne retient que les coups gagnants. En voulant optimiser les coups gagnants, le joueur commence à perdre contre lui-même...**
+
+### Pile ou Face ou la Tranche
+**L'épaisseur de la tranche fait office d'inconnue.**
+  
+
+* **Si** l'épaisseur est _élévée_, **les probabilités** vont vers la tranche.
+* **Si** l'épaisseur est _faible_, **les statistiques** vont vers une probabilité pile **OU** face.
+* * **Si** les **probabilités** du pile **OU** face **ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. **Dans ce jeu, la pièce est probablement truquée**...
+
+> **Observation:** La présence de Conditionnelle **Si** implique une temporalité. Une temporalité implique un Contexte en transformation( de l'étape A à l'étape B).
+
+## Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.
+***
 # La Navigation
+## Navigation affective
+
+* **A** = _Tout-ce-que-j'aime_
+* **B** = _Biais-Esthétique_
+* A est **dehors (+1)**
+* B est **dedans (-1)**.
+  
+[Défendre est [+] et Attaquer est [-]](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#iii-le-flux-la-folie)
+
+### A défend B qui attaque A  [-+]
+**(+1) [+] (-1) [-] (+1)**
+> * III.A: 1 + 1 - 1 = **1**
+> * III.B: 1 - 1 + 1 = **1**
+> * III.C: 1 - 1 + 1 = **1**
+> * III.D: 1 - 1 + 1 = **1**
+> * **Égale 4**
+  
+Tend vers l'équilibre.
+
+### A attaque B qui défend A [+-]
+**(+1) [-] (-1) [+] (+1)**
+> * III.A: 1 - 1 + 1 = **1**
+> * III.B: 1 + 1 - 1 = **1**
+> * III.C: 1 - 1 + 1 = **1**
+> * III.D: 1 + 1 - 1 = **1**
+> * **Égale 4**
+  
+Tend vers l'équilibre.
+
+### A attaque B qui attaque A [++]
+**(+1) [-] (-1) [-] (+1)**
+> * III.A: 1 - 1 - 1 = **-1**
+> * III.B: 1 + 1 - 1 = **1**
+> * III.C: 1 - 1 + 1 = **1**
+> * III.D: 1 + 1 + 1 = **3**
+> * **Égale 4**
+  
+Tend vers Dehors [+].
+
+### A défend B qui défend A [--]
+**(+1) [+] (-1) [+] (+1)**
+> * III.A: 1 + 1 + 1 = **3**
+> * III.B: 1 + 1 - 1 = **1**
+> * III.C: 1 - 1 + 1 = **1**
+> * III.D: 1 - 1 - 1 = **-1**
+> * **Égale 4**
+  
+Tend vers Dedans [-].
+
+###  
+***
+
+## Le jeux de l'Offre et de la Demande
+* L'Offre est **Plus (+)**
+* La Demande est **Moins (-)**
+### Topologie selon les Configurations polarisées
+**I. [Le Magnétisme](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#i-les-aimants-le-magn%C3%A9tisme)**
+> Attraction par complémentarité et Répulsion par similitude. L'Offre attire la Demande et la Demande attire l'Offre.
+  
+**II. [La Passion](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#ii-les-amants-la-passion)**
+> Attraction par similitude et Répulsion par complémentarité. L'Offre attire l'Offre et la Demande attire la Demande. L'Offre et la Demande se repoussent.
+  
+**III. [Le Flux](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#iii-le-flux-la-folie)**
+> Le cheminement. 4 configurations possibles.
+***
+
 [_"Une preuve est une histoire"_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire#une-preuve-est-une-histoire).
 ## La qualité de l'information
 ### Le jeu de l'ours
