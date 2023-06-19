@@ -59,10 +59,10 @@ Défendre est [+] et Attaquer est [-]
 * La Demande est **Moins (-)**
 ### Topologie selon les Configurations polarisées
 **I. [Le Magnétisme](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#i-les-aimants-le-magn%C3%A9tisme)**
-> Déplacement par Attraction par complémentarité et Répulsion par identité
+> Attraction par complémentarité et Répulsion par similitude
   
 **II. [La Passion](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#ii-les-amants-la-passion)**
-> Regroupement par similitude. Les différences sont repoussées.
+> Attraction par similitude et Répulsion par complémentarité 
   
 **III. [Le Flux](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#iii-le-flux-la-folie)**
 > Le cheminement.
