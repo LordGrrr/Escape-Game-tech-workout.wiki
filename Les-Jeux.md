@@ -1,5 +1,5 @@
 # Les Equipes
-## Binôme **(22)**, _Équipe A contre équipe B_
+## Binôme **(22)**, _Équipe A vs B_
 **2** éléments dans **deux** configurations sur **quatre**
 ### Le jeu du Chat et de la Sourie
 Exemple pour un ensemble de deux protagonistes [A, B] avec un set de deux fonctions [chat (+), sourie (-)]:
@@ -16,7 +16,7 @@ Exemple pour un ensemble de deux protagonistes [A, B] avec un set de deux foncti
 * B est le chat, A est la sourie.
 > Les compétences sont B > A
  
-## Trinôme (33), _Équipe A contre équipe B au milieu de C_
+## Trinôme (33), _Équipe A vs équipe B au milieu de C_
 **3** éléments dans **trois** configurations sur **six**.
 ### Le jeu du Chat et de la Sourie et du Fromage
  
@@ -42,8 +42,8 @@ Exemple pour un ensemble de trois protagonistes [A, B, C] avec un set de trois f
 
 ## Quadrinôme
 ### 2 vs 2 ou 1 vs 3
-Ensemble de 2 binôme contenant soit:
-* 2 binôme [22] **symétrique** dans le _tempo_ et le _plan_. **Tchou-Tchou**
+Ensemble de 2 binômes:
+* 2 unités et un binôme [22] **symétrique, Tchou-Tchou-le-petit-train.**
 * 1 unité et un trinôme [13] **Contexte, cas par cas.**
 
 ***
