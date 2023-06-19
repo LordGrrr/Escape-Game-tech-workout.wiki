@@ -63,9 +63,9 @@ Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans ce
 _**Laurent BEYSSON**_
 ***
 ## Les fils de Conscience
-### I. Vecteur Passif
+### I. Vecteur Passif du Stream Noir
 
-### II. Vecteur Actif
+### II. Vecteur Actif du Stream Blanc
 
 ### III. Vecteur d'Entrée du Stream Transparent
 
