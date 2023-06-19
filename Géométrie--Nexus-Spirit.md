@@ -1,4 +1,10 @@
-
+# Nexus
+## Exemples
+![bionique-a305-sugarelli-a-ae63a](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/e453bd22-0d0b-456d-98f7-a8060416b829)
+![image-une-nuees-oiseaux-etourneaux-ciel-automne](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/dcc923b4-ecee-4eeb-8336-94eae5d44321)
+## Résultante
+![_es_9392](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/feec4b5a-7325-45b9-9352-661d40db48c8)
+![album-paris](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/b88371dc-e170-4b3a-a93b-526c5dcc9c7b)
 
 # Outils Epistémologiques
 ## Spinoza, géométrie de Dieu
