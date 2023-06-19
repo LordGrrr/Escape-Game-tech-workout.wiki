@@ -67,18 +67,20 @@ _**Laurent BEYSSON**_
 
 ### II. Vecteur Actif
 
-### III. Vecteur d'Entrée
+### III. Vecteur d'Entrée du Stream Transparent
 
-### IV. Vecteur de Sortie
+### IV. Vecteur de Sortie  du Stream Transparent
 
 ### V. Vecteurs Résultants
 Vecteur **Volonté** et Vecteur **Sensationnel**.
 * Vecteur **Volonté** est égale à Passif **inter** Actif.
 * Vecteur **Sensationnel** est égale à Stream-A **Sans** Stream-B **union** Stream-B **Sans** Stream-A.
-* * Vecteur Stream-A: Entrée **Sans** Volonté **union** Volonté **Sans** Entrée.
-* *
-* * Vecteur Stream-B: Sortie **Sans** Volonté **union** Volonté **Sans** Sortie.
-* *
+* * Stream-A: Entrée **Sans** Volonté
+* * Stream-B: Sortie **Sans** Volonté
+* * Stream-C: Volonté **Sans** Entrée
+* * Stream-D: Volonté **Sans** Sortie
+* **Les combinaisons possibles des 4 flux Résultant sont de **4! = 24** (Hardware needed).
+
 ***
 ## Les Programmes de la Nature
 Bébé est pure affecte, pure rémanence, pure psyché. **Conscience** émerge au fil des empreintes vécues. Au fil des variations aussi bien de températures, d'environnements sonores, de chaleur visuelle que d'affecte à travers les relations Humaines à commencer par et avec Maman.
