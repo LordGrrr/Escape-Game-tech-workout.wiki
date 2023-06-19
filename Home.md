@@ -105,7 +105,7 @@ En se complexifiant, **Conscience** prend le besoin de se dédier. On appel cela
 * Mixe de Culture et de Nature. Amortie l'instant
 
 ## Programme Résultant
-Mâle et Femelle Génère et Amortissent. On ne garde ici que la fonction **Générer** et **Amortir**.
+Mâle et Femelle Génèrent et Amortissent. On ne garde ici que la fonction **Générer** et **Amortir**.
 * Vecteur Couple **Générer** inter **Amortir**
 * Vecteur Couple **Générer** union **Amortir**
 *  * Vecteur Couple **Générer** Sans **Amortir**
