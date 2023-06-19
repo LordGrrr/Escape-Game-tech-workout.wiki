@@ -143,7 +143,7 @@ Actif (-): **{_What-ever, Protéger_}**
 > * * _"Oui mais quoi?"_
 * [savoir](https://fr.wiktionary.org/wiki/savoir#fr)
 > * Relatif à l'expérience vécue.
-> * **Time-Buffer.**
+> * Chrono-Sphère **inter** Holo-Sphère.
 * [raison](https://fr.wiktionary.org/wiki/raison#fr)
 > * Réfléchir, analyser, chercher, se questionner.
 > * **Genèse de l'Algorithmie.** 
