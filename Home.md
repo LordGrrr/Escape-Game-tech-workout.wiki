@@ -200,8 +200,7 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 ## IV. Synthèse
 ### Intimité, Linking
 **Passe par Conscience** et est donc de l' ordre de l'interaction humaine, de la sophistication, de la Lucidité des sens. C.à.d. qui prédomine à la physiologie.
-  
-L'intimité est par définition une rémanence de combinaisons uniques accroché à l'Unicitaire (individu, couple, trouple).
+> L'intimité est par définition une rémanence de combinaisons uniques accroché à **l'Unicitaire (individu, couple, trouple)**.
 
 ### Relié, Binding
 **Passe par Physiologie** et est donc d'ordre accumulatif, additif, Naturel.
