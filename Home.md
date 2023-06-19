@@ -22,7 +22,7 @@ _Par le cœur, agrégateur de saveur._
 **Sauvons la jeunesse avant qu'il ne soit trop tard! Recréons le tissu générationnel fortement abimé par deux guerres mondiale.**
 Aidons les à créés leur [**fil rouge**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans la **Cité** autant que dans le rose, dans la tendresse et la bienveillance, avant tout pour eux-mêmes.
   
-Un jeu basé sur la **réduction conceptuelle** de l'imagination, faisant un parallèle entre génération, famille, collectif, culture, trouple, couple et individu au sein de la **Cité**, ayant pour but de **fabriquer** la paix **(PAX)** dans l'esprit des **nouvelles générations**.
+Un jeu basé sur la **réduction conceptuelle** de l'imagination, faisant un parallèle entre génération, famille, collectif, culture, trouple, couple et individu au sein de la **Cité**, ayant pour but de **fabriquer** la paix [**(PAX)**](https://fr.wikipedia.org/wiki/Pax_(mythologie)#:~:text=Pax%20(mot%20latin%20d%C3%A9signant%20la,paix%20dans%20la%20Rome%20antique.) dans l'esprit des **nouvelles générations**.
   
 **Escape Game à pour but d'emmener l'ego dans le réel...**
 ###
