@@ -59,7 +59,7 @@ _"On ne prend que ce que l'on aime."_
 * La Demande est **Moins (-)**
 ### Topologie selon les Configurations polarisées
 **I. [Le Magnétisme](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#i-les-aimants-le-magn%C3%A9tisme)**
-> Attraction par complémentarité et Répulsion par similitude. L'Offre attire la demande et la demande attire l'Offre.
+> Attraction par complémentarité et Répulsion par similitude. L'Offre attire la Demande et la Demande attire l'Offre.
   
 **II. [La Passion](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#ii-les-amants-la-passion)**
 > Attraction par similitude et Répulsion par complémentarité. L'Offre attire l'Offre et la Demande attire la Demande.
