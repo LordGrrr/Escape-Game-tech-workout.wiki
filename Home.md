@@ -133,9 +133,9 @@ Passif (-): **{_Prudence, Naviguer_}**
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f6f6fce8-b75f-4f32-92b5-69290817857d)
 
 ## II. Par Conscience (fil rouge, _Actif_)
-Actif (+): **{_Agir, **Protéger_}** 
+Actif (+): **{_Agir, Protéger_}** 
   
-Actif (-): **{_What-ever, **Protéger_}** 
+Actif (-): **{_What-ever, Protéger_}** 
 
 > [_"Il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
