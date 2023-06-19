@@ -1,4 +1,4 @@
-# Les Équipes
+__# Les Équipes
 ## Binôme **(22)**, _Équipe A vs B_
 **2** éléments dans **deux** configurations sur **quatre**
 ### Le jeu du Chat et de la Sourie
@@ -197,3 +197,6 @@ Le **Jeu de la Guerre** est un jeu qui commence contre **Soi-mêm**e et fini ave
 Le groupe C = non-(A et B), représente tout les autres éléments n'étant pas ni dans A, ni dans B.
 
 **Le référentiel est donné au groupe C**
+
+## la Guerre de Culture contre Nature
+Culture **attaque** Nature et Nature **défend** Nature.
