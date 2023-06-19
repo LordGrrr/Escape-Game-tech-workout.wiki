@@ -164,6 +164,7 @@ Tend vers Dedans [-].
   
 Jeu de piste de **+1** à **+5**. 
 ###
+* **0:** J'ai vu l'ours => **+10**
 * **1:** L'homme qui à vu l'ours => **+1**
 * **1:** L'homme qui à vu **2:** l'homme qui à vu l'ours => **+2**
 * **1:** L'homme qui à vu **2:** l'homme qui à vu **3:** l'homme qui à vu l'ours => **+3**
