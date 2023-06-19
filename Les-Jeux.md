@@ -22,7 +22,7 @@ _"On ne prend que ce que l'on aime."_
 ## Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.
 ***
 ## Navigation affective
-** Set: [-1, 1, 3]
+
 * **A** = _Tout-ce-que-j'aime_
 * **B** = _Biais-Esthétique_
 * A est **dehors (+1)**
@@ -36,8 +36,9 @@ _"On ne prend que ce que l'on aime."_
 > * III.B: 1 - 1 + 1 = **1**
 > * III.C: 1 - 1 + 1 = **1**
 > * III.D: 1 - 1 + 1 = **1**
-
-Égale 4. Tend vers l'équilibre.
+> * **Égale 4**
+  
+Tend vers l'équilibre.
 
 ### A attaque B qui défend A [+-]
 **(+1) [-] (-1) [+] (+1)**
@@ -45,8 +46,9 @@ _"On ne prend que ce que l'on aime."_
 > * III.B: 1 + 1 - 1 = **1**
 > * III.C: 1 - 1 + 1 = **1**
 > * III.D: 1 + 1 - 1 = **1**
+> * **Égale 4**
   
- Tend vers l'équilibre.
+Tend vers l'équilibre.
 
 ### A attaque B qui attaque A [++]
 **(+1) [-] (-1) [-] (+1)**
@@ -54,6 +56,7 @@ _"On ne prend que ce que l'on aime."_
 > * III.B: 1 + 1 - 1 = **1**
 > * III.C: 1 - 1 + 1 = **1**
 > * III.D: 1 + 1 + 1 = **3**
+> * **Égale 4**
   
 Tend vers Dehors.
 
@@ -63,6 +66,8 @@ Tend vers Dehors.
 > * III.B: 1 + 1 - 1 = **1**
 > * III.C: 1 - 1 + 1 = **1**
 > * III.D: 1 - 1 - 1 = **-1**
+> * **Égale 4**
+  
 Tend vers Dedans [-]
 
 ###  
