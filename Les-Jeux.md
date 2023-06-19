@@ -2,7 +2,7 @@
 ## Binôme **(22)**, _Équipe A contre équipe B_
 **2** éléments dans **deux** configurations sur **quatre**
 ### Le jeu du Chat et de la Sourie
-Exemple pour un ensemble de deux protagonistes [A, B] avec un set de deux fonctions [chat (++), sourie (+)]:
+Exemple pour un ensemble de deux protagonistes [A, B] avec un set de deux fonctions [chat (+), sourie (-)]:
   
 **Point de vue de A:**
 * A est le chat, B est la souris.
