@@ -158,7 +158,7 @@ Tend vers Dedans [-].
 ***
 
 [_"Une preuve est une histoire"_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire#une-preuve-est-une-histoire).
-# La qualité de l'information
+# La Qualité de l'Information
 ## Le jeu de l'ours
 ### _"Il ne faut pas tuer la peau de l'ours car il en a besoin pour vivre!"_
   
