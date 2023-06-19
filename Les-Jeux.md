@@ -27,7 +27,7 @@ _"On ne prend que ce que l'on aime."_
   
 Défendre est [+] et Attaquer est [-]
 
-### A défend B qui Attaque A 
+### A défend B qui attaque A 
 > * (+1) [+] (-1) [-] (+1)
 > * III.A: 1 + 1 - 1 = **1**
 > * III.B: 1 - 1 + 1 = **1**
