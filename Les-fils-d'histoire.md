@@ -4,7 +4,7 @@
 [Maître de Conférences](http://cedric.cnam.fr/lab/en/author/courtieu/) - [Pierre Courtieu](http://cedric.cnam.fr/~courtiep/index.fr.html)
 ***
 # Time-Linking et Time-Binding
-Time-Linking est manuel et Time-Binding est automatique
+**Time-Linking** est _manuel_ et **Time-Binding** est _automatique_.
 ## Fils Temporels et Trame Générationnelle
 ### les Fils Temporels
 * Fil noir: **le Privé, l'Intime**.
