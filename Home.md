@@ -119,7 +119,7 @@ Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La
 **Contemplation, sensation, émerveillement.**
 > _"Lecture-de-l'instant."_
   
-**Passif (+):** {_Se laisser aller, Naviguer_}
+Passif (+): **{_Se laisser aller, Naviguer_}**
   
 ![a](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/57ce691c-1453-47cf-a939-53454330444a)
 ![b](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a3a6f08d-8c8b-4f8b-afc3-2cfd0e984d66)
@@ -133,9 +133,9 @@ Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f6f6fce8-b75f-4f32-92b5-69290817857d)
 
 ## II. Par Conscience (fil rouge, _Actif_)
-**Actif (+):**{_Agir, **Protéger_}** 
+Actif (+): **{_Agir, **Protéger_}** 
   
-**Actif (-):**{_What-ever, **Protéger_}** 
+Actif (-): **{_What-ever, **Protéger_}** 
 
 > [_"Il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
