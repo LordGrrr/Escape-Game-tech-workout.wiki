@@ -119,7 +119,7 @@ Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La
 **Contemplation, sensation, émerveillement.**
 > _"Lecture-de-l'instant."_
   
-Passif (+): **{_Se laisser aller, Naviguer_}**
+Passif (+): **{_Se-laisser-aller, Naviguer_}**
   
 ![a](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/57ce691c-1453-47cf-a939-53454330444a)
 ![b](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a3a6f08d-8c8b-4f8b-afc3-2cfd0e984d66)
@@ -128,7 +128,7 @@ Passif (+): **{_Se laisser aller, Naviguer_}**
 ![e](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/00309038-0baa-43cd-bf72-248e87eb812b)
 ![f](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f733a059-ddd2-4fb1-834f-5d9e0fb583b1)
   
-**Passif (-):** {_Prudence, Naviguer_}
+Passif (-): **{_Prudence, Naviguer_}**
   
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f6f6fce8-b75f-4f32-92b5-69290817857d)
 
