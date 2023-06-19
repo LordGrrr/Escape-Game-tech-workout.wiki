@@ -43,8 +43,8 @@ Exemple pour un ensemble de trois protagonistes [A, B, C] avec un set de trois f
 ## Quadrinôme
 ### 2 vs 2 ou 1 vs 3
 Ensemble de 2 binômes:
-* 2 unités et un binôme **[2u, 2b]** symétrique, **Tchou-Tchou-le-petit-train.**
-* 1 unité et un trinôme **[1u, 3t]** Contexte, **cas par cas.**
+* 2 unités et un binôme **[2u, 2b]**. Sync temps/espace, dit parallèle. Peut importe l'Ordination, la **Résultante **est la même. **Tchou-Tchou-le-petit-train.**
+* 1 unité et un trinôme **[1u, 3t]**. aSync temps/espace, dit Causale. De l'Ordination dépend la **Résultante**. **Contexte, cas par cas.**
 
 ***
 
