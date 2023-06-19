@@ -121,8 +121,8 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 
 ## Configurations polarisées (Topologie)
  _**Je t'aime moi non-plus.**_
-* Attire [+] Défend
-* Repousse [-] Attaque
+* Attire [+] Défend vers **Dedans (-1)**
+* Repousse [-] Attaque vers **Dehors (+1)**
 ### I. Par le Magnétisme. Les Aimants.
 **Regroupement par Différence**
 * (+) attire (-)
@@ -132,7 +132,7 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 
 ### II. Par similitude. Qui se ressemble s'assemble.
 **Regroupement par Similitude**
-* (+) attire (+)
+* (+) attire (+) 
 * (-) attire (-)
 * (+) repousse (-)
 * (-) repousse (+)
