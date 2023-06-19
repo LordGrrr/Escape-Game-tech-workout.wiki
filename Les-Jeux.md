@@ -128,11 +128,12 @@ _Mise en relation pouvant se représenter géométriquement autour d'un cercle. 
 ### Deuxième Cercle
 **Relationnel / Privé**
 > 
-## Troisième Cercle
-### L'officiel / Structures
-To do
-## Les autres
-### Prospection / Free Party
+### Troisième Cercle
+**L'officiel / Structures**
+
+### Les autres
+**Prospection / Free Party**
+  
 Porte d'entrée de l'Escape-Game
 
 ***
