@@ -132,27 +132,31 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * Attire [+] Défend vers **Dedans (-1)**
 * Repousse [-] Attaque vers **Dehors (+1)**
 ### I. Par le Magnétisme. Les Aimants.
-_commutatif_
   
 **Regroupement par Différence**
+  
+_commutatif_
+
 * (+) attire (-)
 * (-) attire (+)
 * (+) repousse (+)
 * (-) repousse (-)
 
 ### II. Par similitude. Qui se ressemble s'assemble.
-_commutatif_
-  
 **Regroupement par Similitude**
+  
+_commutatif_
+
 * (+) attire (+) 
 * (-) attire (-)
 * (+) repousse (-)
 * (-) repousse (+)
 
 ### III. Le Flux, la Folie
-_non-commutatif_
-  
 **L'effet _Run-Away_. Le Cheminement**
+
+_non-commutatif_
+
 ### A
 * (+) attire (+)
 * (+) attire (-)
