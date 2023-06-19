@@ -152,6 +152,8 @@ Actif (-): **{_What-ever, Protéger_}**
 
 ## III. Par Conscience (fil blanc, _Tricos_)
 **Héritage Culturelle.** Dépend des conditions Initiales de départ.
+
+Part de la **Famille** et se mélange dans **Ethos**.
 > _Personne ne choisi de naître._
 
 ## IV. Par Conscience (fil noir, _Intimité_)
