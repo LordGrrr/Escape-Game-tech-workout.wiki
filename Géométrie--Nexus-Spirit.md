@@ -19,7 +19,7 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 Une espèce animale se défini par sa compatibilité sexuelle **(EROS)** et par l'affecte qui lui est rattaché **(PATHOS)**.
 > **Psyché** en est l'interface.
   
-**[A-B-C-D]**
+Soit **[A, B, C, D]**
 * Le couple **A** et **D** sont Conscience.
 * Le couple **B** et **C** sont Psyché.
   
