@@ -18,7 +18,7 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 
 
 > **Warning: Prendre en compte:**
-> * Vessie & lanterne <=> méli-mélo.
+> * **Vessie & lanterne <=> méli-mélo.**
 > * Contexte de l'émetteur et interprétation du récepteur.
 > Comme au **téléphone Arabe** auquel nous jouions en école primaire, de la source à la sortie il n'y a que des distorsions.
 > _"Quand tu émets une interprétation, tu es **Contexte**. Quand tu reçois, tu es **Interprétation** dans ton propre contexte"_. On dit alors qu'il y a eu **distorsions** d'un contexte à l'autre.
