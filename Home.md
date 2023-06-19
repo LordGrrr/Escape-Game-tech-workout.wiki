@@ -154,7 +154,7 @@ Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La
 > _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, alias tout ce qui ne peut pas ce représenter en [proprioception](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#propriocetion-fr-physiologique). Tout ce qui est **non-proprioceptif**, tout ce qui est indicible.
   
 Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**.
-> **Warning:** L'**ecstasy** procure des itérations blanches (Invariant, absence de variation) au système nerveux. Cela empêche de _Time-Binder_ les émotions d'un avant à un après. Les Femelles sont nettement désavantagées. Cela les amènent à accepter tout et n'importe quoi des Mâles. 
+> **Warning:** L'**ecstasy** procure des itérations blanches (Invariant, absence de variation) au système nerveux. Cela empêche de _Time-Binder_ les émotions d'un avant à un après. **Les Femelles sont nettement désavantagées. Cela les amènent à accepter tout et n'importe quoi des Mâles.** 
 > Le **mdma**, quand à lui amplifie la rémanence sensorielle. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant (l'**Expérience**). Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement.
 *** 
 
