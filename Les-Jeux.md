@@ -26,17 +26,31 @@ _"On ne prend que ce que l'on aime."_
 * B est **dedans (-1)**.
   
 Défendre est [+] et Attaquer est [-]
-### Règles;
-A et B peuvent s'auto-défendre et peuvent s'auto-attaquer.
 
 ### A défend B qui Attaque A 
-> (+1) [+] (-1) [-] (+1) = (-1)
+> * (+1) [+] (-1) [-] (+1)
+> * III.A: 1 + 1 - 1 = **1**
+> * III.B: 1 - 1 + 1 = **1**
+> * III.C: 1 - 1 + 1 = **1**
+> * III.D: 1 - 1 + 1 = **1**
 ### A attaque B qui défend A
-> (+1) [-] (-1) [+] (+1) = (+3)
+> * (+1) [-] (-1) [+] (+1)
+> * III.A: 1 - 1 + 1 = **1**
+> * III.B: 1 + 1 - 1 = **1**
+> * III.C: 1 - 1 + 1 = **1**
+> * III.D: 1 + 1 - 1 = **1**
 ### A attaque B qui attaque A
-> (+1) [-] (-1) [-] (+1) = (+2)
+> * (+1) [-] (-1) [-] (+1)
+> * III.A: 1 - 1 - 1 = **-1**
+> * III.B: 1 + 1 - 1 = **1**
+> * III.C: 1 - 1 + 1 = **1**
+> * III.D: 1 + 1 + 1 = **3**
 ### A défend B qui défend A
-> (+1) [+] (-1) [+] (+1) = (+1)
+> * (+1) [+] (-1) [+] (+1)
+> * III.A: 1 + 1 + 1 = **3**
+> * III.B: 1 + 1 - 1 = **1**
+> * III.C: 1 - 1 + 1 = **1**
+> * III.D: 1 - 1 - 1 = **-1**
 ###  
 ***
 
