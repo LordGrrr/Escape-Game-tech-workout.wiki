@@ -25,7 +25,7 @@ _"On ne prend que ce que l'on aime."_
 * A est **dehors (+1)**
 * B est **dedans (-1)**.
   
-Défendre est [+] et Attaquer est [-]
+[Défendre est [+] et Attaquer est [-]](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#configurations-polaris%C3%A9es-topologie)
 
 ### A défend B qui attaque A 
 **(+1) [+] (-1) [-] (+1)**
