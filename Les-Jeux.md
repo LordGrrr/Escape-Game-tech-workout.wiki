@@ -139,7 +139,7 @@ Porte d'entrée de l'Escape-Game
 ***
 
 # La Navigation
-[_"Une preuve est une histoire"_](https://inria.hal.science/hal-01333581) - [Maître de Conférences](http://cedric.cnam.fr/lab/en/author/courtieu/) - [Pierre Courtieu](http://cedric.cnam.fr/~courtiep/index.fr.html).
+[_"Une preuve est une histoire"_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire#une-preuve-est-une-histoire).
 ## La qualité de l'information
 ### Le jeu de l'ours
 _"Il ne faut pas tuer la peau de l'ours car il en a besoin pour vivre!"_
