@@ -18,6 +18,8 @@ _"On ne prend que ce que l'on aime."_
 * * **Si** les **probabilités** du pile **OU** face **ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière...
 
 > **Observation:** La présence de Conditionnelle **Si** implique une temporalité. Une temporalité implique un Contexte en transformation.
+
+## Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.
 ***
 ## Naviguation affective
 * **A** = _Tout-ce-que-j'aime_
