@@ -4,9 +4,9 @@
 ![image-une-nuees-oiseaux-etourneaux-ciel-automne](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/dcc923b4-ecee-4eeb-8336-94eae5d44321)
 ## Résultante
 ![_es_9392](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/feec4b5a-7325-45b9-9352-661d40db48c8)
-![album-paris](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/b88371dc-e170-4b3a-a93b-526c5dcc9c7b)
+![4f0c71ca69bedd954c000006](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/8ee40b53-9528-4452-9e32-71ebeb0541e8)
 
-# Outils Epistémologiques
+# Outil Epistémologique
 ## Spinoza, géométrie de Dieu
 _**Substances et attributs,**_ alias **Rétro-ingénierie**
   
