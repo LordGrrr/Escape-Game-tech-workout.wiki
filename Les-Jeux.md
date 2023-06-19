@@ -172,7 +172,7 @@ Jeu de Piste.
 
 ***
 
-## La Ville qui n'Existait pas
+## La Ville qui n'existait pas
 [![Couv_24495](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/74f123aa-9503-49eb-8959-34983a623cb1)](https://www.bedetheque.com/serie-1070-BD-Ville-qui-n-existait-pas.html)
 ###
 Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
