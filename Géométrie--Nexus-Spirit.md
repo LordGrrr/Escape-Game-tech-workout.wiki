@@ -16,7 +16,7 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 > * cf. _Segmentation taxonomique appliquée à la Botanique._
 # Mise en relation (Principe)
 ## _Mise en relation de et par Psyché._
-  
+Un espèce animale se défini par sa compatibilité sexuelle **(EROS)** et par l'affecte qui lui est rattaché **(PATHOS)**.
 **[A-B-C-D]**
 * Le couple **A** et **D** sont Conscience.
 * Le couple **B** et **C** sont Psyché.
