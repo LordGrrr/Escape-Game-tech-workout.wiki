@@ -16,7 +16,7 @@
 ### Trame Générationnelle
 L'ensemble des fils forment une Trame plus ou moins dense répartie à travers les Générations.
   
-L'ainesse représente un ensemble **Invariant** _de façon_ **Versatile**. Alors que la jeunesse est plus de l'ordre du **Fluctuant** _de façon_ **Pérenne**.
+L'ainesse représente un ensemble **Invariant** ou l'_information_ est **Versatile**. Alors que la jeunesse est plus de l'ordre du **Fluctuant** ou l'_information_ est **Pérenne**.
 ## Les Artefacts
 > Objets manufacturés de la main de l'humain permettant une **extension mémorielle** de soi-même, donc, au-delà de soi-même indépendamment d'une autre chaire que la sienne.
   
