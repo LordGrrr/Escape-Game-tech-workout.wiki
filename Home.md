@@ -107,7 +107,7 @@ Mâle et Femelle et Génère et Amortissent. On ne garde ici que la fonction **G
 *  * Vecteur Couple **Générer** Sans **Amortir**
 *  * Vecteur Couple **Amortir** Sans **Générer**
   
-Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence est une combinaison unique (équivalemment d'une clef de cryptage en informatique), servant à Psyché de renvoyer l'information de la Chrono-sphère à Conscience le cas échéant.
+Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence est une combinaison unique (équivalemment d'une clef de cryptage en informatique), servant à Psyché pour renvoyer l'information de la Chrono-sphère à Conscience le cas échéant.
 
 ***
 # _Escape Game's Wires_
