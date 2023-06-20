@@ -85,7 +85,7 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 # Paramètres du Réel
 ## _Club Spirit_
 * Conditions Initiales de Départ. **Droits d'Entrée**
-* Configuration: **Quadrigramme (2+2), (1+3), (3+1)**.
+* Configuration: **Quadrigramme (2+2), (1+3)**.
 * Envie, motivation et **altérité positive:**
 * * Profil non-souhaité: Démarche [délétère](https://www.google.com/search?q=d%C3%A9l%C3%A9t%C3%A8re&oq=d%C3%A9l%C3%A9t%C3%A8re&aqs=chrome..69i57j0i433i512l2j0i512l7.727j1j7&sourceid=chrome&ie=UTF-8), absence de savoir-vivre tel que **défini** par le groupe.
 * **Sélection Naturelle:**
