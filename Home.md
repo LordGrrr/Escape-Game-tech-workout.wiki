@@ -4,11 +4,7 @@
 
 _Par le cœur, agrégateur de saveur._
 
-## Avant-Propos
-Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cet esprit, que j'exprime mes idées, ou que les idées viennent à mon Esprit.
-  
-_**Laurent BEYSSON**_
-***
+
 >**_"L'avenir, tu n'as pas à le prévoir, mais à le permettre."_** [Antoine de Saint Exupéry](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
 
 
@@ -20,7 +16,11 @@ _**Laurent BEYSSON**_
 
 * [**Ethnographie:**](https://www.google.com/search?q=Ethnographie&sxsrf=APwXEde8KuxxohgfM4wKBwxKMF3r9Azixw%3A1686970360427&ei=-B-NZPbeGainkdUP176h0Ak&ved=0ahUKEwj2utGopsn_AhWoU6QEHVdfCJoQ4dUDCBA&uact=5&oq=Ethnographie&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIICAAQgAQQsQMyBQguEIAEMgUIABCABDIFCC4QgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYKQFaABwAXgAgAFFiAFFkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp)
 > Étude descriptive des activités d'un groupe humain déterminé (techniques matérielles, organisation sociale, croyances religieuses, mode de transmission des instruments de travail, d'exploitation du sol, structures de la parenté).
-
+## Avant-Propos
+Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cet esprit, que j'exprime mes idées, ou que les idées viennent à mon Esprit.
+  
+_Laurent **BEYSSON**_
+***
 ## Intentions
 **Sauvons la jeunesse avant qu'il ne soit trop tard! Recréons le tissu générationnel fortement abimé par deux guerres mondiale.**
 Aidons les à créés leur [**fil rouge**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans la **Cité** autant que dans le rose, dans la tendresse et la bienveillance, avant tout pour eux-mêmes.
