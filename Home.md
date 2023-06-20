@@ -62,16 +62,16 @@ _A chacun son tempo_
 
 ## Les fils de Conscience
 ### I. Vecteur Passif
-**Issu du Stream Noir.**
+**Stream Noir.**
 
 ### II. Vecteur Actif
-**Issu du Stream Blanc.**
+**Stream Blanc.**
 
 ### III. Vecteur d'Entrée
-**Issu du Stream Transparent.**
+**Stream Transparent.**
 
 ### IV. Vecteur de Sortie
-**Issu du Stream Transparent.**
+**Stream Transparent.**
 
 ### V. Vecteurs Résultants
 Vecteur **Volonté** et Vecteur **Sensationnel**.
