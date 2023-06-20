@@ -107,30 +107,36 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 * * Ordination mixte avec une amorce non-commutative.
 
 # Référentiels & Configurations
-## Référentielles 
-### Géométrie [T] Temporelle:
+## Référentiels
+### Géométrie Temporelle:
 * **Zéro:** Allumage
 * **Un:** Départ
 * **Deux:** Reconnaitre
 * **Trois:** Suivre
 
-### Géométrie [S] Relationnelle et Spatiale
+### Géométrie Relationnelle et Spatiale
 * **Zéro:** 0 - Point Nodal, Responsable de Soi
 * **Un:** +1 - Premier cercle, confiance implicite.
 * **Deux:** +2 - Second cercle, le Groupe.
 * **Trois:** +3 - Troisième cercle, l'Espace.
 > [**Modèle des épicycles**](https://www.google.com/search?q=spirograph&tbm=isch&ved=2ahUKEwjh6rCy-8r_AhUMmicCHSOWBeEQ2-cCegQIABAA&oq=spirograph&gs_lcp=CgNpbWcQAzIHCAAQigUQQzIFCAAQgAQyBwgAEIoFEEMyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEOgQIIxAnUKELWNwVYLMcaAFwAHgAgAE_iAFzkgEBMpgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=Zf-NZKGkJYy0nsEPo6yWiA4&bih=967&biw=1242&hl=fr).
 
-### Géométrie [D] Dimensionnelle Spatio-Temporelle
+### Géométrie Dimensionnelle Spatio-Temporelle
 * **Zéro:** Origin - Référenciel -, Time-Stamp.
-* **Un:** 1D - Axe (Invariant), segment (Vecteur), **fil temporel (Time-BUFFER)**.
+* **Un:** 1D - Axe (Invariant), segment (Vecteur), **fil temporel**.
 * **Deux:** 2D - Plan.
 * **Trois**: 3D - Volume.
 
 ## Configurations polarisées (Topologie)
  _**Je t'aime moi non-plus.**_
-* Attire [+] Défend vers **Dedans (-1)**
-* Repousse [-] Attaque vers **Dehors (+1)**
+### Paramètres 
+* Attire [+]
+* Défend (+)
+* Repousse [-]
+* Attaque(-)
+* Vers Dehors (+1)
+* Vers Dedans (-1)
+
 ### I. Par le Magnétisme. Les Aimants.
   
 **Regroupement par Différence**
