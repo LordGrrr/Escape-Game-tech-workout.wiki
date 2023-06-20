@@ -15,38 +15,19 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 >**Indice:** _Observation de la Nature._
 > * cf. _Segmentation taxonomique appliquée à la Botanique. Appliquée à un Contexte en transformation._
 # Mise en relation (Principe)
-## _Mise en relation de et par Psyché._
-Une espèce animale se défini par sa compatibilité sexuelle **(EROS)** et par l'affecte qui lui est rattaché **(PATHOS)**.
-> **Psyché** en est l'interface.
-  
-Soit **[A, B, C, D]**
-* Le couple **A** et **D** sont Conscience.
-* Le couple **B** et **C** sont Psyché.
-  
-> **Warning: Prendre en compte:**
-> * **Vessie & lanterne <=> [De Carabistouilles à Tarabistouilles.](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#le-jeu-de-lours)**
-> * Contexte de l'émetteur et interprétation du récepteur.
-> Comme au **téléphone Arabe** auquel nous jouions en école primaire, de la source à la sortie il n'y a que des distorsions.
-> _"Quand tu émets une interprétation, tu es **Contexte**. Quand tu reçois, tu es **Interprétation** dans ton propre contexte"_. On dit alors qu'il y a eu **distorsions** d'un contexte à l'autre.
-> * D'un point de vue **algorithmique**, on peut noter la séquence comme suit:
-> * * **Pierre**: [Postule et Emet à Paul]
-> * * Paul: [Reçoit Pierre, Interprète et Emet à Jacques]
-> * * Jacques: [Reçoit Paul, Interprète et  Emet à Jean]
-> * * Jean: [Reçoit Jacques, Interprète et  Emet à **Pierre**]
-> * * **Pierre**: [Reçoit Jean & Compare avec son Postulat]
-  
-***
-# Paramètres du Réel
-## _Club Spirit_
-* Conditions Initiales de Départ. **Droits d'Entrée**
-* Configuration: **Quadrigramme (2+2), (1+3)**.
-* Envie, motivation et **altérité positive:**
-* * Profil non-souhaité: Démarche [délétère](https://www.google.com/search?q=d%C3%A9l%C3%A9t%C3%A8re&oq=d%C3%A9l%C3%A9t%C3%A8re&aqs=chrome..69i57j0i433i512l2j0i512l7.727j1j7&sourceid=chrome&ie=UTF-8), absence de savoir-vivre tel que **défini** par le groupe.
-* **Sélection Naturelle:**
-* * Cas d'exclusion/bannissement principal: **Forcer un accès délibérément.**
-* * Cas d'exclusion/bannissement majeur: **L'ignorance comme argument.**
-* * Cas d'exclusion/bannissement: **Usurpation d'identité afin de forcer l'accès.**
 
+
+# Les Process
+## Stream
+### Coefficient **Volonté**
+* Passif = Ensemble de porteuses Process dédiées aux Éntrées.
+* Actif = Ensemble de porteuses Process dédiées au Sorties.
+* **Passif / Actif**
+* **Actif / Passif**
+
+## Éntrée vers Sortie
+## Sortie vers Éntrée
+### Vecteur non-Volonté
 ## Tempo mode
 * Vecteur Volonté
 * * **Passif**
