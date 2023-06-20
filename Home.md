@@ -64,7 +64,6 @@ _A chacun son tempo_
 ### I. Vecteur Passif
 **Stream Noir.**
   
-Stream 
 ### II. Vecteur Actif
 **Stream Blanc.**
   
