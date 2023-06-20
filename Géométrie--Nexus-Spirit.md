@@ -47,7 +47,7 @@ Soit **[A, B, C, D]**
 * * Cas d'exclusion/bannissement majeur: **L'ignorance comme argument.**
 * * Cas d'exclusion/bannissement: **Usurpation d'identité afin de forcer l'accès.**
 
-### Tempo mode
+## Tempo mode
 * Vecteur Volonté
 * * **Passif**
 * * **Actif**
@@ -55,7 +55,7 @@ Soit **[A, B, C, D]**
 * * **Éntrée**
 * * **Sortie**
 
-### Ordination dans le tempo
+## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
 * Ordination **commutative**. Peut importe l'ordre dans lequel les éléments s'agrègent ensemble.
 * Ordination **non-commutative**. Un ordre précis doit être respecté pour qu'un ensemble fonctionne.
