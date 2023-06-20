@@ -1,9 +1,16 @@
 **WIKI UNDER CONSTRUCTION**
-  
-Writer: **Laurent Beysson**
-### Sujet Principal
-  
+# Escape Game
+[_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
+
 _Par le cœur, agrégateur de saveur._
+
+## Avant-Propos
+Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cet esprit, que j'exprime mes idées, ou que les idées viennent à mon Esprit.
+  
+_**Laurent BEYSSON**_
+***
+>**_"L'avenir, tu n'as pas à le prévoir, mais à le permettre."_** [Antoine de Saint Exupéry](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
+
 
 * [**Pédagogie:**](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#p%C3%A9dagogie-fr-didactique)
 > [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.
@@ -13,11 +20,6 @@ _Par le cœur, agrégateur de saveur._
 
 * [**Ethnographie:**](https://www.google.com/search?q=Ethnographie&sxsrf=APwXEde8KuxxohgfM4wKBwxKMF3r9Azixw%3A1686970360427&ei=-B-NZPbeGainkdUP176h0Ak&ved=0ahUKEwj2utGopsn_AhWoU6QEHVdfCJoQ4dUDCBA&uact=5&oq=Ethnographie&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIICAAQgAQQsQMyBQguEIAEMgUIABCABDIFCC4QgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYKQFaABwAXgAgAFFiAFFkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp)
 > Étude descriptive des activités d'un groupe humain déterminé (techniques matérielles, organisation sociale, croyances religieuses, mode de transmission des instruments de travail, d'exploitation du sol, structures de la parenté).
-***
-# Escape Game
-[_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
-  
->**_"L'avenir, tu n'as pas à le prévoir, mais à le permettre."_** [Antoine de Saint Exupéry](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
 
 ## Intentions
 **Sauvons la jeunesse avant qu'il ne soit trop tard! Recréons le tissu générationnel fortement abimé par deux guerres mondiale.**
@@ -29,7 +31,6 @@ Un jeu basé sur la **réduction conceptuelle** de l'imagination, faisant un par
 ###
 > _[LEGO](https://www.lego.com/) (l'ego) est un jeu qui emmène l'enfant dans le soi-même, qui l'emmène dans le monde adulte._
 
-***
 ## Postulat Maître
 _**"Un présent constant dans lequel il y a tous les mouvements."**_
   
@@ -58,11 +59,7 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 ###
 _A chacun son tempo_
 ***
-## Avant-Propos
-Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cet esprit, que j'exprime mes idées, ou que les idées viennent à mon Esprit.
-  
-_**Laurent BEYSSON**_
-***
+
 ## Les fils de Conscience
 ### I. Vecteur Passif
 **Issu du Stream Noir.**
@@ -84,7 +81,6 @@ Vecteur **Volonté** et Vecteur **Sensationnel**.
 * * **inter** Stream-B: Sortie **Sans** Volonté
 * * **inter** Stream-C: Volonté **Sans** Entrée
 * * **inter** Stream-D: Volonté **Sans** Sortie
-* * Les combinaisons possibles des 4 flux Résultants sont de 4! = **24 (Hardware needed)**.
 
 ***
 ## Les Programmes de la Nature
