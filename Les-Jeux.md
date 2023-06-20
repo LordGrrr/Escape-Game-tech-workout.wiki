@@ -185,7 +185,7 @@ Jeu de Piste.
 > * * * * * l'homme qui à vu l'ours => [**Tarabistouille**](https://www.google.com/search?q=tarabistouille&oq=tarabistouille&aqs=chrome..69i57j0i10i433i512j0i10i512l2j46i10i512j0i10i512j46i10i512j0i10i512j46i10i175i199i512j0i10i512.1776j0j7&sourceid=chrome&ie=UTF-8)
 
 ***
-
+# Cheminement dans l'Espace
 ## La Ville qui n'existait pas
 [![Couv_24495](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/74f123aa-9503-49eb-8959-34983a623cb1)](https://www.bedetheque.com/serie-1070-BD-Ville-qui-n-existait-pas.html)
 ###
@@ -202,8 +202,8 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 ***
 
 # Le Jeu de la Guerre
-Le **Jeu de la Guerre** est un jeu qui commence contre **Soi-mêm**e et fini avec la **vitrification** de la Planète Terre.
-## Deux Equipes
+Le **Jeu de la Guerre** est un jeu qui commence contre **Soi-même** et fini avec la **vitrification** de la Planète Terre.
+## Deux Equipes, 3 Groupes
 ### A et B, _les équipes adverses_
 * Ensemble de deux groupes dans le jeu, A et B
 * Le jeu s'arrête quand un ou les deux groupes ont perdu.
