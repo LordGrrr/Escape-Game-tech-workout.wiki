@@ -8,7 +8,7 @@
 
 # Outil Epistémologique
 ## Spinoza, géométrie de Dieu
-_**Substances et attributs,**_ alias **Rétro-ingénierie**
+_**Substances et attributs,**_ alias **rétro-ingénierie**
   
 _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont une substance commune._
 
