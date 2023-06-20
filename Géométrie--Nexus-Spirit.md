@@ -13,7 +13,7 @@ _**Substances et attributs,**_ alias **rétro-ingénierie**
 _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont une substance commune._
 
 >**Indice:** _Observation de la Nature._
-> * cf. _Segmentation taxonomique appliquée à la Botanique._
+> * cf. _Segmentation taxonomique appliquée à la Botanique. Appliquée à un Contexte en transformation._
 # Mise en relation (Principe)
 ## _Mise en relation de et par Psyché._
 Une espèce animale se défini par sa compatibilité sexuelle **(EROS)** et par l'affecte qui lui est rattaché **(PATHOS)**.
@@ -23,8 +23,6 @@ Soit **[A, B, C, D]**
 * Le couple **A** et **D** sont Conscience.
 * Le couple **B** et **C** sont Psyché.
   
-
-
 > **Warning: Prendre en compte:**
 > * **Vessie & lanterne <=> [De Carabistouilles à Tarabistouilles.](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#le-jeu-de-lours)**
 > * Contexte de l'émetteur et interprétation du récepteur.
@@ -50,9 +48,12 @@ Soit **[A, B, C, D]**
 * * Cas d'exclusion/bannissement: **Usurpation d'identité afin de forcer l'accès.**
 
 ### Tempo mode
-* **Analyser/Ecouter** -> Réfléchir/Lire
-* **Naviguer/Parler** -> Agir/Ecrire
-* **Vivre** -> Les deux en même temps.
+* Vecteur Volonté
+* * **Passif**
+* * **Actif**
+* Vecteur non-Volonté.
+* * **Éntrée**
+* * **Sortie**
 
 ### Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
