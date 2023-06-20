@@ -75,7 +75,7 @@ _A chacun son tempo_
 
 ### V. Vecteurs Résultants
 Vecteur **Volonté** et Vecteur **Sensationnel**.
-* Vecteur **Volonté** est égale à Passif **inter** Actif.
+* Vecteur **Volonté** est égale à Passif / Actif.
 * Vecteur **Sensationnel** est égale à un mixe **union** de:
 * * **inter** Stream-A: Entrée **Sans** Volonté
 * * **inter** Stream-B: Sortie **Sans** Volonté
