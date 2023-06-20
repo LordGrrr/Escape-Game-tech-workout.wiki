@@ -33,15 +33,37 @@ Soit **[A, B, C, D]**
 > * D'un point de vue **algorithmique**, on peut noter la séquence comme suit:
 > * * **Pierre**: [Postule et Emet à Paul]
 > * * Paul: [Reçoit Pierre, Interprète et Emet à Jacques]
-> * * Jacques:[Reçoit Paul, Interprète et  Emet à Jean]
-> * * Jean:[Reçoit Jacques, Interprète et  Emet à **Pierre**]
+> * * Jacques: [Reçoit Paul, Interprète et  Emet à Jean]
+> * * Jean: [Reçoit Jacques, Interprète et  Emet à **Pierre**]
 > * * **Pierre**: [Reçoit Jean & Compare avec son Postulat]
   
 ***
-# Le Carré du Réel
-![Square](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/92a95169-9f24-492d-9618-ba28f3ee2def)
+# Paramètres du Réel
+## _Club Spirit_
+* Conditions Initiales de Départ. **Droits d'Entrée**
+* Configuration: **Quadrigramme (2+2), (1+3)**.
+* Envie, motivation et **altérité positive:**
+* * Profil non-souhaité: Démarche [délétère](https://www.google.com/search?q=d%C3%A9l%C3%A9t%C3%A8re&oq=d%C3%A9l%C3%A9t%C3%A8re&aqs=chrome..69i57j0i433i512l2j0i512l7.727j1j7&sourceid=chrome&ie=UTF-8), absence de savoir-vivre tel que **défini** par le groupe.
+* **Sélection Naturelle:**
+* * Cas d'exclusion/bannissement principal: **Forcer un accès délibérément.**
+* * Cas d'exclusion/bannissement majeur: **L'ignorance comme argument.**
+* * Cas d'exclusion/bannissement: **Usurpation d'identité afin de forcer l'accès.**
 
-## Décagone de Trigramme Relationnel
+### Tempo mode
+* **Analyser/Ecouter** -> Réfléchir/Lire
+* **Naviguer/Parler** -> Agir/Ecrire
+* **Vivre** -> Les deux en même temps.
+
+### Ordination dans le tempo
+**Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
+* Ordination **commutative**. Peut importe l'ordre dans lequel les éléments s'agrègent ensemble.
+* Ordination **non-commutative**. Un ordre précis doit être respecté pour qu'un ensemble fonctionne.
+* Ordination **mixte**. Mélange de séquences commutatives et non-commutatives.
+* * Ordination mixte avec une amorce commutative.
+* * Ordination mixte avec une amorce non-commutative.
+
+***
+# Décagone de Trigramme Relationnel
 ### 1.Le triangle Familiale 
 _Laurent BEYSSON (1971)_, **Virginie BEYSSON (1978)** et _Thiphanie BEYSSON (1981)_
 > (100%)
@@ -80,29 +102,4 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 ### 10. Always Free 
 > ((3% * 3%) + 1%) = 10%
 ***
-
-***
-# Paramètres du Réel
-## _Club Spirit_
-* Conditions Initiales de Départ. **Droits d'Entrée**
-* Configuration: **Quadrigramme (2+2), (1+3)**.
-* Envie, motivation et **altérité positive:**
-* * Profil non-souhaité: Démarche [délétère](https://www.google.com/search?q=d%C3%A9l%C3%A9t%C3%A8re&oq=d%C3%A9l%C3%A9t%C3%A8re&aqs=chrome..69i57j0i433i512l2j0i512l7.727j1j7&sourceid=chrome&ie=UTF-8), absence de savoir-vivre tel que **défini** par le groupe.
-* **Sélection Naturelle:**
-* * Cas d'exclusion/bannissement principal: **Forcer un accès délibérément.**
-* * Cas d'exclusion/bannissement majeur: **L'ignorance comme argument.**
-* * Cas d'exclusion/bannissement: **Usurpation d'identité afin de forcer l'accès.**
-
-### Tempo mode
-* **Analyser/Ecouter** -> Réfléchir/Lire
-* **Naviguer/Parler** -> Agir/Ecrire
-* **Vivre** -> Les deux en même temps.
-
-### Ordination dans le tempo
-**Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
-* Ordination **commutative**. Peut importe l'ordre dans lequel les éléments s'agrègent ensemble.
-* Ordination **non-commutative**. Un ordre précis doit être respecté pour qu'un ensemble fonctionne.
-* Ordination **mixte**. Mélange de séquences commutatives et non-commutatives.
-* * Ordination mixte avec une amorce commutative.
-* * Ordination mixte avec une amorce non-commutative.
 
