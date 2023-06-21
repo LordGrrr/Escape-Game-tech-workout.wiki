@@ -75,7 +75,7 @@ Stream Sensoriel
 ### IV. Vecteur de Sortie
 **Stream Transparent.**
   
-Stream Sensoriel
+Stream Moteur
 ### V. Vecteurs Résultants
 Vecteur **Volonté** et Vecteur **Sensationnel**.
 * Vecteur **Volonté** est égale à Passif **inter** Actif.
