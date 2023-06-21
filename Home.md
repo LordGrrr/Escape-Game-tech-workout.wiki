@@ -79,7 +79,7 @@ Stream Sensoriel
 **Stream Rouge.**
   
 Stream Moteur
-## Champs Résultants, The Sensational Field
+## Champs Résultants
 Le Champs **Sensationnel**.
 
 * **Sensational** Field  est égale à un mixe **union** de:
