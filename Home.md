@@ -62,28 +62,31 @@ _A chacun son tempo_
 
 ## Les fils de Conscience
 ### I. Vecteur Passif
-**Stream Noir.**
+**Stream Noir.** Cheminement par la Topologie, physiologie.
   
 ### II. Vecteur Actif
-**Stream Blanc.**
+**Stream Blanc.** Cheminement par Construction, itérations, intellect.
   
-
-### III. Vecteur d'Entrée
+### III. Vecteur Volonté
+Vecteur **Volonté** est égale à Passif **inter** Actif.
+  
+**Stream Trico(Stream Noir,Stream Blanc)**. Cheminement par intuition.
+### IV. Vecteur d'Entrée
 **Stream Transparent.**
   
 Stream Sensoriel
-### IV. Vecteur de Sortie
+### V. Vecteur de Sortie
 **Stream Rouge.**
   
 Stream Moteur
-### V. Vecteurs Résultants
-Vecteur **Volonté** et Vecteur **Sensationnel**.
-* Vecteur **Volonté** est égale à Passif **inter** Actif.
-* Vecteur **Sensationnel** est égale à un mixe **union** de:
-* * **inter** Stream-A: Entrée **Sans** Volonté
-* * **inter** Stream-B: Sortie **Sans** Volonté
-* * **inter** Stream-C: Volonté **Sans** Entrée
-* * **inter** Stream-D: Volonté **Sans** Sortie
+## Champs Résultants, The Sensational Field
+Le Champs **Sensationnel**.
+
+* **Sensational** Field  est égale à un mixe **union** de:
+* * **inter** Stream Transparent **Sans** Volonté
+* * **inter** Stream Rouge **Sans** Volonté
+* * **inter** Stream-C: Volonté **Sans** Stream Transparent
+* * **inter** Stream-D: Volonté **Sans** Stream Rouge
 
 ***
 ## Les Programmes de la Nature
