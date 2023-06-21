@@ -73,7 +73,7 @@ _A chacun son tempo_
   
 Stream Sensoriel
 ### IV. Vecteur de Sortie
-**Stream Transparent.**
+**Stream Rouge.**
   
 Stream Moteur
 ### V. Vecteurs Résultants
