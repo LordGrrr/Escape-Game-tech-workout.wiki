@@ -1,12 +1,12 @@
 # First-Game
 ## Le Hasard
-### Le Solo Bingo.
+### Le Trèfle à 4 feuilles
 _"On ne prend que ce que l'on aime."_
 
-* I. Choisir ses numéros.
-* II. Attendre le résultat correspondant.
+* I. Chercher un trèfle à 4 feuilles là ou il y a des trèfles.
+* II. Quand un trèfles à 4 feuilles est trouvé, recommencer à l'étape I.
 
-**On gagne à tous les coups** car on ne retient que les coups gagnants. En voulant optimiser les coups gagnants, **le joueur commence à perdre contre lui-même...**
+**On gagne à tous les coups** car on ne retient que les coups gagnants. En voulant optimiser intuitivement les coups gagnants, **le joueur commence à gagner de moins en moins**. Le besoin d'une méthode s'impose.
 
 ## Probabilités et Statistiques
 
@@ -16,16 +16,19 @@ _"On ne prend que ce que l'on aime."_
 **L'épaisseur de la tranche fait office de 3ème paramètre.**
 ```
 Soit A le pourcentage de chance que la pièce tombe sur la tranche.
-Tranche: A%
-non-Tranche: 100% - A%
-     ├ Pile:50%
-     └─ Face:50%
+Probabilité: 100%
+    ├─ Tranche: A%
+    └─ non-Tranche: 100% - A%
+           ├─ Pile: (100% - A%) / 2
+           └─ Face: (100% - A%) / 2
+
+Probabilité non-Tranche: 100%
+    ├─ Pile: 50%
+    └─ Face: 50%
 ```
 * **Si** l'épaisseur est _élevée_, **les probabilités** vont vers la tranche.
-* **Si** l'épaisseur est _faible_, **les statistiques** vont vers une probabilité **pile OU face**.
-* * **Si** les **probabilités** du pile **OU** face **ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. **Dans ce jeu, la pièce est probablement truquée**...
-
-> **Observation:** La présence de Conditionnelle **Si** implique une temporalité. Une temporalité implique un Contexte en transformation. Ici un lancé de pièce.
+* **Si** l'épaisseur est _faible_, **les probabilités** vont vers **les statistiques** _**pile ou face**_.
+> **Si** les **probabilités** du pile **OU** face **ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. Dans ce jeu, **la pièce est probablement truquée**...
 
 **Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.**
 
@@ -34,6 +37,8 @@ non-Tranche: 100% - A%
 > 2 joueurs: A et B. Deux commandes: Attaquer et fuir.
   
 Le jeu du Chat et de la Sourie est un jeu territorial ou la sourie n'est chassée que dans un périmètre donné.
+  
+4 combinaisons possibles dont 2 sont _jouables_.
 * Le chat (A) Attaque la sourie (B) qui fuit le chat.
 * Le chat (A) Attaque la sourie (B) qui Attaque le chat.
 * ~~Le chat (A) fuit la sourie (B) qui Attaque le chat.~~
@@ -43,8 +48,16 @@ Quand le chat (A) gagne, les équipes s'inversent.
 
 ## Trinôme (33)
 ### Le jeu du Chat et de la Sourie et du Fromage
-> 2 joueurs et un objectif commun. 2 commandes Attaquer, défendre.
-Le jeu du Chat et de la Sourie et du Fromage
+> 2 joueurs A et B et un objectif commun C. 2 commandes Attaquer, défendre.
+  
+6 combinaisons dont 3 sont _jouables_. 
+
+* Le chat (A) Attaque la sourie (B) qui Attaque le fromage (C).
+* Le chat (A) Attaque la sourie (B) qui Défend le fromage (C).
+* ~~Le chat (A) Défend la sourie (B) qui Défend le fromage (C).~~
+* ~~Le chat (A) Défend la sourie (B) qui Attaque le fromage (C).~~
+* ~~Le chat (A) Attaque le fromage (C) qui est Défendu par la sourie (B).~~
+* Le chat (A) Défend le fromage (C) qui est Attaqué par la sourie (B).
 
 
 ## Quadrinôme
@@ -166,6 +179,7 @@ Jeu de Piste.
 > * * l'homme qui à vu
 > * * * l'homme qui à vu 
 > * * * * l'homme qui à vu l'ours => [**Carabistouille**](https://www.google.com/search?q=carabistouille&sxsrf=APwXEdeRfAinGstathYp53r3H4HR96qkqw%3A1686330863224&ei=712DZKenDeaRkdUP3JanGA&ved=0ahUKEwjn2s2A2Lb_AhXmSKQEHVzLCQMQ4dUDCBA&uact=5&oq=carabistouille&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzINCAAQgAQQsQMQRhD5ATIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIjCAAQgAQQsQMQRhD5ARCXBRCMBRDdBBBGEPQDEPUDEPYDGAI6DwgAEIoFELADEEMQRhD5AToKCAAQigUQsAMQQzoICAAQgAQQsAM6CgguEIAEELADEAo6CggAEIAEELADEAo6DwguEIAEEMgDELADEAoYAToVCC4QgAQQxwEQrwEQyAMQsAMQChgBOiUIABCKBRCwAxBDEEYQ-QEQlwUQjAUQ3QQQRhD0AxD1AxD2AxgCOiMIABCABBCxAxBGEPkBEJcFEIwFEN0EEEYQ9AMQ9QMQ9gMYAkoECEEYAVC3BFi3BGC2C2gBcAB4AIABVIgBVJIBATGYAQCgAQHAAQHIARLaAQYIARABGAjaAQYIAhABGBM&sclient=gws-wiz-serp)
+
 > * **L'homme qui à vu**
 > * * l'homme qui à vu 
 > * * * l'homme qui à vu 
@@ -190,7 +204,9 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 ***
 
 # Le Jeu de la Guerre
-> Jeux à somme nulle. Le **Jeu de la Guerre** est un jeu qui commence contre **Soi-même** et fini avec la **vitrification** de la Planète Terre.
+> Jeux à somme nulle.
+  
+Le **Jeu de la Guerre** est un jeu qui commence contre **Soi-même** et fini avec la **vitrification** de la Planète Terre.
   
 La partie s'arrête quand il n'y a plus de joueurs, quand le déséquilibre est totale, que tout est détruit.
 ## Deux Equipes, 3 Groupes
@@ -203,5 +219,8 @@ Le groupe C = non-(A et B), représente tout les autres éléments n'étant pas 
 **Le référentiel est donné au groupe C**
 
 ## la Guerre de Culture contre Nature
-> Jeux à somme non nulle. Aucune coopération entre Culture et Nature mais comme Culture émerge de Nature. Nature protège Culture en se défendant.
+> Jeux à somme non nulle.
+  
 Culture **attaque** Nature et Nature **défend** Nature.
+  
+Aucune coopération entre Culture et Nature mais comme Culture émerge de Nature et que Nature défend Nature, Nature attaque tout ce qui n'est pas Nature en Culture.
