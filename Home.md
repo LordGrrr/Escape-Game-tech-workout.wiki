@@ -52,7 +52,10 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
   
 **Le Support c'est Soi-même.**
 
-## Environnements
+La réduction conceptuelle est le processus précèdent l'émergence d'un concept, d'une structure cognitive issu d'un raisonnement intellectuel (cheminement entre sensations et langage).
+Elle combine à la fois physiologie et expérience du vécu.
+
+## Environnements & Terrains
 * **Culture:** Végétal et Social
 * **Lecture Générationnelle:** A partir de 20 ans et par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 51 ans (>200 saisons).
 * **Collectif, Groupe, Troupe, Couple, Individu:** [Géométrie relationnelle vivante](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#d%C3%A9cagone-de-trigramme-relationnel) alias [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit).
