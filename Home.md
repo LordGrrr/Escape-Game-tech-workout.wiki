@@ -67,28 +67,29 @@ _A chacun son tempo_
 ### II. Vecteur Actif
 **Stream Blanc.** Cheminement par Construction, itérations, intellect.
   
-### III. Vecteur Volonté
-Vecteur **Volonté** est égale à Passif **inter** Actif.
-  
-**Stream Trico(Stream Noir,Stream Blanc)**. Cheminement par intuition.
-### IV. Vecteur d'Entrée
+### III. Vecteur d'Entrée
 **Stream Transparent.**
   
 Stream Sensoriel
-### V. Vecteur de Sortie
+### IV. Vecteur de Sortie
 **Stream Rouge.**
   
 Stream Moteur
 ## Champs Résultants
-Le Champs **Sensationnel**.
-
-* **Sensational** Field  est égale à un mixe **union** de:
+Le Champs **Volonté**
+ 
+Stream **Volonté** est égale à Passif **inter** Actif.
+  
+Le Champs **Sensationnel**:
+* **Sensationnel** Field  est égale à un mixe **union** de:
 * * **inter** Stream Transparent **Sans** Volonté
+* * **inter** Stream Volonté **Sans** Stream Transparent
 * * **inter** Stream Rouge **Sans** Volonté
-* * **inter** Stream-C: Volonté **Sans** Stream Transparent
-* * **inter** Stream-D: Volonté **Sans** Stream Rouge
+* * **inter** Stream Volonté **Sans** Stream Rouge
 
-***
+## L'Holo-sphère et la Chrono-sphère
+Tous ces champs nourrissent l'Holo-sphère et la Chrono-sphère.
+
 ## Les Programmes de la Nature
 Bébé est pure affecte, pure rémanence, pure psyché. **Conscience** émerge au fil des empreintes vécues. Au fil des variations aussi bien de températures, d'environnements sonores, de chaleur visuelle que d'affecte à travers les relations Humaines à commencer par et avec Maman.
   
