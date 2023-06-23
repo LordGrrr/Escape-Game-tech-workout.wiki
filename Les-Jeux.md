@@ -1,44 +1,42 @@
-# Les Équipes
-## Binôme **(22)**
-**2** éléments dans **deux** configurations sur **quatre**
+# First-Game
+## Probabilités et Statistiques
+### Pile ou face.
+_"On ne prend que ce que l'on aime."_
+
+* I. Choisir pile ou face.
+* II. Attendre le résultat voulu.
+
+**On gagne à tous les coups car on ne retient que les coups gagnants. En voulant optimiser les coups gagnants, le joueur commence à perdre contre lui-même...**
+
+### Pile ou Face ou la Tranche
+**L'épaisseur de la tranche fait office d'inconnue.**
+  
+
+* **Si** l'épaisseur est _élévée_, **les probabilités** vont vers la tranche.
+* **Si** l'épaisseur est _faible_, **les statistiques** vont vers une probabilité pile **OU** face.
+* * **Si** les **probabilités** du pile **OU** face **ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. **Dans ce jeu, la pièce est probablement truquée**...
+
+> **Observation:** La présence de Conditionnelle **Si** implique une temporalité. Une temporalité implique un Contexte en transformation.
+
+**Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.**
+
+## Binôme (22)
 ### Le jeu du Chat et de la Sourie
-Exemple pour un ensemble de deux protagonistes [A, B] avec un set de deux fonctions [chat (+), sourie (-)]:
+> 2 joueurs: A et B. Deux commandes: Attaquer et fuir.
   
-**Point de vue de A:**
-* A est le chat, B est la souris.
-> Les compétences sont A > B.
-* A est la sourie, B est le chat.
-> Les compétences sont A < B.
-  
-**Point de vue de B:**
-* B est la sourie, A est le chat.
-> Les compétences sont B < A
-* B est le chat, A est la sourie.
-> Les compétences sont B > A
- 
+Le jeu du Chat et de la Sourie est un jeu territorial ou la sourie n'est chassée que dans un périmètre donné.
+* Le chat (A) Attaque la sourie (B) qui fuit le chat.
+* Le chat (A) Attaque la sourie (B) qui Attaque le chat.
+* ~~Le chat (A) fuit la sourie (B) qui Attaque le chat.~~
+* ~~Le chat (A) fuit la sourie (B) qui fuit le chat.~~
+
+Quand le chat (A) gagne, les équipes s'inversent.
+
 ## Trinôme (33)
-**3** éléments dans **trois** configurations sur **six**.
 ### Le jeu du Chat et de la Sourie et du Fromage
- 
-Exemple pour un ensemble de trois protagonistes [A, B, C] avec un set de trois fonctions [chat (++), sourie (+), fromage (-)]:
-  
-**A est le chat:**
-* A est le chat, B est la souris et C est le fromage.
-> Les compétences sont A > B > C.
-* A est le chat, C est la souris et B est le fromage.
-> Les compétences sont A > C > B.
- 
-**B est le chat:**
-* B est le chat, A est la souris et C est le fromage.
-> Les compétences sont B > A > C
-* B est le chat, C est la souris et D est le fromage.
-> Les compétences sont B > C > D
-  
-**C est le chat:**
-* C est le chat, A est la souris et B est le fromage.
-> Les compétences sont C > A > B
-* C est le chat, B est la souris et A est le fromage.
-> Les compétences sont C > B > A
+> 2 joueurs et un objectif commun. 2 commandes Attaquer, défendre.
+Le jeu du Chat et de la Sourie et du Fromage
+
 
 ## Quadrinôme
 ### 2 vs 2 ou 1 vs 3
@@ -68,27 +66,8 @@ _Mise en relation pouvant se représenter géométriquement autour d'un cercle. 
 Porte d'entrée de l'Escape-Game
 
 ***
-# First-Game
-## Probabilités et Statistiques
-### Pile ou face.
-_"On ne prend que ce que l'on aime."_
 
-* I. Choisir pile ou face.
-* II. Attendre le résultat voulu.
 
-**On gagne à tous les coups car on ne retient que les coups gagnants. En voulant optimiser les coups gagnants, le joueur commence à perdre contre lui-même...**
-
-### Pile ou Face ou la Tranche
-**L'épaisseur de la tranche fait office d'inconnue.**
-  
-
-* **Si** l'épaisseur est _élévée_, **les probabilités** vont vers la tranche.
-* **Si** l'épaisseur est _faible_, **les statistiques** vont vers une probabilité pile **OU** face.
-* * **Si** les **probabilités** du pile **OU** face **ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. **Dans ce jeu, la pièce est probablement truquée**...
-
-> **Observation:** La présence de Conditionnelle **Si** implique une temporalité. Une temporalité implique un Contexte en transformation (de l'étape Avant à l'étape Maintenant).
-
-## Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.
 ***
 # La Navigation
 ## Navigation affective
@@ -202,8 +181,9 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 ***
 
 # Le Jeu de la Guerre
-> Jeux à somme nulle. La partie s'arrête quand il n'y a plus de joueurs, quand le déséquilibre est totale, que tout est détruit.
-Le **Jeu de la Guerre** est un jeu qui commence contre **Soi-même** et fini avec la **vitrification** de la Planète Terre.
+> Jeux à somme nulle. Le **Jeu de la Guerre** est un jeu qui commence contre **Soi-même** et fini avec la **vitrification** de la Planète Terre.
+  
+La partie s'arrête quand il n'y a plus de joueurs, quand le déséquilibre est totale, que tout est détruit.
 ## Deux Equipes, 3 Groupes
 ### A et B, _les équipes adverses_
 * Ensemble de deux groupes dans le jeu, A et B
