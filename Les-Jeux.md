@@ -202,6 +202,7 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 ***
 
 # Le Jeu de la Guerre
+> Jeux à somme nulle. La partie s'arrête quand il n'y a plus de joueurs, quand le déséquilibre est totale, que tout est détruit.
 Le **Jeu de la Guerre** est un jeu qui commence contre **Soi-même** et fini avec la **vitrification** de la Planète Terre.
 ## Deux Equipes, 3 Groupes
 ### A et B, _les équipes adverses_
@@ -213,4 +214,5 @@ Le groupe C = non-(A et B), représente tout les autres éléments n'étant pas 
 **Le référentiel est donné au groupe C**
 
 ## la Guerre de Culture contre Nature
+> Jeux à somme non nulle. Aucune coopération entre Culture et Nature mais comme Culture émerge de Nature. Nature protège Culture en se défendant.
 Culture **attaque** Nature et Nature **défend** Nature.
