@@ -15,20 +15,24 @@ _"On ne prend que ce que l'on aime."_
 ### Pile ou Face ou la Tranche
 **L'épaisseur de la tranche fait office de 3ème paramètre.**
 ```
-Soit A le pourcentage de chance que la pièce tombe sur la tranche.
-Probabilité: 100%
-    ├─ Tranche: A%
-    └─ non-Tranche: 100% - A%
-           ├─ Pile: (100% - A%) / 2
-           └─ Face: (100% - A%) / 2
+Les Statistiques pour que ce soit pile ou face sont de 50/50.
 
 Probabilité non-Tranche: 100%
     ├─ Pile: 50%
     └─ Face: 50%
+
+Soit x le pourcentage de chance que la pièce tombe sur la tranche.
+
+Probabilité: 100%
+    ├─ Tranche: x%
+    └─ non-Tranche: 100% - x%
+           ├─ Pile: (100% - x%) / 2
+           └─ Face: (100% - x%) / 2
+
 ```
 * **Si** l'épaisseur est _élevée_, **les probabilités** vont vers la tranche.
 * **Si** l'épaisseur est _faible_, **les probabilités** vont vers **les statistiques** _**pile ou face**_.
-> **Si** les **probabilités** du pile **OU** face **ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. Dans ce jeu, **la pièce est probablement truquée**...
+> **Si** les **probabilités** du **pile ou face ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. **La pièce est probablement truquée**.
 
 **Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.**
 
