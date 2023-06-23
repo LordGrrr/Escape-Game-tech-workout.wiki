@@ -1,22 +1,31 @@
 # First-Game
-## Probabilités et Statistiques
-### Pile ou face.
+## Le Hasard
+### Le Solo Bingo.
 _"On ne prend que ce que l'on aime."_
 
-* I. Choisir pile ou face.
-* II. Attendre le résultat voulu.
+* I. Choisir ses numéros.
+* II. Attendre le résultat correspondant.
 
-**On gagne à tous les coups car on ne retient que les coups gagnants. En voulant optimiser les coups gagnants, le joueur commence à perdre contre lui-même...**
+**On gagne à tous les coups** car on ne retient que les coups gagnants. En voulant optimiser les coups gagnants, **le joueur commence à perdre contre lui-même...**
+
+## Probabilités et Statistiques
+
+
 
 ### Pile ou Face ou la Tranche
-**L'épaisseur de la tranche fait office d'inconnue.**
-  
-
-* **Si** l'épaisseur est _élévée_, **les probabilités** vont vers la tranche.
-* **Si** l'épaisseur est _faible_, **les statistiques** vont vers une probabilité pile **OU** face.
+**L'épaisseur de la tranche fait office de 3ème paramètre.**
+```
+Soit A le pourcentage de chance que la pièce tombe sur la tranche.
+Tranche: A%
+non-Tranche: 100% - A%
+     ├ Pile:50%
+     └─ Face:50%
+```
+* **Si** l'épaisseur est _élevée_, **les probabilités** vont vers la tranche.
+* **Si** l'épaisseur est _faible_, **les statistiques** vont vers une probabilité **pile OU face**.
 * * **Si** les **probabilités** du pile **OU** face **ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. **Dans ce jeu, la pièce est probablement truquée**...
 
-> **Observation:** La présence de Conditionnelle **Si** implique une temporalité. Une temporalité implique un Contexte en transformation.
+> **Observation:** La présence de Conditionnelle **Si** implique une temporalité. Une temporalité implique un Contexte en transformation. Ici un lancé de pièce.
 
 **Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.**
 
