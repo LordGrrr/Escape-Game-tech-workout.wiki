@@ -1,5 +1,43 @@
 # First-Game
-## Le Hasard
+
+## Probabilités et Statistiques
+### La mesure du Hasard 
+**Les Statistiques** exprimer la **mesure** de **paramètres échantillonnés**.
+  
+**Les Probabilités** offre une **lecture** quand aux **données quantifier**.
+  
+
+
+### Pile ou Face
+> Les Statistiques pour que ce soit pile ou face sont de 50% pour pile et 50% pour face. Une chance sur 2 (1/2).
+```
+Probabilité: 100%
+    ├─ Pile: 50%
+    └─ Face: 50%
+```
+> **Si** les **statistiques ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. **La pièce est probablement truquée**.
+
+### Pile ou Face ou la Tranche
+> L'épaisseur de la tranche fait office de 3ème paramètre.
+```
+Probabilité non-Tranche: 100%
+    ├─ Pile: 50%
+    └─ Face: 50%
+
+Soit x le pourcentage de chance que la pièce tombe sur la tranche.
+
+Probabilité: 100%
+    ├─ Tranche: x%
+    └─ non-Tranche: 100% - x%
+           ├─ Pile: (100% - x%) / 2
+           └─ Face: (100% - x%) / 2
+```
+Si l'épaisseur est élevée, les probabilités vont vers la tranche.
+  
+Si l'épaisseur est faible, les probabilités vont vers les statistiques pile ou face.
+
+
+Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.
 ### Le Trèfle à 4 feuilles
 _"On ne prend que ce que l'on aime."_
 
@@ -18,46 +56,22 @@ La découverte d'un lieu, de son détail, donc de son histoire, par les traces d
 En cherchant une chose après une autre, le joueur tisse un fils d'histoire dans son environnement de recherche. Au fur et à mesure, les choses et autres se combinent vers Conscience jusqu'à leur **intégration physiologique** sous la sensation d'une **réduction conceptuelle**, d'une **Synthèse**.
 ### Le joueur à juste appris à voir
  Alors le jeu cesse et **le joueur devient Observateur**.
-## Probabilités et Statistiques
 
-
-
-### Pile ou Face ou la Tranche
-**L'épaisseur de la tranche fait office de 3ème paramètre.**
+# Diagramme Scalaire
 ```
-Les Statistiques pour que ce soit pile ou face sont de 50/50.
+Iteration-mode: 22
 
-Probabilité non-Tranche: 100%
-    ├─ Pile: 50%
-    └─ Face: 50%
-
-Soit x le pourcentage de chance que la pièce tombe sur la tranche.
-
-Probabilité: 100%
-    ├─ Tranche: x%
-    └─ non-Tranche: 100% - x%
-           ├─ Pile: (100% - x%) / 2
-           └─ Face: (100% - x%) / 2
-
-```
-* **Si** l'épaisseur est _élevée_, **les probabilités** vont vers la tranche.
-* **Si** l'épaisseur est _faible_, **les probabilités** vont vers **les statistiques** _**pile ou face**_.
-> **Si** les **probabilités** du **pile ou face ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. **La pièce est probablement truquée**.
-
-**Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.**
-
-## Binôme de joueurs et de Commandes (22)
-## Commandes
-```
-
-Commandes 
-  ├─ (+1)
-  │    ├─ Attaquer
-  │    └─ Prendre
-  └─ (-1)
-       └─ défendre
-             ├─ Se cacher
-             └─ Fuir
+Game-Set:
+  ├─ Players
+  │    ├─ A
+  │    └─ B
+  └─ Actions 
+       ├─ (+1)
+       │    ├─ Attaquer
+       │    └─ Prendre
+       └─ (-1)
+           ├─ Se cacher
+           └─ Fuir
 ```
 ### Le jeu du Chat et de la Sourie
 Le jeu du Chat et de la Sourie est un jeu territorial ou la sourie n'est chassée que dans un périmètre donné.
