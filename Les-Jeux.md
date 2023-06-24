@@ -8,8 +8,16 @@ _"On ne prend que ce que l'on aime."_
 
 **On trouve à tous les coups** car se n'est qu'une question de patience. En voulant optimiser intuitivement les coups gagnants, **le joueur commence à perdre de plus en plus** patience. Le besoin d'une méthode s'impose.
 # Le jeu de la Solution
+> Tourisme dit _**éclairer**_.
+  
+La découverte d'un lieu, de son détail, donc de son histoire, par les traces du Présent.
+
 ## Tout était présent depuis le début
+> Découverte de l'environnement par le cheminement.
+  
+En cherchant une chose après une autre, le joueur tisse un fils d'histoire dans son environnement de recherche. Au fur et à mesure, les choses et autres se combinent vers Conscience jusqu'à leur **intégration physiologique** sous la sensation d'une **réduction conceptuelle**, d'une **Synthèse**.
 ### Le joueur à juste appris à voir
+ Alors le jeu cesse et **le joueur devient Observateur**.
 ## Probabilités et Statistiques
 
 
