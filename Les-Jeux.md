@@ -6,8 +6,10 @@ _"On ne prend que ce que l'on aime."_
 * I. Chercher un trèfle à 4 feuilles là ou il y a des trèfles.
 * II. Quand un trèfles à 4 feuilles est trouvé, recommencer à l'étape I.
 
-**On gagne à tous les coups** car on ne retient que les coups gagnants. En voulant optimiser intuitivement les coups gagnants, **le joueur commence à gagner de moins en moins**. Le besoin d'une méthode s'impose.
-
+**On trouve à tous les coups** car se n'est qu'une question de patience. En voulant optimiser intuitivement les coups gagnants, **le joueur commence à perdre de plus en plus** patience. Le besoin d'une méthode s'impose.
+# Le jeu de la Solution
+## Tout était présent depuis le début
+### Le joueur à juste appris à voir
 ## Probabilités et Statistiques
 
 
@@ -36,11 +38,24 @@ Probabilité: 100%
 
 **Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.**
 
-## Binôme (22)
+## Binôme de joueurs et de Commandes (22)
+## Commandes
+```
+
+Commandes 
+  ├─ (+1)
+  │    ├─ Attaquer
+  │    └─ Prendre
+  └─ (-1)
+       └─ défendre
+             ├─ Se cacher
+             └─ Fuir
+```
 ### Le jeu du Chat et de la Sourie
-> 2 joueurs: A et B. Deux commandes: Attaquer et fuir.
-  
 Le jeu du Chat et de la Sourie est un jeu territorial ou la sourie n'est chassée que dans un périmètre donné.
+> 2 joueurs A et B.
+  
+
   
 4 combinaisons possibles dont 2 sont _jouables_.
 * Le chat (A) Attaque la sourie (B) qui fuit le chat.
@@ -50,18 +65,28 @@ Le jeu du Chat et de la Sourie est un jeu territorial ou la sourie n'est chassé
 
 Quand le chat (A) gagne, les équipes s'inversent.
 
-## Trinôme (33)
+## Trinôme (22)
 ### Le jeu du Chat et de la Sourie et du Fromage
-> 2 joueurs A et B et un objectif commun C. 2 commandes Attaquer, défendre.
-  
+> 2 joueurs A et B et un référenciel commun C. 
+```
+C est non-joueur
+Commandes 
+  ├─ (+1)
+  │    ├─ Attaquer
+  │    └─ Prendre
+  └─ (-1)
+       ├─ défendre
+       └─ Fuir
+
+```
+
 6 combinaisons dont 3 sont _jouables_. 
 
-* Le chat (A) Attaque la sourie (B) qui Attaque le fromage (C).
+* Le chat (A) Attaque la sourie (B) qui  Prendre le fromage (C).
+* Le chat (A) Défendre la sourie (B) qui Prendre le fromage (C).
 * Le chat (A) Attaque la sourie (B) qui Défend le fromage (C).
 * ~~Le chat (A) Défend la sourie (B) qui Défend le fromage (C).~~
 * ~~Le chat (A) Défend la sourie (B) qui Attaque le fromage (C).~~
-* ~~Le chat (A) Attaque le fromage (C) qui est Défendu par la sourie (B).~~
-* Le chat (A) Défend le fromage (C) qui est Attaqué par la sourie (B).
 
 
 ## Quadrinôme
