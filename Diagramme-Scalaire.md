@@ -1,6 +1,13 @@
 ```
 (number):Iteration code
 
+Example of a (11) structure: 
+Seed 0
+  └─ Element 1/1
+       └─ Element 1/1
+            └─ Element 1/1
+                 └─ Element 1/1
+
 Example of a (12) structure (alias Fibonacci): 
 Seed 0
   └─ Element 1/1
