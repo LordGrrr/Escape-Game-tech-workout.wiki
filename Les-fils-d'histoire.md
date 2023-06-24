@@ -1,17 +1,20 @@
-## ["Une preuve est une histoire"](https://inria.hal.science/hal-01333581)
+## [_"Une preuve est une histoire"_](https://inria.hal.science/hal-01333581)
 [Maître de Conférences](http://cedric.cnam.fr/lab/en/author/courtieu/) - [Pierre Courtieu](http://cedric.cnam.fr/~courtiep/index.fr.html)
 ***
 # Time-Linking et Time-Binding
 > **Time-Linking** est _conscient_ et **Time-Binding** est _physiologie_.
   
-Partant du principe que **Conscience** est de **Nature Versatile** (Électromagnétisme et Supra-conductivité) et que** Physiologie** de **Nature Structurelle** (Division Cellulaire).
+Partant du principe que **Conscience** est de **Nature Versatile** (Chimie Supra-conductive et électromagnétisme) et que **Physiologie** est de **Nature Structurelle** (Division Cellulaire).
 
-La support mémoriel du Vivant est Quadruple:
-* Le Vivant lui-même.
-* La Matière. Solide, Liquide, Gazeux.
-* L'Holo-Sphère
-* Et la Chrono-Sphère.
-## Fils Temporels et Trame Générationnelle
+La support mémoriel du Vivant est Quadruple #122:
+* Réel
+* * Exogène
+* * * Le Vivant lui-même. **La Biologie**.
+* * * La Matière. Solide, Liquide, Gazeux.
+* * Endogène
+* * * L'Holo-Sphère
+*  * * Et la Chrono-Sphère.
+## Les Tricos
 ### les Fils Temporels
 * Fil noir: **le Privé**, l'Intime, l'affect.
 * Fil transparent: **L'Espace**, le Réel, la Résultante. Ce que l'on constate.
@@ -22,12 +25,9 @@ La support mémoriel du Vivant est Quadruple:
 Le fil rose est enrobé de noir par l'affect. Ce sont **les Structures du Pathos**.
   
 ![image-noir-rose](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/7388c1b4-60da-44a9-a8b4-3cffbdbc3da5)
-
-
+## _Le Trico_
 ### Trame Générationnelle
-L'ensemble des fils forment une Trame plus ou moins dense répartie à travers les Générations.
-  
-L'ainesse représente un ensemble **Invariant** ou l'_information_ est **Versatile**. Alors que la jeunesse est plus de l'ordre du **Fluctuant** ou l'_information_ est **Pérenne**.
+
 ## Les Artefacts
 > Objets manufacturés de la main de l'humain permettant une **extension mémorielle** de soi-même, donc, au-delà de soi-même indépendamment d'une autre chaire que la sienne.
   
