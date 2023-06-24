@@ -5,22 +5,33 @@ Example of a (12) structure (alias Fibonacci):
 Seed 0
   └─ Element 1/1
        ├─ Element 1/2
-       │    └─ Element 1/1
-       │         ├─ Element 1/2
-       │         │    └─ Element 1/1
-       │         └─ Element 2/2
+       │    ├─ Element 1/2
+       │    │    ├─ Element 1/2
+       │    │    └─ Element 2/2
+       │    └─ Element 2/2
+       │         └─ Element 1/1
        └─ Element 2/2
             └─ Element 1/1
+                 ├─ Element 1/2
+                 └─ Element 2/2
 
 
 Example of a (22) structure: 
 Seed 0 
   ├─ Element 1/2
   │    ├─ Element 1/2
+  │    │    ├─ Element 1/2
+  │    │    └─ Element 2/2
   │    └─ Element 2/2
+  │         ├─ Element 1/2
+  │         └─ Element 2/2
   └─ Element 2/2
        ├─ Element 1/2
+       │    ├─ Element 1/2
+       │    └─ Element 2/2
        └─ Element 2/2
+            ├─ Element 1/2
+            └─ Element 2/2
 
 Example of a (42) structure: 
 Seed 0
