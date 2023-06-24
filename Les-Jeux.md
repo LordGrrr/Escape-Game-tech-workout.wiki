@@ -57,22 +57,7 @@ En cherchant une chose après une autre, le joueur tisse un fils d'histoire dans
 ### Le joueur à juste appris à voir
  Alors le jeu cesse et **le joueur devient Observateur**.
 
-# Diagramme Scalaire
-```
-Iteration-mode: \22
-code structure: #122
-Game-Set:
-  ├─ Players
-  │    ├─ A
-  │    └─ B
-  └─ Actions 
-       ├─ (+1)
-       │    ├─ Attaquer
-       │    └─ Prendre
-       └─ (-1)
-           ├─ Se cacher
-           └─ Fuir
-```
+
 ### Le jeu du Chat et de la Sourie
 Le jeu du Chat et de la Sourie est un jeu territorial ou la sourie n'est chassée que dans un périmètre donné.
 > 2 joueurs A et B.
