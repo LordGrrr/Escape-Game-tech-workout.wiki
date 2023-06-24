@@ -46,10 +46,24 @@ Seed 0
   │         └─ Element 2/2
   ├─ Element 2/4
   │    ├─ Element 1/2
+  │    │    ├─ Element 1/4
+  │    │    ├─ Element 2/4
+  │    │    ├─ Element 3/4
+  │    │    └─ Element 4/4
   │    └─ Element 2/2
+  │         ├─ Element 1/2
+  │         └─ Element 2/2
   ├─ Element 3/4
   │    ├─ Element 1/2
+  │    │    ├─ Element 1/4
+  │    │    ├─ Element 2/4
+  │    │    ├─ Element 3/4
+  │    │    └─ Element 4/4
   │    └─ Element 2/2
+  │         ├─ Element 1/4
+  │         ├─ Element 2/4
+  │         ├─ Element 3/4
+  │         └─ Element 4/4
   └─ Element 4/4
        ├─ Element 1/2
        │    ├─ Element 1/4
@@ -57,19 +71,48 @@ Seed 0
        │    ├─ Element 3/4
        │    └─ Element 4/4
        └─ Element 2/2
+            ├─ Element 1/2
+            └─ Element 2/2
 
 Example of a (33) structure: 
 Seed 0
   ├─ Element 1/3
   │    ├─ Element 1/3
+  │    │    ├─ Element 1/3
+  │    │    ├─ Element 2/3
+  │    │    └─ Element 3/3
   │    ├─ Element 2/3
+  │    │    ├─ Element 1/3
+  │    │    ├─ Element 2/3
+  │    │    └─ Element 3/3
   │    └─ Element 3/3
+  │    │    ├─ Element 1/3
+  │    │    ├─ Element 2/3
+  │    │    └─ Element 3/3
   ├─ Element 2/3
   │    ├─ Element 1/2
+  │    │    ├─ Element 1/3
+  │    │    ├─ Element 2/3
+  │    │    └─ Element 3/3
   │    ├─ Element 2/3
+  │    │    ├─ Element 1/3
+  │    │    ├─ Element 2/3
+  │    │    └─ Element 3/3
   │    └─ Element 3/3
+  │         ├─ Element 1/3
+  │         ├─ Element 2/3
+  │         └─ Element 3/3
   └─ Element 3/3
        ├─ Element 1/3
+       │    ├─ Element 1/3
+       │    ├─ Element 2/3
+       │    └─ Element 3/3
        ├─ Element 2/3
+       │    ├─ Element 1/3
+       │    ├─ Element 2/3
+       │    └─ Element 3/3
        └─ Element 3/3
+            ├─ Element 1/3
+            ├─ Element 2/3
+            └─ Element 3/3
 ```
