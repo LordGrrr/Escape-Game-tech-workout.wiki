@@ -59,8 +59,8 @@ En cherchant une chose après une autre, le joueur tisse un fils d'histoire dans
 
 # Diagramme Scalaire
 ```
-Iteration-mode: 22
-
+Iteration-mode: \22
+code structure: #122
 Game-Set:
   ├─ Players
   │    ├─ A
