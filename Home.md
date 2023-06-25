@@ -65,44 +65,7 @@ Elle combine à la fois physiologie et expérience du vécu.
 ###
 _A chacun son tempo_
 ***
-# II. Flux et Champs
-## Flux 
-Les Flux (Streams) sont des valeurs normées fluctuants entre -1.0f et +1.0f.
-## Champs
-Les Champs (Fields) sont une _zone tampon_ des Flux.
 
-## Les fils de Conscience
-### I. Vecteur Passif
-**Stream Noir.** [Cheminement Topologique](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-Core-Engine#les-configuration-polaris%C3%A9es). D'ordre Physiologie.
-  
-### II. Vecteur Actif
-**Stream Blanc.** Cheminement par Construction, itérations, intellect.
-  
-### III. Vecteur d'Entrée
-**Stream Transparent.**
-  
-Stream Sensoriel
-### IV. Vecteur de Sortie
-**Stream Rouge.**
-  
-Stream Moteur
-## Coefficient Volonté
-
-**Volonté** est égale à Passif / Actif.
-* Volonté vers -1.0f -> Inhibition
-* Volonté vers +1.0f -> Concentration sur une tâche de l'instant
-
-Le Coefficient Volonté nourri le **Stream Volonté**.
-
-## Le Champs **Sensationnel**:
-* **Sensationnel** Field  est égale à un mixe **union** de:
-* * **inter** Stream Transparent **Sans** Volonté
-* * **inter** Stream Volonté **Sans** Stream Transparent
-* * **inter** Stream Rouge **Sans** Volonté
-* * **inter** Stream Volonté **Sans** Stream Rouge
-
-## L'Holo-sphère et la Chrono-sphère
-Tous ces champs nourrissent l'Holo-sphère et la Chrono-sphère.
 
 ## Les Programmes de la Nature
 Bébé est pure affecte, pure rémanence, pure psyché. **Conscience** émerge au fil des empreintes vécues. Au fil des variations aussi bien de températures, d'environnements sonores, de chaleur visuelle que d'affecte à travers les relations Humaines à commencer par et avec Maman.
