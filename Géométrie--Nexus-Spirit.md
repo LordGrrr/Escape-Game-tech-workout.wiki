@@ -14,7 +14,7 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 
 > **_Observation de la Nature._**
 > * cf. _Segmentation taxonomique appliquée à la Botanique. Appliquée à un Contexte en transformation._
-# Mise en relation (Principe)
+# Mise en relation des Évenements
 ## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
 * Ordination **commutative**. Peut importe l'ordre dans lequel les éléments s'agrègent ensemble.
