@@ -68,7 +68,7 @@ _A chacun son tempo_
 
 ## Les fils de Conscience
 ### I. Vecteur Passif
-**Stream Noir.** [Cheminement Topologique](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-Core-Engine#les-configuration-polaris%C3%A9es), par la Physiologie.
+**Stream Noir.** [Cheminement Topologique](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-Core-Engine#les-configuration-polaris%C3%A9es). D'ordre Physiologie.
   
 ### II. Vecteur Actif
 **Stream Blanc.** Cheminement par Construction, itérations, intellect.
