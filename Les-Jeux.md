@@ -3,10 +3,8 @@
 **Les Statistiques** exprimer la **mesure** de **paramètres échantillonnés**.
   
 **Les Probabilités** offre une **lecture** quand aux **données quantifier**.
-  
-## First-Game
 
-### Pile ou Face
+## Pile ou Face
 Les Statistiques, pour que ce soit pile ou face, sont de 50% pour pile et 50% pour face. Soit une chance sur 2.
 ```
 Probabilité: 100%
@@ -15,7 +13,7 @@ Probabilité: 100%
 ```
 > **Si** les **statistiques ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. **La pièce est probablement truquée**.
 
-### Pile ou Face ou la Tranche
+## Pile ou Face ou la Tranche
 L'épaisseur de la tranche fait office de 3ème paramètre.
 ```
 Probabilité non-Tranche: 100%
@@ -36,44 +34,43 @@ Si l'épaisseur est faible, les probabilités vont vers les statistiques pile ou
 
 
 Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.
-### Le Trèfle à 4 feuilles
+## Le Trèfle à 4 feuilles
 _"On ne prend que ce que l'on aime."_
 
 * I. Chercher un trèfle à 4 feuilles là ou il y a des trèfles.
 * II. Quand un trèfles à 4 feuilles est trouvé, recommencer à l'étape I.
 
 **On trouve à tous les coups** car se n'est qu'une question de patience. En voulant optimiser intuitivement les coups gagnants, **le joueur commence à perdre de plus en plus** patience. Le besoin d'une méthode s'impose.
-# Le jeu de la Solution  
+## Le jeu de la Solution  
 La découverte d'un lieu, de son détail, donc de son histoire, par les traces du passé portées au Présent.
 
-## Tout était présent depuis le début
+### Tout était présent depuis le début
 > Découverte de l'environnement par le cheminement.
   
 En cherchant une chose après une autre, le joueur tisse un fils d'histoire dans son environnement de recherche. Au fur et à mesure, les choses et autres se combinent vers Conscience jusqu'à leur **intégration physiologique** sous la sensation d'une **réduction conceptuelle**, d'une **Synthèse**.
 ### Le joueur à juste appris à voir
  Alors le jeu cesse et **le joueur devient Observateur**.
-# Le jeu de l'Idiot
+## Le jeu de l'Idiot
 Le joueur est face à une complexité interactive totalement automatisé. Quoi qu'il fasse cela ne change Rien au développement.
 Seul ses sens sont nourris (Gratification).
 
 Le meilleur Score appartient à ceux qui se rendent compte que cela n'impact en rien le processus. Suivi par ceux qui se lasse le plus vite...
 
-### Le jeu du Chat et de la Sourie
+## Le jeu du Chat et de la Sourie
 Le jeu du Chat et de la Sourie est un jeu territorial ou la sourie n'est chassée que dans un périmètre donné.
 > 2 joueurs A et B.
-  
-
-  
-4 combinaisons possibles dont 2 sont _jouables_.
-* Le chat (A) Attaque la sourie (B) qui fuit le chat.
-* Le chat (A) Attaque la sourie (B) qui Attaque le chat.
-* ~~Le chat (A) fuit la sourie (B) qui Attaque le chat.~~
-* ~~Le chat (A) fuit la sourie (B) qui fuit le chat.~~
-
+```
+Commandes 
+  ├─ (+1)
+  │    └─ Chat
+  │         └─ Attaquer la Sourie
+  └─ (-1)
+       └─ Sourie
+            └─ Fuir le Chat
+```  
 Quand le chat (A) gagne, les équipes s'inversent.
 
-## Trinôme (22)
-### Le jeu du Chat et de la Sourie et du Fromage
+## Le jeu du Chat et de la Sourie et du Fromage
 > 2 joueurs A et B et un référenciel commun C. 
 ```
 C est non-joueur
@@ -88,25 +85,8 @@ Commandes
        │    └─ Défendre le fromage
        └─ Sourie
             └─ Fuir le Chat
-
 ```
 
-6 combinaisons dont 3 sont _jouables_. 
-
-* Le chat (A) Attaque la sourie (B) qui  Prendre le fromage (C).
-* Le chat (A) Défendre la sourie (B) qui Prendre le fromage (C).
-* Le chat (A) Attaque la sourie (B) qui Défend le fromage (C).
-* ~~Le chat (A) Défend la sourie (B) qui Défend le fromage (C).~~
-* ~~Le chat (A) Défend la sourie (B) qui Attaque le fromage (C).~~
-
-
-## Quadrinôme
-### 2 vs 2 ou 1 vs 3
-Ensemble de 2 binômes:
-* 2 unités et un binôme **[22]**. Sync temps/espace, dit parallèle. Peut importe l'Ordination, la **Résultante** est la même. **Tchou-Tchou-le-petit-train.** _(La séquence issue est dite **Commutative**.)_
-* 1 unité et un trinôme **[13]**. aSync temps/espace, dit Causale. De l'Ordination dépend la **Résultante**. **Contexte, cas par cas.**_ (La séquence issue est dite **non-Commutative**.)_
-
-***
 
 # Les Cercles Relationnels
 ![cercles](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c3ee4576-f150-4ade-af47-094eaffb8273)
@@ -114,8 +94,8 @@ Ensemble de 2 binômes:
 _Mise en relation pouvant se représenter géométriquement autour d'un cercle. In facto, commence avec un minimum de Trois éléments._
 
 ### Premier Cercle
-**Confidentiel / Intime**
-> La fluctuassions des Invariants y est faible et amortie.
+**Famille, Intime**
+
 ### Deuxième Cercle
 **Relationnel / Privé**
 > 
