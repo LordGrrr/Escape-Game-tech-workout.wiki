@@ -5,10 +5,8 @@
 ***
 # Holographie Structurelle
 Structure se répétant dans la Construction, dans la Transformation.
-## Time-Linking et Time-Binding, 
-> **Time-Linking** passe par _Conscience_ et **Time-Binding** passe par _Physiologie_.
-Le support de Conscience est et reste Physiologie
-## Pourquoi la Structure (22)?
+
+## La Structure (22)
 > _1 vers 2 et de 2 vers 2._
   
 Parce qu'elle est **Symétrique** dans sa construction autant que dans sa lecture. Elle fonctionne par une segmentation binaire, ou dualiste et permet d'aller loin en profondeur structurelle tout en gardant un équilibre global pour les bipèdes bicéphale que nous sommes.
@@ -53,6 +51,8 @@ Le fil rose est enrobé de noir par l'affect. Ce sont **les Structures du Pathos
   
 ![image-noir-rose](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/7388c1b4-60da-44a9-a8b4-3cffbdbc3da5)
 
+## Time-Linking et Time-Binding, 
+> **Time-Linking** passe par le cheminement de _Conscience_ et **Time-Binding** est assuré par la _Physiologie_.
 
 # Les Artefacts
 > Objets manufacturés de la main de l'humain et/ou du Biologique, permettant une **extension mémorielle** de soi-même, donc, au-delà de soi-même indépendamment d'une autre chaire que la sienne ou celle d'un autre individu.
