@@ -208,7 +208,7 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 * ...
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même.
 
-## IV. Synthèse
+## V. Synthèse
 ### Intimité, Linking
 **Passe par Conscience** et est donc de l' ordre de l'interaction humaine, de la sophistication, de la Lucidité des sens. C.à.d. qui prédomine à la physiologie.
 > L'intimité est par définition une rémanence de combinaisons uniques accroché à **l'Unicitaire (individu, couple, trouple)**.
