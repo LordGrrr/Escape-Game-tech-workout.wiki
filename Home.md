@@ -1,5 +1,5 @@
 **WIKI UNDER CONSTRUCTION**
-# I. Escape Game
+# Escape Game
 [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
 
 _Par le cœur, agrégateur de saveur._
