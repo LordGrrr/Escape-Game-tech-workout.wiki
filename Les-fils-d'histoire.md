@@ -55,6 +55,6 @@ Le fil rose est enrobé de noir par l'affect. Ce sont **les Structures du Pathos
 
 
 # Les Artefacts
-> Objets manufacturés de la main de l'humain et/ou du Biologique, permettant une **extension mémorielle** de soi-même, donc, au-delà de soi-même indépendamment d'une autre chaire que la sienne.
+> Objets manufacturés de la main de l'humain et/ou du Biologique, permettant une **extension mémorielle** de soi-même, donc, au-delà de soi-même indépendamment d'une autre chaire que la sienne ou celle d'un autre individu.
   
 Dans l'Escape-Game, les Artefacts sont tels des _**"clous temporels"**_ du présent, servants de repères spatiales à la navigation des joueurs.
