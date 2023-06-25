@@ -19,7 +19,7 @@ _Partant du **Postulat**, que **Conscience** est de **Nature Imatériel** (Chimi
 
 ```
 Conscience
-  ├─ Immatériel
+  ├─ Immatériel, Psyché
   │    ├─ Versatile
   │    │    ├─ Chimie Supra-conductive
   │    │    └─ électromagnétisme
@@ -29,7 +29,7 @@ Conscience
   │         │    └─ La Chrono-Sphère.
   │         └─ Exogène
   │              ├─ Perception de l'environnement.
-  │              └─ Action musculaire.
+  │              └─ Action dans l'environnement par le musculaire.
   └─ Matériel, Système nerveux
        ├─ Primaire
        │    ├─ Cerveau
