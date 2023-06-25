@@ -213,7 +213,7 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 > L'intimité est par définition une rémanence de combinaisons uniques accroché à **l'Unicitaire (individu, couple, trouple)**.
 
 ### Relié, Binding
-**Passe par Physiologie** et est donc d'ordre accumulatif, additif, Naturel.
+**Est d'ordre Physiologie** et est donc d'ordre Naturel.
 Par définition, la résultante est organique donc la même pour tout le monde.
 > Warning: Attention aux Catalyseurs chimiques dit _de synthèse_ (lsd, mdma, ecstasy, anxiolytiques, amphétamines, ...). Cela peut amener à une perception **Uniforme**, là ou la **Nature** doit-être **Hétérogène** vers un équilibre **Homogène**. De plus, vous pouvez vous retrouvez littéralement **Greffé** à des individus **non-choisi**.
 ***
