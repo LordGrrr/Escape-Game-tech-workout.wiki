@@ -43,6 +43,7 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 * Ordination **mixte**. Mélange de séquences commutatives et non-commutatives.
 * * Ordination mixte avec une amorce commutative.
 * * Ordination mixte avec une amorce non-commutative.
+* * Ordination quelconque.
 
 ***
 
