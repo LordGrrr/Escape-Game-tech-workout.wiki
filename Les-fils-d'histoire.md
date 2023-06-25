@@ -37,7 +37,8 @@ Conscience
             └─ Proprioception
 ```
 
-## Les Tricos
+## Conscience, dit la _Tricoteuse_
+Conscience ne fait qu'une seule chose à la fois. Se faisant, elle engendre une multitudes de _fils_. Ce sont les **Fils Temporelles**.
 ### les Fils Temporels
 > Issu de l'Instant Présent.
 * Fil noir: **le Privé**, l'Intime, l'affect.
