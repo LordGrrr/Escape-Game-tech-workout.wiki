@@ -162,7 +162,7 @@ Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La
 > * **Protéger**, défendre, anticiper, agir, patienter.
 
 ## III. Par Conscience (fil blanc, _Tricos_)
-**Héritage Culturelle.** Dépend des conditions Initiales de départ.
+**Héritage Culturel.** Dépend des conditions Initiales de départ.
 
 Part de la **Famille** et se mélange dans **Ethos**.
 > _Personne ne choisi de naître._
