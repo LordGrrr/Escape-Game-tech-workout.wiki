@@ -12,7 +12,7 @@ _**Substances et attributs,**_ alias **rétro-ingénierie**
   
 _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont une substance commune._
 
->**Indice:** _Observation de la Nature._
+> **_Observation de la Nature._**
 > * cf. _Segmentation taxonomique appliquée à la Botanique. Appliquée à un Contexte en transformation._
 # Mise en relation (Principe)
 ## Ordination dans le tempo
