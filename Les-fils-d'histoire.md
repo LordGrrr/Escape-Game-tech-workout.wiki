@@ -12,7 +12,7 @@ Structure se répétant dans la Construction, dans la Transformation.
 Parce qu'elle est **Symétrique** dans sa construction autant que dans sa lecture. Elle fonctionne par une segmentation binaire, ou dualiste et permet d'aller loin en profondeur structurelle tout en gardant un équilibre global pour les bipèdes bicéphale que nous sommes.
   
 ### Exemple:
-_Partant du **Postulat**, que **Conscience** est de **Nature Immatériel** (Chimie Supra-conductive et Électromagnétisme) et également de **Nature Matériel** (Cérébrospinale), de Nature Physiologique:_
+_Partant du **Postulat**, que **Conscience** est de **Nature Immatériel** (Chimie Supra-conductive et Électromagnétisme) et également de **Nature Matériel** (Cérébrospinale), de Nature Biologique:_
 
 
 ```
