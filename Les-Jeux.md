@@ -1,15 +1,13 @@
-# First-Game
-
 ## Probabilités et Statistiques
 ### La mesure du Hasard 
 **Les Statistiques** exprimer la **mesure** de **paramètres échantillonnés**.
   
 **Les Probabilités** offre une **lecture** quand aux **données quantifier**.
   
-
+## First-Game
 
 ### Pile ou Face
-> Les Statistiques pour que ce soit pile ou face sont de 50% pour pile et 50% pour face. Une chance sur 2 (1/2).
+Les Statistiques, pour que ce soit pile ou face, sont de 50% pour pile et 50% pour face. Soit une chance sur 2.
 ```
 Probabilité: 100%
     ├─ Pile: 50%
@@ -18,7 +16,7 @@ Probabilité: 100%
 > **Si** les **statistiques ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. **La pièce est probablement truquée**.
 
 ### Pile ou Face ou la Tranche
-> L'épaisseur de la tranche fait office de 3ème paramètre.
+L'épaisseur de la tranche fait office de 3ème paramètre.
 ```
 Probabilité non-Tranche: 100%
     ├─ Pile: 50%
@@ -45,10 +43,8 @@ _"On ne prend que ce que l'on aime."_
 * II. Quand un trèfles à 4 feuilles est trouvé, recommencer à l'étape I.
 
 **On trouve à tous les coups** car se n'est qu'une question de patience. En voulant optimiser intuitivement les coups gagnants, **le joueur commence à perdre de plus en plus** patience. Le besoin d'une méthode s'impose.
-# Le jeu de la Solution
-> Tourisme dit _**éclairer**_.
-  
-La découverte d'un lieu, de son détail, donc de son histoire, par les traces du Présent.
+# Le jeu de la Solution  
+La découverte d'un lieu, de son détail, donc de son histoire, par les traces du passé portées au Présent.
 
 ## Tout était présent depuis le début
 > Découverte de l'environnement par le cheminement.
@@ -58,7 +54,7 @@ En cherchant une chose après une autre, le joueur tisse un fils d'histoire dans
  Alors le jeu cesse et **le joueur devient Observateur**.
 # Le jeu de l'Idiot
 Le joueur est face à une complexité interactive totalement automatisé. Quoi qu'il fasse cela ne change Rien au développement.
-Seul ses sens sont nourris.
+Seul ses sens sont nourris (Gratification).
 
 Le meilleur Score appartient à ceux qui se rendent compte que cela n'impact en rien le processus. Suivi par ceux qui se lasse le plus vite...
 
