@@ -1,5 +1,5 @@
 **WIKI UNDER CONSTRUCTION**
-# Escape Game
+# I. Escape Game
 [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
 
 _Par le cœur, agrégateur de saveur._
@@ -65,7 +65,7 @@ Elle combine à la fois physiologie et expérience du vécu.
 ###
 _A chacun son tempo_
 ***
-# Flux et Champs
+# II. Flux et Champs
 ## Flux 
 Les Flux (Streams) sont des valeurs normées fluctuants entre -1.0f et +1.0f.
 ## Champs
@@ -132,7 +132,7 @@ Mâle et Femelle Génèrent et Amortissent. On ne garde ici que la fonction **G�
 Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence est une combinaison unique (équivalemment d'une clef de cryptage en informatique), servant à Psyché pour renvoyer l'information de la **Chrono-sphère** à Conscience, au sein de l'**Holo-sphère**, au sein de l'instant présent.
 
 ***
-# _Escape Game's Wires_
+# III _Escape Game's Wires_
 ## I. Par Conscience (fil transparent, _Passif_)
 **Contemplation, sensation, émerveillement.**
 > _"Lecture-de-l'instant."_
@@ -175,7 +175,7 @@ Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**.
 > Le **mdma**, quand à lui amplifie la rémanence sensorielle. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant **(l'Expérience)**. Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement.
 *** 
 
-# Pré-adolescence & Adolescence
+# IV. Pré-adolescence & Adolescence
 > **Rappel:** En Biologie, une espèce animal se définie par sa compatibilité sexuelle (Eros) et sa psyché qui lui est rattachée (Pathos).
 _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu'il y a autour (in facto **entre**). Le problème avec l'espèce humaine vient du faite que son environnement est rempli d'Artefacts issus d'elle-même et se faisant, l'éloigne de la Nature a travers son Imagination."_
 ## Apprendre à Naviguer
@@ -208,12 +208,12 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 * ...
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même.
 
-## V. Synthèse
-### Intimité, Linking
+# V. Synthèse
+## Intimité, Linking
 **Passe par Conscience** et est donc de l' ordre de l'interaction humaine, de la sophistication, de la Lucidité des sens. C.à.d. qui prédomine à la physiologie.
 > L'intimité est par définition une rémanence de combinaisons uniques accroché à **l'Unicitaire (individu, couple, trouple)**.
 
-### Relié, Binding
+## Relié, Binding
 **Est d'ordre Physiologie** et est donc d'ordre Naturel.
 Par définition, la résultante est organique donc la même pour tout le monde.
 > Warning: Attention aux Catalyseurs chimiques dit _de synthèse_ (lsd, mdma, ecstasy, anxiolytiques, amphétamines, ...). Cela peut amener à une perception **Uniforme**, là ou la **Nature** doit-être **Hétérogène** vers un équilibre **Homogène**. De plus, vous pouvez vous retrouvez littéralement **Greffé** à des individus **non-choisi**.
