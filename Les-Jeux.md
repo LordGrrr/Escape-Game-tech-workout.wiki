@@ -79,11 +79,15 @@ Quand le chat (A) gagne, les équipes s'inversent.
 C est non-joueur
 Commandes 
   ├─ (+1)
-  │    ├─ Attaquer
-  │    └─ Prendre
+  │    ├─ Chat
+  │    │    └─ Attaquer la Sourie
+  │    └─ Sourie
+  │         └─ Prendre le fromage
   └─ (-1)
-       ├─ défendre
-       └─ Fuir
+       ├─ Chat
+       │    └─ Défendre le fromage
+       └─ Sourie
+            └─ Fuir le Chat
 
 ```
 
