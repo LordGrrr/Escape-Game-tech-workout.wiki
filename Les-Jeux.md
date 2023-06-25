@@ -56,7 +56,11 @@ La découverte d'un lieu, de son détail, donc de son histoire, par les traces d
 En cherchant une chose après une autre, le joueur tisse un fils d'histoire dans son environnement de recherche. Au fur et à mesure, les choses et autres se combinent vers Conscience jusqu'à leur **intégration physiologique** sous la sensation d'une **réduction conceptuelle**, d'une **Synthèse**.
 ### Le joueur à juste appris à voir
  Alors le jeu cesse et **le joueur devient Observateur**.
+# Le jeu de l'Idiot
+Le joueur est face à une complexité interactive totalement automatisé. Quoi qu'il fasse cela ne change Rien au développement.
+Seul ses sens sont nourris.
 
+Le meilleur Score appartient à ceux qui se rendent compte que cela n'impact en rien le processus. Suivi par ceux qui se lasse le plus vite...
 
 ### Le jeu du Chat et de la Sourie
 Le jeu du Chat et de la Sourie est un jeu territorial ou la sourie n'est chassée que dans un périmètre donné.
