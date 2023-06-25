@@ -65,6 +65,11 @@ Elle combine à la fois physiologie et expérience du vécu.
 ###
 _A chacun son tempo_
 ***
+# Flux et Champs
+## Flux 
+Les Flux (Streams) sont des valeurs normées fluctuants entre -1.0f et +1.0f.
+## Champs
+Les Champs (Fields) sont une _zone tampon_ des Flux.
 
 ## Les fils de Conscience
 ### I. Vecteur Passif
@@ -81,12 +86,15 @@ Stream Sensoriel
 **Stream Rouge.**
   
 Stream Moteur
-## Champs Résultants
-Le Champs **Volonté**
- 
-Stream **Volonté** est égale à Passif **inter** Actif.
-  
-Le Champs **Sensationnel**:
+## Coefficient Volonté
+
+**Volonté** est égale à Passif / Actif.
+* Volonté vers -1.0f -> Inhibition
+* Volonté vers +1.0f -> Concentration sur une tâche de l'instant
+
+Le Coefficient Volonté nourri le **Stream Volonté**.
+
+## Le Champs **Sensationnel**:
 * **Sensationnel** Field  est égale à un mixe **union** de:
 * * **inter** Stream Transparent **Sans** Volonté
 * * **inter** Stream Volonté **Sans** Stream Transparent
@@ -129,8 +137,6 @@ Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La
 **Contemplation, sensation, émerveillement.**
 > _"Lecture-de-l'instant."_
   
-Passif (+): **{_Se-laisser-aller, Naviguer_}**
-  
 ![a](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/57ce691c-1453-47cf-a939-53454330444a)
 ![b](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a3a6f08d-8c8b-4f8b-afc3-2cfd0e984d66)
 ![c](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/60bb1c77-d64a-4026-afd4-9d091baa81e5)
@@ -138,14 +144,9 @@ Passif (+): **{_Se-laisser-aller, Naviguer_}**
 ![e](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/00309038-0baa-43cd-bf72-248e87eb812b)
 ![f](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f733a059-ddd2-4fb1-834f-5d9e0fb583b1)
   
-Passif (-): **{_Prudence, Naviguer_}**
-  
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f6f6fce8-b75f-4f32-92b5-69290817857d)
 
 ## II. Par Conscience (fil rouge, _Actif_)
-Actif (+): **{_Agir, Protéger_}** 
-  
-Actif (-): **{_What-ever, Protéger_}** 
 
 > [_"Il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
