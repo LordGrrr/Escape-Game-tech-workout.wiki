@@ -51,8 +51,6 @@ Le fil rose est enrobé de noir par l'affect. Ce sont **les Structures du Pathos
   
 ![image-noir-rose](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/7388c1b4-60da-44a9-a8b4-3cffbdbc3da5)
 
-## Time-Linking et Time-Binding, 
-> **Time-Linking** passe par le cheminement de _Conscience_ et **Time-Binding** est assuré par la _Physiologie_.
 
 # Les Artefacts
 > Objets manufacturés de la main de l'humain et/ou du Biologique, permettant une **extension mémorielle** de soi-même, donc, au-delà de soi-même indépendamment d'une autre chaire que la sienne ou celle d'un autre individu.
