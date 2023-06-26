@@ -7,7 +7,7 @@ Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouve
 **Les Probabilités** offre une **lecture** quand aux **données quantifier** et tendent à vouloir anticiper certains phénomènes du Hasard.
 
 ## Pile ou Face
-Les Statistiques, pour que ce soit pile ou face, sont de 50% pour pile et 50% pour face. Soit une chance sur 2.
+Les Statistiques, pour que ce soit _pile ou face_, sont de 50% pour pile et 50% pour face. Soit une probabilité de 1 chance sur 2 pour chaque côté.
 ```
 Probabilité: 100%
     ├─ Pile: 50%
