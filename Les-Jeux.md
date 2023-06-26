@@ -1,5 +1,7 @@
 ## Probabilités et Statistiques
 ### La mesure du Hasard 
+Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouvement, et qui dit _mouvement_ implique des trajectoires...
+  
 **Les Statistiques** exprimer la **mesure** de **paramètres échantillonnés**.
   
 **Les Probabilités** offre une **lecture** quand aux **données quantifier**.
