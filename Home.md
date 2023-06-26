@@ -95,7 +95,7 @@ Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. 
 
 ***
 # The Threads of Conscience
-## I. Par Conscience (fil transparent)
+## Par Conscience (fil transparent)
 **Conscience** choisie l'orientation et **Psyché** lui répond en naviguant dans la représentation de l'espace superposé au réel. C'est le **Champs conscient**. Il est implicitement relatif à l'instant.
 
 ![a](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/57ce691c-1453-47cf-a939-53454330444a)
@@ -107,7 +107,7 @@ Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. 
   
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f6f6fce8-b75f-4f32-92b5-69290817857d)
 
-## II. Par Conscience (fil rouge, _Actif_)
+## Par Conscience (fil rouge, _Actif_)
 [**"Il faut savoir raison garder"**](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
   
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
@@ -122,13 +122,13 @@ Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. 
 * [garder](https://fr.wiktionary.org/wiki/garder#fr).
 > * **Protéger**, défendre, anticiper, agir, patienter.
 
-## III. Par Conscience (fil blanc, _Tricos_)
+## Par Conscience (fil blanc, _Tricos_)
 **Héritage Culturel.** Dépend des conditions Initiales de départ.
 
 Part de la **Famille** et se mélange dans **Ethos**.
 > _Personne ne choisi de naître._
 
-## IV. Par Conscience (fil noir, _Intimité_)
+## Par Conscience (fil noir, _Intimité_)
 > _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, alias tout ce qui ne peut pas ce représenter en [proprioception](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#propriocetion-fr-physiologique). Tout ce qui est **non-proprioceptif**, tout ce qui est indicible.
   
 Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**.
@@ -136,7 +136,7 @@ Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**.
 > Le **mdma**, quand à lui amplifie la rémanence sensorielle. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant **(l'Expérience)**. Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement.
 *** 
 
-# IV. Pré-adolescence & Adolescence
+# Pré-adolescence & Adolescence
 > **Rappel:** En Biologie, une espèce animal se définie par sa compatibilité sexuelle (Eros) et sa psyché qui lui est rattachée (Pathos).
 _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu'il y a autour (in facto **entre**). Le problème avec l'espèce humaine vient du faite que son environnement est rempli d'Artefacts issus d'elle-même et se faisant, l'éloigne de la Nature a travers son Imagination."_
 ## Apprendre à Naviguer
@@ -158,7 +158,7 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 
 ***
 
-### II. Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
+### Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
 * dialoguer
 * discuter
 * échanger naturellement
@@ -169,7 +169,7 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 * ...
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même.
 
-# V. Synthèse
+# Synthèse
 ## Intimité, Linking
 **Passe par Conscience** et est donc de l' ordre de l'interaction humaine, de la sophistication, de la Lucidité des sens. C.à.d. qui prédomine à la physiologie.
 > L'intimité est par définition une rémanence de combinaisons uniques accroché à **l'Unicitaire (individu, couple, trouple)**.
