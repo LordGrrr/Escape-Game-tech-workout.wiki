@@ -2,9 +2,9 @@
 ### La mesure du Hasard 
 Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouvement, et qui dit _mouvement_ implique des trajectoires...
   
-**Les Statistiques** exprimer la **mesure** de **paramètres échantillonnés**.
+**Les Statistiques** exprimer la **mesure** de **paramètres échantillonnés**. C.à.d. qui ont déjà eu lieu.
   
-**Les Probabilités** offre une **lecture** quand aux **données quantifier**.
+**Les Probabilités** offre une **lecture** quand aux **données quantifier** et tendent à vouloir anticiper certains phénomènes du Hasard.
 
 ## Pile ou Face
 Les Statistiques, pour que ce soit pile ou face, sont de 50% pour pile et 50% pour face. Soit une chance sur 2.
