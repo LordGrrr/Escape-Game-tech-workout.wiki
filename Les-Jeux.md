@@ -113,32 +113,40 @@ Porte d'entrée de l'Escape-Game
 
 ***
 # La Navigation
-## Navigation affective
+## Le jeu de _Tout ce que j'aime_ Contre _Biais Esthétiques_
+### Navigation affective
 
-* **A** = _Tout-ce-que-j'aime_
-* **B** = _Biais-Esthétique_
-* A est **dehors (+1)**
-* B est **dedans (-1)**.
-  
-[Défendre est [+] et Attaquer est [-]](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#iii-le-flux-la-folie)
-
-### A défend B qui attaque A  [-+]
+```
+Set
+  ├─ Équipes
+  │    ├─ Tout-ce-que-j'aime  
+  │    │    └─ Dehors (+1)
+  │    └─ Biais-Esthétiques
+  │         └─ Dedans (-1)
+  └─ Actions
+       ├─ Attaquer
+       │    └─ [-] (Coût énergétique)
+       └─ Défendre
+            └─ [+] (Équilibre énergétique)
+```
+En utilisant le tableau des [Configuration Polarisées](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-Core-Engine#les-configuration-polaris%C3%A9es)
+### A défend B qui attaque A 
 **(+1) [+] (-1) [-] (+1)**
 > * III.A: 1 + 1 - 1 = **1**
 > * III.B: 1 - 1 + 1 = **1**
 > * III.C: 1 - 1 + 1 = **1**
 > * III.D: 1 - 1 + 1 = **1**
-> * **Égale 4**
+
   
 Tend vers l'équilibre.
 
-### A attaque B qui défend A [+-]
+### A attaque B qui défend A
 **(+1) [-] (-1) [+] (+1)**
 > * III.A: 1 - 1 + 1 = **1**
 > * III.B: 1 + 1 - 1 = **1**
 > * III.C: 1 - 1 + 1 = **1**
 > * III.D: 1 + 1 - 1 = **1**
-> * **Égale 4**
+
   
 Tend vers l'équilibre.
 
@@ -148,7 +156,7 @@ Tend vers l'équilibre.
 > * III.B: 1 + 1 - 1 = **1**
 > * III.C: 1 - 1 + 1 = **1**
 > * III.D: 1 + 1 + 1 = **3**
-> * **Égale 4**
+
   
 Tend vers Dehors [+].
 
@@ -158,9 +166,7 @@ Tend vers Dehors [+].
 > * III.B: 1 + 1 - 1 = **1**
 > * III.C: 1 - 1 + 1 = **1**
 > * III.D: 1 - 1 - 1 = **-1**
-> * **Égale 4**
-  
-Tend vers Dedans [-].
+
 
 ###  
 ***
