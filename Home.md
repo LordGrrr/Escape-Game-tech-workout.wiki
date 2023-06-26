@@ -1,5 +1,5 @@
 **WIKI UNDER CONSTRUCTION**
-# I. Escape Game
+# Escape Game
 [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
 
 _Par le cœur, agrégateur de saveur._
@@ -20,12 +20,14 @@ _Par le cœur, agrégateur de saveur._
 > * **_Les certitudes des uns sont perçues comme des croyances par les autres._ Ouvre vers l'autre.**
 > * **_Les croyances des uns sont perçues comme des certitudes par les autres._ Ferme le débat.**
 ## Avant-Propos
-Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cet esprit, que j'exprime mes idées, ou que les idées viennent à mon Esprit.
+_Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cet esprit, que j'exprime mes idées, ou que les idées viennent à mon Esprit._
   
-_Laurent **BEYSSON**_
+**Laurent BEYSSON**
 ***
 ## Intentions
-**Sauvons la jeunesse avant qu'il ne soit trop tard! Recréons le tissu générationnel fortement abimé par deux guerres mondiale.**
+**Sauvons la jeunesse avant qu'il ne soit trop tard!**
+  
+Recréons le tissu générationnel très abîmé par deux guerres mondiales et ce que ces **temps troublés ont généré comme chimie de synthèse dans notre environnement**.
 Aidons les à créés leur [**fil rouge**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire) par eux même et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans la **Cité** autant que dans le rose, dans la tendresse et la bienveillance, avant tout pour eux-mêmes.
   
 Un jeu basé sur la **réduction conceptuelle** de l'imagination, faisant un parallèle entre génération, famille, collectif, culture, trouple, couple et individu au sein de la **Cité**, ayant pour but de **fabriquer** la paix [**(PAX)**](https://fr.wikipedia.org/wiki/Pax_(mythologie)#:~:text=Pax%20(mot%20latin%20d%C3%A9signant%20la,paix%20dans%20la%20Rome%20antique.)) dans l'esprit des **nouvelles générations**.
@@ -86,20 +88,22 @@ En se complexifiant, **Conscience** prend le besoin de se dédier. On appel cela
 * Mixe de Culture et de Nature. Amortie l'instant
 
 ## Programme Résultant
+> Sur  plus de 100 000 éléments par nano-secondes pour **Psyché**, **Conscience** ne fait que deux ou trois choses, parfois quatre par seconde.
+  
 Mâle et Femelle Génèrent et Amortissent. On ne garde ici que la fonction **Générer** et **Amortir**.
 * Vecteur Couple **Générer** inter **Amortir**
 * Vecteur Couple **Générer** union **Amortir**
 *  * Vecteur Couple **Générer** Sans **Amortir**
 *  * Vecteur Couple **Amortir** Sans **Générer**
   
-Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La Séquence est une combinaison unique (équivalemment d'une clef de cryptage en informatique), servant à Psyché pour renvoyer l'information de la **Chrono-sphère** à Conscience, au sein de l'**Holo-sphère**, au sein de l'instant présent.
+Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. La Séquence est une combinaison unique (équivalemment d'une clef de cryptage en informatique), servant à Psyché pour renvoyer l'information de la **Chrono-sphère** à Conscience, au sein de l'**Holo-sphère**, au sein de l'instant présent.
+
 
 ***
-# III _Escape Game's Wires_
-## I. Par Conscience (fil transparent, _Passif_)
-**Contemplation, sensation, émerveillement.**
-> _"Lecture-de-l'instant."_
-  
+# The Threads of Conscience
+## I. Par Conscience (fil transparent)
+**Conscience** choisie l'orientation et **Psyché** lui répond en naviguant dans la représentation de l'espace superposé au réel. C'est le **Champs conscient**. Il est implicitement relatif à l'instant.
+
 ![a](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/57ce691c-1453-47cf-a939-53454330444a)
 ![b](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a3a6f08d-8c8b-4f8b-afc3-2cfd0e984d66)
 ![c](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/60bb1c77-d64a-4026-afd4-9d091baa81e5)
@@ -110,8 +114,8 @@ Par rémanence, un fil **topologique** étant passé par Conscience se tisse. La
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f6f6fce8-b75f-4f32-92b5-69290817857d)
 
 ## II. Par Conscience (fil rouge, _Actif_)
-
-> [_"Il faut savoir raison garder"_](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
+[**"Il faut savoir raison garder"**](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
+  
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
 > * _"Si **tu** ne veux pas échouer, il va falloir que **tu** fasses quelque chose."_
 > * * _"Oui mais quoi?"_
