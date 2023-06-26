@@ -56,7 +56,7 @@ Seul ses sens sont nourris (Gratification).
 
 Le meilleur Score appartient à ceux qui se rendent compte qu'ils n'ont rien à faire dans ce processus. Suivi par ceux qui se lasse le plus vite...
 ### Le jeu de l'Idiot
- Quoi qu'il fasse cela ne change Rien au développement, si ce n'est qu'un _pourrissement_ de la situation.
+ Quoi qu'il fasse cela ne change rien au développement, si ce n'est qu'un _pourrissement_ de la situation.
 ## Le jeu du Chat et de la Sourie
 Le jeu du Chat et de la Sourie est un jeu territorial ou la sourie n'est chassée que dans un périmètre donné.
 > 2 joueurs A et B.
