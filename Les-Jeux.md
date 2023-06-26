@@ -35,7 +35,8 @@ Si l'épaisseur est élevée, les probabilités vont vers la tranche.
 Si l'épaisseur est faible, les probabilités vont vers les statistiques pile ou face.
 
 
-Les probabilités tendent vers un résultat. Les statistiques vers un ensemble de possible.
+Les statistiques exprime un ensemble de possible, les probabilités tendent vers un résultat.
+
 ## Le Trèfle à 4 feuilles
 _"On ne prend que ce que l'on aime."_
 
