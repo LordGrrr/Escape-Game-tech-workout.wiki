@@ -85,10 +85,19 @@ En se complexifiant, **Conscience** prend le besoin de se dédier. On appel cela
 > Sur  plus de 100 000 éléments par nano-secondes pour **Psyché**, **Conscience** ne fait que deux ou trois choses, parfois quatre, par seconde.
   
 Mâle et Femelle Génèrent et Amortissent. On ne garde ici que la fonction **Générer** et **Amortir**.
-* Vecteur Couple **Générer** inter **Amortir**
-* Vecteur Couple **Générer** union **Amortir**
-*  * Vecteur Couple **Générer** Sans **Amortir**
-*  * Vecteur Couple **Amortir** Sans **Générer**
+```
+Root
+  ├─ Générer
+  │    ├─ inter
+  │    │    └─ Amortir
+  │    ├─ union
+  │    │    └─ Amortir
+  │    └─ Sans
+  │         └─ Amortir
+  └─ Amortir
+       └─ Sans
+            └─ Générer
+```
   
 Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. La Séquence est une combinaison unique (équivalemment d'une clef de cryptage en informatique), servant à Psyché pour renvoyer l'information de la **Chrono-sphère** à Conscience, au sein de l'**Holo-sphère**, au sein de l'instant présent.
 
