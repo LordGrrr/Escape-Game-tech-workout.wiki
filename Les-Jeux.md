@@ -50,12 +50,13 @@ La découverte d'un lieu, de son détail, donc de son histoire, par les traces d
 En cherchant une chose après une autre, le joueur tisse un fils d'histoire dans son environnement de recherche. Au fur et à mesure, les choses et autres se combinent vers Conscience jusqu'à leur **intégration physiologique** sous la sensation d'une **réduction conceptuelle**, d'une **Synthèse**.
 ### Le joueur à juste appris à voir
  Alors le jeu cesse et **le joueur devient Observateur**.
-## Le jeu de l'Idiot
-Le joueur est face à une complexité interactive totalement automatisé. Quoi qu'il fasse cela ne change Rien au développement.
+## Le Mouton dans le Poulailler
+Le joueur (mâle) est face à une complexité interactive totalement automatisé (un groupe de femelle).
 Seul ses sens sont nourris (Gratification).
 
-Le meilleur Score appartient à ceux qui se rendent compte que cela n'impact en rien le processus. Suivi par ceux qui se lasse le plus vite...
-
+Le meilleur Score appartient à ceux qui se rendent compte qu'ils n'ont rien à faire dans ce processus. Suivi par ceux qui se lasse le plus vite...
+### Le jeu de l'Idiot
+ Quoi qu'il fasse cela ne change Rien au développement, si ce n'est qu'un _pourrissement_ de la situation.
 ## Le jeu du Chat et de la Sourie
 Le jeu du Chat et de la Sourie est un jeu territorial ou la sourie n'est chassée que dans un périmètre donné.
 > 2 joueurs A et B.
@@ -94,13 +95,13 @@ Commandes
 _Mise en relation pouvant se représenter géométriquement autour d'un cercle. In facto, commence avec un minimum de Trois éléments._
 
 ### Premier Cercle
-**Famille, Intime**
+**Couple, Enfant, Intime**
 
 ### Deuxième Cercle
-**Privé, Intime**
+**Famille, Privé, Intime**
 > 
 ### Troisième Cercle
-**Relationnel, Structures**
+**Relationnel, Structures, Exogène**
 
 ### Le Reste, _le Transparent_
 **Free Party**
