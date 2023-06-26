@@ -2,12 +2,6 @@
 # Escape Game
 [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
 
-_Par le cœur, agrégateur de saveur._
-
-
->**_"L'avenir, tu n'as pas à le prévoir, mais à le permettre."_** [Antoine de Saint Exupéry](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
-
-
 * [**Pédagogie:**](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#p%C3%A9dagogie-fr-didactique)
 > [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.
   
@@ -185,7 +179,7 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 Par définition, la résultante est organique donc la même pour tout le monde.
 > Warning: Attention aux Catalyseurs chimiques dit _de synthèse_ (lsd, mdma, ecstasy, anxiolytiques, amphétamines, ...). Cela peut amener à une perception **Uniforme**, là ou la **Nature** doit-être **Hétérogène** vers un équilibre **Homogène**. De plus, vous pouvez vous retrouvez littéralement **Greffé** à des individus **non-choisi**.
 ***
-
+_Par le cœur, agrégateur de saveur._
 
 
 
