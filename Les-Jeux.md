@@ -95,7 +95,7 @@ Commandes
 _Mise en relation pouvant se représenter géométriquement autour d'un cercle. In facto, commence avec un minimum de Trois éléments._
 
 ### Premier Cercle
-**Couple, Enfant, Intime**
+**Couple, Enfant(s), Intime**
 
 ### Deuxième Cercle
 **Famille, Privé, Intime**
