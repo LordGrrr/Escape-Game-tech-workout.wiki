@@ -97,13 +97,13 @@ _Mise en relation pouvant se représenter géométriquement autour d'un cercle. 
 **Famille, Intime**
 
 ### Deuxième Cercle
-**Relationnel / Privé**
+**Privé, Intime**
 > 
 ### Troisième Cercle
-**L'officiel / Structures**
+**Relationnel, Structures**
 
-### Les autres, _le Transparent_
-**Prospection / Free Party**
+### Le Reste, _le Transparent_
+*Free Party**
   
 Porte d'entrée de l'Escape-Game
 
