@@ -103,7 +103,7 @@ _Mise en relation pouvant se représenter géométriquement autour d'un cercle. 
 **Relationnel, Structures**
 
 ### Le Reste, _le Transparent_
-*Free Party**
+**Free Party**
   
 Porte d'entrée de l'Escape-Game
 
