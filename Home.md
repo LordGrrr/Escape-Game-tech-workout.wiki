@@ -142,7 +142,7 @@ Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. 
 * [garder](https://fr.wiktionary.org/wiki/garder#fr).
 > * **Protéger**, défendre, anticiper, agir, patienter.
 
-## Par Conscience (fil blanc, _Tricos_)
+## Par Conscience (fil blanc)
 **Héritage Culturel.** Dépend des conditions Initiales de départ.
 
 Part de la **Famille** et se mélange dans **Ethos**.
