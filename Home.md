@@ -89,16 +89,20 @@ En se complexifiant, **Conscience** prend le besoin de se dédier. On appel cela
 Mâle et Femelle Génèrent et Amortissent. On ne garde ici que la fonction **Générer** et **Amortir**.
 ```
 Root
-  ├─ Générer
-  │    ├─ inter
-  │    │    └─ Amortir
-  │    ├─ union
-  │    │    └─ Amortir
-  │    └─ Sans
-  │         └─ Amortir
-  └─ Amortir
-       └─ Sans
-            └─ Générer
+  ├─ Commutatif
+  │    ├─ Amortir
+  │    │    └─ inter
+  │    │        └─ Générer
+  │    └─ Amortir
+  │         └─ union
+  │             └─ Générer
+  └─ non-Commutatif
+       ├─ Amortir
+       │    └─ Sans
+       │        └─ Générer
+       └─ Générer
+           └─ Sans
+                └─ Amortir
 ```
   
 Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. La Séquence est une combinaison unique (équivalemment d'une clef de cryptage en informatique), servant à Psyché pour renvoyer l'information de la **Chrono-sphère** à Conscience, au sein de l'**Holo-sphère**, au sein de l'instant présent.
