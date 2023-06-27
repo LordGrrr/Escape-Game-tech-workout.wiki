@@ -127,7 +127,7 @@ Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. 
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a72832ee-1eaf-415b-b267-1c07124ddc41)
 
 
-## Par Conscience (fil rouge, _Actif_)
+## Par Conscience (fil rouge)
 [**"Il faut savoir raison garder"**](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
   
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
@@ -148,7 +148,7 @@ Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. 
 Part de la **Famille** et se mélange dans **Ethos**.
 > _Personne ne choisi de naître._
 
-## Par Conscience (fil noir, _Intimité_)
+## Par Conscience (fil noir)
 > _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, tout ce qui ne peut pas ce représenter en [proprioception](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#propriocetion-fr-physiologique), qui ne peut être **Transversalisé Verbalement**, qui ne peut pas s'exprimé par l'individuel. Tout ce qui lui est indicible.
   
 Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**.
