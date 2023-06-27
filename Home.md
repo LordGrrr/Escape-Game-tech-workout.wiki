@@ -47,9 +47,11 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 > * Tend vers redécouvrir, adapter et/ou créer.
   
 **Le Support c'est Soi-même.**
-
+> Physiologie avant Psyché. Psyché avant Conscience et Conscience avant Volonté. 
+  
 La réduction conceptuelle est le processus précèdent l'émergence d'un concept, d'une structure cognitive issu d'un raisonnement intellectuel (cheminement entre sensations et langage) combinée à un cheminement dans le Réel.
 Elle combine à la fois physiologie et expérience du vécu.
+
 
 ## Environnements & Terrains
 * **Culture:** Végétal et Social
