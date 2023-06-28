@@ -10,25 +10,23 @@ Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouve
 Les Statistiques, pour que ce soit _pile ou face_, sont de 50% pour pile et 50% pour face. Soit une probabilité de 1 chance sur 2 pour chaque côté.
 ```
 Probabilité: 100%
-    ├─ Pile: 50%
-    └─ Face: 50%
+  └─ Statistiques
+       ├─ Pile: 50%
+       └─ Face: 50%
 ```
 > **Si** les **statistiques ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. **La pièce est probablement truquée**.
 
 ## Pile ou Face ou la Tranche
 L'épaisseur de la tranche fait office de 3ème paramètre.
 ```
-Probabilité non-Tranche: 100%
-    ├─ Pile: 50%
-    └─ Face: 50%
-
 Soit x le pourcentage de chance que la pièce tombe sur la tranche.
 
 Probabilité: 100%
-    ├─ Tranche: x%
-    └─ non-Tranche: 100% - x%
-           ├─ Pile: (100% - x%) / 2
-           └─ Face: (100% - x%) / 2
+  └─ Statistiques
+       ├─ Tranche: x%
+       └─ non-Tranche: 100% - x%
+            ├─ Pile: (100% - x%) / 2
+            └─ Face: (100% - x%) / 2
 ```
 * Si l'épaisseur est élevée, les probabilités vont vers la tranche.
 * Si l'épaisseur est faible, les probabilités vont vers les statistiques pile ou face.
