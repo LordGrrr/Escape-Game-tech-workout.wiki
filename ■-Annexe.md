@@ -6,6 +6,9 @@
 ![Gilles_Deleuze webp](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c30d163a-3c1a-41dc-845e-08b4ee8cf27f)
 
 ***
+## Decagon 2D
+
+![Decagon](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/1ac7576e-84a2-4753-9f30-c158ba8729b5)
 
 **
 # II. Flux et Champs
