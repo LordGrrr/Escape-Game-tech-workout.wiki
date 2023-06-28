@@ -6,6 +6,8 @@
 ![Gilles_Deleuze webp](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c30d163a-3c1a-41dc-845e-08b4ee8cf27f)
 
 ***
+
+**
 # II. Flux et Champs
 ## Flux 
 Les Flux (Streams) sont des valeurs normées fluctuants entre -1.0f et +1.0f.
