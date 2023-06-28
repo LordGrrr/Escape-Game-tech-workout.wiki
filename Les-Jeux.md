@@ -185,7 +185,7 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
   
 Le **Jeu de la Guerre** est un jeu qui commence contre **Soi-même** et fini avec la **vitrification** de la Planète Terre.
   
-La partie s'arrête quand il n'y a plus de joueurs, quand le déséquilibre est totale, que tout est détruit.
+La partie s'arrête quand il n'y a plus de joueurs, quand le déséquilibre est totale, que la stabilité est revenue, lorsque tout est détruit.
 
 ## la Guerre de Culture contre Nature
 > Jeux à somme non nulle.
