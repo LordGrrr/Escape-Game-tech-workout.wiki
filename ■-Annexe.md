@@ -6,11 +6,16 @@
 ![Gilles_Deleuze webp](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c30d163a-3c1a-41dc-845e-08b4ee8cf27f)
 
 ***
-## Decagon 2D
+## Decagon (2D coding)
 
 ![Decagon](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/1ac7576e-84a2-4753-9f30-c158ba8729b5)
 
-**
+## Heptadecagone (3D coding)
+
+![Heptadecagon](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/36f3b810-b5d1-48a1-86a2-bc8416370a8b)
+
+
+***
 # II. Flux et Champs
 ## Flux 
 Les Flux (Streams) sont des valeurs normées fluctuants entre -1.0f et +1.0f.
