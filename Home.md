@@ -152,7 +152,7 @@ Part de la **Famille** et se mélange dans **Ethos**.
 > _Personne ne choisi de naître._
 
 ## Par Conscience (fil noir)
-> _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, tout ce qui ne peut pas ce représenter en [proprioception](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#propriocetion-fr-physiologique), qui ne peut être **Transversalisé Verbalement**, qui ne peut pas s'exprimé par l'individuel. Tout ce qui lui est indicible.
+> _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, tout ce qui ne peut pas ce représenter en [proprioception](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#propriocetion-fr-physiologique), qui ne peut être **Transversalisé Verbalement**, qui ne peut pas s'exprimé par l'individuel. Tout ce qui lui est indicible. Comme, par exemple, le mélange d'un instant avec une _senteur, un goût_...
   
 Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**.
 > **Warning:** L'**ecstasy** procure des itérations blanches (Invariant, absence de variation) au système nerveux. Cela empêche de _Time-Binder_ les émotions d'un avant à un après. **Les Femelles sont nettement désavantagées. Cela les amènent à accepter tout et n'importe quoi des Mâles, là même ou leur tissu sensorielle est nettement plus dense que chez le mâle.** 
@@ -161,7 +161,7 @@ Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**.
 
 # Pré-adolescence & Adolescence
 > **Rappel:** En Biologie, une espèce animal se définie par sa compatibilité sexuelle (Eros) et sa psyché qui lui est rattachée (Pathos).
-_"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu'il y a autour (in facto **entre**). Le problème avec l'espèce humaine vient du faite que son environnement est rempli d'Artefacts issus d'elle-même et se faisant, l'éloigne de la Nature a travers son Imagination."_
+_"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu'il y a autour (in facto **entre**). Le problème avec l'espèce humaine vient du faite que son environnement est rempli d'Artefacts issus d'elle-même et se faisant, l'éloigne de la Nature par sa Nature à travers son Imagination."_
 ## Apprendre à Naviguer
 ### Trois pièges Conceptuels à éviter (Boy side):
 * Fils qui se touchent.
