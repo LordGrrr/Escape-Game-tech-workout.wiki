@@ -124,13 +124,13 @@ Tend vers l'équilibre.
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
 ### Topologie selon les Configurations polarisées
-**I. [Le Magnétisme](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#i-les-aimants-le-magn%C3%A9tisme)**
+**I. [Le Magnétisme](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#les-configuration-polaris%C3%A9es)**
 > Attraction par complémentarité et Répulsion par similitude. L'Offre **attire** la Demande et la Demande **attire** l'Offre. l'Offre **repousse** l'Offre et la Demande **repousse** la Demande.
   
-**II. [La Similitude](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#ii-les-amants-la-passion)**
+**II. [La Similitude](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#les-configuration-polaris%C3%A9es)**
 > Attraction par similitude et Répulsion par complémentarité. L'Offre **attire** l'Offre et la Demande **attire** la Demande. L'Offre et la Demande se **repoussent**.
   
-**III. [Le Flux](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit#iii-le-flux-la-folie)**
+**III. [Le Flux](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#run-away)**
 > Le cheminement. 4 configurations possibles.
 ***
 
