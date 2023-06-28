@@ -120,9 +120,9 @@ Porte d'entrée de l'Escape-Game
 Set
   ├─ Équipes
   │    ├─ Tout-ce-que-j'aime  
-  │    │    └─ Dehors (+1)
+  │    │    └─ vers Dehors (+1)
   │    └─ Biais-Esthétiques
-  │         └─ Dedans (-1)
+  │         └─ vers Dedans (-1)
   └─ Actions
        ├─ Attaquer
        │    └─ [-] (Coût énergétique)
