@@ -2,6 +2,13 @@
   
 [NureaTv](https://www.youtube.com/@NUREATV) "_La chaine de l'imaginaire_"
 > Critique: "_Plus on en écoute, plus on en voie. Ou alors l'inverse._" (LordGrrr)
+## L'Offre du Diable
+Le diable apparait en face de vous et vous propose d'exaucer un vœu unique en échange de votre âme. 
+  
+Attention, c'est le Diable. Vous ne pouvez vous débiner.
+Quel sera votre voeu?
+
+[Solution possible](jkhkj)
 
 ## Security par l'absurde:
 Psyché aime que conscience génère de la sémantique absurde. Cela est probablement plus aisée pour elle de comprendre ce que l'on aime.
@@ -25,3 +32,7 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même.
 
 ***
+### Solution possible à l'Offre du Diable
+Vous pouvez demander au Diable de vous oublier.
+  
+Attention toutefois de ne pas faire en sorte qu'il réapparaisse dû à une erreur de jugement de votre par par la suite. En effet, vous ayant oublié, une curieuse sensation de _déjà vu_ pourrait le saisir et faire en sorte qu'il ne vous lâche plus jamais...
