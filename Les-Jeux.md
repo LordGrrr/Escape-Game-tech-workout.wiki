@@ -71,8 +71,10 @@ Quand le chat (A) gagne, les équipes s'inversent.
 
 ## Le jeu du Chat et de la Sourie et du Fromage
 > 2 joueurs A et B et un référenciel commun C. 
+  
+C est dit _non-joueur_.
+
 ```
-C est non-joueur
 Commandes 
   ├─ (+1)
   │    ├─ Chat
