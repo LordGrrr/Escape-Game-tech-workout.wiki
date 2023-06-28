@@ -8,7 +8,7 @@ Le diable apparait en face de vous et vous propose d'exaucer un vœu unique en �
 Attention, c'est le Diable. Vous ne pouvez vous débiner.
 Quel sera votre voeu?
 
-[Solution possible](jkhkj)
+[Solution possible](#solution-possible-%C3%A0-loffre-du-diable)
 
 ## Security par l'absurde:
 Psyché aime que conscience génère de la sémantique absurde. Cela est probablement plus aisée pour elle de comprendre ce que l'on aime.
