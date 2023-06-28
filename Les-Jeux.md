@@ -89,32 +89,13 @@ Commandes
 ```
 
 
-# Les Cercles Relationnels
-![cercles](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c3ee4576-f150-4ade-af47-094eaffb8273)
-  
-_Mise en relation pouvant se représenter géométriquement autour d'un cercle. In facto, commence avec un minimum de Trois éléments._
 
-### Premier Cercle
-**Couple, Enfant(s), Intimité**
-
-### Deuxième Cercle
-**Famille, Privé, Intime**
-> 
-### Troisième Cercle
-**Relationnel, Structures, Exogène**
-
-### Le Reste, _le Transparent_
-**Free Party**
-  
-Porte d'entrée de l'Escape-Game
-
-***
 
 
 ***
 # La Navigation
-## Le jeu de _Tout ce que j'aime_ Contre _Biais Esthétiques_
-### Navigation affective
+## Navigation affective
+### Le jeu de _Tout ce que j'aime_ Contre _Biais Esthétiques_
 
 ```
 Set
@@ -134,10 +115,7 @@ En utilisant le tableau des [Configuration Polarisées](https://github.com/LordG
 _To do_
 
 ```
-  
 Tend vers l'équilibre.
-
-
 
 ###  
 ***
