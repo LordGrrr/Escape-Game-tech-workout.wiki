@@ -87,7 +87,7 @@ En se complexifiant, **Conscience** prend le besoin de se dédier. On appel cela
 * Mixe de Culture et de Nature. Amortie l'instant
 
 ## Programme Résultant
-> Sur  plus de 100 000 éléments par nano-secondes pour **Psyché**, **Conscience** ne fait que deux ou trois choses, parfois quatre, par seconde.
+> Sur  plus de 100 000 éléments par nano-secondes pour **Psyché**. **Conscience** ne fait que deux ou trois choses, parfois quatre, par seconde.
   
 Mâle et Femelle Génèrent et Amortissent. On ne garde ici que la fonction **Générer** et **Amortir**.
 ```
