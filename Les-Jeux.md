@@ -130,6 +130,8 @@ Set
             └─ [+] (Équilibre énergétique)
 ```
 En utilisant le tableau des [Configuration Polarisées](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-Core-Engine#les-configuration-polaris%C3%A9es)
+
+_To do_
 ### A défend B qui attaque A 
 **(+1) [+] (-1) [-] (+1)**
 > * III.A: 1 + 1 - 1 = **1**
