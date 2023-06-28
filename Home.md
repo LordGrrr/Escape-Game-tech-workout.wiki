@@ -1,6 +1,6 @@
 **WIKI UNDER CONSTRUCTION**
   
-Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sens, ne servent que **d'amorce à un raisonnement plus personnel** (C.à.d. relatif à [sa propre Chronologie](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Home/_edit#programme-r%C3%A9sultant)).
+Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sens, ne servent que **d'amorce à un raisonnement plus personnel** (C.à.d. relatif à [sa propre Chronologie](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Home/_edit#chronologie-uni-personnel)).
 ***
 # Escape Game
 [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
@@ -108,7 +108,7 @@ Root
                 └─ Amortir
 ```
 ### Chronologie Uni-personnel  
-Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. La Séquence est une combinaison unique (équivalemment d'une clef de cryptage en informatique), servant à Psyché pour renvoyer l'information de la **Chrono-sphère** à Conscience, au sein de l'**Holo-sphère**, au sein de l'instant présent.
+Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. La Séquence est une combinaison unique (**équivalemment d'une clef de cryptage en informatique**), servant à Psyché pour renvoyer l'information de la **Chrono-sphère** à Conscience, au sein de l'**Holo-sphère**, au sein de l'instant présent.
 
 
 ***
