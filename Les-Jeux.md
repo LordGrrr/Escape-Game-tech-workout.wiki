@@ -180,6 +180,7 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 ***
 
 # Le Jeu de la Guerre
+## Annihilation Total
 > Jeux à somme nulle.
   
 Le **Jeu de la Guerre** est un jeu qui commence contre **Soi-même** et fini avec la **vitrification** de la Planète Terre.
@@ -192,3 +193,5 @@ La partie s'arrête quand il n'y a plus de joueurs, quand le déséquilibre est 
 Culture **attaque** Nature et Nature **défend** Nature.
   
 Aucune coopération entre Culture et Nature mais comme Culture émerge de Nature et que Nature défend Nature, Nature attaque tout ce qui n'est pas Nature en Culture.
+  
+Le jeu tend vers l'Équilibre et ne s'arrête pas, le jeu de l'Annihilation Total n'étant pas encore arrivé à terme...
