@@ -69,7 +69,7 @@ _A chacun son tempo_
 
 
 ## Les Programmes de la Nature
-Bébé est pure affecte, pure rémanence, pure psyché. **Conscience** émerge au fil des empreintes vécues. Au fil des variations aussi bien de températures, d'environnements sonores, de chaleur visuelle que d'affecte à travers les relations Humaines à commencer par et avec Maman.
+Bébé est pure affecte, pure rémanence, pure psyché. **Conscience** émerge au fil des empreintes vécues. Au fil des variations aussi bien de températures, d'environnements sonores, de chaleur visuelle que d'affecte à travers les relations Humaines à commencer par et avec Maman, Papa, Frères et Sœurs...
   
 En se complexifiant, **Conscience** prend le besoin de se dédier. On appel cela **Ego** et le régulateur de cette faculté se nomme **Volonté**. Si quelque chose est linéaire dans ces concepts, c'est bel et bien **Volonté**. L'analogie technologique est une interface que l'on appel **Slider**.
 
