@@ -195,3 +195,12 @@ Culture **attaque** Nature et Nature **défend** Nature.
 Aucune coopération entre Culture et Nature mais comme Culture émerge de Nature et que Nature défend Nature, Nature attaque tout ce qui n'est pas Nature en Culture.
   
 Le jeu tend vers l'Équilibre et ne s'arrête pas, le jeu de l'Annihilation Total n'étant pas encore arrivé à terme...
+
+***
+# Le Jeu de la Mo(r)t
+***Disclamer/Warning: Le jeu de la mort est un jeu pour les 50 ans et plus et nous amène _inévitablement_ à **Mourir**.***
+```
+todoux:
+Seed(22) (look'n'say)
+Securitu: "put the shit into a fucking bubble beforte you start!" 'cause this one is 4 REAL.
+```
