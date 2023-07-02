@@ -113,8 +113,11 @@ _To do_
 ```
 Tend vers l'équilibre.
 
-## Le jeu de la Bit, de la Chatte et de la Couille
+## Le jeu de la Bit, de la Chatte et de la couille
+> Jeu à somme mixte (nulle et non-nulle).
 Alias le Bite, Chatte, couille.
+  
+Ce jeu pourrait également s'appeler le jeu de _où va cette discussion?_
 
 ```
 Elements
@@ -124,6 +127,7 @@ Elements
        └─ Papa, Maman
             └─ (+1)
 ```
+Lorsque la **somme** est Positive (>0), la discussion tend vers de la responsabilité et de la bienveillance alors que lorsque elle tend vers le **Négatif** (<0), la discussion tend **INEVITABLEMENT** vers du **délétère**.
 ##
 
 ## Le jeux de l'Offre et de la Demande
