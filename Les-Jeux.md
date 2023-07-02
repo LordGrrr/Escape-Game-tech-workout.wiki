@@ -59,7 +59,7 @@ Le meilleur Score appartient à ceux qui se rendent compte qu'ils n'ont rien à 
 Le jeu du Chat et de la Sourie est un jeu territorial ou la sourie n'est chassée que dans un périmètre donné.
 > 2 joueurs A et B.
 ```
-Commandes 
+Commandes  (21)
   ├─ (+1)
   │    └─ Chat
   │         └─ Attaquer la Sourie
@@ -75,7 +75,7 @@ Quand le chat (A) gagne, les équipes s'inversent.
 C est dit _non-joueur_.
 
 ```
-Commandes 
+Commandes (22)
   ├─ (+1)
   │    ├─ Chat
   │    │    └─ Attaquer la Sourie
@@ -98,7 +98,7 @@ Commandes
 ### Le jeu de _Tout ce que j'aime_ Contre _Biais Esthétiques_
 
 ```
-Set
+Set (22)
   ├─ Équipes
   │    ├─ Tout-ce-que-j'aime  
   │    │    └─ vers Dehors (+1)
@@ -191,7 +191,13 @@ Du faite la partie s'arrête quand il n'y a plus de joueurs, quand le déséquil
 > Jeux à somme non nulle.
   
 Culture **attaque** Nature et Nature **défend** Nature.
-  
+```
+Nature (11)
+   └─ "Libre Arbitre"
+         └─ Culture
+              └ "Fais ce que l'on te dis!"
+
+```
 Aucune coopération entre Culture et Nature mais comme Culture émerge de Nature et que Nature défend Nature, Nature attaque tout ce qui n'est pas Nature en Culture.
   
 Le jeu tend vers l'Équilibre et ne s'arrête pas, le jeu de l'Annihilation Total n'étant pas encore arrivé à terme...
