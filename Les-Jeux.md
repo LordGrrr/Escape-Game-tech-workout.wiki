@@ -195,7 +195,7 @@ Culture **attaque** Nature et Nature **défend** Nature.
 Nature (11)
    └─ "Libre Arbitre"
          └─ Culture
-              └ "Fais ce que l'ont te dis!"
+              └ "Fais ce que l'on te dit!"
 
 ```
 Aucune coopération entre Culture et Nature mais comme Culture émerge de Nature et que Nature défend Nature, Nature attaque tout ce qui n'est pas Nature en Culture.
