@@ -88,9 +88,6 @@ Commandes (22)
             └─ Fuir le Chat
 ```
 
-
-
-
 ##
 # La Navigation
 ## Navigation affective
@@ -168,13 +165,15 @@ Jeu de Piste.
 ###
 Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 ###
-**Interface digitale mémoire, cheminement et navigation du protagoniste:**
-* **Principe de déplacement**:
-* * Avancer de (+1) dans l'histoire.
-* * Analyser sa trajectoire parcourue (-1).
-* * Mettre en pause (Priorité au réel).
-* * Faire un pas de côté quand on est bloqué(e) afin de trouvé une nouvelle voix ou un nouveau regard (latéral +1 et/ou -1).
+**(A.P.A) Interface digitale mémoire, cheminement et navigation du protagoniste:**
+```
+Principe de déplacement:
+   Avancer de (+1) dans l'histoire.
+   Analyser sa trajectoire parcourue (-1).
+   Mettre en pause (Priorité au réel).
+   Faire un pas de côté quand on est bloqué(e) afin de trouvé une nouvelle voix ou un nouveau regard (latéral +1 et/ou -1).
 * * Génération de fils narratifs, avancer de (+1) sur un nouveau fil, auto-réflexivité engagée.
+```
 ##
 
 # Le Jeu de la Guerre
@@ -183,7 +182,7 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
   
 Le **Jeu de la Guerre** est un jeu qui commence contre **Soi-même** et fini avec la **vitrification** de la Planète Terre.
   
-Du faite la partie s'arrête quand il n'y a plus de joueurs, quand le déséquilibre à tout détruit, que la stabilité Cosmique est revenue à l'échelle planétaire.
+Du faite la partie s'arrête quand il n'y a plus de joueur, quand le déséquilibre à tout détruit, que la stabilité Cosmique est revenue à l'échelle planétaire.
 
 ## la Guerre de Culture contre Nature
 > Jeux à somme non nulle.
@@ -200,8 +199,9 @@ Aucune coopération entre Culture et Nature mais comme Culture émerge de Nature
   
 Le jeu tend vers l'Équilibre et ne s'arrête pas, le jeu de l'Annihilation Total n'étant pas encore arrivé à terme...
 ##
-## The D(e)ad Match
+
 # Le Jeu de la Mo(r)t
+## The D(e)ad Match
 
 ***Disclamer/Warning:*** Le jeu de la mort est un jeu pour les 50 ans et plus et nous amène _inévitablement_ à **Mourir**.
   
