@@ -113,7 +113,17 @@ _To do_
 ```
 Tend vers l'équilibre.
 
-    
+## Le jeu de la Bit, de la Chatte et de la Couille
+Alias le Bite, Chatte, couille.
+
+```
+Elements
+  └─ Bite, Chatte, couille
+       ├─ pipi, caca
+       │    └─ (-1)
+       └─ Papa, Maman
+            └─ (+1)
+```
 ##
 
 ## Le jeux de l'Offre et de la Demande
