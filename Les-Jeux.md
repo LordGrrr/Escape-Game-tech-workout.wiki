@@ -195,15 +195,16 @@ Culture **attaque** Nature et Nature **défend** Nature.
 Nature (11)
    └─ "Libre Arbitre"
          └─ Culture
-              └ "Fais ce que l'on te dis!"
+              └ "Fais ce que l'ont te dis!"
 
 ```
 Aucune coopération entre Culture et Nature mais comme Culture émerge de Nature et que Nature défend Nature, Nature attaque tout ce qui n'est pas Nature en Culture.
   
 Le jeu tend vers l'Équilibre et ne s'arrête pas, le jeu de l'Annihilation Total n'étant pas encore arrivé à terme...
-
 ***
+## The D(e)ad Match
 # Le Jeu de la Mo(r)t
+
 ***Disclamer/Warning:*** Le jeu de la mort est un jeu pour les 50 ans et plus et nous amène _inévitablement_ à **Mourir**.
   
 Ce jeu ce présente conforme au réel et nous impose une mo(r)t inévitable. Comme pour les naissances, le but est de préservé un espace temps asynchrone, c.à.d. de ne pas mourir tous en même temps.
