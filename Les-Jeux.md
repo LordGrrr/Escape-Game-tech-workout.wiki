@@ -197,7 +197,7 @@ Nature (11)
 ```
 Aucune coopération entre Culture et Nature mais comme Culture émerge de Nature et que Nature défend Nature, Nature attaque tout ce qui n'est pas Nature en Culture.
   
-Le jeu tend vers l'Équilibre et ne s'arrête pas, le jeu de l'Annihilation Total n'étant pas encore arrivé à terme...
+Le jeu tend vers l'Équilibre et ne s'arrête pas, [le jeu de l'Annihilation Total](https://www.jp-petit.org/humour_2014/humour_2014.htm) n'étant pas encore arrivé à terme...
 ##
 
 # Le Jeu de la Mo(r)t
