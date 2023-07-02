@@ -91,8 +91,7 @@ Commandes (22)
 
 
 
-
-***
+##
 # La Navigation
 ## Navigation affective
 ### Le jeu de _Tout ce que j'aime_ Contre _Biais Esthétiques_
@@ -117,8 +116,8 @@ _To do_
 ```
 Tend vers l'équilibre.
 
-###  
-***
+    
+##
 
 ## Le jeux de l'Offre et de la Demande
 * L'Offre est **Plus (+)**
@@ -132,7 +131,7 @@ Tend vers l'équilibre.
   
 **III. [Le Flux](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#run-away)**
 > Le cheminement. 4 configurations possibles.
-***
+##
 
 [_"Une preuve est une histoire"_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire#une-preuve-est-une-histoire).
 # La Qualité de l'Information
@@ -162,7 +161,7 @@ Jeu de Piste.
 > * * * * l'homme qui à vu 
 > * * * * * l'homme qui à vu l'ours => [**Tarabistouille**](https://www.google.com/search?q=tarabistouille&oq=tarabistouille&aqs=chrome..69i57j0i10i433i512j0i10i512l2j46i10i512j0i10i512j46i10i512j0i10i512j46i10i175i199i512j0i10i512.1776j0j7&sourceid=chrome&ie=UTF-8)
 
-***
+##
 # Cheminement dans l'Espace
 ## La Ville qui n'existait pas
 [![Couv_24495](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/74f123aa-9503-49eb-8959-34983a623cb1)](https://www.bedetheque.com/serie-1070-BD-Ville-qui-n-existait-pas.html)
@@ -176,8 +175,7 @@ Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 * * Mettre en pause (Priorité au réel).
 * * Faire un pas de côté quand on est bloqué(e) afin de trouvé une nouvelle voix ou un nouveau regard (latéral +1 et/ou -1).
 * * Génération de fils narratifs, avancer de (+1) sur un nouveau fil, auto-réflexivité engagée.
-
-***
+##
 
 # Le Jeu de la Guerre
 ## Annihilation Total
@@ -201,7 +199,7 @@ Nature (11)
 Aucune coopération entre Culture et Nature mais comme Culture émerge de Nature et que Nature défend Nature, Nature attaque tout ce qui n'est pas Nature en Culture.
   
 Le jeu tend vers l'Équilibre et ne s'arrête pas, le jeu de l'Annihilation Total n'étant pas encore arrivé à terme...
-***
+##
 ## The D(e)ad Match
 # Le Jeu de la Mo(r)t
 
