@@ -113,7 +113,7 @@ _To do_
 ```
 Tend vers l'équilibre.
 
-## Le jeu de la Bit, de la Chatte et de la couille
+## Le jeu de la Bite, de la Chatte et de la couille
 > Jeu à somme mixte (nulle et non-nulle).
 Alias le Bite, Chatte, couille.
   
