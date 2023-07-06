@@ -5,16 +5,19 @@
   
 ![Gilles_Deleuze webp](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c30d163a-3c1a-41dc-845e-08b4ee8cf27f)
 ##
-> * L'espèce Humaine est la seule espèce terrestre à avoir colonisé la planète Terre grâce à sa capacité de s'adapter à tout les climats qu'offre notre Habitat Planetaire.
-> * Également, elle la seule au Monde à cure sa nourriture…
+> * L'espèce Humaine est **la seule espèce terrestre** à avoir colonisé la planète Terre grâce à sa capacité de s'adapter à tout les climats qu'offre notre Habitat Planétaire.
+> * Également, elle est **la seule au Monde** à cure sa nourriture…
+  
+[Claude Levi-strauss](https://fr.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
+  
+![Levi-Strauss_260](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/7448d80b-b6b4-4c8b-ba9f-d54965c8cf77)
 
-[![Levi-strauss_260](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/7448d80b-b6b4-4c8b-ba9f-d54965c8cf77)](https://fr.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
 
 
 ```
 Eco (oikos)
-  ├ Logie (lógos)
-  └ Nomie (nomos) qui signifie « la loi de la maison » 
+  ├─ Logie (lógos)
+  └─ Nomie (nomos) qui signifie « la loi de la maison » 
 ```
 ***
 ## Decagon (2D coding)
