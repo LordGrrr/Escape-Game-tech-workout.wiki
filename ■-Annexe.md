@@ -48,7 +48,7 @@ Le Coefficient Volonté nourri le **Stream Volonté**.
 
 ## Le Champs **Sensationnel**:
 * **Sensationnel** Field  est égale à un mixe **union** de:
-* * **inter** Stream Transparent **Sans** Volonté
+* * Stream Transparent **Sans** Volonté
 * * **inter** Stream Volonté **Sans** Stream Transparent
 * * **inter** Stream Rouge **Sans** Volonté
 * * **inter** Stream Volonté **Sans** Stream Rouge
