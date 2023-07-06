@@ -106,7 +106,7 @@ Set (22)
        └─ Défendre
             └─ [+] (Équilibre énergétique)
 ```
-En utilisant le tableau des [Configuration Polarisées](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe/wiki#les-configuration-polaris%C3%A9es)
+En utilisant le tableau des [Configuration Polarisées](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#les-configuration-polaris%C3%A9es)
 ```
 _To do_
 
