@@ -200,6 +200,7 @@ Du faite la partie s'arrête quand il n'y a plus de joueur, quand le déséquili
 
 ## la Guerre de Culture contre Nature
 > Jeux à somme non nulle.
+Culture **pousse** dans Nature et Nature **entretien** Culture.
   
 Culture **attaque** Nature et Nature **défend** Nature.
 ```
