@@ -1,4 +1,6 @@
 ## Probabilités et Statistiques
+### Le Hasard
+Dans tout _PlayGround_ dans lequel on engendre une multitudes de trajectoires, la notion de déterminisme disparait (gradient). La notion de Prédictibilité tend à se perdre...
 ### La mesure du Hasard 
 Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouvement, et qui dit _mouvement_ implique des trajectoires...
   
@@ -141,8 +143,11 @@ Lorsque la **somme** est Positive (>0), la discussion tend vers de la responsabi
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
 ### Topologie selon les Configurations polarisées
+> Les domaines de l'Offre et de la demande appartiennent à 2 domaines Inertiels différents et engendre en **Résultante** un 3ème domaine.
+>  
 **I. [Le Magnétisme](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#les-configuration-polaris%C3%A9es)**
 > Attraction par complémentarité et Répulsion par similitude. L'Offre **attire** la Demande et la Demande **attire** l'Offre. l'Offre **repousse** l'Offre et la Demande **repousse** la Demande.
+>
   
 **II. [La Similitude](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#les-configuration-polaris%C3%A9es)**
 > Attraction par similitude et Répulsion par complémentarité. L'Offre **attire** l'Offre et la Demande **attire** la Demande. L'Offre et la Demande se **repoussent**.
@@ -157,27 +162,28 @@ Lorsque la **somme** est Positive (>0), la discussion tend vers de la responsabi
 Jeu de Piste.
 ### _"Il ne faut pas tuer la peau de l'ours car il en a besoin pour vivre!"_
   
-> * **J'ai vu l'ours => +10**
+> **J'ai vu l'ours => +10**
+>      │  
+>      ├─ homme qui à vu l'ours => -1**
+>      │
+>      └─ L'homme qui à vu**
+>           └─ l'homme qui à vu l'ours => **-2**
   
-> * **L'homme qui à vu l'ours => -1**
-  
-> * **L'homme qui à vu**
-> * * l'homme qui à vu l'ours => **-2**
-  
-> * **L'homme qui à vu**
-> * * l'homme qui à vu 
-> * * * l'homme qui à vu l'ours => **-3**
+> **L'homme qui à vu**
+>      │
+>      └─ l'homme qui à vu 
+            └─ l'homme qui à vu l'ours => **-3**
 
-> * **L'homme qui à vu**
-> * * l'homme qui à vu
-> * * * l'homme qui à vu 
-> * * * * l'homme qui à vu l'ours => [**Carabistouille**](https://www.google.com/search?q=carabistouille&sxsrf=APwXEdeRfAinGstathYp53r3H4HR96qkqw%3A1686330863224&ei=712DZKenDeaRkdUP3JanGA&ved=0ahUKEwjn2s2A2Lb_AhXmSKQEHVzLCQMQ4dUDCBA&uact=5&oq=carabistouille&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzINCAAQgAQQsQMQRhD5ATIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIjCAAQgAQQsQMQRhD5ARCXBRCMBRDdBBBGEPQDEPUDEPYDGAI6DwgAEIoFELADEEMQRhD5AToKCAAQigUQsAMQQzoICAAQgAQQsAM6CgguEIAEELADEAo6CggAEIAEELADEAo6DwguEIAEEMgDELADEAoYAToVCC4QgAQQxwEQrwEQyAMQsAMQChgBOiUIABCKBRCwAxBDEEYQ-QEQlwUQjAUQ3QQQRhD0AxD1AxD2AxgCOiMIABCABBCxAxBGEPkBEJcFEIwFEN0EEEYQ9AMQ9QMQ9gMYAkoECEEYAVC3BFi3BGC2C2gBcAB4AIABVIgBVJIBATGYAQCgAQHAAQHIARLaAQYIARABGAjaAQYIAhABGBM&sclient=gws-wiz-serp)
+> **L'homme qui à vu**
+> l'homme qui à vu
+> l'homme qui à vu 
+> 'homme qui à vu l'ours => [**Carabistouille**](https://www.google.com/search?q=carabistouille&sxsrf=APwXEdeRfAinGstathYp53r3H4HR96qkqw%3A1686330863224&ei=712DZKenDeaRkdUP3JanGA&ved=0ahUKEwjn2s2A2Lb_AhXmSKQEHVzLCQMQ4dUDCBA&uact=5&oq=carabistouille&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzINCAAQgAQQsQMQRhD5ATIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIjCAAQgAQQsQMQRhD5ARCXBRCMBRDdBBBGEPQDEPUDEPYDGAI6DwgAEIoFELADEEMQRhD5AToKCAAQigUQsAMQQzoICAAQgAQQsAM6CgguEIAEELADEAo6CggAEIAEELADEAo6DwguEIAEEMgDELADEAoYAToVCC4QgAQQxwEQrwEQyAMQsAMQChgBOiUIABCKBRCwAxBDEEYQ-QEQlwUQjAUQ3QQQRhD0AxD1AxD2AxgCOiMIABCABBCxAxBGEPkBEJcFEIwFEN0EEEYQ9AMQ9QMQ9gMYAkoECEEYAVC3BFi3BGC2C2gBcAB4AIABVIgBVJIBATGYAQCgAQHAAQHIARLaAQYIARABGAjaAQYIAhABGBM&sclient=gws-wiz-serp)
 
-> * **L'homme qui à vu**
-> * * l'homme qui à vu 
-> * * * l'homme qui à vu 
-> * * * * l'homme qui à vu 
-> * * * * * l'homme qui à vu l'ours => [**Tarabistouille**](https://www.google.com/search?q=tarabistouille&oq=tarabistouille&aqs=chrome..69i57j0i10i433i512j0i10i512l2j46i10i512j0i10i512j46i10i512j0i10i512j46i10i175i199i512j0i10i512.1776j0j7&sourceid=chrome&ie=UTF-8)
+> **L'homme qui à vu**
+> l'homme qui à vu 
+> l'homme qui à vu 
+> l'homme qui à vu 
+> l'homme qui à vu l'ours => [**Tarabistouille**](https://www.google.com/search?q=tarabistouille&oq=tarabistouille&aqs=chrome..69i57j0i10i433i512j0i10i512l2j46i10i512j0i10i512j46i10i512j0i10i512j46i10i175i199i512j0i10i512.1776j0j7&sourceid=chrome&ie=UTF-8)
 
 ##
 # Cheminement dans l'Espace
