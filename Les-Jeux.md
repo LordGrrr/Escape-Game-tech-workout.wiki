@@ -126,6 +126,13 @@ Elements
        │    └─ (-1)
        └─ Papa, Maman
             └─ (+1)
+
+Elements
+  └─ Discorde
+       ├─ Detruire
+       │    └─ (-1)
+       └─ Protèger
+            └─ (+1)
 ```
 Lorsque la **somme** est Positive (>0), la discussion tend vers de la responsabilité et de la bienveillance alors que lorsque elle tend vers le **Négatif** (<0), la discussion tend **INEVITABLEMENT** vers du **délétère**.
 ##
