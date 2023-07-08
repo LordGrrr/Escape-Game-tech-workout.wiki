@@ -6,7 +6,7 @@
 ![Gilles_Deleuze webp](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c30d163a-3c1a-41dc-845e-08b4ee8cf27f)
 ##
 > * L'espèce Humaine est **la seule [espèce](https://fr.wiktionary.org/wiki/eucaryote#:~:text=Organisme%20vivant%20caract%C3%A9ris%C3%A9%20par%20le,les%20Plantes%20sont%20des%20eucaryotes.) terrestre** à avoir colonisé la [planète Terre](https://www.google.com/search?q=earth+from+moon&tbm=isch) grâce à sa capacité de s'adapter à tout les climats qu'offre notre Habitat Planétaire.
-> * Également, elle est **la seule au Monde** à cure sa nourriture…
+> * Également, elle est **la seule au Monde** à cuire sa nourriture…
   
 [Claude Levi-strauss](https://fr.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
   
