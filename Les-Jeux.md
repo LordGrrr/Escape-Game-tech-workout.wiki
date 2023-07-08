@@ -54,7 +54,7 @@ En cherchant une chose après une autre, le joueur tisse un fils d'histoire dans
 Le joueur (mâle) est face à une complexité interactive totalement automatisé (un groupe de femelle).
 Seul ses sens sont nourris (Gratification).
 
-Le meilleur Score appartient à ceux qui se rendent compte qu'ils n'ont rien à faire dans ce processus. Suivi par ceux qui se lasse le plus vite...
+Le meilleur Score appartient à ceux qui se rendent compte qu'ils n'ont rien à faire dans ce processus. Suivi par ceux qui se lassent le plus vite...
 ### Le jeu de l'Idiot
  Quoi qu'il fasse cela ne change rien au développement, si ce n'est qu'un _pourrissement_ de la situation, au Contexte.
 ## Le jeu du Chat et de la Sourie
