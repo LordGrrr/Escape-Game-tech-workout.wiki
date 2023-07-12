@@ -203,7 +203,19 @@ Par définition, la résultante est organique donc la même pour tout le monde.
 > Warning: Attention aux Catalyseurs chimiques dit _de synthèse_ (lsd, mdma, ecstasy, anxiolytiques, amphétamines, ...). Cela peut amener à une perception **Uniforme**, là ou la **Nature** doit-être **Hétérogène** vers un équilibre **Homogène**. De plus, vous pouvez vous retrouvez littéralement **Greffé** à des individus **non-choisi**.
 ***
 _Par le cœur, agrégateur de saveur._
-
+##
+# Organisation Pédagogique 
+### Un Présent Constant dans lequel il y a tout les mouvements
+  
+* La première marche c'est la physique (chimie [cf. Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.), thermodynamique et [entropie](https://fr.wikipedia.org/wiki/Entropie)).
+* La deuxième c'est la biologie ([Division cellulaire](https://www.youtube.com/@NikonInstrumentsInc)).
+* La troisième est la physiologie (Médecine).
+* La quatrième marche est la psyché (Monde intérieur).
+> **[Sanity warning:](https://www.amazon.fr/Science-Sanity-Introduction-Non-Aristotelian-Semantics/dp/0937298018)** A partir de là, on arrête l'escalier !!!
+* Psyché **engendre** la pensée,
+* Qui **fait l'Amour** à la Psyché,
+* Qui **engendre** les idées,
+* Qui **nourrissent** la pensée.
 
 
 
