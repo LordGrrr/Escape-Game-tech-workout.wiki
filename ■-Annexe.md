@@ -1,3 +1,7 @@
+
+***
+
+***
 > * _"...une puce qui attend une bête à poil au bout de sa branche."_
 > * _"Il ne faut pas se demander qui contrôle les médias, les médias sont un système de contrôle."_
   
@@ -20,6 +24,8 @@ Eco (oikos)
   └─ Nomie (nomos) qui signifie « la loi de la maison » 
 ```
 ***
+***
+
 ## Decagon (2D coding)
 
 ![Decagon](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/1ac7576e-84a2-4753-9f30-c158ba8729b5)
@@ -69,4 +75,3 @@ Le Coefficient Volonté nourri le **Stream Volonté**.
 
 ## L'Holo-sphère et la Chrono-sphère
 Tous ces champs nourrissent l'Holo-sphère et la Chrono-sphère.
-
