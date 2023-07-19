@@ -23,7 +23,11 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 * * Ordination mixte avec une amorce commutative.
 * * Ordination mixte avec une amorce non-commutative.
 * * Ordination quelconque.
-
-***
+# Time-Binding & Synchronicity
+## Time-Binding
+Relie les événements entre eux relativement à un point Nodal
+Relie les points Nodaux entre eux relativement aux événements.
+## Synchronicité
+De tout les Cycles en fonctions, la Synchronicité représente la mise en **Phase** des éléments entre eux.
 
 
