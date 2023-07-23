@@ -62,7 +62,7 @@ Stream Moteur
 
 **Volonté** est égale à Passif / Actif.
 * Volonté vers -1.0f -> Inhibition
-* Volonté vers +1.0f -> Concentration sur une tâche de l'instant
+* Volonté vers +1.0f -> Concentration sur une tâche musculaire de l'instant.
 
 Le Coefficient Volonté nourri le **Stream Volonté**.
 
