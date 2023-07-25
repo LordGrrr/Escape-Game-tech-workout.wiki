@@ -75,3 +75,5 @@ Le Coefficient Volonté nourri le **Stream Volonté**.
 
 ## L'Holo-sphère et la Chrono-sphère
 Tous ces champs nourrissent l'Holo-sphère et la Chrono-sphère.
+
+## Le but du jeu est et reste l'**Équilibre**
