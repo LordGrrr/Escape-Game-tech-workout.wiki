@@ -60,19 +60,6 @@ Stream Sensoriel
 Stream Moteur
 ## Coefficient Volonté
 
-**Volonté** est égale à Passif / Actif.
-* Volonté vers -1.0f -> Inhibition
-* Volonté vers +1.0f -> Concentration sur une tâche musculaire de l'instant.
-
-Le Coefficient Volonté nourri le **Stream Volonté**.
-
-## Le Champs **Sensationnel**:
-* **Sensationnel** Field  est égale à un mixe **union** de:
-* * Stream Transparent **Sans** Volonté
-* * **inter** Stream Volonté **Sans** Stream Transparent
-* * **inter** Stream Rouge **Sans** Volonté
-* * **inter** Stream Volonté **Sans** Stream Rouge
-
 ## L'Holo-sphère et la Chrono-sphère
 Tous ces champs nourrissent l'Holo-sphère et la Chrono-sphère.
 
