@@ -77,3 +77,5 @@ Le Coefficient Volonté nourri le **Stream Volonté**.
 Tous ces champs nourrissent l'Holo-sphère et la Chrono-sphère.
 
 ## Le but du jeu est et reste l'**Équilibre**
+Inter-zones:
+entre Terre et Cosmos, il y a eu les [épicycles](https://www.google.com/search?q=%C3%A9picycle). _La magie vient de dedans et le mystérieux de dehors._ 
