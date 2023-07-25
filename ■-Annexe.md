@@ -45,7 +45,7 @@ Les Champs (Fields) sont une _zone tampon_ des Flux.
 
 ## Les fils de Conscience
 ### I. Vecteur Passif
-**Stream Noir.** [Cheminement Topologique](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-Core-Engine#les-configuration-polaris%C3%A9es). D'ordre Physiologie.
+**Stream Noir.** [Cheminement Topologique](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#les-configuration-polaris%C3%A9es). D'ordre Physiologie.
   
 ### II. Vecteur Actif
 **Stream Blanc.** Cheminement par Construction, itérations, intellect.
