@@ -1,6 +1,7 @@
 ## Probabilités et Statistiques
 ### Le Hasard
-Dans tout _PlayGround_ dans lequel on engendre une multitudes de trajectoires, la notion de déterminisme disparait (gradient). La notion de Prédictibilité tend à se perdre, si ce n'est qu'on le sait...
+Dans tout _PlayGround_ dans lequel on engendre une multitudes de trajectoires, la notion de déterminisme disparait (gradient). La notion de Prédictibilité tend à se perdre, si ce n'est qu'on le sait. Donc à défaut de savoir _Quand_, l'on peut déterminer _Où_.
+
 ### La mesure du Hasard 
 Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouvement, et qui dit _mouvement_ implique des trajectoires...
   
@@ -94,6 +95,10 @@ Commandes (22)
 # La Navigation
 ## Navigation affective
 ### Le jeu de _Tout ce que j'aime_ Contre _Biais Esthétiques_
+***La Dualité***  
+Le jeu de _Tout-ce-que-j'aime contre_ _Biais Esthétiques_ est un jeu **scalair**. C.à.d. qu'il fonctionne de la même manière avec soi-même qu'à plusieurs.
+
+Les idées se mélangent par affinité, mais le rendu ne donne pas toujours une saveur apréciée...
 
 ```
 Set (22)
