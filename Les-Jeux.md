@@ -217,7 +217,7 @@ J'ai vu l'ours = +10
 ###
 Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
 ###
-**(A.P.A) Interface digitale mémoire, cheminement et navigation du protagoniste:**
+**(A.P.A.) Interface digitale mémoire, cheminement et navigation du protagoniste:**
 ```
 Principe de déplacement:
    Avancer de (+1) dans l'histoire.
