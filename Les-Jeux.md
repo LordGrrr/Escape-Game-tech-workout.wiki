@@ -107,7 +107,7 @@ Commandes (22)
        └─ Sourie
             └─ Fuir le Chat
 ```
-[_(Configurations Polarisées)_](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#types-dinteractions-r%C3%A8gles)
+
 ##
 # La Navigation
 ## Navigation affective
