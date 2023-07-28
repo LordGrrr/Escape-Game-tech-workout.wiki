@@ -1,4 +1,5 @@
-Les équipes sont segmentées par genre (Fille/Garçon) et classé par génération de 20 à 50 ans  
+_Les équipes sont segmentées par genre (Fille/Garçon) et classé par génération de 20 à 50 ans  
+La pédagogie, elle, se doit de rester accessible de 7 à 77 ans._
 
 ## Probabilités et Statistiques
 ### Le Hasard
