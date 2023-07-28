@@ -177,7 +177,7 @@ Les domaines de l'Offre et de la demande appartiennent à 2 domaines Inertiels d
 **III. [Le Flux](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#run-away)**
 > Le cheminement. 4 configurations possibles.  
 
-Le Magnétisme et le Flux sont le moteur qui permet au phénomène de la similitude d'émerger. En émergeant par croissance, elle en vient à supplanté sont propre moteur et atteint inévitablement un **effet de seuils**. Lorsque cet effet se produit, une nouvelle structure a émergé dans l'environnement du jeu. Un troisième domaine a émerger, l'**inter-offre-et-demande**.
+Le Magnétisme et le Flux sont le moteur qui permet au phénomène de la similitude d'émerger. En émergeant par Croissance, elle en vient à supplanté sont propre moteur et atteint inévitablement un **effet de seuils**. Lorsque cet effet se produit, une nouvelle structure a émergé dans l'environnement du jeu. Un troisième domaine a émerger, l'**inter-offre-et-demande**.
 
 ##
 
