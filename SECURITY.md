@@ -19,18 +19,6 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
 **"_Les toboggans se roulent dans le vide d'un train chantant sans tutu alors qu'avant c'était plutôt en retard de demain d'être du jaune vers le cercle._"**
 
 
-# Question Ouverte
-## Où est donc passé le Principe-de-Réalité?
-### Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
-* dialoguer
-* discuter
-* échanger naturellement
-* feedback
-* corroborer
-* débriefer
-* vérifier
-* ...
-* Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même.
 
 ***
 ### Solution possible à l'Offre du Diable
