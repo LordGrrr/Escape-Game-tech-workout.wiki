@@ -1,6 +1,6 @@
 ## Probabilités et Statistiques
 ### Le Hasard
-Dans tout _PlayGround_ dans lequel on engendre une multitudes de trajectoires, la notion de déterminisme disparait (gradient). La notion de Prédictibilité tend à se perdre, si ce n'est qu'on le sait. Donc à défaut de savoir _Quand_ ou même _Comment_, l'on peut déterminer _Où_ et dans quelle proportions relativement au déjà connu.
+Dans tout _PlayGround_ dans lequel on engendre une multitudes de trajectoires, la notion de déterminisme disparait (gradient). La notion de Prédictibilité tend à se perdre, si ce n'est qu'on le sait. Donc à défaut de savoir _Quand_ ou même _Comment_, l'on peut déterminer _Où_ et dans quelle proportion relativement au déjà connu.
 
 ### La mesure du Hasard 
 Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouvement, et qui dit _mouvement_ implique des trajectoires...
