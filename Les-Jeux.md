@@ -158,8 +158,8 @@ Lorsque la **somme** est Positive (>0), la discussion tend vers de la responsabi
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
 ### Topologie selon les Configurations polarisées
-> Les domaines de l'Offre et de la demande appartiennent à 2 domaines Inertiels différents et engendre en **Résultante** un 3ème domaine.
->  
+Les domaines de l'Offre et de la demande appartiennent à 2 domaines Inertiels différents et engendre en **Résultante** un 3ème domaine.
+    
 **I. [Le Magnétisme](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#les-configuration-polaris%C3%A9es)**
 > Attraction par complémentarité et Répulsion par similitude. L'Offre **attire** la Demande et la Demande **attire** l'Offre. l'Offre **repousse** l'Offre et la Demande **repousse** la Demande.
 >
