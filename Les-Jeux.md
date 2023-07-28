@@ -10,10 +10,13 @@ Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouve
 **Les Probabilités** offre une **lecture** quand aux **données quantifiées** et tendent à vouloir anticiper certains phénomènes liés au Hasard et donc de ses trajectoires. Elles sont implicitement reliées à un Contexte et peuvent permettent d'établir des **Corrélations** d'un Contexte à un autre.
 
 ## Carabistouilles Detector
+[**Carabistouille**](https://www.google.com/search?q=carabistouille&sxsrf=APwXEdeRfAinGstathYp53r3H4HR96qkqw%3A1686330863224&ei=712DZKenDeaRkdUP3JanGA&ved=0ahUKEwjn2s2A2Lb_AhXmSKQEHVzLCQMQ4dUDCBA&uact=5&oq=carabistouille&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzINCAAQgAQQsQMQRhD5ATIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIjCAAQgAQQsQMQRhD5ARCXBRCMBRDdBBBGEPQDEPUDEPYDGAI6DwgAEIoFELADEEMQRhD5AToKCAAQigUQsAMQQzoICAAQgAQQsAM6CgguEIAEELADEAo6CggAEIAEELADEAo6DwguEIAEEMgDELADEAoYAToVCC4QgAQQxwEQrwEQyAMQsAMQChgBOiUIABCKBRCwAxBDEEYQ-QEQlwUQjAUQ3QQQRhD0AxD1AxD2AxgCOiMIABCABBCxAxBGEPkBEJcFEIwFEN0EEEYQ9AMQ9QMQ9gMYAkoECEEYAVC3BFi3BGC2C2gBcAB4AIABVIgBVJIBATGYAQCgAQHAAQHIARLaAQYIARABGAjaAQYIAhABGBM&sclient=gws-wiz-serp)
 ### Tout est Relatif! Is it?
-Mise à part le petit effet de _ritournelle_ de: _"Si il est vrai que tout est relatif alors il est vrai qu'il est relatif que tout soit relatif..."_  
+Mise à part ce petit effet de _ritournelle_: _"Si il est vrai que tout est relatif alors il est vrai qu'il est relatif que tout soit relatif..."_  
 Il est important de **postuler** que **N'EST RELATIF QUE LES CHOSES MISES EN RELATION.**  
 Un aspect génératif s'en dégage immédiatement. La mise en relation d'idées et/ou de concepts engendre de nouvelles idées et donc de nouveaux concepts.
+  
+
 ## Pile ou Face
 Les Statistiques, pour que ce soit _pile ou face_, sont de 50% pour pile et 50% pour face. Soit une probabilité de 1 chance sur 2 pour chaque côté.
 ```
