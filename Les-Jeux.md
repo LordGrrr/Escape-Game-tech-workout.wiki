@@ -12,7 +12,7 @@ Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouve
 ## Carabistouilles Detector
 [**Carabistouille**](https://www.google.com/search?q=carabistouille&sxsrf=APwXEdeRfAinGstathYp53r3H4HR96qkqw%3A1686330863224&ei=712DZKenDeaRkdUP3JanGA&ved=0ahUKEwjn2s2A2Lb_AhXmSKQEHVzLCQMQ4dUDCBA&uact=5&oq=carabistouille&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzINCAAQgAQQsQMQRhD5ATIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIjCAAQgAQQsQMQRhD5ARCXBRCMBRDdBBBGEPQDEPUDEPYDGAI6DwgAEIoFELADEEMQRhD5AToKCAAQigUQsAMQQzoICAAQgAQQsAM6CgguEIAEELADEAo6CggAEIAEELADEAo6DwguEIAEEMgDELADEAoYAToVCC4QgAQQxwEQrwEQyAMQsAMQChgBOiUIABCKBRCwAxBDEEYQ-QEQlwUQjAUQ3QQQRhD0AxD1AxD2AxgCOiMIABCABBCxAxBGEPkBEJcFEIwFEN0EEEYQ9AMQ9QMQ9gMYAkoECEEYAVC3BFi3BGC2C2gBcAB4AIABVIgBVJIBATGYAQCgAQHAAQHIARLaAQYIARABGAjaAQYIAhABGBM&sclient=gws-wiz-serp)
 ### Tout est Relatif! Is it?
-Mise à part ce petit effet de _ritournelle_: _"Si il est vrai que tout est relatif alors il est vrai qu'il est relatif que tout soit relatif..."_  
+Mise à part ce petit effet de _ritournelle_: _"Si il est vrai que tout soit relatif alors il est vrai qu'il est relatif que tout soit relatif..."_  
 Il est important de **postuler** que **N'EST RELATIF QUE LES CHOSES MISES EN RELATION.**  
 Un aspect génératif s'en dégage immédiatement. La mise en relation d'idées et/ou de concepts engendre de nouvelles idées et donc de nouveaux concepts.
   
