@@ -116,7 +116,7 @@ Set (22)
 En utilisant le tableau des [Configuration Polarisées](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#les-configuration-polaris%C3%A9es)
 ```
 _To do_
-
+Reduction conceptuelle par dicotomie booleanne (J'aime / Je n'aime pas)
 ```
 Tend vers l'équilibre.
 
