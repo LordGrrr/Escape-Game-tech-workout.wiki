@@ -167,14 +167,14 @@ Lorsque la **somme** est Positive (>0), la discussion tend vers de la responsabi
 ### Topologie selon les Configurations polarisées
 Les domaines de l'Offre et de la demande appartiennent à 2 domaines Inertiels différents et engendre en **Résultante** un 3ème domaine.
     
-**I. [Le Magnétisme](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#les-configuration-polaris%C3%A9es)**
+**I. [Le Magnétisme](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#recap)**
 > Attraction par complémentarité et Répulsion par similitude. L'Offre **attire** la Demande et la Demande **attire** l'Offre. l'Offre **repousse** l'Offre et la Demande **repousse** la Demande.
 >
   
-**II. [La Similitude](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#les-configuration-polaris%C3%A9es)**
+**II. [La Similitude](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#recap)**
 > Attraction par similitude et Répulsion par complémentarité. L'Offre **attire** l'Offre et la Demande **attire** la Demande. L'Offre et la Demande se **repoussent**.
   
-**III. [Le Flux](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#run-away)**
+**III. [Le Flux](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#recap)**
 > Le cheminement. 4 configurations possibles.  
 
 Le Magnétisme et le Flux sont le moteur qui permet au phénomène de la similitude d'émerger. En émergeant par Croissance, elle en vient à supplanté sont propre moteur et atteint inévitablement un **effet de seuils**. Lorsque cet effet se produit, une nouvelle structure a émergé dans l'environnement du jeu. Un troisième domaine a émerger, l'**inter-offre-et-demande**.
