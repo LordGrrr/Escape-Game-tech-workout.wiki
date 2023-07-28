@@ -252,7 +252,7 @@ Ce jeu ce présente conforme au réel et nous impose une mo(r)t inévitable. Com
 ```
 todoux:
 Seed(22) (look'n'say)
-Chronographie imposée.
+Imposed chronography / Chronographie imposée.
 no reset, no restart, no gain.
 Security: "Put the shit into a fucking bubble beforte you start!" 'cause this one is 4 REAL.
 3 things minus one can occur. First, the seed takes root and you'll go to the burn out if it wasn't in a bubble.
