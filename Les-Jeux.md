@@ -22,7 +22,7 @@ Un aspect génératif s'en dégage immédiatement. La mise en relation d'idées 
 ## Qu'est-ce qu'une information dans le Vivant?
 Une information est un éléments qui _se déplace_ vers une autre information _en générant_ de l'information _parmis une miriades_ d'informations...
 
-# La base
+# La Base
 ## Pile ou Face
 Les Statistiques, pour que ce soit _pile ou face_, sont de 50% pour pile et 50% pour face. Soit une probabilité de 1 chance sur 2 pour chaque côté.
 ```
