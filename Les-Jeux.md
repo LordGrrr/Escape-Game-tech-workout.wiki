@@ -1,3 +1,5 @@
+Les équipes sont segmentées par genre (Fille/Garçon) et classé par génération de 20 à 50 ans  
+
 ## Probabilités et Statistiques
 ### Le Hasard
 Dans tout _PlayGround_ dans lequel on engendre une multitudes de trajectoires, la notion de déterminisme disparait (gradient). La notion de Prédictibilité tend à se perdre, si ce n'est qu'on le sait. Donc à défaut de savoir _Quand_ ou même _Comment_, l'on peut déterminer _Où_ et dans quelle proportion relativement au déjà connu, au déjà échantillionné.
