@@ -190,7 +190,7 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 * débriefé
 * vérifier
 * ...
-* Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même.
+* Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même et les idées.
 
 # Synthèse
 ## Intimité, Linking
