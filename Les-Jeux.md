@@ -14,7 +14,7 @@ Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouve
 ### Tout est Relatif! Is it?
 Mise à part ce petit effet de _ritournelle_: _"Si il est vrai que tout soit relatif alors il est vrai qu'il est relatif que tout soit relatif..."_  
 Il est important de **postuler** que **N'EST RELATIF QUE LES CHOSES MISES EN RELATION.**  
-Un aspect génératif s'en dégage immédiatement. La mise en relation d'idées et/ou de concepts engendre de nouvelles idées et donc de nouveaux concepts. Les idées étant ici le cheminement qui décrit en même temps qu'il dévoile le concept, d'où une notion de _Topologie_.
+Un aspect génératif s'en dégage immédiatement. La mise en relation d'idées et/ou de concepts engendre de nouvelles idées et donc de nouveaux concepts. Les idées étant ici le cheminement qui décrit en même temps qu'il dévoile un concept, d'où une notion de _Topologie_.
   
 
 ## Pile ou Face
