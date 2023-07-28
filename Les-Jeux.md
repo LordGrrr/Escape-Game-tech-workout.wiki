@@ -11,7 +11,9 @@ Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouve
 
 ## Carabistouilles Detector
 ### Tout est Relatif! Is it?
-
+Mise à part le petit effet de _ritournelle_ de: _"Si il est vrai que tout est relatif alors il est vrai qu'il est relatif que tout soit relatif..."_  
+Il est important de **postuler** que **N'EST RELATIF QUE LES CHOSES MISES EN RELATION.**  
+Un aspect génératif s'en dégage immédiatement. La mise en relation d'idées et/ou de concepts engendre de nouvelles idées et donc de nouveaux concepts.
 ## Pile ou Face
 Les Statistiques, pour que ce soit _pile ou face_, sont de 50% pour pile et 50% pour face. Soit une probabilité de 1 chance sur 2 pour chaque côté.
 ```
