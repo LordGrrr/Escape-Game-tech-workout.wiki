@@ -9,7 +9,7 @@ Structure se répétant dans la Construction, dans la Transformation.
 ## La Structure (22)
 > _1 vers 2 et de 2 vers 2._
   
-Parce qu'elle est **Symétrique** dans sa construction autant que dans sa lecture. Elle fonctionne par une segmentation binaire, ou dualiste et permet d'aller loin en profondeur structurelle tout en gardant un équilibre global pour les bipèdes bicéphale que nous sommes.
+Parce qu'elle est **Symétrique** dans sa construction autant que dans sa lecture. Elle fonctionne par une segmentation binaire, ou dualiste, et permet d'aller loin en profondeur structurelle tout en gardant un équilibre global pour les bipèdes bicéphale que nous sommes.
   
 ### Exemple:
 _Partant du **Postulat**, que **Conscience** est de **Nature Immatériel** (Chimie Supra-conductive et Électromagnétisme) et également de **Nature Matériel** (Cérébrospinale), de Nature Biologique:_
