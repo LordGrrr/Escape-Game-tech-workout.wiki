@@ -2,5 +2,5 @@
 
 # Représentation et Visualisation
 
-# Histoires et Contextes
+# Histoires, Historique et Contextes
 
