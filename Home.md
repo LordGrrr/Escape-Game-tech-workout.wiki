@@ -162,7 +162,10 @@ Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**.
 # Pré-adolescence & Adolescence
 > **Rappel:** En Biologie, une espèce animal se définie par sa compatibilité sexuelle (Eros) et sa psyché qui lui est rattachée (Pathos).
 _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu'il y a autour (in facto **entre**). Le problème avec l'espèce humaine vient du faite que son environnement est rempli d'Artefacts issus d'elle-même et se faisant, l'éloigne de la Nature par sa Nature à travers son Imagination."_
-## Apprendre à Naviguer
+## Apprendre à Naviguer (22)
+```
+tag 'o' stands for sequence.
+```
 ### Trois pièges Conceptuels à éviter (Boy side):
 * Fils qui se touchent.
 > _Psychotage dans l'action._
@@ -177,18 +180,27 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 * **Peur primale**, lier à l'absence d'expérience. Accessible par Conscience.
 * **Peur absolue**, absence d'information d'ordre physiologique, donc Naturelle. Court-circuite Conscience et active les **Reflexes-Instinctifs**. _Avantage au type femelle plus que mâle_.
 > * Chez les mammifères, le système endocrinien femelle est bien plus sophistiqué que celui du mâle. Un des 2 chromosomes sur 23 pairs est structurellement altérer chez le mâle. Une femelle est équipée de 23 chromosomes XX alors que le mâle n'en à que 22. Le 23ème est dit XY chez le mâle car 2 pâtes sur 4 d'un X sont collés. Ont dit que le chromosome est inhibé, il forme visuellement un Y ([microscope](https://www.youtube.com/@NikonInstrumentsInc)).
-> * **Le génome d'une espèce mammifère est rigoureusement le même chez le mâle et la femelle**. La différence est d'ordre **STRUCTURELLE** et ce sur _1 seul chromosome sur 23 pairs (1/46)_. Soit une différence entre Mâle et Femelles de **0.0217%** à l'échelle **Chromosomique**.
+> * **Le génome d'une espèce mammifère est rigoureusement le même chez le mâle et la femelle**. La différence est d'ordre **STRUCTURELLE** et ce sur _1 seul chromosome sur 23 pairs (1/46)_. Soit une différence entre Mâle et Femelles de **0.0217%** à l'échelle **Chromosomique**. 
 
-***
+# Grandir dans le Réel 
+## Apprendre à Naviguer (33) 
+Grandir dans le Réel implique _avoir une partition_ sur laquelle s'écrit l'histoire de notre développement. Par La notion de Chronographie, la richesse du vécu se tisse sur l'expérience individuelle.
+  
+Le Tempo l'emmène seul et à plusieurs Conscience se doit d'évoluer avec un _Continuum_.
 
+De la même manière que Conscience peut suivre Sensation. Sensation peut suivre Conscience. Ce deuxième cas nécessite un **outil conscient**, une **Chronographie car si Sensation suit, Conscience _Est_ et qu'à l'inverse, si Conscience suit, alors Sensation _Est_. (cf. [Réné](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#ren%C3%A9-descartes))
+
+Dans le cadre de l'informatique, il convient de trouver un tronc commun entre la Nature el l'algorithmique.  
+Dans notre apprentissage  au quotidien, par la proprioception
+ 
 ### Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
-* dialoguer
-* discuter
-* échanger naturellement
+* dialoguer 
+* discuter 
+* échanger naturellement 
 * feedback
-* corroborer
-* débriefé
-* vérifier
+* corroborer 
+* débriefé 
+* vérifier 
 * ...
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même et les idées.
 
