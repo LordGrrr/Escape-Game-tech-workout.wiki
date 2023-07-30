@@ -184,14 +184,17 @@ tag 'o' stands for sequence.
 
 # Grandir dans le Réel 
 ## Apprendre à Naviguer (33) 
-Grandir dans le Réel implique _avoir une partition_ sur laquelle s'écrit l'histoire de notre développement. Par La notion de Chronographie, la richesse du vécu se tisse sur l'expérience individuelle.
+Grandir dans le Réel implique _avoir une partition_ sur laquelle s'écrit l'histoire de notre développement. Par La notion de Chronologie, la richesse du vécu se tisse sur l'expérience individuelle.
   
 Le Tempo l'emmène seul et à plusieurs Conscience se doit d'évoluer avec un _Continuum_.
 
-De la même manière que Conscience peut suivre Sensation. Sensation peut suivre Conscience. Ce deuxième cas nécessite un **outil conscient**, une **Chronographie car si Sensation suit, Conscience _Est_ et qu'à l'inverse, si Conscience suit, alors Sensation _Est_. (cf. [Réné](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#ren%C3%A9-descartes))
+De la même manière que Conscience peut suivre Sensation. Sensation peut suivre Conscience. Ce deuxième cas nécessite un **outil conscient**, une **Chronographie** car si Sensation suit Conscience, Conscience _Est_. Et qu'à l'inverse, si Conscience suit Sensation, alors Sensation _Est_. (cf. [Réné](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#ren%C3%A9-descartes))
 
-Dans le cadre de l'informatique, il convient de trouver un tronc commun entre la Nature el l'algorithmique.  
-Dans notre apprentissage  au quotidien, par la proprioception
+Dans le cadre de l'informatique, il convient de trouver un tronc commun entre la Nature et l'algorithmique.  
+Le temps donner et le temps pris donnent une orientation de la sensation bénéfique ou non que peuvent apporter les Technologies Digitales.
+
+## Un Psyché Digitale, un _Chronographe_
+
  
 ### Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
 * dialoguer 
