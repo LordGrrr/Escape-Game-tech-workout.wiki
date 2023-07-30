@@ -195,7 +195,7 @@ Le temps donner et le temps pris donnent une orientation de la sensation bénéf
 
 ## Un Psyché Digitale, un _Chronographe_
 
- 
+##
 ### Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
 * dialoguer 
 * discuter 
