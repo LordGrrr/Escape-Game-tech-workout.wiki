@@ -194,7 +194,7 @@ Dans le cadre de l'informatique, il convient de trouver un tronc commun entre la
 Le temps donner et le temps pris donnent une orientation de la sensation bénéfique ou non que peuvent apporter les Technologies Digitales.
 
 ## Un Psyché Digitale, un _Chronographe_
-
+[Projet Cube-Kicker/wiki](https://github.com/LordGrrr/Cube-Kicker/wiki)
 ##
 ### Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
 * dialoguer 
