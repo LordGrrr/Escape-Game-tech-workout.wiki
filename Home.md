@@ -10,7 +10,7 @@ Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sen
 * [**Pédagogie:**](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#p%C3%A9dagogie-fr-didactique)
 > [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.
   
-* [**Algorithmie:**](https://fr.wiktionary.org/wiki/p%C3%A9dagogue)
+* [**Algorithmie:**](https://fr.wiktionary.org/wiki/algorithmie)
 > Domaine d'étude de la résolution de **problèmes** par la **mise en œuvre** de suites d’opérations élémentaires selon un **processus défini** aboutissant à une **solution**.
 
 * [**Ethnographie:**](https://www.google.com/search?q=Ethnographie&sxsrf=APwXEde8KuxxohgfM4wKBwxKMF3r9Azixw%3A1686970360427&ei=-B-NZPbeGainkdUP176h0Ak&ved=0ahUKEwj2utGopsn_AhWoU6QEHVdfCJoQ4dUDCBA&uact=5&oq=Ethnographie&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIICAAQgAQQsQMyBQguEIAEMgUIABCABDIFCC4QgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYKQFaABwAXgAgAFFiAFFkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp)
