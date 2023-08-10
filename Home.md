@@ -5,6 +5,8 @@ Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sen
 # Escape Game
 [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
 
+**Un jeu qui nous emmène de l'Amusement au Réel et du Réel à l'Amusement.**
+
 * [**Pédagogie:**](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#p%C3%A9dagogie-fr-didactique)
 > [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.
   
