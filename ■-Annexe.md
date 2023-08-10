@@ -70,3 +70,22 @@ Dans l'Inter-zones entre Terre et Cosmos, il y a eu les [épicycles](https://www
 
 _La magie vient de dedans et le mystérieux de dehors._ 
 
+
+# Le 22 de Folie
+```ruby
+
+temp*Table multiply
+ ├─ ++
+ │   ├─ ++
+ │   └─ --
+ └─ --
+     ├─ ++
+     └─ --
+22
+ ├─ Aimer ++
+ │   ├─ Aimer ++
+ │   └─ Détruire --
+ └─ Détruire --
+     ├─ Aimer ++
+     └─ Détruire --
+```
