@@ -73,14 +73,11 @@ _La magie vient de dedans et le mystérieux de dehors._
 
 # Le 22 de Folie
 ```ruby
-
-temp*Table multiply
- ├─ ++
- │   ├─ ++
- │   └─ --
- └─ --
-     ├─ ++
-     └─ --
+Mode Xand (XnOR)
++ Xand + => +
++ Xand - => -
+- Xand + => -
+- Xand - => +
 22
  ├─ Aimer ++
  │   ├─ Aimer ++
