@@ -7,6 +7,8 @@ Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sen
 
 **Un jeu qui nous emmène de l'Amusement au Réel et du Réel à l'Amusement.**
 
+_Osons la purification de l'[Éther](https://fr.wikipedia.org/wiki/%C3%89ther_(physique))._
+
 * [**Pédagogie:**](https://www.google.com/search?sca_esv=555675386&q=t%C3%A9l%C3%A9tubbies&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjbi-bwndOAAxUxUaQEHWQPC9oQ0pQJegQIChAB&biw=1423&bih=855&dpr=1)
 > [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.
   
