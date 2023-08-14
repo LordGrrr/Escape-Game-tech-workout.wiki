@@ -18,6 +18,11 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
   
 **"_Les toboggans se roulent dans le vide d'un train chantant sans tutu alors qu'avant c'était plutôt en retard de demain d'être du jaune vers le cercle._"**
 
+# Engramme
+## Une goutte de Rouge
+Rouge est engrammer dans Vert
+
+![20230814_210011](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a29e1241-afac-405e-bdf1-e0edc4ccfc0d)
 
 
 ***
