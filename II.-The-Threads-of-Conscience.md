@@ -1,0 +1,104 @@
+## Par Conscience (fil transparent)
+**Conscience** choisie l'orientation et **Psyché** lui répond en naviguant dans la représentation de l'espace superposé au réel. C'est le **Champs conscient**. Il est implicitement relatif à l'instant.
+
+![a](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/57ce691c-1453-47cf-a939-53454330444a)
+![b](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a3a6f08d-8c8b-4f8b-afc3-2cfd0e984d66)
+![c](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/60bb1c77-d64a-4026-afd4-9d091baa81e5)
+![d](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/8947e6dd-2c91-4394-91e3-65a2c2ce1240)
+![e](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/00309038-0baa-43cd-bf72-248e87eb812b)
+![f](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f733a059-ddd2-4fb1-834f-5d9e0fb583b1)
+  
+![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f6f6fce8-b75f-4f32-92b5-69290817857d)
+  
+![camps](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/723f2354-8512-497f-93e3-0d7b92ba3091)
+![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/42ef6eef-8aac-4daf-af60-0a696fcc8222)
+![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a72832ee-1eaf-415b-b267-1c07124ddc41)
+
+
+## Par Conscience (fil rouge)
+[**"Il faut savoir raison garder"**](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
+  
+* [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
+> * _"Si **tu** ne veux pas échouer, il va falloir que **tu** fasses quelque chose."_
+> * * _"Oui mais quoi?"_
+* [savoir](https://fr.wiktionary.org/wiki/savoir#fr)
+> * Relatif à l'expérience vécue.
+> * Chrono-Sphère **inter** Holo-Sphère.
+* [raison](https://fr.wiktionary.org/wiki/raison#fr)
+> * Réfléchir, analyser, chercher, se questionner.
+> * **Genèse de l'Algorithmie.** 
+* [garder](https://fr.wiktionary.org/wiki/garder#fr).
+> * **Protéger**, défendre, anticiper, agir, patienter.
+
+## Par Conscience (fil blanc)
+**Héritage Culturel.** Dépend des conditions Initiales de départ.
+
+Part de la **Famille** et se mélange dans **Ethos**.
+> _Personne ne choisi de naître._
+
+## Par Conscience (fil noir)
+> _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, tout ce qui ne peut pas ce représenter en [proprioception](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#propriocetion-fr-physiologique), qui ne peut être **Transversalisé Verbalement**, qui ne peut pas s'exprimé par l'individuel. Tout ce qui lui est indicible. Comme, par exemple, le mélange d'un instant avec une _senteur, un goût_...
+  
+Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**.
+> **Warning:** L'**ecstasy** procure des itérations blanches (Invariant, absence de variation) au système nerveux. Cela empêche de _Time-Binder_ les émotions d'un avant à un après. **Les Femelles sont nettement désavantagées. Cela les amènent à accepter tout et n'importe quoi des Mâles, là même ou leur tissu sensorielle est nettement plus dense que chez le mâle.** 
+> Le **mdma**, quand à lui amplifie la rémanence sensorielle. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant **(l'Expérience)**. Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement.
+*** 
+
+# Pré-adolescence & Adolescence
+> **Rappel:** En Biologie, une espèce animal se définie par sa compatibilité sexuelle (Eros) et sa psyché qui lui est rattachée (Pathos).
+_"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu'il y a autour (in facto **entre**). Le problème avec l'espèce humaine vient du faite que son environnement est rempli d'Artefacts issus d'elle-même et se faisant, l'éloigne de la Nature par sa Nature à travers son Imagination."_
+## Apprendre à Naviguer (22)
+```
+tag 'o' stands for sequence.
+```
+### Trois pièges Conceptuels à éviter (Boy side):
+* Fils qui se touchent.
+> _Psychotage dans l'action._
+* Pied dans l'tapis. 
+> _Maladresse dans le déplacement._
+* Peau de banane.
+> _Inattention dans la navigation._
+
+### Boys & Girls
+* Louper la marche.
+* Tomber dans le trou.
+* **Peur primale**, lier à l'absence d'expérience. Accessible par Conscience.
+* **Peur absolue**, absence d'information d'ordre physiologique, donc Naturelle. Court-circuite Conscience et active les **Reflexes-Instinctifs**. _Avantage au type femelle plus que mâle_.
+> * Chez les mammifères, le système endocrinien femelle est bien plus sophistiqué que celui du mâle. Un des 2 chromosomes sur 23 pairs est structurellement altérer chez le mâle. Une femelle est équipée de 23 chromosomes XX alors que le mâle n'en à que 22. Le 23ème est dit XY chez le mâle car 2 pâtes sur 4 d'un X sont collés. Ont dit que le chromosome est inhibé, il forme visuellement un Y ([microscope](https://www.youtube.com/@NikonInstrumentsInc)).
+> * **Le génome d'une espèce mammifère est rigoureusement le même chez le mâle et la femelle**. La différence est d'ordre **STRUCTURELLE** et ce sur _1 seul chromosome sur 23 pairs (1/46)_. Soit une différence entre Mâle et Femelles de **0.0217%** à l'échelle **Chromosomique**. 
+
+# Grandir dans le Réel 
+## Apprendre à Naviguer (33) 
+Grandir dans le Réel implique _avoir une partition_ sur laquelle s'écrit l'histoire de notre développement. Par La notion de Chronologie, la richesse du vécu se tisse sur l'expérience individuelle.
+  
+Le Tempo l'emmène seul et à plusieurs Conscience se doit d'évoluer avec un _Continuum_.
+
+De la même manière que Conscience peut suivre Sensation. Sensation peut suivre Conscience. Ce deuxième cas nécessite un **outil conscient**, une **Chronographie** car si Sensation suit Conscience, Conscience _Est_. Et qu'à l'inverse, si Conscience suit Sensation, alors Sensation _Est_. (cf. [Réné](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#ren%C3%A9-descartes))
+
+Dans le cadre de l'informatique, il convient de trouver un tronc commun entre la Nature et l'algorithmique.  
+Le temps donner et le temps pris donnent une orientation de la sensation bénéfique ou non que peuvent apporter les Technologies Digitales.
+
+## Un Psyché Digitale, un _Chronographe_
+[Projet Cube-Kicker/wiki](https://github.com/LordGrrr/Cube-Kicker/wiki)
+##
+### Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
+* dialoguer 
+* discuter 
+* échanger naturellement 
+* feedback
+* corroborer 
+* débriefé 
+* vérifier 
+* ...
+* Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre autant qu'avec soi-même et les idées.
+
+# Synthèse
+## Intimité, Linking
+**Passe par Conscience** et est donc de l' ordre de l'interaction humaine, de la sophistication, de la Lucidité des sens. C.à.d. qui prédomine à la physiologie.
+> L'intimité est par définition une rémanence de combinaisons uniques accroché à **l'Unicitaire (individu, couple, trouple)**.
+
+## Relié, Binding
+**Est d'ordre Physiologie** et est donc d'ordre Naturel.
+Par définition, la résultante est organique donc la même pour tout le monde.
+> Warning: Attention aux Catalyseurs chimiques dit _de synthèse_ (lsd, mdma, ecstasy, anxiolytiques, amphétamines, ...). Cela peut amener à une perception **Uniforme**, là ou la **Nature** doit-être **Hétérogène** vers un équilibre **Homogène**. De plus, vous pouvez vous retrouvez littéralement **Greffé** à des individus **non-choisi**.
+***
