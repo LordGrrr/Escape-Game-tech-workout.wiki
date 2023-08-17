@@ -1,1 +1,141 @@
-Welcome to the Escape-Game-tech-workout wiki!
+**WIKI UNDER CONSTRUCTION**
+# NEXUS Origine: Paula, Federica, Laurent 
+## Rien à gagner & tout à perdre
+Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sens, ne servent que **d'amorce à un raisonnement plus personnel** (C.à.d. relatif à [sa propre Chronologie](#chronologie-uni-personnel)).
+***
+# Escape Game
+[_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
+
+**Un jeu qui nous emmène de l'Amusement au Réel et du Réel à l'Amusement.**
+
+_Osons la purification de l'[Éther](https://fr.wikipedia.org/wiki/%C3%89ther_(physique))._  
+Qui n'était rien d'autre que le Playground de personnages comme Aristote et/ou encore René.
+
+* [**Pédagogie:**](https://www.google.com/search?sca_esv=555675386&q=t%C3%A9l%C3%A9tubbies&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjbi-bwndOAAxUxUaQEHWQPC9oQ0pQJegQIChAB&biw=1423&bih=855&dpr=1)
+> [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.
+  
+* [**Algorithmie:**](https://fr.wiktionary.org/wiki/algorithmie)
+> Domaine d'étude de la résolution de **problèmes** par la **mise en œuvre** de suites d’opérations élémentaires selon un **processus défini** aboutissant à une **solution**.
+
+* [**Ethnographie:**](https://www.google.com/search?q=Ethnographie&sxsrf=APwXEde8KuxxohgfM4wKBwxKMF3r9Azixw%3A1686970360427&ei=-B-NZPbeGainkdUP176h0Ak&ved=0ahUKEwj2utGopsn_AhWoU6QEHVdfCJoQ4dUDCBA&uact=5&oq=Ethnographie&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIICAAQgAQQsQMyBQguEIAEMgUIABCABDIFCC4QgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYKQFaABwAXgAgAFFiAFFkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp)
+> Étude descriptive des activités d'un groupe humain déterminé (techniques matérielles, organisation sociale, croyances religieuses, mode de transmission des instruments de travail, d'exploitation du sol, structures de la parenté).
+
+> * **_Les certitudes des uns sont perçues comme des croyances par les autres._ Ouvre vers l'autre.**
+> * **_Les croyances des uns sont perçues comme des certitudes par les autres._ Ferme le débat.**
+## Avant-Propos
+_Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cet esprit, que j'exprime mes idées, ou que les idées viennent à mon Esprit._
+  
+**Laurent BEYSSON**
+***
+## Intentions
+**Sauvons la jeunesse avant qu'il ne soit trop tard!**
+  
+Recréons le tissu générationnel très abîmé par deux guerres mondiales et ce que ces **temps troublés ont généré comme chimie de synthèse dans notre environnement**.
+Aidons les à créés leur [**fil rouge**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire) par eux-mêmes et à plusieurs ([collectif](https://ici.exploratv.ca/blogue/nuees-doiseaux-choregraphies-fascinantes/)) afin de les rendre autonomes dans la **Cité** autant que dans le rose, dans la tendresse et la bienveillance, avant tout pour eux-mêmes. Aidons les à être autonome dans la transmissions inter-générationnelle. De ce qui était avant autant de ce qu'ils font pendant (_Agrégation Culturo-générationnelle_).
+  
+Un programme basé sur la **réduction conceptuelle** de l'imagination grâce et par **l'Informatique**, faisant un parallèle entre génération, famille, collectif, culture, trouple, couple et individu au sein de la **Cité**. Ayant pour but de **fabriquer** la paix [**(PAX)**](https://fr.wikipedia.org/wiki/Pax_(mythologie)#:~:text=Pax%20(mot%20latin%20d%C3%A9signant%20la,paix%20dans%20la%20Rome%20antique.)) dans l'esprit des **nouvelles générations**.
+  
+**Escape Game à pour but d'emmener l'ego dans le réel...**
+###
+> _[LEGO](https://www.lego.com/) (l'ego) est un jeu qui emmène l'enfant dans le soi-même, qui l'emmène dans le monde adulte._
+
+## Postulat Maître
+_**"Un présent constant dans lequel il y a tous les mouvements."**_
+  
+Que ce soit ici ou à l'autre bout de l'Univers, c'est un présent constant. Tout à lieu en même temps. Le présent constant n'est ni plus ni moins que l'Espace.
+  
+Pourtant quelque chose se déplace, à commencer par Soi-même.
+
+> * **Pourquoi un Postulat?**
+> * En Conception, un Postulat sert de Référenciel, de point de départ à une construction plus en amont. En cas d'échec de cheminement, la construction est [Entropié](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#entropie-fr-concept) et l'on recommence depuis le Postulat.
+  
+Sur le plan **pédagogique**, L'approche du temps par **l'espace et le mouvement** est bien plus intuitif que de l'aborder par des règles **Culturelles devenues beaucoup trop scolaire**, car elle passe par la [**proprioception**](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#proprioception-fr-physiologique) et elle est donc de **Nature** bien plus [**Universelle**](https://www.google.com/search?q=universelle&oq=universelle&aqs=chrome..69i57j46i175i199i512j0i512l5j46i175i199i512j0i512l2.2461j1j4&sourceid=chrome&ie=UTF-8) à l'espèce Humaine. 
+ 
+## Réduction conceptuelle
+_**On ne peut pas réduire quelque chose qui n'existe pas...**_
+> * Tend vers redécouvrir, adapter et/ou créer.
+  
+**Le Support c'est Soi-même.**
+> Physiologie avant Psyché. Psyché avant Conscience et Conscience avant Volonté. 
+  
+La réduction conceptuelle est le processus précèdent l'émergence d'un concept, d'une structure cognitive issu d'un raisonnement intellectuel (cheminement entre sensations et langage) combinée à un cheminement dans le Réel.
+Elle combine à la fois physiologie et expérience du vécu.
+
+
+## Environnements & Terrains
+* **Culture:** Végétal et Social
+* **Lecture Générationnelle:** A partir de 20 ans et par tranche de 10 ans avec un inter de + ou - 5 ans, jusqu'à 51 ans (>200 saisons).
+* **Collectif, Groupe, Troupe, Couple, Individu:** Géométrie relationnelle vivante alias [Nexus](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie--Nexus-Spirit).
+* **Société / Capitale (ici Paris):** Le réel, le transparent. Le playground où l'ensemble _générateur-diffuseur_ ventile la Culture.
+
+**Initiation au [domaine Scalaire](https://www.google.com/search?q=domaines+magn%C3%A9tique&tbm=isch&ved=2ahUKEwjl7s7r0Lr_AhVCpicCHUmaBzcQ2-cCegQIABAA&oq=domaines+magn%C3%A9tique&gs_lcp=CgNpbWcQAzIHCAAQGBCABDoFCAAQgARQmQxYmQxgxQ9oAHAAeACAATeIAWKSAQEymAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=S2-FZKWdBsLMnsEPybSeuAM&bih=792&biw=1346).** Agrégation des générations au sein de la cité.
+###
+_A chacun son tempo_
+***
+
+
+## Les Programmes de la Nature
+Bébé est pure affecte, pure rémanence, pure psyché. **Conscience** émerge au fil des empreintes vécues. Au fil des variations aussi bien de températures, d'environnements sonores, de chaleur visuelle que d'affecte à travers les relations Humaines à commencer par et avec Maman, Papa, Frères et Sœurs...
+  
+En se complexifiant, **Conscience** prend le besoin de se dédier. On appel cela **Ego** et le régulateur de cette faculté se nomme **Volonté**. Si quelque chose est linéaire dans ces concepts, c'est bel et bien **Volonté**. L'analogie technologique est une interface que l'on appel **Slider**.
+
+![73622_3](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/4a79e82c-446b-45c0-b31c-9a7644baa964)
+
+
+### Programme Primaire
+> _Dit le programme à bébé._
+* From Cosmos. Préserver la notion d'Infini.
+### Programme Principal
+> _Dit le programme à Maman._
+* Mixe de Nature et de Culture. Génère l'instant.
+### Programme Secondaire
+> _Dit le programme à Papa._
+* Mixe de Culture et de Nature. Amortie l'instant
+
+## Programme Résultant
+> Sur  plus de 100 000 éléments par nano-secondes pour **Psyché**. **Conscience** ne fait que deux ou trois choses, parfois quatre, par seconde.
+  
+Mâle et Femelle Génèrent et Amortissent. On ne garde ici que la fonction **Générer** et **Amortir**.
+```
+Root
+  ├─ Commutatif
+  │    ├─ Amortir
+  │    │    └─ inter
+  │    │        └─ Générer
+  │    └─ Amortir
+  │         └─ union
+  │             └─ Générer
+  └─ non-Commutatif
+       ├─ Amortir
+       │    └─ Sans
+       │        └─ Générer
+       └─ Générer
+           └─ Sans
+                └─ Amortir
+```
+### Chronologie Uni-personnel  
+Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. La Séquence est une combinaison unique (**équivalemment d'une clef de cryptage en informatique**), servant à Psyché pour renvoyer l'information de la **Chrono-sphère** à Conscience, au sein de l'**Holo-sphère**, au sein de l'instant présent.
+
+##
+_Par le cœur, agrégateur de saveur._
+##
+# Organisation Pédagogique 
+### Un Présent Constant dans lequel il y a tout les mouvements
+  
+* La première marche c'est la physique (chimie [cf. Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.), thermodynamique et [entropie](https://fr.wikipedia.org/wiki/Entropie)).
+* La deuxième c'est la biologie ([Division cellulaire](https://www.youtube.com/@NikonInstrumentsInc)).
+* La troisième est la physiologie (Médecine).
+* La quatrième marche est la psyché (Monde intérieur).
+> **[Sanity warning:](https://www.amazon.fr/Science-Sanity-Introduction-Non-Aristotelian-Semantics/dp/0937298018)** A partir de là, on arrête l'escalier !!!
+* Psyché **engendre** la pensée,
+* Qui **fait l'Amour** à la Psyché,
+* Qui **engendre** les idées,
+* Qui **nourrissent** la pensée.
+
+### Le Potentiel de l'Humain
+Chez le nourrisson, le potentiel de l'individu est maximale et sa réalisation minimale. Dans son développement, une seule et unique forme l'être deviendra, à savoir soi-même.
+  
+Ce qu'il est important de comprendre ici c'est que quelques soient l'ensemble des possibles, la résultante n'offrir qu'une forme et une seule.  
+De la même manière, on pourrait dire que la mémoire dans l'espace d'un arbre c'est sa forme elle-même.
+
+
