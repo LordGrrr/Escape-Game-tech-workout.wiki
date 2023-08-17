@@ -13,7 +13,7 @@ _**Substances et attributs,**_ alias **rétro-ingénierie**
 _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont une substance commune._
 
 > **_Observation de la Nature._**
-> * cf. _Segmentation taxonomique appliquée à la Botanique. Appliquée à un Contexte en transformation._
+> * cf. _Segmentation taxonomique appliquée à la Botanique. Appliquée à un Contexte en transformation. Allant jusqu'à Charles Darwin._
 # Mise en relation des Évenements
 ## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
