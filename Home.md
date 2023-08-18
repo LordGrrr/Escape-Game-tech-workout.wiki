@@ -133,7 +133,7 @@ _Par le cœur, agrégateur de saveur._
 * Qui **nourrissent** la pensée.
 
 ### Le Potentiel de l'Humain
-Chez le nourrisson, le potentiel de l'individu est maximale et sa réalisation minimale. Dans son développement, une seule et unique forme l'être deviendra, à savoir soi-même.
+Chez le nourrisson, le potentiel de l'individu est maximal et sa réalisation minimale. Dans son développement, une seule et unique forme l'être deviendra, à savoir soi-même.
   
 Ce qu'il est important de comprendre ici c'est que quelques soient l'ensemble des possibles, la résultante n'offrir qu'une forme et une seule.  
 De la même manière, on pourrait dire que la mémoire dans l'espace d'un arbre c'est sa forme elle-même.
