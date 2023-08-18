@@ -46,7 +46,7 @@ Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**.
 ## Le fil Sentimental
 
 Un fil Conscient entre un individu et un autre.   
-> Conscient de l'autre: _Qui a conscience de ce qu'il ou elle fait ou éprouve à autrui (s'oppose à inconscient) ._
+> Conscient de l'autre: _Qui a conscience de ce qu'il ou elle fait à autrui ou fait éprouver à autrui (s'oppose à inconscient) ._
 *** 
 
 # Pré-adolescence & Adolescence
