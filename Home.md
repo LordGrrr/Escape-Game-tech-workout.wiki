@@ -4,7 +4,7 @@ Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sen
 ##
 
 # Escape Game
-[_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#prospection--free-party)
+[_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))
 
 **Un jeu qui nous emmène de l'Amusement au Réel et du Réel à l'Amusement.**
 
