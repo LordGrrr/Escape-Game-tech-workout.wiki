@@ -87,3 +87,10 @@ Mode Xand (XnOR)
      ├─ Aimer ++
      └─ Détruire --
 ```
+
+# Art Étrange & Méthode Bizarre
+
+L'Art Étrange est, comme tout les Arts, le souci du détail. Il est féminin autant que générationnel.
+Il s'accompagne inévitablement de son pendant masculin, la Méthode Bizarre. Peu étrange, elle vise l'efficience, ensuite l'efficacité et pour finir le style.
+
+L'Art Étrange & la Méthodes Bizarre on pour but d'emmener les enfants dans la cité au fil des saisons afin d'apporté la génèse culturelle d'une génération dans le bouillon de Culture permanent qu'est le présent.
