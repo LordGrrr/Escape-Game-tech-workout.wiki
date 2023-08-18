@@ -37,31 +37,6 @@ Eco (oikos)
 [Cube-Kicker Project](https://github.com/LordGrrr/Cube-Kicker/wiki)
 
 ***
-# II. Flux et Champs
-## Flux 
-Les Flux (Streams) sont des valeurs normées fluctuants entre -1.0f et +1.0f.
-## Champs
-Les Champs (Fields) sont une _zone tampon_ des Flux.
-
-## Les fils de Conscience
-### I. Vecteur Passif
-**Stream Noir.** [Cheminement Topologique](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#les-configuration-polaris%C3%A9es). D'ordre Physiologie.
-  
-### II. Vecteur Actif
-**Stream Blanc.** Cheminement par Construction, itérations, intellect.
-  
-### III. Vecteur d'Entrée
-**Stream Transparent.**
-  
-Stream Sensoriel
-### IV. Vecteur de Sortie
-**Stream Rouge.**
-  
-Stream Moteur
-## Coefficient Volonté
-
-## L'Holo-sphère et la Chrono-sphère
-Tous ces champs nourrissent l'Holo-sphère et la Chrono-sphère.
 
 ## Le but du jeu est et reste l'**Équilibre**
 Dans l'Inter-zones entre Terre et Cosmos, il y a eu les [épicycles](https://www.google.com/search?q=%C3%A9picycle).
