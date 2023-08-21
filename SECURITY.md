@@ -31,11 +31,12 @@ Rouge est engrammer dans Vert
 ![Psyché non-pythagorienne drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/6890ca87-762f-4769-9789-f42c657468be)
 ## Warning: This is only and just-only a representation for 2 persons.
 
+##
+# Love
+![01PG](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/298f3460-0e5e-4ba8-99d6-9b5ee1bb2994)  
+
 ***
 ### Solution possible à l'Offre du Diable
 **Vous pouvez demander au Diable de vous oublier.**
   
 > Attention toutefois de ne pas faire en sorte qu'il réapparaisse dû à une erreur de jugement de votre part par la suite. En effet, vous ayant oublié, une curieuse sensation de _déjà vu_ pourrait le saisir et faire en sorte qu'il ne vous lâche plus jamais...
-##
-# Love
-![01PG](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/298f3460-0e5e-4ba8-99d6-9b5ee1bb2994)
