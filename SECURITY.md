@@ -20,9 +20,11 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
 
 # Engramme
 ## Une goutte de Rouge
-Rouge est engrammer dans Vert
+Rouge est engrammer dans Vert  
 
-![20230814_210011](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a29e1241-afac-405e-bdf1-e0edc4ccfc0d)
+![20230814_210011-2](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/12c3293f-302d-45a9-9070-ec540f0aaf38)
+
+
 
 # Psyché de tOa (Paula) et/ou de mOa (Loran)
 ![Psyché non-pythagorienne drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/6890ca87-762f-4769-9789-f42c657468be)
