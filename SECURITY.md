@@ -38,7 +38,8 @@ Rouge est engrammer dans Vert
 
 # Psyché de tOa (Paula) et/ou de mOa (Loran)
 ## non-Pythagorean Representation
-![Psyché non-pythagorienne drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/6890ca87-762f-4769-9789-f42c657468be)
+![Psyché non-pythagorienne](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/347fe277-3948-4d3b-8397-41cd9ff88765)  
+
 ## Warning: This is only and just-only a representation for 2 persons.
 
 ##
