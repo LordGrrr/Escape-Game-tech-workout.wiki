@@ -1,12 +1,13 @@
 # (22) War-head
 ## Aimer x Aimer ].....[Détruire x Détruire
 ### Warning / Caution: Only Humain can be the Security  
-  
+
+**A ne JAMAIS mélanger**  
 Aimer x Aimer = infinty of love  
 Détruire x Détruire = Protection of Love
 
 ### Mix those two and it will spread like hell inside Nature it-self...
-
+##
 [![couleur-nurea-logo](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/78889774-3efd-4242-a9b8-81600b267916)](https://nurea.tv/)
   
 [NureaTv](https://www.youtube.com/@NUREATV) "_La chaine de l'imaginaire_"
