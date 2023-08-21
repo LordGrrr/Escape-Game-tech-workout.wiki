@@ -3,7 +3,7 @@
 ### Warning / Caution: Only Humain can be the Security  
 
 **A ne JAMAIS mélanger**  
-Aimer x Aimer = Love²
+Aimer x Aimer = Love²  
 Détruire x Détruire = Protection of Love
 
 ### Mix those two and it will spread like hell inside Nature it-self...
