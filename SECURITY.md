@@ -24,6 +24,9 @@ Rouge est engrammer dans Vert
 
 ![20230814_210011](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a29e1241-afac-405e-bdf1-e0edc4ccfc0d)
 
+# Psyché de tOa et/ou de mOa
+![Psyché non-pythagorienne drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/6890ca87-762f-4769-9789-f42c657468be)
+
 
 ***
 ### Solution possible à l'Offre du Diable
