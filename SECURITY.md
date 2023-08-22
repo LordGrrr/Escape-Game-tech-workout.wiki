@@ -52,9 +52,16 @@ Rouge est engrammer dans Vert
 _La Patronne_
 
 ## [Blowfactory.com](https://blowfactory.com)
-* Efficient
-* Efficace
-* Et Style
+```ruby
+Blowfactory.com = Efficient x Efficace & Style
+```
+### Extrait from 2015 @ Cabaret Sauvage
+[![Screen-Shot-2019-12-11-at-5 29 34-PM](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/d58a3547-2e37-4e20-83c4-065a35def8ba)
+![Screen-Shot-2019-12-11-at-5 31 04-PM](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/50e82c5f-4578-4a58-affc-643422ceb861)
+![Screen-Shot-2019-12-11-at-5 31 18-PM](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/7dc94b29-3729-4837-9574-dc3a370b36b2)
+![FREAK_MIRROR](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/cdb69d65-aeed-46c9-8ccb-046c5dd7d8ec)](https://blowfactory.com/project/freak-mirror/?fbclid=IwAR3eKRFGMSZWRQ9U2LaYinjttarSkhWa1b5mTWrkitONejSzTtByUYTmCcs)
+
+
 
 ***
 ### Solution possible à l'Offre du Diable
