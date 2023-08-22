@@ -1,12 +1,11 @@
 
 ## [Blowfactory.com](https://blowfactory.com)
-![boss](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/e70839d8-4d1e-4dbd-a978-68d6666411c6)
-_La Patronne_
-
-
 ```ruby
 Blowfactory.com = Efficient x Efficace & Style
 ```
+![boss](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/e70839d8-4d1e-4dbd-a978-68d6666411c6)
+_La Patronne_
+
 ### Extrait from 2015 @ Cabaret Sauvage
 [![Screen-Shot-2019-12-11-at-5 29 34-PM](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/d58a3547-2e37-4e20-83c4-065a35def8ba)
 ![Screen-Shot-2019-12-11-at-5 31 04-PM](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/50e82c5f-4578-4a58-affc-643422ceb861)
