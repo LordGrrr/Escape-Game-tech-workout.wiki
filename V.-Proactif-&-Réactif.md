@@ -34,3 +34,16 @@ combiner, former
 
 2. Produire (une substance organique) par une transformation physiologique.
 Les globules blancs élaborent des antitoxines.
+
+## Situation
+nom féminin
+1. Fait d'être dans un lieu ; place occupée dans un espace.
+2. Ensemble des circonstances dans lesquelles une personne se trouve.
+
+Synonymes:
+**condition**
+**position**
+
+### Contexte
+Ensemble des circonstances dans lesquelles se produit un fait.
+
