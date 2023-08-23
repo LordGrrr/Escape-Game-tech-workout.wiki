@@ -12,7 +12,7 @@ _adjectif_ [PRINCIPE]
 Qui exerce une réaction, réagit.
 Force réactive.
  
-2.SCIENCES CHIMIE
+2. SCIENCES CHIMIE
 _nom masculin_ [CHIMIE]
 
 Substance qui prend part à une **réaction** chimique.
