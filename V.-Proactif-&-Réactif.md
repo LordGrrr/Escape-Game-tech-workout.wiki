@@ -11,11 +11,14 @@ _adjectif_ [PRINCIPE]
 1. SCIENCES PHYSIQUE
 Qui exerce une réaction, réagit.
 Force réactive.
-action/réaction 
+ 
 2.SCIENCES CHIMIE
 _nom masculin_ [CHIMIE]
 
 Substance qui prend part à une **réaction** chimique.
+
+##
+Action / Réaction
 Catalyseur / Inhibiteur 
 
 Sciences
