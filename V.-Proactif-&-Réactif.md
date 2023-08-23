@@ -2,6 +2,8 @@ En construction
 
 _Big up à monsieur Gilles Martin_
 
+Proactif & réactif rentre dans le champs proprioceptif.
+
 ## Proactif
 _adjectif_ [PRINCIPE]
 Qui anticipe les attentes, prend l'initiative de l'action.
