@@ -44,6 +44,7 @@ Synonymes:
 **condition**
 **position**
 
-### Contexte
+## Contexte
+nom masculin
 Ensemble des circonstances dans lesquelles se produit un fait.
 
