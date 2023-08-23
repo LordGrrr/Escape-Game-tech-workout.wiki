@@ -1,22 +1,22 @@
 En construction 
 
-proactif
-adjectif
+## Proactif
+_adjectif_ [PRINCIPE]
 Qui anticipe les attentes, prend l'initiative de l'action.
 
 
-réactif
-adjectif et nom masculin
-1.
-SCIENCES PHYSIQUE
+## Réactif
+_adjectif_ [PRINCIPE]  
+
+1. SCIENCES PHYSIQUE
 Qui exerce une réaction, réagit.
 Force réactive.
 action/réaction 
-2.
-nom masculin
-SCIENCES CHIMIE
+2.SCIENCES CHIMIE
+_nom masculin_ [CHIMIE]
+
 Substance qui prend part à une **réaction** chimique.
-catalyseur / inhibiteur 
+Catalyseur / Inhibiteur 
 
 Sciences
   Physique - Chimie - Naturelle
