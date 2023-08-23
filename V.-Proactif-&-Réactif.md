@@ -50,5 +50,5 @@ Synonymes:
 
 ## Contexte
 nom masculin
-Ensemble des circonstances dans lesquelles se produit un fait.
+Ensemble des circonstances décrites dans lesquelles se produit un fait.
 
