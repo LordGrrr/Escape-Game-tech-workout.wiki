@@ -18,8 +18,19 @@ _nom masculin_ [CHIMIE]
 Substance qui prend part à une **réaction** chimique.
 
 ##
-Action / Réaction
+Action / Réaction  
 Catalyseur / Inhibiteur 
 
 Sciences
   Physique - Chimie - Naturelle
+
+## Cogitium
+Élaborer
+verbe transitif
+1. Préparer mûrement, par un lent travail de l'esprit.  
+Élaborer un plan. 
+Synonymes:  
+combiner, former
+
+2. Produire (une substance organique) par une transformation physiologique.
+Les globules blancs élaborent des antitoxines.
