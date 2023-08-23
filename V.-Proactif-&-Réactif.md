@@ -1,5 +1,7 @@
 En construction 
 
+_Big up à monsieur Gilles Martin_
+
 ## Proactif
 _adjectif_ [PRINCIPE]
 Qui anticipe les attentes, prend l'initiative de l'action.
