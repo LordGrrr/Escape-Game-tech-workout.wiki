@@ -5,7 +5,7 @@ Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sen
 
 # Escape Game
 [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))
-
+## Psyché nous rassemble autant qu'elle nous dissocie
 **Un jeu qui nous emmène de l'Amusement au Réel et du Réel à l'Amusement.**
 
 _Osons la purification de l'[Éther](https://fr.wikipedia.org/wiki/%C3%89ther_(physique))._  
