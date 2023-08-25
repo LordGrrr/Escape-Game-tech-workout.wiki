@@ -1,6 +1,7 @@
 **_WIKI UNDER CONSTRUCTION_**  
 ##
-Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sens, ne servent que **d'amorce à un raisonnement plus personnel** (C.à.d. relatif à [sa propre Chronologie](#chronologie-uni-personnel)).
+Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sens, ne servent que **d'amorce à un raisonnement plus personnel** (C.à.d. relatif à [sa propre Chronologie](#chronologie-uni-personnel)).  
+> Chronologie en tant qu'ensemble de Chronographie.
 ##
 
 # Escape Game
