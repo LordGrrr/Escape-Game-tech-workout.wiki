@@ -31,8 +31,9 @@
 > * **Genèse de l'Algorithmie.** 
 * [garder](https://fr.wiktionary.org/wiki/garder#fr).
 > * **Protéger**, défendre, anticiper, agir, patienter.  
-
+### On n'est meilleurs que dans ce que l'on aime.
 ![Fil rouge dans la Culture](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/68451052-f814-4eda-86c9-7b61b7473ac0)
+
 
 ## Par Conscience (fil blanc)
 **Héritage Culturel.** Dépend des conditions Initiales de départ.
