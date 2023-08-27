@@ -45,7 +45,7 @@ Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**.
 > **Warning:** L'**ecstasy** procure des itérations blanches (Invariant, absence de variation) au système nerveux. Cela empêche de _Time-Binder_ les émotions d'un avant à un après. **Les Femelles sont nettement désavantagées. Cela les amènent à accepter tout et n'importe quoi des Mâles, là même ou leur tissu sensorielle est nettement plus dense que chez le mâle.**  
 > Le **mdma**, quand à lui amplifie la rémanence sensorielle. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant **(l'Expérience)**. Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement. 
 
-## Le fil Sentimental
+## :revolving_hearts: Le fil Sentimental :revolving_hearts:
 
 Un fil Conscient entre un individu et un autre.   
 > Conscient de l'autre: _Qui a conscience de ce qu'il ou elle fait à autrui ou fait éprouver à autrui (s'oppose à inconscient) ._
