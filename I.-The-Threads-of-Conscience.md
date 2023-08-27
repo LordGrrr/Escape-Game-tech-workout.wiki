@@ -30,6 +30,7 @@
 * [garder](https://fr.wiktionary.org/wiki/garder#fr).
 > * **Protéger**, défendre, anticiper, agir, patienter.
 
+Le fil Rouge est un fil Uni-personnel. Il est la barrière sanguine d'un individu face à un autre.
 ## Par Conscience (fil blanc)
 **Héritage Culturel.** Dépend des conditions Initiales de départ.
 
