@@ -17,6 +17,7 @@
 
 ## Par Conscience (fil rouge)
 ### Le fil Rouge est un fil Uni-personnel. Il est la barrière sanguine d'un individu face à un autre.
+
 [**"Il faut savoir raison garder"**](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
   
 * [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
@@ -30,7 +31,7 @@
 > * **Genèse de l'Algorithmie.** 
 * [garder](https://fr.wiktionary.org/wiki/garder#fr).
 > * **Protéger**, défendre, anticiper, agir, patienter.
-
+![Fil rouge dans la Culture](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/68451052-f814-4eda-86c9-7b61b7473ac0)
 
 ## Par Conscience (fil blanc)
 **Héritage Culturel.** Dépend des conditions Initiales de départ.
