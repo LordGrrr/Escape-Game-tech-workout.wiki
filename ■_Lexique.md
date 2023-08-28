@@ -1,3 +1,0 @@
-### Morphisme
-_la notion de morphisme est l'un des concepts de base en [théorie des catégories](https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_cat%C3%A9gories) ; ce n'est alors pas nécessairement une application, mais une « flèche » reliant deux « objets » ou « [structures](https://fr.wikipedia.org/wiki/Structure_(math%C3%A9matiques)) » qui ne sont pas nécessairement des ensembles._  
-[Lien wikipédia](https://fr.wikipedia.org/wiki/Morphisme)
