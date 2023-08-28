@@ -34,6 +34,9 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
 ## What The Duck
 "Ta bite la pute" (oh boy)   
 "Va mettre ton nombril dans une autre chatte que la mienne" (Bitch)  
+
+Salope / Bitch : Girls vs Filles
+ 
 # Engramme
 ## Une goutte de Rouge
 Rouge est engrammer dans Vert  
