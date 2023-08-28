@@ -4,6 +4,8 @@
 
 **A ne JAMAIS mélanger**  
 ```ruby
+Aimer = Un;
+Détruire = Zero;
 Aimer x Aimer = Love²  
 Détruire x Détruire = Protection of Love
 ```
