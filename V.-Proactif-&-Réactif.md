@@ -52,3 +52,4 @@ Synonymes:
 nom masculin
 Ensemble des circonstances décrites dans lesquelles se produit un fait.
 
+immanent 
