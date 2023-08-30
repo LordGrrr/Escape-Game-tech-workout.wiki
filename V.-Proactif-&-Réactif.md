@@ -52,4 +52,5 @@ Synonymes:
 nom masculin
 Ensemble des circonstances décrites dans lesquelles se produit un fait.
 
-immanent 
+immanent => transcendent = temps présent, transversal, champs-générations, tissus porteur du vivant, énergie, cosmique
+auto-réflectif => transitif
