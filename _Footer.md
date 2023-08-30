@@ -1,2 +1,2 @@
 ## Un présent constant dans lequel il y a tous les mouvements.
-### NEXUS Origin: Paula & Loran
+### NEXUS Origin: Federica, Paula & Loran
