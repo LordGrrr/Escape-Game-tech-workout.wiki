@@ -32,8 +32,9 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
 **"_Les toboggans se roulent dans le vide d'un train chantant sans tutu alors qu'avant c'était plutôt en retard de demain d'être du jaune vers le cercle._"**
 
 ## What The Duck
-"Ta bite la pute" (oh boy)   
-"Va mettre ton nombril dans une autre chatte que la mienne" (Bitch)  
+"Ta bite la Pute!" (oh boy)   
+"Ton nombril le Connard!" (Boys and Girls)
+"Va mettre ton nombril dans une autre chatte que la mienne." (Bitches)  
 
 Salope / Bitch : Girls vs Filles
  
