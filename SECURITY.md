@@ -33,7 +33,7 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
 
 ## What The Duck
 "Ta bite la Pute!" (oh boy)   
-"Ton nombril le Connard!" (Boys and Girls)
+"Ton nombril le Connard!" (Boys and Girls)  
 "Va mettre ton nombril dans une autre chatte que la mienne." (Bitches)  
 
 Salope / Bitch : Girls vs Filles
