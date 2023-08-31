@@ -64,6 +64,9 @@ Mode Xand (XnOR)
 ```
 
 # Art Étrange & Méthode Bizarre
+[![Dune-Frank_Herbert_(1965)_First_edition](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/ad7100d2-4b10-4e4c-ae0a-738100e989fc)  
+Frank Herbert](https://en.wikipedia.org/wiki/Dune_(novel))
+> _"[Paul Atreides](https://en.wikipedia.org/wiki/Paul_Atreides), de la maison des Atreides..."_  
 
 L'**Art Étrange** est, comme tout les Arts, le souci du détail. Il est **féminin** autant que **générationnel**.
 Il s'accompagne inévitablement de son pendant masculin, la **Méthode Bizarre**. Peu étrange, elle vise l'**efficience**, ensuite l'**efficacité** et pour finir le style.
