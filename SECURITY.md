@@ -33,9 +33,9 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
 
 ## What The Duck
 ### Nom commun masculin et féminin
-"Ta bite_(féminin)_ la Pute!_(féminin)_" (oh boy)   
-"Ton nombril_(masculin)_ le Connard!_(masculin)_" (Boys and Girls)  
-"Va mettre ton nombril_(masculin)_ dans une autre chatte_(féminin)_ que la mienne." (Bitch 2 bitch)  
+"Ta bite _(féminin)_ la Pute _(féminin)_ !" (oh boy)   
+"Ton nombril _(masculin)_ le Connard _(masculin)_ !" (Boys and Girls)  
+"Va mettre ton nombril _(masculin)_ dans une autre chatte _(féminin)_ que la mienne." (Bitch 2 bitch)  
 
 Salope / Bitch : Girls vs Filles
  
