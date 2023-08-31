@@ -32,9 +32,10 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
 **"_Les toboggans se roulent dans le vide d'un train chantant sans tutu alors qu'avant c'était plutôt en retard de demain d'être du jaune vers le cercle._"**
 
 ## What The Duck
-"Ta bite la Pute!" (oh boy)   
-"Ton nombril le Connard!" (Boys and Girls)  
-"Va mettre ton nombril dans une autre chatte que la mienne." (Bitches)  
+### Nom commun masculin et féminin
+"Ta bite_(féminin)_ la Pute!_(féminin)_" (oh boy)   
+"Ton nombril_(masculin)_ le Connard!_(masculin)_" (Boys and Girls)  
+"Va mettre ton nombril_(masculin)_ dans une autre chatte_(féminin)_ que la mienne." (Bitch 2 bitch)  
 
 Salope / Bitch : Girls vs Filles
  
