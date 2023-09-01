@@ -25,7 +25,7 @@ Les **opinions**  (+/-) ne sont pas des **idées** et encore moins des **concept
 > * Divin (Concept des concepts)
   
 > * Maman 
-> * Maman de maman (Grand-mère maternelle et paternelle) 
+> * Maman de maman (Grand-mère maternelle) 
 > * Maman de grand-mère (arrière grand-mère) 
 > * La maman de toutes les mamans c'est la planète Terre (Gaïa, modèle des modèles)
 ***
