@@ -6,7 +6,7 @@ _Big up à monsieur Gilles Martin_
 
 > Seed **(32)**  
 > Proactif (fil rouge) / Réactif (résultante)  
-> Stacks: 1st **in** Last Out & Last **in** 1st Out  (rotation)
+> Stacks: 1st **in** Last Out & Last **in** 1st Out  (rotation)  
 > OneShot / FirstTime  
 
 ## Proactif
