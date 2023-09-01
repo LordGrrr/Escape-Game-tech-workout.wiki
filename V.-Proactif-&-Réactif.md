@@ -2,7 +2,12 @@ En construction
 
 _Big up à monsieur Gilles Martin_
 
-Proactif & réactif rentre dans le champs proprioceptif.
+### Proactif & réactif rentre dans le champs proprioceptif.
+
+> (32)
+> Proactif (fil rouge) / Réactif (résultante)
+> Stacks: 1st in Last Out & Last in Last Out  
+> OneShot / FirstTime
 
 ## Proactif
 _adjectif_ [PRINCIPE]
