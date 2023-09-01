@@ -4,7 +4,7 @@ _Big up à monsieur Gilles Martin_
 
 ### Proactif & réactif rentre dans le champs proprioceptif.
 
-> Seed **(32)**
+> Seed **(32)**  
 > Proactif (fil rouge) / Réactif (résultante)  
 > Stacks: 1st in Last Out & Last in Last Out  
 > OneShot / FirstTime  
