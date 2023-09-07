@@ -23,7 +23,7 @@ Heure (Paris)
 
 ```
 Eco (oikos)
-  ├─ Logie (lógos)
+  ├─ Logie (lógos) persistant et lucide
   └─ Nomie (nomos) qui signifie « la loi de la maison » 
 ```
 ***
