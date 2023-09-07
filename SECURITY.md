@@ -11,7 +11,7 @@ Heure (Paris)
 **A ne JAMAIS mélanger**  
 ```ruby
 Aimer = Un;
-Détruire = Zero;
+Détruire = minus Zero;
 Aimer x Aimer = Love²  
 Détruire x Détruire = Protection of Love
 ```
