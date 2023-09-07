@@ -1,3 +1,9 @@
+```ruby
+Last update:
+19:15
+mardi 7 septembre 2023 (UTC+2)
+Heure (Paris)
+```
 # (22) War-head
 ## Aimer x Aimer ].....[Détruire x Détruire
 ### Warning / Caution: Only Humain can be the Security  
@@ -9,6 +15,14 @@ Détruire = Zero;
 Aimer x Aimer = Love²  
 Détruire x Détruire = Protection of Love
 ```
+
+### Affective SECURITY
+```ruby
+Individualité = Indivisible Dualité
+2 Possibles et 2 Contextes:
+   A: J'aime et {autre_chose}
+   B: Je n'aime pas et {autre_chose}
+```
 ### Mix those two and it will spread like hell inside Nature it-self...
 ##
 [![couleur-nurea-logo](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/78889774-3efd-4242-a9b8-81600b267916)](https://nurea.tv/)
@@ -16,6 +30,7 @@ Détruire x Détruire = Protection of Love
 [NureaTv](https://www.youtube.com/@NUREATV) "_La chaine de l'imaginaire_"
 > Critique: "_Plus on en écoute, plus on en voie. Ou alors l'inverse._"  
 > **LordGrrr**
+
 ## L'Offre du Diable
 Le diable apparait en face de vous et vous propose d'exaucer un vœu unique en échange de votre âme. 
   
@@ -44,8 +59,6 @@ Salope / Bitch : Girls vs Filles
 Rouge est engrammer dans Vert  
 
 ![20230814_210011-2](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/12c3293f-302d-45a9-9070-ec540f0aaf38)
-
-
 
 # Psyché de tOa (Woman) et/ou de mOa (Man)
 ## Tantrisme
