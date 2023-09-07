@@ -1,7 +1,10 @@
-Draft Page  
-***
-
-***
+![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
+```ruby
+Last update:
+21:38
+jeudi 7 septembre 2023 (UTC+2)
+Heure (Paris)
+```
 > * _"...une puce qui attend une bête à poil au bout de sa branche."_
 > * _"Il ne faut pas se demander qui contrôle les médias, les médias sont un système de contrôle."_
   
