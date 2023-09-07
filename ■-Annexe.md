@@ -72,7 +72,7 @@ Mode Xand (XnOR)
  │   └─ {autre_chose}
  └─ Détruire --
      ├─ {autre_chose}
-     └─ Détruire --
+     └─ {autre_chose}
 ```
 
 # Art Étrange & Méthode Bizarre
