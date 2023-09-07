@@ -30,11 +30,11 @@ Eco (oikos)
 ***
 
 ## Decagon (2D coding)
-### Fit to root seed (33) (22) and (11)
+**Fit to root seed (33) (22) and (11)**  
 ![Decagon](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/1ac7576e-84a2-4753-9f30-c158ba8729b5)
 
 ## Heptadecagone (3D coding)
-### Fit to root seed (44) (33) (22) and (11)
+**Fit to root seed (44) (33) (22) and (11)**  
 
 ![Heptadecagon](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/36f3b810-b5d1-48a1-86a2-bc8416370a8b)
 
