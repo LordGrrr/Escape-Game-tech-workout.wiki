@@ -16,6 +16,7 @@ Aimer x Aimer = Love²
 Détruire x Détruire = Protection of Love
 ```
 
+
 ### Affective SECURITY
 ```ruby
 Individualité = Indivisible Dualité
@@ -23,6 +24,13 @@ Individualité = Indivisible Dualité
    A: J'aime et {autre_chose}
    B: Je n'aime pas et {autre_chose}
 ```
+ 
+```ruby
+Contre-exemple de type 🦨Laurent ALEXANDRE🦨
+A: J'aime et je n'aime pas.
+B: J'ai raison et je n'ai jamais tord.
+```
+
 ### Mix those two and it will spread like hell inside Nature it-self...
 ##
 [![couleur-nurea-logo](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/78889774-3efd-4242-a9b8-81600b267916)](https://nurea.tv/)
