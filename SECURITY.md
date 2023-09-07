@@ -2,7 +2,7 @@
 ```ruby
 Last update:
 19:26
-mardi 7 septembre 2023 (UTC+2)
+jeudi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 # (22) War-head
