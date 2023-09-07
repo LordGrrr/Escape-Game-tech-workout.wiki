@@ -5,7 +5,7 @@ mardi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 # (22) War-head
-## ]Aimer x Aimer ].....[Détruire x Détruire]
+## ]Aimer x Aimer]-[...]-[Détruire x Détruire]
 ### Warning / Caution: Only Humain can be the Security  
 
 **A ne JAMAIS mélanger**  
