@@ -69,7 +69,7 @@ Mode Xand (XnOR)
 22 machine
  ├─ Aimer ++
  │   ├─ Aimer ++
- │   └─ {autre_chose} ++
+ │   └─ {autre_chose} +-
  └─ Détruire --
      ├─ {autre_chose} --
      └─ {autre_chose} --
