@@ -1,6 +1,6 @@
 ```ruby
 Last update:
-19:25
+19:26
 mardi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -15,8 +15,8 @@ Détruire = minus Zero;
 Aimer x Aimer = Love²  
 Détruire x Détruire = Protection of Love
 ```
-
-
+### Mix those two and it will spread like hell inside Nature it-self...
+##
 ### Affective SECURITY
 ```ruby
 Individualité = Indivisible Dualité
@@ -34,7 +34,6 @@ B: J'ai raison et je n'ai jamais tord.
 ☠️☠️☠️
 ```
 
-### Mix those two and it will spread like hell inside Nature it-self...
 ##
 [![couleur-nurea-logo](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/78889774-3efd-4242-a9b8-81600b267916)](https://nurea.tv/)
   
