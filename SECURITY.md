@@ -27,6 +27,7 @@ Individualité = Indivisible Dualité
  
 ```ruby
 Contre-exemple de type 🦨Laurent ALEXANDRE🦨
+Individualité = Ego-Shit
 A: J'aime et je n'aime pas.
 B: J'ai raison et je n'ai jamais tord.
 ```
