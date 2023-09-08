@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-18:15
+18:23
 vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -21,7 +21,10 @@ Heure (Paris)
 ![Levi-Strauss_260](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/7448d80b-b6b4-4c8b-ba9f-d54965c8cf77)
   
 > Nota bene: _"L'existentialisme est un humanisme"_ de Jean Paul Sartre reste un œuvre majeur pour les Bobolandiens.FR  
-> Ensuite, il faudrait penser à se promener dans la forêt Humaine les kikis...
+> Ensuite, il faudrait penser à se promener dans la forêt Humaine les kikis.  
+> Nota bene du nota bene: Si tu as aimé A. Camus et que tu aimes encore, tu sais déjà.
+  
+> Sinon, le lien c'est **Saint Exupéry**...
 
 
 ```
