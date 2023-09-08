@@ -14,12 +14,14 @@ Heure (Paris)
 ##
 > * L'espèce Humaine est **la seule [espèce](https://fr.wiktionary.org/wiki/eucaryote#:~:text=Organisme%20vivant%20caract%C3%A9ris%C3%A9%20par%20le,les%20Plantes%20sont%20des%20eucaryotes.) terrestre** à avoir colonisé la [planète Terre](https://www.google.com/search?q=earth+from+moon&tbm=isch) grâce à sa capacité de s'adapter à tout les climats qu'offre notre Habitat Planétaire.
 > * Également, elle est **la seule au Monde** à cuire sa nourriture.
-> * Sans oublier que toutes les ethnies ont développé langage et économie.
+> * Sans oublier que toutes les ethnies ont développé **langage** et **économie**.
   
 [Claude Levi-strauss](https://fr.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
   
 ![Levi-Strauss_260](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/7448d80b-b6b4-4c8b-ba9f-d54965c8cf77)
-
+  
+> Nota bene: _"L'existentialisme est un humanisme"_ de Jean Paul Sartre reste un œuvre majeur pour les Bobolandiens.FR  
+> Ensuite, il faudrait penser à se promener dans la forêt Humaine les kikis...
 
 
 ```
