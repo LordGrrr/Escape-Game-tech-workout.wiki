@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-18:23
+18:26
 vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -10,7 +10,10 @@ Heure (Paris)
   
 [Gilles DELEUZE](https://fr.wikipedia.org/wiki/Gilles_Deleuze)
   
-![Gilles_Deleuze webp](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c30d163a-3c1a-41dc-845e-08b4ee8cf27f)
+![Gilles_Deleuze webp](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c30d163a-3c1a-41dc-845e-08b4ee8cf27f)  
+[Qu'est-ce que la philosophie? 1987](https://youtu.be/-nwM7A9RY1o?si=zpyzzg2wD93O7dW4)  
+
+
 ##
 > * L'espèce Humaine est **la seule [espèce](https://fr.wiktionary.org/wiki/eucaryote#:~:text=Organisme%20vivant%20caract%C3%A9ris%C3%A9%20par%20le,les%20Plantes%20sont%20des%20eucaryotes.) terrestre** à avoir colonisé la [planète Terre](https://www.google.com/search?q=earth+from+moon&tbm=isch) grâce à sa capacité de s'adapter à tout les climats qu'offre notre Habitat Planétaire.
 > * Également, elle est **la seule au Monde** à cuire sa nourriture.
