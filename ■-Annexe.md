@@ -11,7 +11,7 @@ Heure (Paris)
 [Gilles DELEUZE](https://fr.wikipedia.org/wiki/Gilles_Deleuze)
   
 ![Gilles_Deleuze webp](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c30d163a-3c1a-41dc-845e-08b4ee8cf27f)  
-[Qu'est-ce que la philosophie? 1987](https://youtu.be/-nwM7A9RY1o?si=zpyzzg2wD93O7dW4)  
+[Qu'est-ce que la philosophie? (1987)](https://youtu.be/-nwM7A9RY1o?si=zpyzzg2wD93O7dW4)  
 
 
 ##
