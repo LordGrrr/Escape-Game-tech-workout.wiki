@@ -68,20 +68,17 @@ Une **première-fois** appelle à une Seconde-fois si **Conscience** à aimée..
 
 ## :revolving_hearts: Le fil Sentimental :revolving_hearts:
 
-Un fil Conscient entre un individu et un autre.   
+Un fil **Conscient** entre un individu et un autre.   
 > Conscient de l'autre: _Qui a conscience de ce qu'il ou elle fait à autrui ou fait éprouver à autrui (s'oppose à inconscient) ._  
   
-Entre deux amours, un troisième éléments émerge.  
-Un Inter-esprit, une Entité. Un tissu d'Harmonie prêt à recevoir l'Enfant... 
+Entre deux **Amours**, un troisième éléments émerge:  
+* Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'Enfant... 
 *** 
 
 # Pré-adolescence & Adolescence
 > **Rappel:** En Biologie, une espèce animal se définie par sa compatibilité sexuelle (Eros) et sa psyché qui lui est rattachée (Pathos).
 _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu'il y a autour (in facto **entre**). Le problème avec l'espèce humaine vient du faite que son environnement est rempli d'Artefacts issus d'elle-même et se faisant, l'éloigne de la Nature par sa Nature à travers son Imagination."_
 ## Apprendre à Naviguer (22)
-```
-tag 'o' stands for sequence.
-```
 ### Trois pièges Conceptuels à éviter (Boy side):
 * Fils qui se touchent.
 > _Psychotage dans l'action._
