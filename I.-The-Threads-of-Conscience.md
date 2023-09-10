@@ -53,7 +53,8 @@ Le **fil noir** émerge par l'Inter de **Sensorielle** et de **Proprioception**.
 > Le **mdma**, quand à lui amplifie la rémanence sensorielle. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant **(l'Expérience)**. Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement. 
 
 [**<Oneway-direction>**](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
-**Nous vivons une Réalité Causal où la légèreté de l'Intime devient un Bastion à Défendre coûte que coûte, une citadelle à défendre envers et contre tous.**  
+**Nous vivons une Réalité Causal où la légèreté de l'Intime devient un Bastion à Défendre coûte que coûte.  
+Une _Ebura Citadelo_ que rien ni personne ne peut entamer.**  
   
 
 ### Concept du Coup-Unique
@@ -68,9 +69,9 @@ Une **première-fois** appelle à une Seconde-fois si **Conscience** à aimée..
 
 ## :revolving_hearts: Le fil Sentimental :revolving_hearts:
 
-Un fil **Conscient** entre un individu et un autre.  
-Entre deux **Amours**, un troisième éléments émerge:  
-* Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'Enfant...  
+Un **fil Conscient** entre un individu et un autre.  
+### Entre deux _Amours_, un troisième éléments émerge:
+Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'Enfant...  
 
 > Conscient de l'autre: _Qui a conscience de ce qu'il ou elle fait/partage à/avec autrui, où fait éprouver à autrui (s'oppose à inconscient) ._  
 > Dans tout les cas, autrui NE peut PAS dire où même choisir ce que ressent autrui.
