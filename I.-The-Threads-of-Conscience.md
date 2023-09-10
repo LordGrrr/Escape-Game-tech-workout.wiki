@@ -8,11 +8,12 @@
 ![e](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/00309038-0baa-43cd-bf72-248e87eb812b)
 ![f](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f733a059-ddd2-4fb1-834f-5d9e0fb583b1)
   
-![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f6f6fce8-b75f-4f32-92b5-69290817857d)
+![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f6f6fce8-b75f-4f32-92b5-69290817857d)  
+![downhload](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/4c660ecf-5533-44a1-bb0d-6f5b50e9bfa2)  
   
-![camps](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/723f2354-8512-497f-93e3-0d7b92ba3091)
-![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/42ef6eef-8aac-4daf-af60-0a696fcc8222)
-![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a72832ee-1eaf-415b-b267-1c07124ddc41)
+![camps](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/723f2354-8512-497f-93e3-0d7b92ba3091)  
+![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/42ef6eef-8aac-4daf-af60-0a696fcc8222)  
+![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a72832ee-1eaf-415b-b267-1c07124ddc41)  
 
 
 ## Par Conscience (fil rouge)
@@ -58,7 +59,7 @@ Un **Coup-Unique** vient des sens, du réel, de l'Exogène.
 
 ### Concept de la Première-fois
 Une **première-fois** intervient dans un **Contexte** et en un **Instant**.  
-Une **première-fois** appelle à une Seconde-fois si Conscience à aimée...  
+Une **première-fois** appelle à une Seconde-fois si **Conscience** à aimée...  
 > Conscience ⇝ Sensation ⇒ Conscience.   
 
 ## :revolving_hearts: Le fil Sentimental :revolving_hearts:
