@@ -47,7 +47,7 @@ B: J'ai raison et je n'ai pas tord.
 [![couleur-nurea-logo](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/78889774-3efd-4242-a9b8-81600b267916)](https://nurea.tv/)
   
 [NureaTv](https://www.youtube.com/@NUREATV) "_La chaine de l'imaginaire_"
-### Une personne, un arbre. Deux personnes, une forêt.
+### 🌳 Une personne, un arbre. Deux personnes, une forêt.
 > Critique: "_Plus on en écoute, plus on en voie. Ou alors l'inverse._"  
 > **LordGrrr**
 
