@@ -6,17 +6,22 @@ jeudi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 # (22) War-head
-## (Aimer `x` Aimer) `AND` (Détruire `x` Détruire)
+## (Aimer `x` Love) `AND` (Détruire `x` Destroy)
 ### Warning / Caution: Only Humain can be the Security  
 
 **A ne JAMAIS mélanger**  
 ```ruby
-Aimer = Un;
+Aimer = One;
 Détruire = minus Zero;
-Aimer x Aimer = Love²  
-Détruire x Détruire = Protection of Love
+Aimer x Love= Love²  
+Détruire x Destroy = Protection of Love. (Cost a bit of Ego-shit)
 ```
 ### Mix those two and it will spread like hell inside Nature it-self...
+##
+### Red-Wire Security:
+### Je ne fais jamais ce que je dis. Je fais TOUJOURS ce que je fais.
+* Je peux dire ce que **j'ai fait**.
+* Je peux dire ce que **je vais faire**.
 ##
 ### Affective SECURITY
 ```ruby
