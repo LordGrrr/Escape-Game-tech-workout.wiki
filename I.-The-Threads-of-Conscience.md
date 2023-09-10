@@ -44,9 +44,21 @@ Part de la **Famille** et se mélange dans **Ethos**.
 ## Par Conscience (fil noir)
 > _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, tout ce qui ne peut pas ce représenter en [proprioception](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#propriocetion-fr-physiologique), qui ne peut être **Transversalisé Verbalement**, qui ne peut pas s'exprimé par l'individuel. Tout ce qui lui est indicible. Comme, par exemple, le mélange d'un instant avec une _senteur, un goût_...
   
-Le fil noir émerge par l'Inter de **Sensorielle** et de **Proprioception**. 
+Le **fil noir** émerge par l'Inter de **Sensorielle** et de **Proprioception**. Il nourrit Conscience, il l'alimente.  
 > **Warning:** L'**ecstasy** procure des itérations blanches (Invariant, absence de variation) au système nerveux. Cela empêche de _Time-Binder_ les émotions d'un avant à un après. **Les Femelles sont nettement désavantagées. Cela les amènent à accepter tout et n'importe quoi des Mâles, là même ou leur tissu sensorielle est nettement plus dense que chez le mâle.**  
 > Le **mdma**, quand à lui amplifie la rémanence sensorielle. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant **(l'Expérience)**. Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement. 
+
+[**<Oneway-direction>**](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
+**Nous vivons une Réalité Causal où la légèreté de l'Intime devient un Bastion à Défendre coûte que coûte, une citadelle à défendre envers et contre tous.**
+
+### Concept du Coup-Unique
+Un **Coup-Unique** vient des sens, du réel, de l'Exogène.    
+> Physiologie ⇝ Psyché ⇒ Conscience.
+
+### Concept de la Première-fois
+Une **première-fois** intervient dans un **Contexte** et en un **Instant**.  
+Une **première-fois** appelle à une Seconde-fois si Conscience à aimée...  
+> Conscience ⇝ Sensation ⇒ Conscience.  
 
 ## :revolving_hearts: Le fil Sentimental :revolving_hearts:
 
