@@ -41,7 +41,8 @@
 Part de la **Famille** et se mélange dans **Ethos**.
 > _Personne ne choisi de naître._
 
-## Par Conscience (fil noir)
+## Par Conscience (fil noir)  
+### _Tu te dois d'être toujours pour le moment d'après._    
 > _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, tout ce qui ne peut pas ce représenter en [proprioception](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#propriocetion-fr-physiologique), qui ne peut être **Transversalisé Verbalement**, qui ne peut pas s'exprimé par l'individuel. Tout ce qui lui est indicible. Comme, par exemple, le mélange d'un instant avec une _senteur, un goût_...
   
 Le **fil noir** émerge par l'Inter de **Sensorielle** et de **Proprioception**. Il nourrit Conscience, il l'alimente.  
@@ -58,7 +59,7 @@ Un **Coup-Unique** vient des sens, du réel, de l'Exogène.
 ### Concept de la Première-fois
 Une **première-fois** intervient dans un **Contexte** et en un **Instant**.  
 Une **première-fois** appelle à une Seconde-fois si Conscience à aimée...  
-> Conscience ⇝ Sensation ⇒ Conscience.  
+> Conscience ⇝ Sensation ⇒ Conscience.   
 
 ## :revolving_hearts: Le fil Sentimental :revolving_hearts:
 
