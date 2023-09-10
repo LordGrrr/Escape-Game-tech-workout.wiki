@@ -1,13 +1,13 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-21:41
-jeudi 7 septembre 2023 (UTC+2)
+11:20
+Dimanche 10 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 # (22) War-head
 ## 🦋  (Aimer, Love) `x` (Détruire, Destroy)
-### ⚠️ Caution: Only Humain can be the Security  
+### ⚠️ Only Humain can be the Security  ⚠️
 
 **A ne JAMAIS mélanger**  
 ```ruby
@@ -18,12 +18,12 @@ Détruire x Destroy = Protection of Love. (Cost a bit of Ego-shit)
 ```
 ### Mix those two and it will spread like hell inside Nature it-self...
 ##
-### Red-Wire Security:
+### 🔴 Red-Wire Security:
 ### Je ne fais jamais ce que je dis. Je fais TOUJOURS ce que je fais.
 * Je peux dire ce que **j'ai fait**.
 * Je peux dire ce que **je vais faire**.
 ##
-### Affective SECURITY
+### ☮ Affective SECURITY
 ```ruby
 Individualité = Indivisible Dualité
 2 Possibles et 2 Contextes:
@@ -51,11 +51,11 @@ B: J'ai raison et je n'ai pas tord.
 Le diable apparait en face de vous et vous propose d'exaucer un vœu unique en échange de votre âme. 
   
 Attention, c'est le Diable. Vous ne pouvez vous débiner.
-Quel sera votre voeu?
+Quel sera votre vœux?
 
 [Solution possible](#solution-possible-%C3%A0-loffre-du-diable)
 
-## Security par l'absurde:
+## 😶 Security par l'absurde:
 Psyché aime que conscience génère de la sémantique absurde. Cela est probablement plus aisée pour elle de comprendre ce que l'on aime.
   
 **"_Professeur Tournesol? Comment ça je n'ai pas de parasol_!"**
