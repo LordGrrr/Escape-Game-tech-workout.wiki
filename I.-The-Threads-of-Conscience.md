@@ -58,7 +58,7 @@ Le **fil noir** émerge par l'Inter de **Sensorielle** et de **Proprioception**.
 Un **Coup-Unique** vient des sens, du réel, de l'Exogène.    
 > Physiologie ⇝ Psyché ⇒ Conscience.
 
-Pour plus d'abstraction: [_Modèle d'agrégation et de stockage dynamique_. Oneway Direction section.](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
+Pour plus d'abstraction: [_Modèle d'agrégation et de stockage dynamique_. **Oneway Direction** section.](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
 ### Concept de la Première-fois
 Une **première-fois** intervient dans un **Contexte** et en un **Instant**.  
 Une **première-fois** appelle à une Seconde-fois si **Conscience** à aimée...  
