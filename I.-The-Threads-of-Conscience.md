@@ -1,6 +1,8 @@
 ## Par Conscience (fil transparent)
-**Conscience** choisie l'orientation et **Psyché** lui répond en naviguant dans la représentation de l'espace superposé au réel. C'est le **Champs conscient**. Il est implicitement relatif à l'instant.
-
+**Conscience** choisie l'orientation et **Psyché** lui répond en naviguant dans la représentation de l'espace superposé au réel. C'est le **Champs conscient**. Il est implicitement relatif à l'instant.  
+  
+![red-eye-17](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/e69c4480-123f-4c94-b114-046389d31fe2)  
+  
 ![a](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/57ce691c-1453-47cf-a939-53454330444a)
 ![b](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a3a6f08d-8c8b-4f8b-afc3-2cfd0e984d66)
 ![c](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/60bb1c77-d64a-4026-afd4-9d091baa81e5)
@@ -9,8 +11,8 @@
 ![f](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f733a059-ddd2-4fb1-834f-5d9e0fb583b1)
   
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f6f6fce8-b75f-4f32-92b5-69290817857d)  
-![downhload](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/4c660ecf-5533-44a1-bb0d-6f5b50e9bfa2)  
   
+![downhload](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/4c660ecf-5533-44a1-bb0d-6f5b50e9bfa2)   
 ![camps](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/723f2354-8512-497f-93e3-0d7b92ba3091)  
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/42ef6eef-8aac-4daf-af60-0a696fcc8222)  
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a72832ee-1eaf-415b-b267-1c07124ddc41)  
