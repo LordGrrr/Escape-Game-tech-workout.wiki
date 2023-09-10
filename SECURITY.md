@@ -47,7 +47,7 @@ B: J'ai raison et je n'ai pas tord.
 > Critique: "_Plus on en écoute, plus on en voie. Ou alors l'inverse._"  
 > **LordGrrr**
 
-## L'Offre du Diable
+## 👿 L'Offre du Diable
 Le diable apparait en face de vous et vous propose d'exaucer un vœu unique en échange de votre âme. 
   
 Attention, c'est le Diable. Vous ne pouvez vous débiner.
