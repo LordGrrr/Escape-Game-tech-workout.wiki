@@ -66,7 +66,7 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
   
 **"_Les toboggans se roulent dans le vide d'un train chantant sans tutu alors qu'avant c'était plutôt en retard de demain d'être du jaune vers le cercle._"**
 
-## What The Duck
+## 🐍 What The Duck
 ### Nom commun masculin et féminin
 "Ta bite _(féminin)_ la Pute _(féminin)_ !" (oh boy)   
 "Ton nombril _(masculin)_ le Connard _(masculin)_ !" (Boys and Girls)  
@@ -74,8 +74,8 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
 
 Salope / Bitch : Girls vs Filles
  
-# Engramme
-## Une goutte de Rouge
+# 📱 Engramme
+## 💧 ♨️ Une goutte de Rouge
 Rouge est engrammer dans Vert  
 
 ![20230814_210011-2](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/12c3293f-302d-45a9-9070-ec540f0aaf38)
