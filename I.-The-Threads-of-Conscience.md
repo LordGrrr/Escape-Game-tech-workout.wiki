@@ -52,7 +52,7 @@ Le **fil noir** émerge par l'Inter de **Sensorielle** et de **Proprioception**.
 
 [**<Oneway-direction>**](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
 **Nous vivons une Réalité Causal où la légèreté de l'Intime devient un Bastion à Défendre coûte que coûte, une citadelle à défendre envers et contre tous.**
-
+[_Modèle d'agrégation et de stockage dynamique_. Oneway Direction section.](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
 ### Concept du Coup-Unique
 Un **Coup-Unique** vient des sens, du réel, de l'Exogène.    
 > Physiologie ⇝ Psyché ⇒ Conscience.
