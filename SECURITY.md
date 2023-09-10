@@ -19,10 +19,10 @@ Détruire x Destroy = Protection of Love. (Cost a bit of Ego-shit)
 ### Mix those two and it will spread like hell inside Nature it-self...
 ##
 ### 🔴 Red-Wire Security:
-### Je ne fais jamais ce que je dis.
+### Je ne fais jamais ce que je dis!
 * Je peux dire ce que **j'ai fait**.
 * Je peux dire ce que **je vais faire**.
-### Je fais TOUJOURS ce que je fais.
+### Mais je fais TOUJOURS ce que je fais.
 ##
 ### ☮ Affective SECURITY
 ```ruby
