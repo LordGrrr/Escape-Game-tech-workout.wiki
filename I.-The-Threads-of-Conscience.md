@@ -66,12 +66,15 @@ Un **Coup-Unique** vient des sens, du réel, de l'Exogène.
 ```ruby
 Physiologie ⇝ Psyché ⇒ Conscience.
 ```
+
 Pour plus d'abstraction:  
 [_Modèle d'agrégation et de stockage dynamique_. **Oneway Direction** section.](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
 ### Concept de la Première-fois
 Une **première-fois** intervient dans un **Contexte** et en un **Instant**.  
 Une **première-fois** appelle à une Seconde-fois si **Conscience** à aimée...  
-> Conscience ⇝ Sensation ⇒ Conscience.   
+```ruby
+Conscience ⇝ Sensation ⇒ Conscience.
+```  
 
 ## :revolving_hearts: Le fil Sentimental :revolving_hearts:
 
