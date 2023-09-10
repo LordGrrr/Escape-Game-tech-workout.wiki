@@ -6,8 +6,8 @@ jeudi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 # (22) War-head
-## (Aimer `x` Love) `AND` (Détruire `x` Destroy)
-### Warning / Caution: Only Humain can be the Security  
+## 🦋  (Aimer, Love) `x` (Détruire, Destroy)
+### ⚠️ Caution: Only Humain can be the Security  
 
 **A ne JAMAIS mélanger**  
 ```ruby
