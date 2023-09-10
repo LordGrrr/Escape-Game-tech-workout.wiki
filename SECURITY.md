@@ -89,7 +89,7 @@ Rouge est engrammer dans Vert
 
 
 ***
-### Solution possible à l'Offre du Diable
+### 😇 Solution possible à l'Offre du Diable
 **Vous pouvez demander au Diable de vous oublier.**
   
 > Attention toutefois de ne pas faire en sorte qu'il réapparaisse dû à une erreur de jugement de votre part par la suite. En effet, vous ayant oublié, une curieuse sensation de _déjà vu_ pourrait le saisir et faire en sorte qu'il ne vous lâche plus jamais...
