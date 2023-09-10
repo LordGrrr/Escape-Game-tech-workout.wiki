@@ -68,11 +68,14 @@ Une **première-fois** appelle à une Seconde-fois si **Conscience** à aimée..
 
 ## :revolving_hearts: Le fil Sentimental :revolving_hearts:
 
-Un fil **Conscient** entre un individu et un autre.   
-> Conscient de l'autre: _Qui a conscience de ce qu'il ou elle fait à autrui ou fait éprouver à autrui (s'oppose à inconscient) ._  
-  
+Un fil **Conscient** entre un individu et un autre.  
 Entre deux **Amours**, un troisième éléments émerge:  
-* Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'Enfant... 
+* Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'Enfant...  
+
+> Conscient de l'autre: _Qui a conscience de ce qu'il ou elle fait/partage à/avec autrui, où fait éprouver à autrui (s'oppose à inconscient) ._  
+> Dans tout les cas, autrui NE peut PAS dire où même choisir ce que ressent autrui.
+  
+
 *** 
 
 # Pré-adolescence & Adolescence
