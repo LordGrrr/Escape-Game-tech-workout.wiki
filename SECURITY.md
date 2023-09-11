@@ -60,25 +60,25 @@ B: J'ai raison et je n'ai pas tord.
 
 
 
-## 😶 Security par l'absurde:
-Psyché aime que conscience génère de la sémantique absurde. Cela est probablement plus aisée pour elle de comprendre ce que l'on aime.
+# 😶 Security par l'absurde:
+### Psyché aime que conscience génère de la sémantique absurde. Cela est probablement plus aisée pour elle de comprendre ce que l'on aime.
   
 **"_Professeur Tournesol? Comment ça je n'ai pas de parasol_!"**
   
 **"_Les toboggans se roulent dans le vide d'un train chantant sans tutu alors qu'avant c'était plutôt en retard de demain d'être du jaune vers le cercle._"**
 
-## 🐍 What The Duck
-### Nom commun masculin et féminin
+# 🐍 What The Duck
+## Nom commun masculin et féminin
 "Ta bite _(féminin)_ la Pute _(féminin)_ !" (oh boy)   
 "Ton nombril _(masculin)_ le Connard _(masculin)_ !" (Boys and Girls)  
 "Va mettre ton nombril _(masculin)_ dans une autre chatte _(féminin)_ que la mienne." (Bitch 2 bitch)  
 
 Salope / Bitch : Girls vs Filles
  
-## 👿 L'Offre du Diable
+# 👿 L'Offre du Diable
 Le diable apparait en face de vous et vous propose d'exaucer un vœu unique en échange de votre âme. 
   
-Attention, c'est le Diable. Vous ne pouvez vous débiner.
+### Attention, c'est le Diable. Vous ne pouvez vous débiner.
 Quel sera votre vœux?
 
 [Solution possible](#solution-possible-%C3%A0-loffre-du-diable)
@@ -88,21 +88,17 @@ Quel sera votre vœux?
 Rouge est engrammer dans Vert  
 
 ![20230814_210011-2](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/12c3293f-302d-45a9-9070-ec540f0aaf38)
-
+## 
 # Psyché de tOa (Woman) et/ou de mOa (Man)
 ## Tantrisme
 ![360_F_77152570_DCxNdYpcZyLxADwqVlMXJgM14MMfehCh](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/3bfdff1d-c2ff-4eca-a957-238804ab5027)
 
-## non-Pythagorean Representation
+# non-Pythagorean Representation
 ![Psyché non-pythagorienne](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/347fe277-3948-4d3b-8397-41cd9ff88765)  
-
-## Warning: This is only and just-only a representation for 2 persons.
-
-
 
 
 ***
-### 😇 Solution possible à l'Offre du Diable
+## 😇 Solution possible à l'Offre du Diable
 **Vous pouvez demander au Diable de vous oublier.**
   
 > Attention toutefois de ne pas faire en sorte qu'il réapparaisse dû à une erreur de jugement de votre part par la suite. En effet, vous ayant oublié, une curieuse sensation de _déjà vu_ pourrait le saisir et faire en sorte qu'il ne vous lâche plus jamais...
