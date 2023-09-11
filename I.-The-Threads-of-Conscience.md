@@ -113,7 +113,7 @@ Grandir dans le Réel implique _avoir une partition_ sur laquelle s'écrit l'his
 
 Se sont les **fils de Conscience.**  
   
-Le Tempo l'emmène seul et à plusieurs Conscience se doit d'évoluer avec un _Continuum_.
+Le Tempo l'emmène seul et à plusieurs. Conscience se doit d'évoluer avec un _Continuum_.
 
 De la même manière que Conscience peut suivre Sensation. Sensation peut suivre Conscience. Ce deuxième cas nécessite un **outil conscient**, une **Chronographie** car si Sensation suit Conscience, Conscience _Est_. Et qu'à l'inverse, si Conscience suit Sensation, alors Sensation _Est_. (cf. [Réné](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#ren%C3%A9-descartes))
 
