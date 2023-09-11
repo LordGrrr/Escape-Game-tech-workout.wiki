@@ -71,9 +71,9 @@ B: J'ai raison et je n'ai pas tord.
 ## Nom commun masculin et féminin
 "Ta bite _(féminin)_ la Pute _(féminin)_ !" (oh boy)   
 "Ton nombril _(masculin)_ le Connard _(masculin)_ !" (Boys and Girls)  
-"Va mettre ton nombril _(masculin)_ dans une autre chatte _(féminin)_ que la mienne." (Bitch 2 bitch)  
+"Va mettre ton nombril _(masculin)_ dans une autre chatte _(féminin)_ que la mienne." (Bitch 2 Bitch)  
 
-Salope / Bitch : Girls vs Filles
+**Salope / Bitch : Girls vs Filles**
  
 # 👿 L'Offre du Diable
 Le diable apparait en face de vous et vous propose d'exaucer un vœu unique en échange de votre âme. 
