@@ -1,11 +1,11 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-21:29
+21:33
 lundi 11 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
-## Par Conscience (fil transparent)
+## 💎 Par Conscience (fil transparent) 💎
 **Conscience** choisie l'orientation et **Psyché** lui répond en naviguant dans la représentation de l'espace superposé au réel. C'est le **Champs conscient**. Il est implicitement relatif à l'instant.  
   
 ![red-eye-17](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/e69c4480-123f-4c94-b114-046389d31fe2)  
@@ -25,7 +25,7 @@ Heure (Paris)
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a72832ee-1eaf-415b-b267-1c07124ddc41)  
 
 
-## Par Conscience (fil rouge)
+## ♥️ Par Conscience (fil rouge) ♦️
 ### Le fil Rouge est un fil Uni-personnel. Il est la barrière sanguine d'un individu face à un autre.
 [**Security**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/SECURITY#-red-wire-security)    
 
@@ -46,19 +46,19 @@ Heure (Paris)
 [**Garder**](https://fr.wiktionary.org/wiki/garder#fr).
 > * **Protéger**, défendre, anticiper, agir, patienter, ... . 
   
-**Par la pratique, l'expérience amenant le raisonnement, l'action se sécurise.**  
+### Par la pratique, l'expérience amenant le raisonnement, l'action se sécurise. 
 
-### On n'est meilleurs que dans ce que l'on aime.
+## On n'est meilleurs que dans ce que l'on aime.
 ![Fil rouge dans la Culture](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/68451052-f814-4eda-86c9-7b61b7473ac0)  
 > Petit à petit, l'oiseau fait son nid.
 
-## Par Conscience (fil blanc)
+## 🃏 Par Conscience (fil blanc) 🃏
 **Héritage Culturel.** Dépend des conditions Initiales de départ.
 
 Part de la **Famille** et se mélange dans **Ethos**.
 > _Personne ne choisi de naître._
 
-## Par Conscience (fil noir)  
+## ♠️ Par Conscience (fil noir) ♣️  
 ### _Tu te dois d'être toujours pour le moment d'après._    
 > _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, tout ce qui ne peut pas ce représenter en [proprioception](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#propriocetion-fr-physiologique), qui ne peut être **Transversalisé Verbalement**, qui ne peut pas s'exprimé par l'individuel. Tout ce qui lui est indicible. Comme, par exemple, le mélange d'un instant avec une _senteur, un goût_...
   
