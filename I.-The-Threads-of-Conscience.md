@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-22:54
+22:57
 lundi 11 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -55,7 +55,8 @@ Heure (Paris)
 ## 🃏 Par Conscience (fil blanc) 🃏
 **Héritage Culturel.** Dépend des conditions Initiales de départ.
 
-Part de la **Famille** et se mélange dans **Ethos**.
+Part de la **Famille** et se mélange dans **Ethos**.  
+[**Legacy**](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/%C2%B7Les-Origines-de-FakeLand%E2%80%90Paris#une-affaire-de-famille-beysson-bugeon)
 > _Personne ne choisi de naître._
 
 ## ♠️ Par Conscience (fil noir) ♣️  
