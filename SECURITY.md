@@ -54,13 +54,11 @@ B: J'ai raison et je n'ai pas tord.
 > Critique: "_Plus on en écoute, plus on en voie. Ou alors l'inverse._"  
 > **LordGrrr**
 
-## 👿 L'Offre du Diable
-Le diable apparait en face de vous et vous propose d'exaucer un vœu unique en échange de votre âme. 
-  
-Attention, c'est le Diable. Vous ne pouvez vous débiner.
-Quel sera votre vœux?
+## Trouple
+### Relationnel
+![triangle_cercle drawio (1)](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a59cd9eb-19ed-4205-8bf0-86d070b53d76)
 
-[Solution possible](#solution-possible-%C3%A0-loffre-du-diable)
+
 
 ## 😶 Security par l'absurde:
 Psyché aime que conscience génère de la sémantique absurde. Cela est probablement plus aisée pour elle de comprendre ce que l'on aime.
@@ -77,6 +75,14 @@ Psyché aime que conscience génère de la sémantique absurde. Cela est probabl
 
 Salope / Bitch : Girls vs Filles
  
+## 👿 L'Offre du Diable
+Le diable apparait en face de vous et vous propose d'exaucer un vœu unique en échange de votre âme. 
+  
+Attention, c'est le Diable. Vous ne pouvez vous débiner.
+Quel sera votre vœux?
+
+[Solution possible](#solution-possible-%C3%A0-loffre-du-diable)
+
 # 📱 Engramme
 ## 💧 ♨️ Une goutte de Rouge
 Rouge est engrammer dans Vert  
