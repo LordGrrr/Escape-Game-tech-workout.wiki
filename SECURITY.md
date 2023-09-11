@@ -84,7 +84,7 @@ Quel sera votre vœux?
 [Solution possible](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/SECURITY#-solution-possible-%C3%A0-loffre-du-diable)
 
 # 📱 Engramme
-## 💧 ♨️ Une goutte de Rouge
+## 💧 🏮 Une goutte de Rouge
 Rouge est engrammer dans Vert  
 
 ![20230814_210011-2](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/12c3293f-302d-45a9-9070-ec540f0aaf38)
