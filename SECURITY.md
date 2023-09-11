@@ -38,15 +38,15 @@ B: J'ai raison et je n'ai pas tord.
 ```
 
 ##
-## 🔴 Red-Wire Security:
-### _Never Lie to your self_ 
+# 🔴 Red-Wire Security:
+## _Never Lie to your self_ 
 ### Je ne fais jamais ce que je dis!
 * Je peux dire ce que **j'ai fait**.
 * Je peux dire ce que **je vais faire**.
 ### Mais je fais TOUJOURS ce que je fais.
 
 
-## 🌌 Nurea 📺
+# 🌌 Nurea 📺
 [![couleur-nurea-logo](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/78889774-3efd-4242-a9b8-81600b267916)](https://nurea.tv/)
   
 [NureaTv](https://www.youtube.com/@NUREATV) "_La chaine de l'imaginaire_"
@@ -54,8 +54,8 @@ B: J'ai raison et je n'ai pas tord.
 > Critique: "_Plus on en écoute, plus on en voie. Ou alors l'inverse._"  
 > **LordGrrr**
 
-## Nexus _(min. 3)_
-### Relationnel
+# Nexus _(min. 3)_
+## Relationnel
 ![triangle_cercle drawio (1)](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a59cd9eb-19ed-4205-8bf0-86d070b53d76)
 
 
