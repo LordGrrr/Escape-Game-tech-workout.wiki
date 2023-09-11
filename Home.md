@@ -125,11 +125,10 @@ Root
                 └─ Amortir
 ```
 ### Chronologie Uni-personnel  
-Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. La Séquence est une combinaison unique (**équivalemment d'une clef de cryptage en informatique**), servant à Psyché pour renvoyer l'information de la **Chrono-sphère** à Conscience, au sein de l'**Holo-sphère**, au sein de l'instant présent.
+Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. La Séquence est une combinaison unique (**équivalemment d'une clef de cryptage en informatique**), servant à Psyché pour renvoyer l'information de la **Chrono-sphère** à Conscience, au sein de l'**Holo-sphère**, au sein de l'instant présent.  
 
 ##
-_Par le cœur, agrégateur de saveur._
-##
+## _Par le cœur, agrégateur de saveur._
 # Organisation Pédagogique 
 ### Un Présent Constant dans lequel il y a tout les mouvements
   
@@ -149,4 +148,4 @@ Chez le nourrisson, le potentiel de l'individu est maximal et sa réalisation mi
 Ce qu'il est important de comprendre ici c'est que quelques soient l'ensemble des possibles, la résultante n'offrira qu'une forme et une seule.  
 De la même manière, on pourrait dire que la mémoire dans l'espace d'un arbre c'est sa forme elle-même.
 
-
+![Potentiel_humain drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c280ba65-f565-43c9-86a9-54e6ad1e8df6)
