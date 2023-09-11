@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-11:49
-Dimanche 10 septembre 2023 (UTC+2)
+07:30
+lundi 11 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 # (22) War-head
@@ -17,13 +17,6 @@ Aimer x Love= Love²
 Détruire x Destroy = Protection of Love. (Cost a bit of Ego-shit and tenderness)
 ```
 ### Mix those two and it will spread like hell inside Nature it-self...
-##
-## 🔴 Red-Wire Security:
-### _Never Lie to your self_ 
-### Je ne fais jamais ce que je dis!
-* Je peux dire ce que **j'ai fait**.
-* Je peux dire ce que **je vais faire**.
-### Mais je fais TOUJOURS ce que je fais.
 
 ##
 ### ☮ Affective SECURITY
@@ -33,7 +26,8 @@ Individualité = Indivisible Dualité
    A: J'aime et {autre_chose}
    B: Je n'aime pas et {autre_chose}
 ```
- 
+  
+ ⚠️
 ```ruby
 ☠️☠️☠️
 Contre-exemple de type 🦨Laurent ALEXANDRE🦨
@@ -42,6 +36,15 @@ A: J'aime et je n'aime pas.
 B: J'ai raison et je n'ai pas tord.
 ☠️☠️☠️
 ```
+
+##
+## 🔴 Red-Wire Security:
+### _Never Lie to your self_ 
+### Je ne fais jamais ce que je dis!
+* Je peux dire ce que **j'ai fait**.
+* Je peux dire ce que **je vais faire**.
+### Mais je fais TOUJOURS ce que je fais.
+
 
 ## 🌌 Nurea 📺
 [![couleur-nurea-logo](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/78889774-3efd-4242-a9b8-81600b267916)](https://nurea.tv/)
