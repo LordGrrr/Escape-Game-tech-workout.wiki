@@ -5,7 +5,7 @@ Last update:
 lundi 11 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
-# (22) War-head
+# 🚀 (22) War-head
 ## 🦋  (Aimer, Love) `x` (Détruire, Destroy)
 ### ⚠️ Only Humain can be the Security  ⚠️
 
