@@ -14,7 +14,7 @@ Heure (Paris)
 Aimer = One;
 Détruire = minus Zero;
 Aimer x Love= Love²  
-Détruire x Destroy = Protection of Love. (Cost a bit of Ego-shit and tenderness)
+Détruire x Destroy = Protection of what you Love. (Cost a bit of Ego-shit and tenderness)
 ```
 ### Mix those two and it will spread like hell inside Nature it-self...
 
