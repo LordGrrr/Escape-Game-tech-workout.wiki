@@ -40,12 +40,12 @@ B: J'ai raison et je n'ai pas tord.
 ##
 # 🔴 Red-Wire Security:
 ## _Never Lie to your self_ 
-### Je ne fais jamais ce que je dis!
+### Je ne fais JAMAIS ce que je dis!
 * Je peux dire ce que **j'ai fait**.
 * Je peux dire ce que **je vais faire**.
 ### Mais je fais TOUJOURS ce que je fais.
 
-
+##
 # 🌌 Nurea 📺
 [![couleur-nurea-logo](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/78889774-3efd-4242-a9b8-81600b267916)](https://nurea.tv/)
   
