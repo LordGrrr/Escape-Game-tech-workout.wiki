@@ -1,4 +1,5 @@
 ### La technologie est là pour nous porter et non pour faire les choses à notre place.
+[Assistant Pilote Automatisé](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))
 
 # Mise en Relation et Traçage
 
