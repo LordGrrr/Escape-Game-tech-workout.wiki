@@ -71,24 +71,7 @@ Sensorielle ∩ Proprioception ⇝ Psyché ∈ Fil noir ⇝ Conscience.
 
 [**<Oneway-direction>**](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
 **Nous vivons une Réalité Causal où la légèreté de l'Intime devient un Bastion à Défendre coûte que coûte.  
-Une _Ebura Citadelo_ que rien ni personne ne peut entamer.**  
-  
-
-### Concept du Coup-Unique
-Un **Coup-Unique** vient des sens, du réel, de l'Exogène.    
-
-```ruby
-Physiologie ⇝ Psyché ⇒ Conscience.
-```
-
-Pour plus d'abstraction:  
-[_Modèle d'agrégation et de stockage dynamique_. **Oneway Direction** section.](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
-### Concept de la Première-fois
-Une **première-fois** intervient dans un **Contexte** et en un **Instant**.  
-Une **première-fois** appelle à une Seconde-fois si **Conscience** à aimée...  
-```ruby
-Conscience ⇝ Sensation ⇒ Conscience.
-```  
+Une _Ebura Citadelo_ que rien ni personne ne peut entamer.**   
 
 ## :revolving_hearts: Le fil Sentimental :revolving_hearts:
 
@@ -99,12 +82,30 @@ Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'En
 > Conscient de l'autre: _Qui a conscience de ce qu'il ou elle fait/partage à/avec autrui, où fait éprouver à autrui (s'oppose à inconscient) ._  
 > Dans tout les cas, autrui NE peut PAS dire où même choisir ce que ressent autrui.
   
+### Concept du Coup-Unique
+Un **Coup-Unique** vient des sens, du réel, de l'Exogène.    
+
+```ruby
+Physiologie ⇝ Psyché ⇒ Conscience.
+```
+
+
+### Concept de la Première-fois
+Une **première-fois** intervient dans un **Contexte** et en un **Instant**.  
+Une **première-fois** appelle à une Seconde-fois si **Conscience** à aimée...  
+```ruby
+Conscience ⇝ Sensation ⇒ Conscience.
+``` 
+  
+### 🎯 Pour plus d'abstraction:  
+[_Modèle d'agrégation et de stockage dynamique_. **Oneway Direction** section.](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
 *** 
 
-# Pré-adolescence & Adolescence
+# 🍼 Pré-adolescence & Adolescence
 > **Rappel:** En Biologie, une espèce animal se définie par sa compatibilité sexuelle (Eros) et sa psyché qui lui est rattachée (Pathos).
-_"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu'il y a autour (in facto **entre**). Le problème avec l'espèce humaine vient du faite que son environnement est rempli d'Artefacts issus d'elle-même et se faisant, l'éloigne de la Nature par sa Nature à travers son Imagination."_
-## Apprendre à Naviguer (22)
+_"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu'il y a autour (in facto **entre**). Le problème avec l'espèce humaine vient du faite que son environnement est rempli d'Artefacts issus d'elle-même et se faisant, l'éloigne de la Nature par sa Nature à travers son Imagination."_  
+  
+## 🦋 Apprendre à Naviguer (22)
 ### Trois pièges Conceptuels à éviter (Boy side):
 * Fils qui se touchent.
 > _Psychotage dans l'action._
@@ -121,8 +122,8 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 > * Chez les mammifères, le système endocrinien femelle est bien plus sophistiqué que celui du mâle. Un des 2 chromosomes sur 23 pairs est structurellement altérer chez le mâle. Une femelle est équipée de 23 chromosomes XX alors que le mâle n'en à que 22. Le 23ème est dit XY chez le mâle car 2 pâtes sur 4 d'un X sont collés. Ont dit que le chromosome est inhibé, il forme visuellement un Y ([microscope](https://www.youtube.com/@NikonInstrumentsInc)).
 > * **Le génome d'une espèce mammifère est rigoureusement le même chez le mâle et la femelle**. La différence est d'ordre **STRUCTURELLE** et ce sur _1 seul chromosome sur 23 pairs (1/46)_. Soit une différence entre Mâle et Femelles de **0.0217%** à l'échelle **Chromosomique**. 
 
-# Grandir dans le Réel 
-## Apprendre à Naviguer (33) 
+# 🍺 Grandir dans le Réel 🍹
+## 🌊 Apprendre à Naviguer (33)
 Grandir dans le Réel implique _avoir une partition_ sur laquelle s'écrit l'histoire de notre développement. Par La notion de Chronologie, la richesse du vécu se tisse sur l'expérience individuelle.
 
 Se sont les **fils de Conscience.**  
