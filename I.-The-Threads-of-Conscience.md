@@ -1,3 +1,10 @@
+![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
+```ruby
+Last update:
+21:29
+lundi 11 septembre 2023 (UTC+2)
+Heure (Paris)
+```
 ## Par Conscience (fil transparent)
 **Conscience** choisie l'orientation et **Psyché** lui répond en naviguant dans la représentation de l'espace superposé au réel. C'est le **Champs conscient**. Il est implicitement relatif à l'instant.  
   
@@ -20,20 +27,27 @@
 
 ## Par Conscience (fil rouge)
 ### Le fil Rouge est un fil Uni-personnel. Il est la barrière sanguine d'un individu face à un autre.
+[**Security**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/SECURITY#-red-wire-security)    
 
-[**"Il faut savoir raison garder"**](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
+### [**"Il faut savoir raison garder"**](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
+ 
+[**Falloir**](https://fr.wiktionary.org/wiki/falloir#fr)    
+> * _"Si **tu** ne veux pas échouer, il va falloir que **tu** fasses quelque chose."_  
+> * * _"Oui mais quoi?" (falloir-faire)_   
   
-* [falloir](https://fr.wiktionary.org/wiki/falloir#fr)
-> * _"Si **tu** ne veux pas échouer, il va falloir que **tu** fasses quelque chose."_
-> * * _"Oui mais quoi?"_
-* [savoir](https://fr.wiktionary.org/wiki/savoir#fr)
+[**Savoir**](https://fr.wiktionary.org/wiki/savoir#fr)
 > * Relatif à l'expérience vécue.
-> * Chrono-Sphère **inter** Holo-Sphère.
-* [raison](https://fr.wiktionary.org/wiki/raison#fr)
+> * Chrono-Sphère **inter** Holo-Sphère.  
+  
+[**Raison**](https://fr.wiktionary.org/wiki/raison#fr)
 > * Réfléchir, analyser, chercher, se questionner.
-> * **Genèse de l'Algorithmie.** 
-* [garder](https://fr.wiktionary.org/wiki/garder#fr).
-> * **Protéger**, défendre, anticiper, agir, patienter.  
+> * **Genèse de l'Algorithmie.**  
+  
+[**Garder**](https://fr.wiktionary.org/wiki/garder#fr).
+> * **Protéger**, défendre, anticiper, agir, patienter, ... . 
+  
+**Par la pratique, l'expérience amenant le raisonnement, l'action se sécurise.**  
+
 ### On n'est meilleurs que dans ce que l'on aime.
 ![Fil rouge dans la Culture](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/68451052-f814-4eda-86c9-7b61b7473ac0)  
 > Petit à petit, l'oiseau fait son nid.
