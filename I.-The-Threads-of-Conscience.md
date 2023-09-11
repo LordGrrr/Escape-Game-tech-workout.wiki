@@ -5,6 +5,15 @@ Last update:
 lundi 11 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
+# The Wires
+
+* [Fil Transparent](#-par-conscience-fil-transparent-)
+* [Fil Rouge](#%EF%B8%8F-par-conscience-fil-rouge-%EF%B8%8F)
+* [Fil Blanc](#-par-conscience-fil-blanc-)
+* [Fil Noir](#%EF%B8%8F-par-conscience-fil-noir-%EF%B8%8F)
+* [Fil Sentimental](#revolving_hearts-le-fil-sentimental-revolving_hearts)
+
+Les **fils** représentent chacun une temporalité.
 ## 💎 Par Conscience (fil transparent) 💎
 **Conscience** choisie l'orientation et **Psyché** lui répond en naviguant dans la représentation de l'espace superposé au réel. C'est le **Champs conscient**. Il est implicitement relatif à l'instant.  
   
@@ -93,12 +102,12 @@ Un **Coup-Unique** vient des sens, du réel, de l'Exogène.
 Physiologie ⇝ Psyché ⇒ Conscience.
 ```
 
-
 ### Concept de la Première-fois
 Une **première-fois** intervient dans un **Contexte** et en un **Instant**.  
 Une **première-fois** appelle à une Seconde-fois si **Conscience** à aimée...  
 ```ruby
 Conscience ⇝ Sensation ⇒ Conscience.
+alias le 22 des premières fois .
 ``` 
   
 ### 🎯 Pour plus d'abstraction:  
