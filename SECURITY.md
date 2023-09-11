@@ -81,7 +81,7 @@ Le diable apparait en face de vous et vous propose d'exaucer un vœu unique en �
 ### Attention, c'est le Diable. Vous ne pouvez vous débiner.
 Quel sera votre vœux?
 
-[Solution possible](#solution-possible-%C3%A0-loffre-du-diable)
+[Solution possible](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/SECURITY#-solution-possible-%C3%A0-loffre-du-diable)
 
 # 📱 Engramme
 ## 💧 ♨️ Une goutte de Rouge
