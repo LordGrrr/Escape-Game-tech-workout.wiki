@@ -14,6 +14,25 @@ Heure (Paris)
 * [Fil Sentimental](#revolving_hearts-le-fil-sentimental-revolving_hearts)
 
 Les **fils** représentent chacun une temporalité.
+# ⌚ Tempo
+### Concept du Coup-Unique
+Un **Coup-Unique** vient des sens, du réel, de l'Exogène.    
+
+```ruby
+Physiologie ⇝ Psyché ⇒ Conscience.
+```
+
+### Concept de la Première-fois
+Une **première-fois** intervient dans un **Contexte** et en un **Instant**.  
+Une **première-fois** appelle à une Seconde-fois si **Conscience** à aimée...  
+```ruby
+Conscience ⇝ Sensation ⇒ Conscience.
+alias le 22 des premières fois .
+``` 
+  
+### 🎯 Pour plus d'abstraction:  
+[_Modèle d'agrégation et de stockage dynamique_. **Oneway Direction** section.](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
+
 ## 💎 Par Conscience (fil transparent) 💎
 **Conscience** choisie l'orientation et **Psyché** lui répond en naviguant dans la représentation de l'espace superposé au réel. C'est le **Champs conscient**. Il est implicitement relatif à l'instant.  
   
@@ -95,24 +114,7 @@ Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'En
 > Conscient de l'autre: _Qui a conscience de ce qu'il ou elle fait/partage à/avec autrui, où fait éprouver à autrui (s'oppose à inconscient) ._  
 > Dans tout les cas, autrui NE peut PAS dire où même choisir ce que ressent autrui.
   
-# ⌚ Tempo
-### Concept du Coup-Unique
-Un **Coup-Unique** vient des sens, du réel, de l'Exogène.    
 
-```ruby
-Physiologie ⇝ Psyché ⇒ Conscience.
-```
-
-### Concept de la Première-fois
-Une **première-fois** intervient dans un **Contexte** et en un **Instant**.  
-Une **première-fois** appelle à une Seconde-fois si **Conscience** à aimée...  
-```ruby
-Conscience ⇝ Sensation ⇒ Conscience.
-alias le 22 des premières fois .
-``` 
-  
-### 🎯 Pour plus d'abstraction:  
-[_Modèle d'agrégation et de stockage dynamique_. **Oneway Direction** section.](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
 *** 
 
 # 🍼 Pré-adolescence & Adolescence
