@@ -86,7 +86,7 @@ Sensorielle ∩ Proprioception ⇝ Psyché ∈ Fil noir ⇝ Conscience.
 **Nous vivons une Réalité Causal où la légèreté de l'Intime devient un Bastion à Défendre coûte que coûte.  
 Une _Ebura Citadelo_ que rien ni personne ne peut entamer.**   
 
-## :revolving_hearts: Le fil Sentimental :revolving_hearts:
+## 💞 Le fil Sentimental 💞
 
 Un **fil Conscient** entre un individu et un autre.  
 ### Entre deux _Amours_, un troisième éléments émerge:
@@ -95,6 +95,7 @@ Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'En
 > Conscient de l'autre: _Qui a conscience de ce qu'il ou elle fait/partage à/avec autrui, où fait éprouver à autrui (s'oppose à inconscient) ._  
 > Dans tout les cas, autrui NE peut PAS dire où même choisir ce que ressent autrui.
   
+# ⌚ Tempo
 ### Concept du Coup-Unique
 Un **Coup-Unique** vient des sens, du réel, de l'Exogène.    
 
