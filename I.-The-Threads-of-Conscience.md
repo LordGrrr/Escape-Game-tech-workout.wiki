@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-22:57
+23:01
 lundi 11 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -60,8 +60,11 @@ Part de la **Famille** et se mélange dans **Ethos**.
 > _Personne ne choisi de naître._
 
 ## ♠️ Par Conscience (fil noir) ♣️  
-### _Tu te dois d'être toujours pour le moment d'après._    
-> _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, tout ce qui ne peut pas ce représenter en [proprioception](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#propriocetion-fr-physiologique), qui ne peut être **Transversalisé Verbalement**, qui ne peut pas s'exprimé par l'individuel. Tout ce qui lui est indicible. Comme, par exemple, le mélange d'un instant avec une _senteur, un goût_...
+### _Tu te dois d'être toujours pour le moment d'après._  
+  
+![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/0f0c508c-073e-4488-8377-b643a9ff149a)  
+
+> _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, tout ce qui ne peut pas ce représenter en proprioception, qui ne peut être **Transversalisé Verbalement**, qui ne peut pas s'exprimé par l'individuel. Tout ce qui lui est indicible. Comme, par exemple, le mélange d'un instant avec une _senteur, un goût_...
   
 Le **fil noir** émerge par l'Inter de **Sensorielle** et de **Proprioception**. Il nourrit **Conscience**, il l'alimente.  
 ```ruby
