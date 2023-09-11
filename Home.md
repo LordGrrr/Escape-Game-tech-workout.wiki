@@ -20,7 +20,7 @@ Teaser: [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Cu
 **Un jeu qui nous emmène de l'Amusement au Réel et du Réel à l'Amusement.**
 
 _Osons la purification de l'[Éther](https://fr.wikipedia.org/wiki/%C3%89ther_(physique))._  
-Qui n'était rien d'autre que le Playground de personnages comme Aristote et/ou encore René.
+Qui n'était rien d'autre que le _Playground_ de personnages comme Aristote et René Descartes.
 
 * [**Pédagogie:**](https://www.google.com/search?sca_esv=555675386&q=t%C3%A9l%C3%A9tubbies&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjbi-bwndOAAxUxUaQEHWQPC9oQ0pQJegQIChAB&biw=1423&bih=855&dpr=1)
 > [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.
@@ -31,8 +31,6 @@ Qui n'était rien d'autre que le Playground de personnages comme Aristote et/ou 
 * [**Ethnographie:**](https://www.google.com/search?q=Ethnographie&sxsrf=APwXEde8KuxxohgfM4wKBwxKMF3r9Azixw%3A1686970360427&ei=-B-NZPbeGainkdUP176h0Ak&ved=0ahUKEwj2utGopsn_AhWoU6QEHVdfCJoQ4dUDCBA&uact=5&oq=Ethnographie&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIICAAQgAQQsQMyBQguEIAEMgUIABCABDIFCC4QgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYKQFaABwAXgAgAFFiAFFkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp)
 > Étude descriptive des activités d'un groupe humain déterminé (techniques matérielles, organisation sociale, croyances religieuses, mode de transmission des instruments de travail, d'exploitation du sol, structures de la parenté).
 
-> * **_Les certitudes des uns sont perçues comme des croyances par les autres._ Ouvre vers l'autre.**
-> * **_Les croyances des uns sont perçues comme des certitudes par les autres._ Ferme le débat.**
 ## Avant-Propos
 _Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cet esprit, que j'exprime mes idées, ou que les idées viennent à mon Esprit._
   
