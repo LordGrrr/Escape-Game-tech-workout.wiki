@@ -110,6 +110,8 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 # Grandir dans le Réel 
 ## Apprendre à Naviguer (33) 
 Grandir dans le Réel implique _avoir une partition_ sur laquelle s'écrit l'histoire de notre développement. Par La notion de Chronologie, la richesse du vécu se tisse sur l'expérience individuelle.
+
+Se sont les **fils de Conscience.**  
   
 Le Tempo l'emmène seul et à plusieurs Conscience se doit d'évoluer avec un _Continuum_.
 
