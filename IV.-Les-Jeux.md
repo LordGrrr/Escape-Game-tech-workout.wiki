@@ -65,7 +65,7 @@ Probabilité: 100%
 ```
 > **Si** les **statistiques ne** sont **pas** de **[50%, 50%]**, un phénomène se cache derrière. **La pièce est probablement truquée**.
 
-## Pile ou Face ou la Tranche
+## Pile ou Face ou la Tranche 🔋
 L'épaisseur de la tranche fait office de 3ème paramètre.
 ```
 Soit x le pourcentage de chance que la pièce tombe sur la tranche.
