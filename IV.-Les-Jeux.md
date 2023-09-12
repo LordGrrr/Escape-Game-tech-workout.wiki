@@ -65,7 +65,7 @@ Probabilité: 100%
 ``` ruby 
 A ⇒ B ≠ B ⇒ A:  
 A ⇒ B: Dire une probabilité en _fonction_ de statistiques est de l'ordre du Cheminement(0)⇒(1)⇒(2)  
-B ⇒ A: Alors que dire depuis les statistiques _vers_ une probabilité est de l'ordre de la Spéculation (0)↭(1)↭(2)  
+B ⇒ A: Alors que dire depuis les statistiques _vers_ une probabilité est de l'ordre de la Spéculation (0)↭(1)↭(2)↭(0)  
 ```
 
 ## 🍀 Le Trèfle à 4 feuilles
