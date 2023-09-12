@@ -31,5 +31,9 @@ Relie les événements entre eux relativement à un point Nodal.
 Relie les points Nodaux entre eux relativement aux événements.
 ## Synchronicité
 De tout les Cycles en fonctions, la Synchronicité représente la mise en **Phase** des éléments entre eux.
+# Nexus _(min. 3)_
+## Relationnel
+![triangle_cercle drawio (1)](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a59cd9eb-19ed-4205-8bf0-86d070b53d76)
+
 
 
