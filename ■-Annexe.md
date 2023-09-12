@@ -25,7 +25,7 @@ Heure (Paris)
   
 > Nota bene: _"L'existentialisme est un humanisme"_ de Jean Paul Sartre reste un œuvre majeur pour les Bobolandiens.FR  
 > Ensuite, il faudrait penser à se promener dans la forêt Humaine les kikis.  
-> Nota bene du nota bene: Si tu as aimé A. Camus et que tu aimes encore, tu sais déjà.
+> Nota bene du nota bene: Si tu as aimé Camus et que tu aimes encore, tu sais déjà.
   
 > Sinon, le lien c'est **Saint Exupéry**...
 
