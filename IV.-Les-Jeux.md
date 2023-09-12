@@ -1,18 +1,18 @@
 _Les équipes sont segmentées par genre (Fille/Garçon) et classé par génération de 20 à 50 ans  
 La pédagogie, elle, se doit de rester accessible de 7 à 77 ans._
 
-## Probabilités et Statistiques
-### Le Hasard
+## 🎁 Probabilités et Statistiques
+### 🔮 Le Hasard
 Dans tout _PlayGround_ dans lequel on engendre une multitudes de trajectoires, la notion de déterminisme disparait (gradient). La notion de Prédictibilité tend à se perdre, si ce n'est qu'on le sait. Donc à défaut de savoir _Quand_ ou même _Comment_, l'on peut déterminer _Où_ et dans quelle proportion relativement au déjà connu, au déjà échantillionné.
 
-### La mesure du Hasard 
+### 📷 La mesure du Hasard 
 Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouvement, et qui dit _mouvement_ implique des trajectoires...
   
 **Les Statistiques** exprimer la **mesure** de **paramètres échantillonnés**. C.à.d. qui ont déjà eu lieu.
   
 **Les Probabilités** offre une **lecture** quand aux **données quantifiées** et tendent à vouloir anticiper certains phénomènes liés au Hasard et donc de ses trajectoires. Elles sont implicitement reliées à un Contexte et peuvent permettent d'établir des **Corrélations** d'un Contexte à un autre.
 
-## Carabistouilles Detector
+## 📞 Carabistouilles Detector
 [**Carabistouille**](https://www.google.com/search?q=carabistouille&sxsrf=APwXEdeRfAinGstathYp53r3H4HR96qkqw%3A1686330863224&ei=712DZKenDeaRkdUP3JanGA&ved=0ahUKEwjn2s2A2Lb_AhXmSKQEHVzLCQMQ4dUDCBA&uact=5&oq=carabistouille&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzINCAAQgAQQsQMQRhD5ATIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIjCAAQgAQQsQMQRhD5ARCXBRCMBRDdBBBGEPQDEPUDEPYDGAI6DwgAEIoFELADEEMQRhD5AToKCAAQigUQsAMQQzoICAAQgAQQsAM6CgguEIAEELADEAo6CggAEIAEELADEAo6DwguEIAEEMgDELADEAoYAToVCC4QgAQQxwEQrwEQyAMQsAMQChgBOiUIABCKBRCwAxBDEEYQ-QEQlwUQjAUQ3QQQRhD0AxD1AxD2AxgCOiMIABCABBCxAxBGEPkBEJcFEIwFEN0EEEYQ9AMQ9QMQ9gMYAkoECEEYAVC3BFi3BGC2C2gBcAB4AIABVIgBVJIBATGYAQCgAQHAAQHIARLaAQYIARABGAjaAQYIAhABGBM&sclient=gws-wiz-serp)
 ### Tout est Relatif.
 **Is it?**
@@ -22,10 +22,10 @@ Il est important de **postuler** que **N'EST RELATIF QUE LES CHOSES MISES EN REL
 
 Un aspect génératif s'en dégage immédiatement. La mise en relation d'idées et/ou de concepts engendre de nouvelles idées et donc de nouveaux concepts en les faisant **évoluer**. Les idées étant ici **le cheminement** qui décrit en même temps qu'il dévoile un concept, d'où une notion de _Topologie_ qui se combine à la notion de _Morphisme_, de _Morpho-génèse_.
   
-## Qu'est-ce qu'une information dans le Vivant?
+## 🔎 Qu'est-ce qu'une information dans le Vivant?
 Une information est un éléments qui _se déplace_ vers une autre information _en générant_ de l'information _parmis une miriades_ d'informations...
 
-# First Game
+# 🔓 First Game
 ## Pile ou Face
 Les Statistiques, pour que ce soit _pile ou face_, sont de 50% pour pile et 50% pour face. Soit une probabilité de 1 chance sur 2 pour chaque côté.
 ```
@@ -52,14 +52,14 @@ Probabilité: 100%
 * Si l'épaisseur est faible, les probabilités vont vers les statistiques pile ou face.
 > Les probabilités tendent vers un résultat _probable_. Les statistiques exprime un ensemble de possibles déjà mesurés. 
 
-## Le Trèfle à 4 feuilles
+## 🍀 Le Trèfle à 4 feuilles
 _"On ne prend que ce que l'on aime."_
 
 * I. Chercher un trèfle à 4 feuilles là ou il y a des trèfles.
 * II. Quand un trèfles à 4 feuilles est trouvé, recommencer à l'étape I.
 
-**On trouve à tous les coups** car se n'est qu'une question de patience. En voulant optimiser intuitivement les coups gagnants, **le joueur commence à perdre de plus en plus** patience. Le besoin d'une méthode s'impose.
-## Le jeu de la Solution  
+**On trouve à tous les coups** car se n'est qu'une question de patience. En voulant optimiser intuitivement les coups gagnants, **le joueur commence à perdre de plus en plus** patience. Le besoin d'une méthode s'impose...
+## 💐 Le jeu de la Solution  
 La découverte d'un lieu, de son détail, donc de son histoire, par les traces du passé portées au Présent.
 
 ### Tout était présent depuis le début
@@ -68,14 +68,15 @@ La découverte d'un lieu, de son détail, donc de son histoire, par les traces d
 En cherchant une chose après une autre, le joueur tisse un fils d'histoire dans son environnement de recherche. Au fur et à mesure, les choses et autres se combinent vers Conscience jusqu'à leur **intégration physiologique** sous la sensation d'une **réduction conceptuelle**, d'une **Synthèse**.
 ### Le joueur à juste appris à voir
  Alors le jeu cesse et **le joueur devient Observateur**.
-## Le Mouton dans le Poulailler
+
+## 🐑 Le Mouton dans le Poulailler
 Le joueur (mâle) est face à une complexité interactive totalement automatisé (un groupe de femelle).
 Seul ses sens sont nourris (Gratification).
 
 Le meilleur Score appartient à ceux qui se rendent compte qu'ils n'ont rien à faire dans ce processus. Suivi par ceux qui se lassent le plus vite...
-### Le jeu de l'Idiot
+### 🐽 Le jeu de l'Idiot
  Quoi qu'il fasse cela ne change rien au développement, si ce n'est qu'un _pourrissement_ de la situation, au Contexte.
-## Le jeu du Chat et de la Sourie
+## 🐱🐭 Le jeu du Chat et de la Sourie
 Le jeu du Chat et de la Sourie est un jeu territorial ou la sourie n'est chassée que dans un périmètre donné.
 > 2 joueurs A et B.
 ```
@@ -89,7 +90,7 @@ Commandes  (21)
 ```  
 Quand le chat (A) gagne, les équipes s'inversent.
 
-## Le jeu du Chat et de la Sourie et du Fromage
+## 🐱🐭 🍕 Le jeu du Chat et de la Sourie et du Fromage
 > 2 joueurs A et B et un référenciel commun C. 
   
 C (alias le fromage) est dit _non-joueur_.
