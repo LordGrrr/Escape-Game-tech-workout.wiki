@@ -91,7 +91,7 @@ En cherchant une chose après une autre, le joueur tisse un fils d'histoire dans
 ### 👓 Le joueur à juste appris à voir
  Alors le jeu cesse et **le joueur devient Observateur**.
 
-## 🐑 Le Mouton dans le Poulailler
+## 🐑 Le Mouton dans le Poulailler 🐣🐤🐔
 Le joueur (mâle) est face à une complexité interactive totalement automatisé (un groupe de femelle).
 Seul ses sens sont nourris (Gratification).
 
