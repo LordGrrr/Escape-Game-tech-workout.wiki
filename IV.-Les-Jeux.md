@@ -268,15 +268,15 @@ Principe de déplacement:
 ```
 ##
 
-# Le Jeu de la Guerre
-## Annihilation Total
+# 💣 Le Jeu de la Guerre
+## 🌋 Annihilation Total 
 > Jeux à somme nulle.
   
 Le **Jeu de la Guerre** est un jeu qui commence contre **Soi-même** et fini avec la **vitrification** de la Planète Terre.
   
 Du faite la partie s'arrête quand il n'y a plus de joueur, quand le déséquilibre à tout détruit, que la stabilité Cosmique est revenue à l'échelle planétaire.
 
-## la Guerre de Culture contre Nature
+## 🌐 la Guerre de Culture contre Nature 🌍
 > Jeux à somme non nulle.
 Culture **pousse** dans Nature et Nature **entretien** Culture.
   
@@ -293,8 +293,8 @@ Aucune coopération entre Culture et Nature mais comme Culture émerge de Nature
 Le jeu tend vers l'Équilibre et ne s'arrête pas, [le jeu de l'Annihilation Total](https://www.jp-petit.org/humour_2014/humour_2014.htm) n'étant pas encore arrivé à terme...
 ##
 
-# ☠️ Le Jeu de la Mo(r)t
-## The D(e)ad Match
+# ☠️ Le Jeu de la Mo(r)t ☠️
+## 💀 The D(e)ad Match 💀
 
 ***Disclamer/Warning:*** Le jeu de la mort est un jeu pour les 50 ans et plus et nous amène _inévitablement_ à **Mourir**.
   
