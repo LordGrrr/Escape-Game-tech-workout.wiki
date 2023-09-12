@@ -84,11 +84,11 @@ _"On ne prend que ce que l'on aime."_
 ## 💐 Le jeu de la Solution  
 La découverte d'un lieu, de son détail, donc de son histoire, par les traces du passé portées au Présent.
 
-### Tout était présent depuis le début
+### 🌈 Tout était présent depuis le début
 > Découverte de l'environnement par le cheminement.
   
 En cherchant une chose après une autre, le joueur tisse un fils d'histoire dans son environnement de recherche. Au fur et à mesure, les choses et autres se combinent vers Conscience jusqu'à leur **intégration physiologique** sous la sensation d'une **réduction conceptuelle**, d'une **Synthèse**.
-### Le joueur à juste appris à voir
+### 👓 Le joueur à juste appris à voir
  Alors le jeu cesse et **le joueur devient Observateur**.
 
 ## 🐑 Le Mouton dans le Poulailler
