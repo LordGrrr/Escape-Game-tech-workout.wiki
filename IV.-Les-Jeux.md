@@ -133,9 +133,12 @@ Commandes (22)
 
 ##
 # La Navigation
-## ⚡ Navigation affective
+## ⚡ Navigation affective ⚡
 ### 🌀 Le jeu de _Tout ce que j'aime_ Contre _Biais Esthétiques_
-***La Dualité***  
+**La Dualité**  
+_**Indivisible dualité, l'Individualité.**_  
+[Red wire](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#%EF%B8%8F-par-conscience-fil-rouge-%EF%B8%8F)  
+  
 Le jeu de _Tout-ce-que-j'aime contre_ _Biais Esthétiques_ est un jeu **scalair**. C.à.d. qu'il fonctionne de la même manière avec soi-même qu'à plusieurs.
 
 Les idées se mélangent par affinité, mais le rendu ne donne pas toujours une saveur apréciée...
@@ -184,10 +187,11 @@ Elements
 Lorsque la **somme** est Positive (>0), la discussion tend vers de la responsabilité et de la bienveillance alors que lorsque elle tend vers le **Négatif** (<0), la discussion tend **INEVITABLEMENT** vers du **délétère**.
 ##
 
-## Le jeux de l'Offre et de la Demande
+## 🔧 Le jeux de l'Offre et de la Demande
+## Alias The Market Place 💰💰💰💰
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
-### Topologie selon les Configurations polarisées
+### 📐 Topologie selon les Configurations polarisées
 Les domaines de l'Offre et de la demande appartiennent à 2 domaines Inertiels différents et engendre en **Résultante** un 3ème domaine.
     
 **I. [Le Magnétisme](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#recap)**
