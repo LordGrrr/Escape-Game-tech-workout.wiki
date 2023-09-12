@@ -89,9 +89,9 @@ Part de la **Famille** et se mélange dans **Ethos**.
 
 ## ♠️ Par Conscience (fil noir) ♣️  
 ### _Tu te dois d'être toujours pour le moment d'après._  
+ 
+![Brainstem-and-Cerebellum-1_small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/bb3df426-7fb0-4b2f-b0ed-3989c3cf7723)  
   
-![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/0f0c508c-073e-4488-8377-b643a9ff149a)  
-
 > _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, tout ce qui ne peut pas ce représenter en proprioception, qui ne peut être **Transversalisé Verbalement**, qui ne peut pas s'exprimé par l'individuel. Tout ce qui lui est indicible. Comme, par exemple, le mélange d'un instant avec une _senteur, un goût_...
   
 Le **fil noir** émerge par l'Inter de **Sensorielle** et de **Proprioception**. Il nourrit **Conscience**, il l'alimente.  
