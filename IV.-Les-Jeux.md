@@ -57,8 +57,16 @@ Probabilité: 100%
             └─ Face: (100% - x%) / 2
 ```
 * Si l'épaisseur est élevée, les probabilités vont vers la tranche.
-* Si l'épaisseur est faible, les probabilités vont vers les statistiques pile ou face.
-> Les probabilités tendent vers un résultat _probable_. Les statistiques exprime un ensemble de possibles déjà mesurés. 
+* Si l'épaisseur est faible, les probabilités vont vers les statistiques pile ou face.  
+  
+**Les probabilités tendent vers un résultat _probable_ (A).**  
+**Les statistiques exprime un ensemble de possibles déjà mesurés (B).**  
+  
+``` ruby 
+A ⇒ B ≠ B ⇒ A:  
+A ⇒ B: Dire une probabilité en _fonction_ de statistiques est de l'ordre du Cheminement(0)⇒(1)⇒(2)  
+B ⇒ A: Alors que dire depuis les statistiques vers une probabilité est de l'ordre de la Spéculation (0)↭(1)↭(2)  
+```
 
 ## 🍀 Le Trèfle à 4 feuilles
 _"On ne prend que ce que l'on aime."_
