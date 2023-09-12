@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-12:59
+13:14
 mardi 12 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -280,7 +280,7 @@ Aucune coopération entre Culture et Nature mais comme Culture émerge de Nature
 Le jeu tend vers l'Équilibre et ne s'arrête pas, [le jeu de l'Annihilation Total](https://www.jp-petit.org/humour_2014/humour_2014.htm) n'étant pas encore arrivé à terme...
 ##
 
-# Le Jeu de la Mo(r)t
+# ☠️ Le Jeu de la Mo(r)t
 ## The D(e)ad Match
 
 ***Disclamer/Warning:*** Le jeu de la mort est un jeu pour les 50 ans et plus et nous amène _inévitablement_ à **Mourir**.
