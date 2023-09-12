@@ -160,8 +160,9 @@ Set (22)
 ```
 _To do_
 Reduction conceptuelle par dicotomie booleanne (J'aime / Je n'aime pas)
+Tend vers l'équilibre, le moyen, le médiocre, la zone "neutre".
 ```
-Tend vers l'équilibre.
+
 
 ## Le jeu de la Bite, de la Chatte et de la couille
 > Jeu à somme mixte (nulle et non-nulle).
