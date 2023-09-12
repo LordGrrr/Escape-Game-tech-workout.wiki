@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-13:14
+13:34
 mardi 12 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -10,6 +10,27 @@ _Les équipes sont segmentées par genre (Fille/Garçon) et classé par généra
 La pédagogie, elle, se doit de rester accessible de 7 à 77 ans._
 
 ## 🎁 Probabilités et Statistiques
+``` ruby 
+A ⇒ B ≠ B ⇒ A  
+⇒ = Dire
+↭ = [-1; +1]
+
+A ⇒ B: (0)⇒(1)⇒(2)⇒(3)  
+'Dire une probabilité en fonction de statistiques est de l'ordre du Cheminement.'
+
+B ⇒ A: (0)↭(1)↭(2)↭(0)  
+'Alors que dire depuis les statistiques vers une probabilité est de l'ordre de la Spéculation.'  
+```
+
+``` ruby 
+A ⇒ B = B ⇒ A
+⇔ = Mashup
+⇒ = Dire
+↭ = [-1; +1]
+B ⇔ A: (0)⇒(1)↭(2)⇒(1)↭(0)↭(4)⇒(0) 
+'Un raisonnement digne de l'apéro.'
+```
+
 ### 🔮 Le Hasard
 Dans tout _PlayGround_ dans lequel on engendre une multitudes de trajectoires, la notion de déterminisme disparait (gradient). La notion de Prédictibilité tend à se perdre, si ce n'est qu'on le sait. Donc à défaut de savoir _Quand_ ou même _Comment_, l'on peut déterminer _Où_ et dans quelle proportion relativement au déjà connu, au déjà échantillionné.
 
@@ -61,18 +82,6 @@ Probabilité: 100%
   
 **Les probabilités tendent vers un résultat _probable_ (A).**  
 **Les statistiques exprime un ensemble de possibles déjà mesurés (B).**  
-  
-``` ruby 
-A ⇒ B ≠ B ⇒ A:  
-⇒ = Dire
-↭ = [-1; +1]
-
-A ⇒ B: (0)⇒(1)⇒(2)⇒(3)  
-'Dire une probabilité en fonction de statistiques est de l'ordre du Cheminement.'
-
-B ⇒ A: (0)↭(1)↭(2)↭(0)  
-'Alors que dire depuis les statistiques vers une probabilité est de l'ordre de la Spéculation.'  
-```
 
 ## 🍀 Le Trèfle à 4 feuilles
 _"On ne prend que ce que l'on aime."_
@@ -132,7 +141,7 @@ Commandes (22)
 ```
 
 ##
-# La Navigation
+# Construction et Réduction Conceptuelle
 ## ⚡ Navigation affective ⚡
 ### 🌀 Le jeu de _Tout ce que j'aime_ Contre _Biais Esthétiques_
 **La Dualité**  
@@ -158,9 +167,12 @@ Set (22)
 ```
 
 ```
-_To do_
-Reduction conceptuelle par dicotomie booleanne (J'aime / Je n'aime pas)
-Tend vers l'équilibre, le moyen, le médiocre, la zone "neutre".
+Input: Séquences de texte.
+Action Utilisateur:
+   Dichotomie booléenne (J'aime / Je n'aime pas)
+
+La Réduction Conceptuelle fonctionne par élimination des possibles.
+Elle intervient inévitablement après une construction Conceptuelle.
 ```
 
 
@@ -193,7 +205,7 @@ Lorsque la **somme** est Positive (>0), la discussion tend vers de la responsabi
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
 ### 📐 Topologie selon les Configurations polarisées
-Les domaines de l'Offre et de la demande appartiennent à 2 domaines Inertiels différents et engendre en **Résultante** un 3ème domaine.
+Les domaines de l'Offre et de la demande appartiennent à 2 domaines Inertiels différents et engendre en **résultante** un 3ème domaine lié à leurs interactions.
     
 **I. [Le Magnétisme](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#recap)**
 > Attraction par complémentarité et Répulsion par similitude. L'Offre **attire** la Demande et la Demande **attire** l'Offre. l'Offre **repousse** l'Offre et la Demande **repousse** la Demande.
