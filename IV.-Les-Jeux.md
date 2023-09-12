@@ -10,6 +10,9 @@ _Les équipes sont segmentées par genre (Fille/Garçon) et classé par généra
 La pédagogie, elle, se doit de rester accessible de 7 à 77 ans._
 
 ## 🎁 Probabilités et Statistiques
+**Les probabilités tendent vers un résultat _probable_ (A).**  
+**Les statistiques exprime un ensemble de possibles déjà mesurés (B).**  
+  
 ``` ruby 
 A ⇒ B ≠ B ⇒ A  
 ⇒ = Dire
@@ -80,8 +83,6 @@ Probabilité: 100%
 * Si l'épaisseur est élevée, les probabilités vont vers la tranche.
 * Si l'épaisseur est faible, les probabilités vont vers les statistiques pile ou face.  
   
-**Les probabilités tendent vers un résultat _probable_ (A).**  
-**Les statistiques exprime un ensemble de possibles déjà mesurés (B).**  
 
 ## 🍀 Le Trèfle à 4 feuilles
 _"On ne prend que ce que l'on aime."_
