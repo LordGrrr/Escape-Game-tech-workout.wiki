@@ -3,6 +3,7 @@ Draft Page
 [Maître de Conférences](http://cedric.cnam.fr/lab/en/author/courtieu/) - [Pierre Courtieu](http://cedric.cnam.fr/~courtiep/index.fr.html)
 ***
 
+### Partant du réel et créant une transversale scénaristique vers un autre réel.
 ***
 # Holographie Structurelle
 Structure se répétant dans la Construction, dans la Transformation.
