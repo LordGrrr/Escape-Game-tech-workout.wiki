@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-12:53
+12:59
 mardi 12 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -133,8 +133,8 @@ Commandes (22)
 
 ##
 # La Navigation
-## Navigation affective
-### Le jeu de _Tout ce que j'aime_ Contre _Biais Esthétiques_
+## ⚡ Navigation affective
+### 🌀 Le jeu de _Tout ce que j'aime_ Contre _Biais Esthétiques_
 ***La Dualité***  
 Le jeu de _Tout-ce-que-j'aime contre_ _Biais Esthétiques_ est un jeu **scalair**. C.à.d. qu'il fonctionne de la même manière avec soi-même qu'à plusieurs.
 
