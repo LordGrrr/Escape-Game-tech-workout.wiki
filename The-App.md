@@ -3,7 +3,7 @@
 
 # (A.P.A.)
 [Assistant Pilote Automatisé](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))
-## Interface digitale mémoire, cheminement et navigation du protagoniste:
+## Interface digitale mémoire, cheminement et navigation du protagoniste
 ### Mise en Relation et Traçage
 
 ### Représentation et Visualisation
