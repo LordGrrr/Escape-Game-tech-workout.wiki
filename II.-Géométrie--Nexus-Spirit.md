@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-19:31
-mardi 12 septembre 2023 (UTC+2)
+12:52
+mercredi 13 septembre 2023 (UTC+2)
 Heure (Paris)
 ``` 
 # Nexus du Vivant
@@ -24,9 +24,7 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 # Mise en relation des Évenements
 ## Nexus minimal
 ### Relationnel
-![triangle_cercle drawio (1)](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a59cd9eb-19ed-4205-8bf0-86d070b53d76)
-
-
+![triangle_cercle drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c4dc3437-5a41-475d-99f8-1edb974d4776)
 
 ## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
