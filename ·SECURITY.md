@@ -55,9 +55,9 @@ B: J'ai raison et je n'ai pas tord.
 > **LordGrrr**
 
 # Nexus minimal
-## R
+## Relationnel
 ![triangle_cercle drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/4cabbba5-5bb7-405a-aea2-a9ce8035e667)
-elationnel
+
 
 # 😶 Security par l'absurde:
 ### Psyché aime que conscience génère de la sémantique absurde. Cela est probablement plus aisée pour elle de comprendre ce que l'on aime.
