@@ -26,7 +26,7 @@ Les **opinions**  (+/-) ne sont pas des **idées** et encore moins des **concept
   
 > * Maman 
 > * Maman de maman (Grand-mère maternelle) 
-> * Maman de grand-mère (arrière grand-mère) 
+> * Maman de grand-mère (arrière grand-mère maternelle) 
 > * La maman de toutes les mamans c'est la planète Terre (Gaïa, modèle des modèles)
 ***
 Enigme: _"Je peux être **lent** dans les **aigus** et **rapide** dans les **graves**. Qui suis-je?"_
