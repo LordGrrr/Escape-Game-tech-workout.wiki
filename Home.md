@@ -5,7 +5,7 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-11:21
+23:47
 mercredi 13 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -45,7 +45,6 @@ Un programme basé sur la **réduction conceptuelle** de l'imagination grâce et
   
 **Escape Game à pour but d'emmener l'ego dans le réel...**
 ###
-> _[LEGO](https://www.lego.com/) (l'ego) est un jeu qui emmène l'enfant dans le soi-même, qui l'emmène dans le monde adulte._
 
 ## Postulat Maître
 _**"Un présent constant dans lequel il y a tous les mouvements."**_
