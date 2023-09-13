@@ -54,10 +54,9 @@ B: J'ai raison et je n'ai pas tord.
 > Critique: "_Plus on en écoute, plus on en voie. Ou alors l'inverse._"  
 > **LordGrrr**
 
-# Nexus _(min. 3)_
+# Nexus minimal
 ## Relationnel
-![triangle_cercle drawio (1)](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a59cd9eb-19ed-4205-8bf0-86d070b53d76)
-
+![triangle_cercle drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/ba75da31-6f1a-4631-9a3f-9bc0862cfbaf)
 
 
 # 😶 Security par l'absurde:
