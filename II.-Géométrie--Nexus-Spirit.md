@@ -21,11 +21,8 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 
 > **_Observation de la Nature._**
 > * cf. _Segmentation taxonomique appliquée à la Botanique. Appliquée à un Contexte en transformation. Allant jusqu'à Charles Darwin._
-# Mise en relation des Évenements
-## Nexus minimal
-### Relationnel
-![triangle_cercle drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c4dc3437-5a41-475d-99f8-1edb974d4776)
 
+# Time-Binding & Synchronicity
 ## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
 * Ordination **commutative**. Peut importe l'ordre dans lequel les éléments s'agrègent ensemble.
@@ -34,11 +31,15 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 * * Ordination mixte avec une amorce commutative.
 * * Ordination mixte avec une amorce non-commutative.
 * * Ordination quelconque.
-# Time-Binding & Synchronicity
+
+
 ## Time-Binding
 Relie les événements entre eux relativement à un point Nodal.
   
 Relie les points Nodaux entre eux relativement aux événements.
 ## Synchronicité
 De tout les Cycles en fonctions, la Synchronicité représente la mise en **Phase** des éléments entre eux.
-
+# Mise en relation des Évenements
+## Nexus minimal
+### Relationnel
+![triangle_cercle drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c4dc3437-5a41-475d-99f8-1edb974d4776)
