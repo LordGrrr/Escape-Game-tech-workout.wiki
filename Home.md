@@ -5,8 +5,8 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-23:47
-mercredi 13 septembre 2023 (UTC+2)
+10:46
+jeudi 14 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ##
@@ -144,4 +144,6 @@ Chez le nourrisson, le potentiel de l'individu est maximal et sa réalisation mi
 Ce qu'il est important de comprendre ici c'est que quelques soient l'ensemble des possibles, la résultante n'offrira qu'une forme et une seule.  
 De la même manière, on pourrait dire que la mémoire dans l'espace d'un arbre c'est sa forme elle-même.
 
-![Potentiel_humain drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c280ba65-f565-43c9-86a9-54e6ad1e8df6)
+![Potentiel_humain drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c280ba65-f565-43c9-86a9-54e6ad1e8df6)  
+### Chrono-sphères _illustration_
+![il_794xN 2993266120_hea4](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/0de74069-287c-4ba0-b9e4-b6092925fca7)
