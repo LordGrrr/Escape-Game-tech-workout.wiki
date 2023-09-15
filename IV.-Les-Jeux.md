@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-02:04
+12:00
 vendredi 15 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -15,23 +15,20 @@ La pédagogie, elle, se doit de rester accessible de 7 à 77 ans._
   
 ``` ruby 
 A ⇒ B ≠ B ⇒ A  
-⇒ = Dire
-↭ = [-1; +1]
+⇒ = Dire, relier
+↭ = Inférence, [-1; +1]
 
-A ⇒ B: (0)⇒(1)⇒(2)⇒(3)  
-'Dire une probabilité en fonction de statistiques est de l'ordre du Cheminement.'
+Pile │ Séquence
+<0:>   A ⇒ B: (0)↭(1)↭(2)⇒(3) [intuitif]
+<1:>   A ⇒ B: (0)⇒(1)↭(2)⇒(3) [association]
+<2:>   A ⇒ B: (0)↭(1)⇒(2)⇒(3)  [contextuel]
+<3:>   A ⇒ B: (0)⇒(1)⇒(2)⇒(3) [didactique]
+'Dire une probabilité en fonction de statistiques est de l'ordre du Cheminement.' 
 
-B ⇒ A: (0)↭(1)↭(2)↭(0)  
-'Alors que dire depuis les statistiques vers une probabilité est de l'ordre de la Spéculation.'  
-```
-
-``` ruby 
-A ⇒ B = B ⇒ A
-⇔ = Mashup
-⇒ = Dire
-↭ = [-1; +1]
-B ⇔ A: (0)⇒(1)↭(2)⇒(1)↭(0)↭(4)⇒(0) 
-'Un raisonnement digne de l'apéro.'
+B ⇒ A: (0)⇒(1)⇒(2)↭(0) [Post-Binding]
+B ⇒ A: (0)⇒(1)↭(2)↭(0) [Vector]
+B ⇒ A: (0)↭(1)↭(2)↭(0) [Random]
+'Alors que dire depuis les statistiques vers une probabilité est de l'ordre de la Spéculation ↭, de l'imagination ↭.'  
 ```
 
 ### 🔮 Le Hasard
