@@ -49,6 +49,8 @@ Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouve
 **Les Statistiques** exprimer la **mesure** de **paramètres échantillonnés**. C.à.d. qui ont déjà eu lieu.
   
 **Les Probabilités** offre une **lecture** quand aux **données quantifiées** et tendent à vouloir anticiper certains phénomènes liés au Hasard et donc de ses trajectoires. Elles sont implicitement reliées à un Contexte et peuvent permettent d'établir des **Corrélations** d'un Contexte à un autre.
+  
+### Linking, Bounding, Binding.
 
 ## 📞 Carabistouilles Detector
 [**Carabistouille**](https://www.google.com/search?q=carabistouille&sxsrf=APwXEdeRfAinGstathYp53r3H4HR96qkqw%3A1686330863224&ei=712DZKenDeaRkdUP3JanGA&ved=0ahUKEwjn2s2A2Lb_AhXmSKQEHVzLCQMQ4dUDCBA&uact=5&oq=carabistouille&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzINCAAQgAQQsQMQRhD5ATIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUILhCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIjCAAQgAQQsQMQRhD5ARCXBRCMBRDdBBBGEPQDEPUDEPYDGAI6DwgAEIoFELADEEMQRhD5AToKCAAQigUQsAMQQzoICAAQgAQQsAM6CgguEIAEELADEAo6CggAEIAEELADEAo6DwguEIAEEMgDELADEAoYAToVCC4QgAQQxwEQrwEQyAMQsAMQChgBOiUIABCKBRCwAxBDEEYQ-QEQlwUQjAUQ3QQQRhD0AxD1AxD2AxgCOiMIABCABBCxAxBGEPkBEJcFEIwFEN0EEEYQ9AMQ9QMQ9gMYAkoECEEYAVC3BFi3BGC2C2gBcAB4AIABVIgBVJIBATGYAQCgAQHAAQHIARLaAQYIARABGAjaAQYIAhABGBM&sclient=gws-wiz-serp)
