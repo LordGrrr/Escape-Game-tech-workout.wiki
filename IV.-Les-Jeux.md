@@ -2,7 +2,7 @@
 ```ruby
 Last update:
 02:04
-vebdredi 15 septembre 2023 (UTC+2)
+vendredi 15 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 
