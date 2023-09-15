@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-12:21
+13:29
 vendredi 15 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -10,25 +10,34 @@ _Les équipes sont segmentées par genre (Fille/Garçon) et classé par généra
 La pédagogie, elle, se doit de rester accessible de 7 à 77 ans._
 
 ## 🎁 Probabilités et Statistiques
+_Where to?_
 **Les probabilités tendent vers un résultat _probable_ (A).**  
-**Les statistiques exprime un ensemble de possibles déjà mesurés (B).**  
+**Les statistiques exprime un ensemble de possibles déjà mesurés (B).**   
+Le but étant de trouver une lecture dans le réel (C). Une Lecture qui réponde à l'instant.
+ 
+Pour **démontrer** un raisonnement, on part du résultat _(théorique)_ et l'on met en **relations** les éléments qui nous amènes à ce résultat.  
+Une relation structurelle se note ⇒ et un relation par inférence ↭.
   
 ``` ruby 
-A ⇒ B ≠ B ⇒ A  
 ⇒ = Dire, relier
 ↭ = Inférence, [-1; +1]
+(n) étapes
 
-Pile │ Séquence
-<0:>   A ⇒ B: (0)↭(1)↭(2)⇒(3) [intuitif]
-<1:>   A ⇒ B: (0)⇒(1)↭(2)⇒(3) [association]
-<2:>   A ⇒ B: (0)↭(1)⇒(2)⇒(3)  [contextuel]
-<3:>   A ⇒ B: (0)⇒(1)⇒(2)⇒(3) [didactique]
+L'équation du réel étant A ↭ B ⇒ (0) ⇒ (1) ⇒ (2) ⇒ (3)↭ C
+Démontrer que C ∈ (A ↭ B):
+  
+A ⇒ B ≠ B ⇒ A
+Séquence:
+  A ⇒ B: (0)↭(1)↭(2)⇒(3) [intuitif]
+  A ⇒ B: (0)⇒(1)↭(2)⇒(3) [association]
+  A ⇒ B: (0)↭(1)⇒(2)⇒(3)  [contextuel]
+  A ⇒ B: (0)⇒(1)⇒(2)⇒(3) [didactique]
 'Dire une probabilité en fonction de statistiques est de l'ordre du Cheminement.' 
 
-B ⇒ A: (0)↭(1)↭(2)⇒(0) [Post-Binding]
-B ⇒ A: (0)↭(1)⇒(2)⇒(0) [Vector]
-B ⇒ A: (0)⇒(1)⇒(2)⇒(0) [Structure]
-'Alors que dire depuis les statistiques vers une probabilité est de l'ordre de la Spéculation ↭, de l'imagination ↭.'  
+  B ⇒ A: (0)↭(1)↭(2)⇒(0) [Post-Binding]
+  B ⇒ A: (0)↭(1)⇒(2)⇒(0) [Vector]
+  B ⇒ A: (0)⇒(1)⇒(2)⇒(0) [Structure]
+'Alors que dire depuis les statistiques vers une probabilité est de l'ordre de l'imagination ↭, de la Spéculation ↭, de l'évidence ↭.'  
 ```
 
 ### 🔮 Le Hasard
