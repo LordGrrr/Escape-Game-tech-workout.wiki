@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-13:29
+16:39
 vendredi 15 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -16,8 +16,10 @@ _Where to?_
 Le but étant de trouver une lecture dans le réel (C). Une Lecture qui réponde à l'instant.
  
 Pour **démontrer** un raisonnement, on part du résultat _(théorique)_ et l'on met en **relations** les éléments qui nous amènes à ce résultat.  
-Une relation structurelle se note ⇒ et un relation par inférence ↭.
-  
+Une relation structurelle se note ⇒ et un relation par inférence ↭.  
+>  ⇒  relation structurelle: Qui peut se démontrer à travers une séquence.  
+>  ↭ relation par inférence: Qui peut être associé par propriétés.
+
 ``` ruby 
 ⇒ = Dire, relier
 ↭ = Inférence, [-1; +1]
