@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-12:00
+12:21
 vendredi 15 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -25,9 +25,9 @@ Pile │ Séquence
 <3:>   A ⇒ B: (0)⇒(1)⇒(2)⇒(3) [didactique]
 'Dire une probabilité en fonction de statistiques est de l'ordre du Cheminement.' 
 
-B ⇒ A: (0)⇒(1)⇒(2)↭(0) [Post-Binding]
-B ⇒ A: (0)⇒(1)↭(2)↭(0) [Vector]
-B ⇒ A: (0)↭(1)↭(2)↭(0) [Random]
+B ⇒ A: (0)↭(1)↭(2)⇒(0) [Post-Binding]
+B ⇒ A: (0)↭(1)⇒(2)⇒(0) [Vector]
+B ⇒ A: (0)⇒(1)⇒(2)⇒(0) [Structure]
 'Alors que dire depuis les statistiques vers une probabilité est de l'ordre de la Spéculation ↭, de l'imagination ↭.'  
 ```
 
