@@ -23,7 +23,7 @@ Une relation structurelle se note ⇒ et un relation par inférence ↭.
 ↭ = Inférence, [-1; +1]
 (n) étapes
 
-L'équation du réel étant A ↭ B ⇒ (0) ⇒ (1) ⇒ (2) ⇒ (3)↭ C
+L'équation du réel étant A ↭ B ⇒ (0) ⇒ (1) ⇒ (2) ⇒ (3) ↭ C
 Démontrer que C ∈ (A ↭ B):
   
 A ⇒ B ≠ B ⇒ A
