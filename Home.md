@@ -5,8 +5,8 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-10:46
-jeudi 14 septembre 2023 (UTC+2)
+16:46
+vendredi 15 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ##
@@ -67,7 +67,8 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
   
 La réduction conceptuelle est le processus précèdent l'émergence d'un concept, d'une structure cognitive issu d'un raisonnement intellectuel (cheminement entre sensations et langage) combinée à un cheminement dans le Réel.
 Elle combine à la fois physiologie et expérience du vécu.
-
+  
+[Les Jeux - Construction et Réduction conceptuelle](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#construction-et-r%C3%A9duction-conceptuelle)  
 
 ## Environnements & Terrains
 * **Culture:** Végétal et Social
