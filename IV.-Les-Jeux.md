@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-16:39
-vendredi 15 septembre 2023 (UTC+2)
+20:50
+samedi 16 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 
@@ -269,6 +269,7 @@ J'ai vu l'ours = +10
 [![Couv_24495](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/74f123aa-9503-49eb-8959-34983a623cb1)](https://www.bedetheque.com/serie-1070-BD-Ville-qui-n-existait-pas.html)
 ###
 Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
+Choix thématique de cheminement dans l'espace nécessitant curiosité et débrouillardise.
 ###
 **(A.P.A.) Interface digitale mémoire, cheminement et navigation du protagoniste:**
 ```
