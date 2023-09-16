@@ -16,14 +16,14 @@ Heure (Paris)
 Les **fils** représentent chacun une temporalité.
 # ⌚ Tempo
 ### Concept du Coup-Unique
-Un **Coup-Unique** vient des sens, du réel, de l'Exogène.    
+Un Eveille emerge et nous ouvre vers une nouvelle perception.  Cette ouverture sensorielle est un **Coup-Unique** qui vient des sens, du réel, de l'Exogène par l'endogène.    
 
 ```ruby
 Physiologie ⇝ Psyché ⇒ Conscience.
 ```
 
 ### Concept de la Première-fois
-Une **première-fois** intervient dans un **Contexte** et en un **Instant**.  
+Une **première-fois** intervient dans un **Contexte** et en un **Instant**. Quelques _chose_ vient de s'arrêter et l'on consciencise  que l'on vient de vivre une première fois.  
 Une **première-fois** appelle à une Seconde-fois si **Conscience** à aimée...  
 ```ruby
 Conscience ⇝ Sensation ⇒ Conscience.
