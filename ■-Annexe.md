@@ -90,7 +90,7 @@ Frank Herbert](https://en.wikipedia.org/wiki/Dune_(novel))
 L'**Art Étrange** est, comme tout les Arts, le souci du détail. Il est **féminin** autant que **générationnel**.
 Il s'accompagne inévitablement de son pendant masculin, la **Méthode Bizarre**. Peu étrange, elle vise l'**efficience**, ensuite l'**efficacité** et pour finir le style.
 
-L'**Art Étrange** & la **Méthodes Bizarre** on pour but d'emmener les enfants dans la cité au fil des saisons afin d'apporté la génèse culturelle d'une génération, dans le bouillon de Culture permanent qu'est le présent.
+L'**Art Étrange** & la **Méthodes Bizarre** on pour but d'emmener les enfants dans la cité au fil des saisons afin d'apporter la génèse culturelle d'une génération, dans le bouillon de Culture permanent qu'est le présent.
 
 # _Club Spirit_
 **Tolérance Zéro**
