@@ -26,8 +26,6 @@ Heure (Paris)
 > Nota bene: _"L'existentialisme est un humanisme"_ de Jean Paul Sartre reste un œuvre majeur pour les Bobolandiens.FR  
 > Ensuite, il faudrait penser à se promener dans la forêt Humaine les kikis.  
 > Nota bene du nota bene: Si tu as aimé Camus et que tu aimes encore, tu sais déjà.
-  
-> Sinon, le lien c'est **Saint Exupéry**...
 
 
 ```
@@ -38,12 +36,13 @@ Eco (oikos)
 ***
 ***
 
-## Decagon (2D coding)
-**Fit to root seed (33) (22) and (11)**  
+## Decagon (2D coding on 3 slots)
+Human Interface = middleware+hardware
+Humain 》interface 》hardware 
+
 ![Decagon](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/1ac7576e-84a2-4753-9f30-c158ba8729b5)
 
-## Heptadecagone (3D coding)
-**Fit to root seed (44) (33) (22) and (11)**  
+## Heptadecagone (3D coding on 4 slots = gpu) 
 
 ![Heptadecagon](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/36f3b810-b5d1-48a1-86a2-bc8416370a8b)
 
