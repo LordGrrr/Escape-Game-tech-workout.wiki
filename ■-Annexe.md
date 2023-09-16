@@ -36,9 +36,7 @@ Eco (oikos)
 ***
 ***
 
-## Decagon (2D coding on 3 slots)
-Human Interface = middleware+hardware
-Humain 》interface 》hardware 
+## Decagon (2D coding on 3 slots) 
 
 ![Decagon](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/1ac7576e-84a2-4753-9f30-c158ba8729b5)
 
