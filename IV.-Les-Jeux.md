@@ -44,7 +44,7 @@ Séquence:
 ```
 
 ### 🔮 Le Hasard
-Dans tout _PlayGround_ dans lequel on engendre une multitudes de trajectoires, la notion de **déterminisme** disparait (gradient). La notion de **prédictibilité** tend à se perdre, si ce n'est qu'on le sait. Donc à défaut de savoir _Quand_ ou même _Comment_, l'on peut déterminer _Où_ et dans quelle proportion relativement au déjà connu, au déjà échantillionné.
+Dans tout _PlayGround_ dans lequel on engendre une multitudes de trajectoires, la notion de **déterminisme** disparait (gradient). La notion de **prédictibilité tend à se perdre**, si ce n'est qu'on le sait. Donc à défaut de savoir _Quand_ ou même _Comment_, on peut déterminer _Où_ et dans quelle proportion relativement à l'échantillionnage, les problèmes peuvent arrivés et _Où_, au contraire, les evenements sont fluides.
 
 ### 📷 La mesure du Hasard 
 Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouvement, et qui dit _mouvement_ implique des trajectoires...
@@ -53,6 +53,7 @@ Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouve
   
 **Les Probabilités** offre une **lecture** quand aux **données quantifiées** et tendent à vouloir anticiper certains phénomènes liés au Hasard et donc de ses trajectoires. Elles sont implicitement reliées à un Contexte et peuvent permettent d'établir des **Corrélations** d'un Contexte à un autre.
   
+ Le **Deep-Learning** utilise du calcul matriciel pour échantillonner les données et un calcul de statistique pour orienter l'apprentissage: [Backpropagation algorithm](https://en.wikipedia.org/wiki/Backpropagation)
 ### Linking, Bounding, Binding.
 
 ## 📞 Carabistouilles Detector
