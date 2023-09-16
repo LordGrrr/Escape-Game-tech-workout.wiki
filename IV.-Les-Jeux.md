@@ -24,7 +24,7 @@ Une relation structurelle (c.à.d. articulable) se note ⇒ et un relation par i
 >  ↭ relation par inférence: Qui peut être associé par propriétés.
 
 ``` ruby 
-⇒ = Dire, relier
+⇒ = Dire, relier, articuler
 ⇝ = Inférence, [-1; +1]
 (n) étapes
 
