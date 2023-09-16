@@ -68,6 +68,7 @@ Il est important de **postuler** que **N'EST RELATIF QUE LES CHOSES MISES EN REL
 
 Un aspect génératif s'en dégage immédiatement. La mise en relation d'idées et/ou de concepts engendre de nouvelles idées et donc de nouveaux concepts en les faisant **évoluer**. Les idées étant ici **le cheminement** qui décrit en même temps qu'il dévoile un concept, d'où une notion de _Topologie_ qui se combine à la notion de _Morphisme_, de _Morpho-génèse_.
   
+[c.f. La Cosmogonie](
 ## 🔎 Qu'est-ce qu'une information dans le Vivant?
 Une information est un éléments qui _se déplace_ vers une autre information _en générant_ de l'information _parmis une miriades_ d'informations...
 ##
