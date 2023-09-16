@@ -180,3 +180,5 @@ Par définition, la résultante est organique donc la même pour tout le monde.
 # la Cosmogonie
 ## l'Origine de l'origine
 En cosmogonie, on fait ce que l'on veut. On part d'un espace à soi et on le _peuple_ de representations et d'abstraction. La Cosmogonie repose sur le Cosmos, _un espace vierge riche de milliards d'étoiles._
+
+> Modélisation de Conept 
