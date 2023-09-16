@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-15:29
-mardi 12 septembre 2023 (UTC+2)
+19:00
+samedi 16 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 > * _"...une puce qui attend une bête à poil au bout de sa branche."_
@@ -98,7 +98,7 @@ L'**Art Étrange** & la **Méthodes Bizarre** on pour but d'emmener les enfants 
 * Configuration géométrique en tant que référenciel: (ex: Seed (22) + (13))
 * Envie, motivation et **altérité positive:**
 * * Profil non-souhaité: Démarche [délétère](https://www.google.com/search?q=d%C3%A9l%C3%A9t%C3%A8re&oq=d%C3%A9l%C3%A9t%C3%A8re&aqs=chrome..69i57j0i433i512l2j0i512l7.727j1j7&sourceid=chrome&ie=UTF-8), absence de savoir-vivre tel que **défini** par le groupe.  
-Comme _langue de pute_ par exemple
+Comme _langue de pute_ par exemple.
 * Évocation du passé n'est Jamais considéré comme Innocent.
 * **Sélection Naturelle:**
 * * Cas d'exclusion/bannissement principal: **Forcer un accès délibérément.**
