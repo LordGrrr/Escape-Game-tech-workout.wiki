@@ -33,16 +33,16 @@ Démontrer que C ∈ (A ↭ B):
   
 A ⇒ B ≠ B ⇒ A
 Séquence:
-  A ⇒ B: (0)⇝(1)⇝(2)⇒(3) [intuitif]
-  A ⇒ B: (0)⇒(1)⇝(2)⇒(3) [association]
-  A ⇒ B: (0)⇝(1)⇒(2)⇒(3)  [contextuel]
-  A ⇒ B: (0)⇒(1)⇒(2)⇒(3) [didactique]
+  A ⇒ B: (0)⇝(1)⇝(2)⇒[3] [intuitif]
+  A ⇒ B: (0)⇒(1)⇝(2)⇒[3] [association]
+  A ⇒ B: (0)⇝(1)⇒(2)⇒[3]  [contextuel]
+  A ⇒ B: (0)⇒(1)⇒(2)⇒[3] [didactique]
 'Dire une probabilité en fonction de statistiques est de l'ordre du Cheminement.' 
 
-  B ⇒ A: (0)⇝(1)⇝(2)⇝(3) [Inference]
-  B ⇒ A: (0)⇝(1)⇝(2)⇒(0) [Post-Binding]
-  B ⇒ A: (0)⇝(1)⇒(2)⇒(0) [Vector]
-  B ⇒ A: (0)⇒(1)⇒(2)⇒(0) [Structure]
+  B ⇒ A: (0)⇝(1)⇝(2)⇝[3] [Inference]
+  B ⇒ A: (0)⇝(1)⇝(2)⇒[0] [Post-Binding]
+  B ⇒ A: (0)⇝(1)⇒(2)⇒[0] [Vector]
+  B ⇒ A: (0)⇒(1)⇒(2)⇒[0] [Structure]
 'Alors que dire depuis les statistiques vers une probabilité est de l'ordre de l'imagination ↭, de la Spéculation ↭, de l'évidence ↭.'  
 ```
 
