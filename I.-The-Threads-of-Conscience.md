@@ -15,8 +15,8 @@ Heure (Paris)
 
 Les **fils** représentent chacun une temporalité.
 # ⌚ Tempo
-Entre deux choses il y a toujours une différence. C'est entre cette difference que consciense chemine.
-Inter-logos, intelligiblement intelligent. Soit un ensemble de sensations(Endogène) et de langage(vers l'exogène) appeler Intellectualisme.
+Entre deux choses il y a toujours une différence. C'est entre cette difference que consciense chemine et marque un temps, une "articulation" dans le tempo.
+**Inter-logos**, intelligiblement intelligent par cheminement.
 ### Concept du Coup-Unique
 Un Eveille emerge et nous ouvre vers une nouvelle perception.  Cette ouverture sensorielle est un **Coup-Unique** qui vient des sens, du réel.   
 
