@@ -100,6 +100,7 @@ L'**Art Étrange** & la **Méthodes Bizarre** on pour but d'emmener les enfants 
 * * Profil non-souhaité: Démarche [délétère](https://www.google.com/search?q=d%C3%A9l%C3%A9t%C3%A8re&oq=d%C3%A9l%C3%A9t%C3%A8re&aqs=chrome..69i57j0i433i512l2j0i512l7.727j1j7&sourceid=chrome&ie=UTF-8), absence de savoir-vivre tel que **défini** par le groupe.  
 Comme _langue de pute_ par exemple.
 * Évocation du passé n'est Jamais considéré comme Innocent.
+* Ramener l'autre à lui-même est considéré comme une _goujeraterie_ et peut-être passable d'une amende.
 * **Sélection Naturelle:**
 * * Cas d'exclusion/bannissement principal: **Forcer un accès délibérément.**
 * * Cas d'exclusion/bannissement majeur: **L'ignorance comme argument.**
