@@ -5,20 +5,22 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-16:46
-vendredi 15 septembre 2023 (UTC+2)
+12:56
+samedi 16 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
-##
+## Avant-Propos
+_Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cet esprit, que j'exprime mes idées, ou que les idées viennent à mon Esprit._
+  
+**Laurent BEYSSON**
 
-##
 Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sens, ne servent que **d'amorce à un raisonnement plus personnel** (C.à.d. relatif à [sa propre Chronologie](#chronologie-uni-personnel)).  
 > Chronologie en tant qu'ensemble de Chronographie.
 
 ### _« La philosophie est l’art de former, d’inventer, de fabriquer des concepts. »_.  
 [Gilles Deleuze](https://www.scienceshumaines.com/gilles-deleuze-et-felix-guattari-l-art-du-concept_fr_32194.html)  
   
-**L'application [Escape-game-tech-workout](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7The-App) à pour but d'aider à la mise en œuvre des concept dans le réel.**
+**L'application [Escape-game-tech-workout](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7The-App) à pour but d'aider à la mise en œuvre des concepts dans le réel.**
 # Escape Game
 Teaser: [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))
 ## Psyché nous rassemble autant qu'elle nous dissocie
@@ -35,10 +37,7 @@ Teaser: [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Cu
 * [**Ethnographie:**](https://www.google.com/search?q=Ethnographie&sxsrf=APwXEde8KuxxohgfM4wKBwxKMF3r9Azixw%3A1686970360427&ei=-B-NZPbeGainkdUP176h0Ak&ved=0ahUKEwj2utGopsn_AhWoU6QEHVdfCJoQ4dUDCBA&uact=5&oq=Ethnographie&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIICAAQgAQQsQMyBQguEIAEMgUIABCABDIFCC4QgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYKQFaABwAXgAgAFFiAFFkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp)
 > Étude descriptive des activités d'un groupe humain déterminé (techniques matérielles, organisation sociale, croyances religieuses, mode de transmission des instruments de travail, d'exploitation du sol, structures de la parenté).
 
-## Avant-Propos
-_Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cet esprit, que j'exprime mes idées, ou que les idées viennent à mon Esprit._
-  
-**Laurent BEYSSON**
+
 ***
 ## Intentions
 **Sauvons la jeunesse avant qu'il ne soit trop tard!**
