@@ -10,6 +10,11 @@ vendredi 15 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ##
+### _« La philosophie est l’art de former, d’inventer, de fabriquer des concepts. »_.  
+[Gilles Deleuze](https://www.scienceshumaines.com/gilles-deleuze-et-felix-guattari-l-art-du-concept_fr_32194.html)  
+  
+**L'application 'Escape-game-tech-workout' à pour but d'aider à la mise en œuvre des concept dans le réel.**
+##
 Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sens, ne servent que **d'amorce à un raisonnement plus personnel** (C.à.d. relatif à [sa propre Chronologie](#chronologie-uni-personnel)).  
 > Chronologie en tant qu'ensemble de Chronographie.
 ##
