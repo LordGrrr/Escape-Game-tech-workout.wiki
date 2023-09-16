@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-21:01
+21:05
 samedi 16 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -13,10 +13,13 @@ La pédagogie, elle, se doit de rester accessible de 7 à 77 ans._
 _Where to?_  
 **Les probabilités tendent vers un résultat _probable_ (A).**  
 **Les statistiques exprime un ensemble de possibles déjà mesurés (B).**   
-Le but étant de trouver une lecture dans le réel (C). Une Lecture qui réponde à l'instant.
+
+### _Velocity Reading_
+Le but étant de trouver une lecture dans le réel **(C)**. Une Lecture kinétiques qui réponde à l'espace en mouvement.
+
  
 Pour **démontrer** un raisonnement, on part du résultat _(théorique)_ et l'on met en **relations** les éléments qui nous amènes à ce résultat.  
-Une relation structurelle se note ⇒ et un relation par inférence ↭.  
+Une relation structurelle (c.à.d. articulable) se note ⇒ et un relation par inférence ↭.  
 >  ⇒  relation structurelle: Qui peut se démontrer à travers une séquence.  
 >  ↭ relation par inférence: Qui peut être associé par propriétés.
 
