@@ -10,7 +10,7 @@ _Les équipes sont segmentées par genre (Fille/Garçon) et classé par généra
 La pédagogie, elle, se doit de rester accessible de 7 à 77 ans._
 
 ## 🎁 Probabilités et Statistiques
-_Where to?_
+_Where to?_  
 **Les probabilités tendent vers un résultat _probable_ (A).**  
 **Les statistiques exprime un ensemble de possibles déjà mesurés (B).**   
 Le but étant de trouver une lecture dans le réel (C). Une Lecture qui réponde à l'instant.
