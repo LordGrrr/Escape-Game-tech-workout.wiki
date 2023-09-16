@@ -16,7 +16,7 @@ Heure (Paris)
 Les **fils** représentent chacun une temporalité.
 # ⌚ Tempo
 ### Concept du Coup-Unique
-Un Eveille emerge et nous ouvre vers une nouvelle perception.  Cette ouverture sensorielle est un **Coup-Unique** qui vient des sens, du réel, de l'Exogène par l'endogène.    
+Un Eveille emerge et nous ouvre vers une nouvelle perception.  Cette ouverture sensorielle est un **Coup-Unique** qui vient des sens, du réel.   
 
 ```ruby
 Physiologie ⇝ Psyché ⇒ Conscience.
