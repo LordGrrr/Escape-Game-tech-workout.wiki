@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-18:17
+18:35
 samedi 16 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -177,3 +177,6 @@ Le temps donner et le temps pris donnent une orientation de la sensation bénéf
 Par définition, la résultante est organique donc la même pour tout le monde.
 > Warning: Attention aux Catalyseurs chimiques dit _de synthèse_ (lsd, mdma, ecstasy, anxiolytiques, amphétamines, ...). Cela peut amener à une perception **Uniforme**, là ou la **Nature** doit-être **Hétérogène** vers un équilibre **Homogène**. De plus, vous pouvez vous retrouvez littéralement **Greffé** à des individus **non-choisi**.
 ***
+# la Cosmogonie
+## l'Origine de l'origine
+En cosmogonie, on fait ce que l'on veut. On part d'un espace à soi et on le _peuple_ de representations et d'abstraction. La Cosmogonie repose sur le Cosmos, _un espace vierge riche de milliards d'étoiles._
