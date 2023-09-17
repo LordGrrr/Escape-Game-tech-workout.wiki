@@ -5,8 +5,8 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-12:56
-samedi 16 septembre 2023 (UTC+2)
+12:10
+dimanche 17 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ## Avant-Propos
@@ -22,6 +22,7 @@ Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sen
   
 **L'application [Escape-game-tech-workout](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7The-App) à pour but d'aider à la mise en œuvre des concepts dans le réel.**
 # Escape Game
+Un **Playground** pour les 15 ~35 ans.  
 Teaser: [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))
 ## Psyché nous rassemble autant qu'elle nous dissocie
 **Un jeu qui nous emmène de l'Amusement au Réel et du Réel à l'Amusement.**
