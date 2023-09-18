@@ -41,9 +41,10 @@ Comme il ne s'agit pas de matière mais de magnétisme, rien n'interdit d'avoir 
 
 # Interaction Conscience ⇔ Psyché
 ## Lier (to link) et Relier (to bind)
-* Conscience avec psyché **link**. Elles lient les idées, les concepts entre eux d'un point de vue **magnétique supraconducteur**. Les idées et concepts peuvent donc évoluer librement avec le reste du tissus cognitif qui est en perpétuel mouvement.
+* Conscience avec psyché **link**. Elles lient les idées, les concepts entre eux d'un point de vue **magnétique supraconducteur**. Les idées et concepts peuvent donc évoluer librement avec le reste du tissus cognitif qui est en perpétuel mouvement avec la physiologie (division cellulaire).
 
-* Conscience avec physiologie **bind**. Elles relient les idées avec la sensation, avec la physiologie. Du coup, les idées ne se déplacent plus avec les concepts mais avec la sensation physiologique. L'intellect n'est plus rattaché au cogitum (penser, méditer, considérer) mais à la proprioception, à sa propre physiologie.
+* Conscience avec physiologie **bind**. Elles relient les idées avec la sensation, avec la physiologie. Du coup, les idées ne se déplacent plus avec les concepts mais avec la sensation physiologique. L'intellect n'est plus rattaché au cogitum (penser, méditer, considérer) mais à la proprioception, à sa propre physiologie, à la sensation du moment.
+Le binding devient structurel à Conscience. Conscience ne peut donc plus le percevoir si elle n'a pas été alerté du phénomène préalablement. 
 
 ## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
@@ -62,7 +63,13 @@ Relie les points Nodaux entre eux relativement aux événements.
 ## Synchronicité
 De tout les Cycles en fonctions, la Synchronicité représente la mise en **Phase** des éléments entre eux.
 # Mise en relation des Evènements
-4 fils de deux. 2 pour soi et soi-même, 2 pour l'hémisphère gauche, 2 pour l'hémisphère droit et 2 pour pour comme soi-même mais pas soi-même.
+## 4 fils de 2
+Soit 16 canaux bi-directionnel au total:
+* 2 pour soi et soi-même (auto réfléctif).
+* 2 pour l'hémisphère gauche
+* 2 pour l'hémisphère droit
+* 2 pour comme soi-même mais pas soi-même (transitif). Passe obligatoirement par les sens et face à autrui.
+> La première choses que voit une espèce c'est elle même. Ensuite il y a ce qu'il y a autour.
 ## Nexus minimal
 ### Relationnel
 ![triangle_cercle drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c4dc3437-5a41-475d-99f8-1edb974d4776)
