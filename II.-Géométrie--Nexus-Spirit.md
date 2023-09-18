@@ -29,13 +29,13 @@ Dans la Nature, le vivant est connecté au vivant. Cela veut tout simplement dir
 Le vivant peut se décrire très simplement, il suffit de trouver au moins un point commun à tout ce qui est vivant de façon immanent, "palpable".
 Comme la division cellulaire par exemple. De la bactérie en passant par le champignon, ce sont des cellules qui se divisent à l'infini.
 
-De quel phénomène une synchronicité pourrait-elle venir?
+De quel phénomène une synchronicité pourrait-elle venir?  
 Nous savons depuis un peu plus que 100 ans que dans les basses températures, l'électro-magnétisme ne se comporte plus comme à température ambiante. On appel cela la Supraconductivité.
 > Le phénomène est découvert en 1911 par le physicien néerlandais [Heike Kamerlingh Onnes](https://fr.wikipedia.org/wiki/Heike_Kamerlingh_Onnes) et son équipe. [wikipédia](https://fr.wikipedia.org/wiki/Supraconductivit%C3%A9)
 
 Plus récemment, des chercheurs Soviétiques mais aussi Français à travers Jean-Pierre Petit, ont pu établir que la supraconductivité était également présente dans les champs dit de haute Energie, les champs plasmatique. 
 La question est donc toute trouvé: **Où est la supraconductivité à température ambiante?**
-La réponse m'a paru plus qu'évidente, elle est autant dans les cellules qu'inter-cellulaires, entre les cellules (échange chimique de membrane à membrane).  
+La réponse m'a paru plus qu'évidente, elle est autant dans les cellules, qu'inter-cellulaires, entre les cellules (échange chimique de membrane à membrane).  
 Cela permet de se représenter soi-même comme un seul tout d'espace au même moment que ce soit des pieds à la tête.
 Comme il ne s'agit pas de matière mais de magnétisme, rien n'interdit d'avoir un lien dans le présent, une synchronicité qui soit de l'ordre de l'instantané. C.à.d d'une liaison sans distance, sans _delay_ donc sans vitesse...
 
