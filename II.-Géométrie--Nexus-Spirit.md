@@ -36,7 +36,7 @@ Nous savons depuis un peu plus que 100 ans que dans les basses températures, l'
 Plus récemment, des chercheurs Soviétiques mais aussi Français à travers Jean-Pierre Petit, ont pu établir que la supraconductivité était également présente dans les champs dit de haute Energie, les champs plasmatique. 
 La question est donc toute trouvé: **Où est la supraconductivité à température ambiante?**
 La réponse m'a paru plus qu'évidente, elle est autant dans les cellules, qu'inter-cellulaires, entre les cellules (échange chimique de membrane à membrane).  
-Cela permet de se représenter soi-même comme un seul tout d'espace et au même moment, que ce soit des pieds à la tête.
+Cela permet de se représenter soi-même comme un seul tout d'espace et au même moment, que ce soit des pieds à la tête ou avec le vivant environnent.
 Comme il ne s'agit pas de matière mais de magnétisme, rien n'interdit d'avoir un lien dans le présent, une synchronicité, qui soit de l'ordre de l'instantané. C.à.d d'une liaison sans distance, sans _delay_ donc sans vitesse...
 
 # Interaction Conscience ⇔ Psyché
