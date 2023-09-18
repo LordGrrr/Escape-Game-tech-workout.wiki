@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-12:52
-mercredi 13 septembre 2023 (UTC+2)
+09:00
+lundi 18 septembre 2023 (UTC+2)
 Heure (Paris)
 ``` 
 # Nexus du Vivant
@@ -22,7 +22,23 @@ _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont u
 > **_Observation de la Nature._**
 > * cf. _Segmentation taxonomique appliquée à la Botanique. Appliquée à un Contexte en transformation. Allant jusqu'à Charles Darwin._
 
-# Time-Binding & Synchronicity
+# Le Temps, la Conscience, Psyché
+
+Dans la Nature, le vivant est connecté au vivant. Cela veut tout simplement dire que l'ensemble du vivant est la même chose, au même moment.
+Le vivant peut se décrire très simplement, il suffit de trouver au moins un point commun à tout ce qui est vivant de façon immanent, "palpable".
+Comme la division cellulaire par exemple. De la bactérie en passant par le champignon, ce sont des cellules qui se divisent à l'infini.
+
+De quel phénomène une synchronicité pourrait-elle venir?
+Nous savons depuis un peu plus que 100 ans que dans les basses températures, l'électro-magnétisme ne se comporte plus comme à température ambiante. On appel cela la Supraconductivité.
+> Le phénomène est découvert en 1911 par le physicien néerlandais [Heike Kamerlingh Onnes](https://fr.wikipedia.org/wiki/Heike_Kamerlingh_Onnes) et son équipe. [wikipédia](https://fr.wikipedia.org/wiki/Supraconductivit%C3%A9)
+
+Plus récemment, des chercheurs Soviétiques mais aussi Français à travers Jean-Pierre Petit, ont pu établir que la supraconductivité était également présente dans les champs dit de haute Energie, les champs plasmatique. 
+La question est donc toute trouvé, Où est la supraconductivité à température ambiante.
+La réponse m'a paru plus qu'évidente, elle est autant dans les cellules qu'inter-cellulaires, entre les cellules (échange chimique de membrane à membrane). Cela permet de se représenter soi-même comme un seul tout d'espace au même moment que ce soit des pieds à la tête.
+
+# Lier (linking) et Relier (binding)
+## Linking and Binding
+# Time-Binding
 ## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
 * Ordination **commutative**. Peut importe l'ordre dans lequel les éléments s'agrègent ensemble.
