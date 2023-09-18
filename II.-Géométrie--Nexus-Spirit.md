@@ -35,7 +35,9 @@ Nous savons depuis un peu plus que 100 ans que dans les basses températures, l'
 
 Plus récemment, des chercheurs Soviétiques mais aussi Français à travers Jean-Pierre Petit, ont pu établir que la supraconductivité était également présente dans les champs dit de haute Energie, les champs plasmatique. 
 La question est donc toute trouvé: **Où est la supraconductivité à température ambiante?**
-La réponse m'a paru plus qu'évidente, elle est autant dans les cellules qu'inter-cellulaires, entre les cellules (échange chimique de membrane à membrane). Cela permet de se représenter soi-même comme un seul tout d'espace au même moment que ce soit des pieds à la tête.
+La réponse m'a paru plus qu'évidente, elle est autant dans les cellules qu'inter-cellulaires, entre les cellules (échange chimique de membrane à membrane).  
+Cela permet de se représenter soi-même comme un seul tout d'espace au même moment que ce soit des pieds à la tête.
+Comme il ne s'agit pas de matière mais de magnétisme, rien n'interdit d'avoir un lien dans le présent, une synchronicité qui soit de l'ordre de l'instantané. C.à.d d'une liaison sans distance, sans _delay_ donc sans vitesse...
 
 # Interaction Conscience ⇔ Psyché
 ## Lier (to link) et Relier (to bind)
@@ -43,7 +45,6 @@ La réponse m'a paru plus qu'évidente, elle est autant dans les cellules qu'int
 
 * Conscience avec physiologie **bind**. Elles relient les idées avec la sensation, avec la physiologie. Du coup, les idées ne se déplacent plus avec les concepts mais avec la sensation physiologique. L'intellect n'est plus rattaché au cogitum (penser, méditer, considérer) mais à la proprioception, à sa propre physiologie.
 
-# Time-Binding
 ## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
 * Ordination **commutative**. Peut importe l'ordre dans lequel les éléments s'agrègent ensemble.
@@ -55,12 +56,12 @@ La réponse m'a paru plus qu'évidente, elle est autant dans les cellules qu'int
 
 
 ## Time-Binding
-Relie les événements entre eux relativement à un point Nodal.
+Relie les événements entre eux relativement à un point Nodal.  
   
 Relie les points Nodaux entre eux relativement aux événements.
 ## Synchronicité
 De tout les Cycles en fonctions, la Synchronicité représente la mise en **Phase** des éléments entre eux.
-# Mise en relation des Évenements
+# Mise en relation des Evènements
 ## Nexus minimal
 ### Relationnel
 ![triangle_cercle drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c4dc3437-5a41-475d-99f8-1edb974d4776)
