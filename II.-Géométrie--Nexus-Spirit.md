@@ -62,6 +62,7 @@ Relie les points Nodaux entre eux relativement aux événements.
 ## Synchronicité
 De tout les Cycles en fonctions, la Synchronicité représente la mise en **Phase** des éléments entre eux.
 # Mise en relation des Evènements
+4 fils de deux. 2 pour soi et soi-même, 2 pour l'hémisphère gauche, 2 pour l'hémisphère droit et 2 pour pour comme soi-même mais pas soi-même.
 ## Nexus minimal
 ### Relationnel
 ![triangle_cercle drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c4dc3437-5a41-475d-99f8-1edb974d4776)
