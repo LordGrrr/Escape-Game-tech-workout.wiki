@@ -34,7 +34,7 @@ Nous savons depuis un peu plus que 100 ans que dans les basses températures, l'
 > Le phénomène est découvert en 1911 par le physicien néerlandais [Heike Kamerlingh Onnes](https://fr.wikipedia.org/wiki/Heike_Kamerlingh_Onnes) et son équipe. [wikipédia](https://fr.wikipedia.org/wiki/Supraconductivit%C3%A9)
 
 Plus récemment, des chercheurs Soviétiques mais aussi Français à travers Jean-Pierre Petit, ont pu établir que la supraconductivité était également présente dans les champs dit de haute Energie, les champs plasmatique. 
-La question est donc toute trouvé, Où est la supraconductivité à température ambiante.
+La question est donc toute trouvé: **Où est la supraconductivité à température ambiante?**
 La réponse m'a paru plus qu'évidente, elle est autant dans les cellules qu'inter-cellulaires, entre les cellules (échange chimique de membrane à membrane). Cela permet de se représenter soi-même comme un seul tout d'espace au même moment que ce soit des pieds à la tête.
 
 # Interaction Conscience ⇔ Psyché
