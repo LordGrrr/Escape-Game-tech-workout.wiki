@@ -20,7 +20,8 @@ _**Substances et attributs,**_ alias **rétro-ingénierie**
 _Si deux éléments ont des attributs en commun, c'est probablement qu'ils ont une substance commune._
 
 > **_Observation de la Nature._**
-> * cf. _Segmentation taxonomique appliquée à la Botanique. Appliquée à un Contexte en transformation. Allant jusqu'à Charles Darwin._
+> * cf. _Segmentation taxonomique appliquée à la Botanique. Appliquée à un Contexte en transformation. Allant jusqu'à Charles Darwin._  
+> ⚠️ Appliquer la segmentation taxonomique à la société humaine ou même à l'humain lui-même relève de l'eugénisme et nous perd dans des représentations pseudo-intellectuelles allant de la Carabistouille jusqu'à la Tarabistouille. La segmentation taxonomique pose un problème intellectuel lié à l'auto-réflexivité de la psyché (je pense que je pense...).
 
 # Le Temps, la Conscience, Psyché
 
@@ -36,8 +37,12 @@ Plus récemment, des chercheurs Soviétiques mais aussi Français à travers Jea
 La question est donc toute trouvé, Où est la supraconductivité à température ambiante.
 La réponse m'a paru plus qu'évidente, elle est autant dans les cellules qu'inter-cellulaires, entre les cellules (échange chimique de membrane à membrane). Cela permet de se représenter soi-même comme un seul tout d'espace au même moment que ce soit des pieds à la tête.
 
-# Lier (linking) et Relier (binding)
-## Linking and Binding
+# Interaction Conscience ⇔ Psyché
+## Lier (to link) et Relier (to bind)
+* Conscience avec psyché **link**. Elles lient les idées, les concepts entre eux d'un point de vue **magnétique supraconducteur**. Les idées et concepts peuvent donc évoluer librement avec le reste du tissus cognitif qui est en perpétuel mouvement.
+
+* Conscience avec physiologie **bind**. Elles relient les idées avec la sensation, avec la physiologie. Du coup, les idées ne se déplacent plus avec les concepts mais avec la sensation physiologique. L'intellect n'est plus rattaché au cogitum (penser, méditer, considérer) mais à la proprioception, à sa propre physiologie.
+
 # Time-Binding
 ## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
