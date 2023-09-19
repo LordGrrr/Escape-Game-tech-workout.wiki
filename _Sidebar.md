@@ -36,5 +36,3 @@ Enigme: _"Je peux être **lent** dans les **aigus** et **rapide** dans les **gra
 
 Enigma: "I can be **slow** in the **highs** and **fast** in the **lows**. Who am I?"_
 > Answer: "I am **the Tempo**"
-
-_She comes from the sun._
