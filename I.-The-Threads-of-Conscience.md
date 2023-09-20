@@ -98,7 +98,7 @@ Part de la **Famille** et se mélange dans **Ethos**.
   
 Le **fil noir** émerge par l'Inter de **Sensorielle** et de **Proprioception**. Il nourrit **Conscience**, il l'alimente.  
 ```ruby
-Sensorielle ∩ Proprioception ⇝ Psyché ∈ Fil noir ⇝ Conscience.
+Sensorielle ∩ Proprioception ⇝ Fil noir ∈ Psyché ⇝ Conscience.
 ```
 > **Warning:** L'**ecstasy** procure des itérations blanches (Invariant, absence de variation) au système nerveux. Cela empêche de _Time-Binder_ les émotions d'un avant à un après. **Les Femelles sont nettement désavantagées. Cela les amènent à accepter tout et n'importe quoi des Mâles, là même ou leur tissu sensorielle est nettement plus dense que chez le mâle.**  
 > Le **mdma**, quand à lui amplifie la rémanence sensorielle. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant **(l'Expérience)**. Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement. 
