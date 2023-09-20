@@ -107,7 +107,7 @@ Sensorielle ∩ Proprioception ⇝ Psyché ∈ Fil noir ⇝ Conscience.
 **Nous vivons une Réalité Causal où la légèreté de l'Intime devient un Bastion à Défendre coûte que coûte.  
 Une _Ebura Citadelo_ que rien ni personne ne peut entamer.**   
 
-## 💞 Le fil Sentimental 💞
+## 💞💟 Le fil Sentimental, le fil Rose 💟💞
 
 Un **fil Conscient** entre un individu et un autre.  
 ### Entre deux _Amours_, un troisième éléments émerge:
