@@ -108,7 +108,8 @@ Sensorielle ∩ Proprioception ⇝ Fil noir ∈ Psyché ⇝ Conscience.
 Une _Ebura Citadelo_ que rien ni personne ne peut entamer.**   
 
 ## 💞💟 Le fil Sentimental, le fil Rose 💟💞
-
+_Tout commence après la première peine de Coeur..._  
+  
 Un **fil Conscient** entre un individu et un autre.  
 ### Entre deux _Amours_, un troisième éléments émerge:
 Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'Enfant...  
