@@ -11,7 +11,7 @@ Heure (Paris)
 * [Fil Rouge](#%EF%B8%8F-par-conscience-fil-rouge-%EF%B8%8F)
 * [Fil Blanc](#-par-conscience-fil-blanc-)
 * [Fil Noir](#%EF%B8%8F-par-conscience-fil-noir-%EF%B8%8F)
-* [Fil Sentimental](#revolving_hearts-le-fil-sentimental-revolving_hearts)
+* [Fil Sentimental, ou rose](#-le-fil-sentimental-le-fil-rose-)  
 
 Les **fils** représentent chacun une temporalité.
 # ⌚ Tempo
