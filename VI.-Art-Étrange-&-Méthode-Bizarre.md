@@ -1,11 +1,11 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-22:23
+00:42
 mercredi 20 septembre 2023 (UTC+2)
 Heure (Paris) 
 ```
-## Rappel pour à toutes fins utiles
+## Rappel à toutes fins utiles
 La **Culture** n'est pas ce que l'on trouve dans les livres ou ce que l'on apprend à l'école.  
 La **Culture** est ce qui anime les uns entre les autres autant en soi-même qu'au sein d'un groupe, d'une collectivité, d'une cité, d'une nation, d'un continent, de la planète...  
   
