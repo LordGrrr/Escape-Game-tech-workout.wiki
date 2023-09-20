@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-21:52
+22:23
 mercredi 20 septembre 2023 (UTC+2)
 Heure (Paris) 
 ```
@@ -20,8 +20,10 @@ Il s'accompagne inévitablement de son pendant masculin, la **Méthode Bizarre**
 ## La Méthode Bizarre 
 Peu étrange elle se développement sur son fil rouge.  
 
-1. **Efficiente** elle se doit d'être (l'instant **T**, donc dans un contexte **C**).  
-2. **Efficace** elle en devient (permet d'optimiser, de fluidifier en fonction de chaque situation).
+1. **Efficiente** elle se doit d'être.
+_L'instant **T**, donc dans un contexte **C**._ 
+2. **Efficace** elle en devient.
+_Permet d'optimiser, de fluidifier en fonction de chaque situation._
 3. Avec **style** quand elle s'exprime.  
 _**Le style n'étant que la cerise sur le gâteau,** à chacun son talent._
 
