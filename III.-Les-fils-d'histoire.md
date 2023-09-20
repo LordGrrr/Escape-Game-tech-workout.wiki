@@ -54,7 +54,7 @@ Conscience ne fait qu'une seule chose à la fois. Se faisant, elle engendre une 
 * Fil transparent: **L'Espace**, le Réel, la Résultante. Ce que l'on constate.
 * Fil blanc: **Les Structures** venant du  transparent. **Méthodes et Connaissances**.
 * Fil rouge: **Apprentissage unicitaire.** Il n'en existe pas deux pareils. Une combinaison unique par personne garantie.
-* Fil [Rose](https://fr.wikipedia.org/wiki/Rose_(fleur)): **Mammifère ([mamelle](https://www.google.com/search?q=poitrine&tbm=isch&sa=X&ved=2ahUKEwjPz9LK4MD_AhXBTKQEHaAUAIwQ0pQJegQICxAB&biw=1476&bih=849&dpr=1))**,  l'affect, l'émotionnel, douceur, tendresse, sexualité venant avec l'adolescence.**
+* Fil [Rose](https://fr.wikipedia.org/wiki/Rose_(fleur)): **Mammifère ([mamelle](https://www.google.com/search?q=poitrine&tbm=isch&sa=X&ved=2ahUKEwjPz9LK4MD_AhXBTKQEHaAUAIwQ0pQJegQICxAB&biw=1476&bih=849&dpr=1))**, où Sentimental. L'affect, l'émotionnel, douceur, tendresse, sexualité venant avec l'adolescence.**
 * Fil bleu: **Les Rêves,** les Songes.
   
 Le fil rose est enrobé de noir par l'affect. Ce sont **les Structures du Pathos**.
