@@ -2,7 +2,7 @@
 ```ruby
 Last update:
 00:42
-mercredi 20 septembre 2023 (UTC+2)
+mercredi 21 septembre 2023 (UTC+2)
 Heure (Paris) 
 ```
 ## Rappel à toutes fins utiles
@@ -19,7 +19,8 @@ Il s'accompagne inévitablement de son pendant masculin, la **Méthode Bizarre**
 
 ## La Méthode Bizarre 
 Peu étrange elle se développement sur son fil rouge.  
-
+  
+**Ordination:**  
 1. **Efficiente** elle se doit d'être.
 _L'instant **T**, donc dans un contexte **C**._ 
 2. **Efficace** elle en devient.
