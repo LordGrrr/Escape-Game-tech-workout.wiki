@@ -37,7 +37,7 @@ L'**Art Étrange** & la **Méthodes Bizarre** on pour but d'emmener les enfants 
 
 Ils sont un _outils_ de **transmission aussi bien pédagogique qu'affective**, autant pour les parents, la famille, les enfants (n'oublions pas les orphelins), les amis que pour l'environnement dans lequel ils s'expriment (spatialité et temporalité). 
 
-**Escape-Game-tech-workout et son applicatif digital ont donc pour ambition de l'intégrer dans le processus.**
+**Escape-Game-tech-workout et son applicatif digital ont donc pour ambition de l'intégrer dans le processus.** 
 ##
 [![Dune-Frank_Herbert_(1965)_First_edition](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/ad7100d2-4b10-4e4c-ae0a-738100e989fc)   
 Frank Herbert](https://en.wikipedia.org/wiki/Dune_(novel))
