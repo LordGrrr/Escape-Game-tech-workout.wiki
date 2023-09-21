@@ -20,13 +20,12 @@ Il s'accompagne inévitablement de son pendant masculin, la **Méthode Bizarre**
 ## La Méthode Bizarre 
 Peu étrange elle se développement sur son fil rouge.  
   
-**Ordination**  _(ne pas mettre la charue avant les boeufs)_**:** 
+**Ordination:** _(ne pas mettre la charue avant les boeufs)_
 1. **Efficiente** elle se doit d'être.
 _L'instant **T**, donc dans un contexte **C**._ 
 2. **Efficace** elle en devient.
 _Permet d'optimiser, de fluidifier en fonction de chaque situation._
-3. Avec **style** quand elle s'exprime.  
-_**Le style n'étant que la cerise sur le gâteau,** à chacun son talent._
+3. Avec **style** quand elle s'exprime. _**Le style n'étant que la cerise sur le gâteau,** à chacun son talent._
 
 > L' Étymologie du mot **Talent** venant du latin **talentum** (« poids, monnaie »), il décrit essentiellement la fonction d'un individu à pouvoir entreprendre.
 
@@ -38,7 +37,3 @@ L'**Art Étrange** & la **Méthodes Bizarre** on pour but d'emmener les enfants 
 Ils sont un _outils_ de **transmission aussi bien pédagogique qu'affective**, autant pour les parents, la famille, les enfants (n'oublions pas les orphelins), les amis que pour l'environnement dans lequel ils s'expriment (spatialité et temporalité). 
 
 **Escape-Game-tech-workout et son applicatif digital ont donc pour ambition de l'intégrer dans le processus.** 
-##
-[![Dune-Frank_Herbert_(1965)_First_edition](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/ad7100d2-4b10-4e4c-ae0a-738100e989fc)   
-Frank Herbert](https://en.wikipedia.org/wiki/Dune_(novel))
-> _"[**Paul A**treides](https://en.wikipedia.org/wiki/Paul_Atreides), de la maison des Atreides..."_   
