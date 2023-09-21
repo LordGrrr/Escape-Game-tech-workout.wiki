@@ -5,7 +5,7 @@ Last update:
 mercredi 21 septembre 2023 (UTC+2)
 Heure (Paris) 
 ```
-##  Rappel à toutes fins utiles
+##  Rappel à toutes fins utiles  
 La **Culture** n'est pas ce que l'on trouve dans les livres ou ce que l'on apprend à l'école.  
 La **Culture** est ce qui anime les uns entre les autres autant en soi-même qu'au sein d'un groupe, d'une collectivité, d'une cité, d'une nation, d'un continent, de la planète...  
   
