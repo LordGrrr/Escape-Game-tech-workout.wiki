@@ -20,7 +20,7 @@ Il s'accompagne inévitablement de son pendant masculin, la **Méthode Bizarre**
 ## La Méthode Bizarre 
 Peu étrange elle se développement sur son fil rouge.  
   
-**Ordination**  _(ne pas mettre la charue avant les boeufs)_: 
+**Ordination**  _(ne pas mettre la charue avant les boeufs)_**:** 
 1. **Efficiente** elle se doit d'être.
 _L'instant **T**, donc dans un contexte **C**._ 
 2. **Efficace** elle en devient.
