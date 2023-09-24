@@ -5,7 +5,7 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-07:34
+07:48
 dimanche 24 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -25,9 +25,11 @@ Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sen
 Un **Playground** pour les 15 ~35 ans.  
 Teaser: [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))
 ## Psyché nous rassemble autant qu'elle nous dissocie
+```ruby
+Psyché offre Cohérence, PAS Vérité.
+```
 **Un jeu qui nous emmène de l'Amusement au Réel et du Réel à l'Amusement.**
 
-**Psyché offre Cohérence, PAS Vérité.**
 
 * [**Pédagogie:**](https://www.google.com/search?sca_esv=555675386&q=t%C3%A9l%C3%A9tubbies&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjbi-bwndOAAxUxUaQEHWQPC9oQ0pQJegQIChAB&biw=1423&bih=855&dpr=1)
 > [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.
