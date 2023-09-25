@@ -47,7 +47,7 @@ Comme il ne s'agit pas de matière mais de magnétisme, rien n'interdit d'avoir 
 Le binding devient structurel à Conscience. Conscience ne peut donc plus le percevoir si elle n'a pas été alerté du phénomène préalablement. 
 
 ## Ordination dans le tempo
-**Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps.**
+**Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps?**
 * Ordination **commutative**. Peut importe l'ordre dans lequel les éléments s'agrègent ensemble.
 * Ordination **non-commutative**. Un ordre précis doit être respecté pour qu'un ensemble fonctionne.
 * Ordination **mixte**. Mélange de séquences commutatives et non-commutatives.
