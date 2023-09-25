@@ -5,7 +5,7 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-20:04
+20:09
 lundi 25 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -43,7 +43,7 @@ Psyché offre Cohérence, PAS Vérité.
 
 ***
 ## Intentions
-### Formes et Tempos appartiennent à la Nature
+
 _Qui peut le plus, peut le moins. Sinon, c'est autre chose._  
   
 **Sauvons la jeunesse avant qu'il ne soit trop tard!**
@@ -93,6 +93,7 @@ _A chacun son tempo_
 
 
 ## Les Programmes de la Nature
+### Formes et Tempos appartiennent à la Nature
 Bébé est pure affecte, pure rémanence, pure psyché. **Conscience** émerge au fil des empreintes vécues. Au fil des variations aussi bien de températures, d'environnements sonores, de chaleur visuelle que d'affecte à travers les relations Humaines à commencer par et avec Maman, Papa, Frères et Sœurs...
   
 En se complexifiant, **Conscience** prend le besoin de se dédier. On appel cela **Ego** et le régulateur de cette faculté se nomme **Volonté**. Si quelque chose est linéaire dans ces concepts, c'est bel et bien **Volonté**. L'analogie technologique est une interface que l'on appel **Slider**.
