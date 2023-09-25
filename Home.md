@@ -5,8 +5,8 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-07:48
-dimanche 24 septembre 2023 (UTC+2)
+20:04
+lundi 25 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ## Avant-Propos
@@ -43,7 +43,7 @@ Psyché offre Cohérence, PAS Vérité.
 
 ***
 ## Intentions
-
+### Formes et Tempos appartiennent à la Nature
 _Qui peut le plus, peut le moins. Sinon, c'est autre chose._  
   
 **Sauvons la jeunesse avant qu'il ne soit trop tard!**
