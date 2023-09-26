@@ -58,7 +58,8 @@ alias le 22 des premières fois .
 ## ♥️ Par Conscience (fil rouge) ♦️
 ### Le fil Rouge est un fil Uni-personnel. Il est la barrière sanguine d'un individu face à un autre.
 [**Security**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/·SECURITY#-red-wire-security)    
-![Inter-zone drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/51254fd1-b572-47a4-b256-b2e06a9ced57)
+![Inter-zone drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/1e62b061-7d4e-4420-a41d-38aaae69e605)
+
 
 ### [**"Il faut savoir raison garder"**](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
  
