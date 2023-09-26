@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-10:04
-mercredi 17 septembre 2023 (UTC+2)
+17:00
+mardi 26 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 # The Wires
@@ -58,6 +58,7 @@ alias le 22 des premières fois .
 ## ♥️ Par Conscience (fil rouge) ♦️
 ### Le fil Rouge est un fil Uni-personnel. Il est la barrière sanguine d'un individu face à un autre.
 [**Security**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/·SECURITY#-red-wire-security)    
+![Inter-zone drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/51254fd1-b572-47a4-b256-b2e06a9ced57)
 
 ### [**"Il faut savoir raison garder"**](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
  
