@@ -56,8 +56,8 @@ alias le 22 des premières fois .
 
 
 ## ♥️ Par Conscience (fil rouge) ♦️
-### Le fil Rouge est un fil Uni-personnel. Il est la barrière sanguine d'un individu face à un autre.
-[**Security**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/·SECURITY#-red-wire-security)    
+**Le fil Rouge est un fil Uni-personnel. Il est la barrière sanguine d'un individu face à un autre.**  
+**[[Security](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/·SECURITY#-red-wire-security)]**    
   
 ![Inter-zone drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/ebd52e0f-d23f-4b3d-9add-a00aaf345c0e)
 
@@ -108,7 +108,7 @@ Sensorielle ∩ Proprioception ⇝ Fil noir ∈ Psyché ⇝ Conscience.
 
 [**<Oneway-direction>**](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
 **Nous vivons une Réalité Causal où la légèreté de l'Intime devient un Bastion à Défendre coûte que coûte.  
-Une _Ebura Citadelo_ que rien ni personne ne peut entamer.**   
+Une _Ebura Citadelo_ que rien ni personne ne peut entamer. (2023)**   
 
 ## 💞💟 Le fil Sentimental, le fil Rose 💟💞
 _Tout commence après la première peine de Coeur..._  
