@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-19:00
-samedi 16 septembre 2023 (UTC+2)
+17:49
+mardi 26 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 > * _"...une puce qui attend une bête à poil au bout de sa branche."_
@@ -38,7 +38,8 @@ Eco (oikos)
 
 ## Decagon (2D coding on 3 slots) 
 
-![Decagon](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/1ac7576e-84a2-4753-9f30-c158ba8729b5)
+![Decagon drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/ceae1672-f037-47fb-886c-589a90bb5ef2)
+
 
 ## Heptadecagone (3D coding on 4 slots = gpu) 
 
