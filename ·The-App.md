@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-20:01
-dimanche 17 septembre 2023 (UTC+2)
+14:30
+mardi 26 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ### La technologie est là pour nous porter et non pour faire les choses à notre place.
@@ -23,6 +23,11 @@ L'utilisateur découvre les interactions [**magnétisme et gravité**](https://g
 # (A.P.A.)
 [Assistant Pilote Automatisé](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))
 ## Interface digitale mémoire, cheminement et navigation du protagoniste
+```
+[ ·   ·  ↓   · ]       shift (-1)
+{-2; -1; 0; +1; +2}
+    [ ·  ↑   ·   ·]    shift (+1)
+```
 ### Mise en Relation et Traçage
 
 ### Représentation et Visualisation
