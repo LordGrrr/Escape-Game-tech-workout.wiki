@@ -24,10 +24,7 @@ Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sen
 # Escape Game
 Un **Playground** pour les 15 ~35 ans.  
 Teaser: [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))
-## Psyché nous rassemble autant qu'elle nous dissocie
-```ruby
-Psyché offre Cohérence, PAS Vérité.
-```
+
 **Un jeu qui nous emmène de l'Amusement au Réel et du Réel à l'Amusement.**
 
 
@@ -68,6 +65,15 @@ Pourtant quelque chose se déplace, à commencer par Soi-même.
   
 Sur le plan **pédagogique**, L'approche du temps par **l'espace et le mouvement** est bien plus intuitif que de l'aborder par des règles **Culturelles devenues beaucoup trop scolaire**, car elle passe par la [**proprioception**](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#proprioception-fr-physiologique) et elle est donc de **Nature** bien plus [**Universelle**](https://www.google.com/search?q=universelle&oq=universelle&aqs=chrome..69i57j46i175i199i512j0i512l5j46i175i199i512j0i512l2.2461j1j4&sourceid=chrome&ie=UTF-8) à l'espèce Humaine. 
  
+## Psyché
+**Psyché nous rassemble autant qu'elle nous dissocie.**  
+```ruby
+Psyché offre Cohérence, PAS Vérité.
+```
+La **sphère de Psyché** est L'inter-zone de l'ensemble des process d'un individu à un autre..  
+  
+![EGO drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/b50e7f4a-1f63-4c6b-a55f-51d86198c29c)
+
 ## Réduction conceptuelle
 _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 > * Tend vers redécouvrir, adapter et/ou créer.
@@ -78,6 +84,8 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 La réduction conceptuelle est le processus précèdent l'émergence d'un concept, d'une structure cognitive issu d'un raisonnement intellectuel (cheminement entre sensations et langage) combinée à un cheminement dans le Réel.
 Elle combine à la fois physiologie et expérience du vécu.
   
+![Femelle   Male drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/7fe869c4-cfd6-4494-86ef-269afc3af753)
+
 [Les Jeux - Construction et Réduction conceptuelle](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#construction-et-r%C3%A9duction-conceptuelle)  
 
 ## Environnements & Terrains
