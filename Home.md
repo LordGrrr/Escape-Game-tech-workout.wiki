@@ -5,7 +5,7 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-19:32
+19:35
 samedi 30 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -70,7 +70,7 @@ Sur le plan **pédagogique**, L'approche du temps par **l'espace et le mouvement
 ```ruby
 Psyché offre Cohérence, PAS Vérité.
 ```
-La **sphère de Psyché** est L'inter-zone de l'ensemble des process d'un individu à un autre..  
+La **sphère de Psyché** est L'inter-zone de l'ensemble des processus psycho-cognitifs d'un individu à un autre.  
   
 ![EGO drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/b50e7f4a-1f63-4c6b-a55f-51d86198c29c)
 
