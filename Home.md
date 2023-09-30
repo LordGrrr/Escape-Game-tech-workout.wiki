@@ -50,7 +50,6 @@ Aidons les à créés leur [**fil rouge**](https://github.com/LordGrrr/Escape-Ga
   
 Un programme basé sur la **réduction conceptuelle** de l'imagination grâce et par **l'Informatique**, faisant un parallèle entre génération, famille, collectif, culture, trouple, couple et individu au sein de la **Cité**. Ayant pour but de **fabriquer** la paix [**(PAX)**](https://fr.wikipedia.org/wiki/Pax_(mythologie)#:~:text=Pax%20(mot%20latin%20d%C3%A9signant%20la,paix%20dans%20la%20Rome%20antique.)) dans l'esprit des **nouvelles générations**.
   
-**Escape Game à pour but d'emmener l'ego dans le réel...**
 ###
 
 ## Postulat Maître
