@@ -1,11 +1,16 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-15:30
+16:24
 samedi 30 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
-### La technologie est là pour nous porter et non pour faire les choses à notre place.
+**La technologie est là pour nous porter et non pour faire les choses à notre place.**  
+# DigiCraft
+## Inter-Zones Builder
+
+### Inside Physical World
+
 # la Cosmogonie
 ### l'Origine de l'origine
 En cosmogonie, on fait ce que l'on veut, on ne peut pas se tromper. On part d'un espace à soi, rien qu'à soi et on le _peuple_ de représentations et d'abstraction, de planètes et de constellations.  
@@ -32,6 +37,8 @@ L'utilisateur découvre les interactions [**magnétisme et gravité**](https://g
 {-2; -1; 0; +1; +2}
     [ ·  ↑   ·   ·]    shift (+1)
 ```
+![Inter-zone drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/02691010-8a57-433c-a96c-1081dc725144)
+
 ### Mise en Relation et Traçage
 
 ### Représentation et Visualisation
