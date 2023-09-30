@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-14:30
-mardi 26 septembre 2023 (UTC+2)
+15:30
+samedi 30 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ### La technologie est là pour nous porter et non pour faire les choses à notre place.
@@ -10,6 +10,10 @@ Heure (Paris)
 ### l'Origine de l'origine
 En cosmogonie, on fait ce que l'on veut, on ne peut pas se tromper. On part d'un espace à soi, rien qu'à soi et on le _peuple_ de représentations et d'abstraction, de planètes et de constellations.  
 La Cosmogonie repose sur le Cosmos, _un espace vierge riche de milliards d'étoiles._
+
+## Ego
+![EGO drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/4fa6879f-57fb-400f-a6fc-55479d33a786)
+
 
 ## Fonction Modélisation de Concept
 La modélisation de Concept Cosmogonique est le point de départ de l'application.
