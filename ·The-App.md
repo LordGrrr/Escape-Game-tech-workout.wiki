@@ -14,7 +14,9 @@ Heure (Paris)
 # la Cosmogonie
 ### l'Origine de l'origine
 En cosmogonie, on fait ce que l'on veut, on ne peut pas se tromper. On part d'un espace à soi, rien qu'à soi et on le _peuple_ de représentations et d'abstraction, de planètes et de constellations.  
-La Cosmogonie repose sur le Cosmos, _un espace vierge riche de milliards d'étoiles._
+La Cosmogonie repose sur le Cosmos, _un espace vierge riche de milliards d'étoiles._  
+![cosmogonie](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/67368af7-ccfc-4be4-a160-4e5ad949064f)
+
 
 ## Ego
 ![EGO drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/7e1d5b3e-e434-45e9-8624-27c74cee206e)
