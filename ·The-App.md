@@ -33,14 +33,15 @@ L'utilisateur découvre les interactions [**magnétisme et gravité**](https://g
 # (A.P.A.)
 [Assistant Pilote Automatisé](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))
 ## Interface digitale mémoire, cheminement et navigation du protagoniste
+
+![Inter-zone drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/02691010-8a57-433c-a96c-1081dc725144)
+
+### Mise en Relation et Traçage
 ```
 [ ·   ·  ↓   · ]       shift (-1)
 {-2; -1; 0; +1; +2}
     [ ·  ↑   ·   ·]    shift (+1)
 ```
-![Inter-zone drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/02691010-8a57-433c-a96c-1081dc725144)
-
-### Mise en Relation et Traçage
 
 ### Représentation et Visualisation
 
