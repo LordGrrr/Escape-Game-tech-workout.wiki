@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-15:24
-dimanche 1 octobre 2023 (UTC+2)
+02:15
+lundi 2 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 **La technologie est là pour nous porter et non pour faire les choses à notre place.**  
@@ -15,11 +15,13 @@ Heure (Paris)
 ### l'Origine de l'origine
 En cosmogonie, on fait ce que l'on veut, on ne peut pas se tromper. On part d'un espace à soi, rien qu'à soi et on le _peuple_ de représentations et d'abstraction, de planètes et de constellations.  
 La Cosmogonie repose sur le Cosmos, _un espace vierge riche de milliards d'étoiles._  
+  
 ![cosmogonie](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/67368af7-ccfc-4be4-a160-4e5ad949064f)
 
 
-## Ego
-![EGO drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/7e1d5b3e-e434-45e9-8624-27c74cee206e)
+## Génèse
+![EGO75% drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f647e9fa-31c5-427d-957f-b2c3eed3d40b)
+
 
 
 
