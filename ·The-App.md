@@ -19,7 +19,7 @@ La Cosmogonie repose sur le Cosmos, _un espace vierge riche de milliards d'étoi
 ![cosmogonie](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/67368af7-ccfc-4be4-a160-4e5ad949064f)
 
 
-## Génèse
+## Génèse d'une unité Nexus
 ![EGO75% drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f647e9fa-31c5-427d-957f-b2c3eed3d40b)
 
 
