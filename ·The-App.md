@@ -37,7 +37,7 @@ L'utilisateur découvre les interactions [**magnétisme et gravité**](https://g
 # (A.P.A.)
 [Assistant Pilote Automatisé](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))
 
-L'utilisateur fait les premières associations. Dès que l'A.P.A. à compris, il continue tout seul.
+L'utilisateur fait les premières associations combinatoires. Dès que l'A.P.A. à compris, il continue tout seul.
 
 
 ## Interface digitale mémoire, cheminement et navigation du protagoniste
