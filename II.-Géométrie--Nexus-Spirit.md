@@ -73,3 +73,4 @@ Soit 16 canaux bi-directionnel au total:
 ## Nexus minimal
 ### Relationnel
 ![triangle_cercle drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c4dc3437-5a41-475d-99f8-1edb974d4776)
+[Weight Division (A.P.A.)](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#priority-process)  
