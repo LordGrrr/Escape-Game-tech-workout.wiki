@@ -1,20 +1,12 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-01:25
+01:31
 samedi 7 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 
-# La Méthode Bizarre
-Un ensemble de cuisine et de jardinage...
-La Méthode Bizarre tant à vouloir développer l'art de **comprendre** par **la déduction** chez l'individu, en opposition à l'induction (Induire autrui vers soi-même).
-
-## L'Art Étrange & la Méthodes Bizarre
-L'**Art Étrange** est, comme tout les Arts dans le souci du détail. Il est **féminin** autant que **générationnel**.
-Il s'accompagne inévitablement de son pendant masculin, la **Méthode Bizarre**. Peu étrange, elle vise l'**efficience**, ensuite l'**efficacité** et pour finir le style.
-
-L'**Art Étrange** & la **Méthodes Bizarre** on pour but d'emmener les adolescents et les jeunes adultes dans la cité au fil des saisons, afin d'apporter la génèse culturelle d'une génération à une autre dans le bouillon de Culture permanent qu'est le présent (superposition).
+# Avant propos
 
 ## Cheminer par Conscience _(Consciensiser)_
 _Consciensiser_ permet à **soi-même** de stabiliser plein de combinaisons inhérentes à **sa propre** Psyché.
@@ -67,8 +59,19 @@ Synonymes: Condition, Position.
 ### Transitif
 Cogitium de soi-même vers autre que soi-même.
 ### Auto-réflectif
-**⥀ et ⥁**  
 Cogitium de soi-même à soi-même.
+##
+# La Méthode Bizarre
+Un ensemble de cuisine et de jardinage...
+La Méthode Bizarre tant à vouloir développer l'art de **comprendre** par **la déduction** chez l'individu, en opposition à l'induction (Induire autrui vers soi-même).
+
+## L'Art Étrange & la Méthodes Bizarre
+L'**Art Étrange** est, comme tout les Arts dans le souci du détail. Il est **féminin** autant que **générationnel**.
+Il s'accompagne inévitablement de son pendant masculin, la **Méthode Bizarre**. Peu étrange, elle vise l'**efficience**, ensuite l'**efficacité** et pour finir le style.
+
+L'**Art Étrange** & la **Méthodes Bizarre** on pour but d'emmener les adolescents et les jeunes adultes dans la cité au fil des saisons, afin d'apporter la génèse culturelle d'une génération à une autre dans le bouillon de Culture permanent qu'est le présent (superposition).
+
+
 
 ## La Psycho-kinétique
 La psycho-kinétique est l'art de **consciensiser** le mouvement dans son propre espace crânien. C'est une méthode dite [**fils rouge**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#%EF%B8%8F-par-conscience-fil-rouge-%EF%B8%8F). Elle a pour but de développer la représentation spatiale par Conscience.   
