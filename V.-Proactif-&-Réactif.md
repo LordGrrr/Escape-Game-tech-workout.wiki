@@ -56,7 +56,7 @@ Cogitium de soi-même vers autre que soi-même.
 Cogitium de soi-même à soi-même.
 
 ## La Psycho-kinétique
-La psycho-kinétique est l'art de [consciensiser](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#cheminer-par-conscience-consciensiser) le mouvement dans son propre espace crânien. C'est une méthode dite [**fils rouge**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#%EF%B8%8F-par-conscience-fil-rouge-%EF%B8%8F).  
+La psycho-kinétique est l'art de [consciensiser](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#cheminer-par-conscience-consciensiser) le mouvement dans son propre espace crânien. C'est une méthode dite [**fils rouge**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#%EF%B8%8F-par-conscience-fil-rouge-%EF%B8%8F).    
 Le modèle de référence étant **l'oreille interne**. Le phénomène de **proprioception** combiné au mouvement dans l'espace offre des combinaisons infini à l'individu pour se parfaire dans cette technique.
 
 ![oreille interne](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/226cb163-ea14-4ec4-8335-2505e1c63c8f)
@@ -66,6 +66,9 @@ Le modèle de référence étant **l'oreille interne**. Le phénomène de **prop
 * Stéréographie
 * 3 axes spatiales dans le volume (xyz)
 * Bivalence (2 sens par axe)
+
+Pour vous aider, vous pouvez visualiser les 3 axes spatiales sur votre main.  
+Pour la Psycho-kinétique, ces axes nous servent de référenciel de rotation.
 
 ## Contexte avec soi-même et rien que soi-même
 Ensemble des circonstances décrites dans lesquelles se produit un fait.  
