@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-22:33
+23:36
 vendredi 6 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -69,6 +69,7 @@ Le modèle de référence étant **l'oreille interne**. Le phénomène de **prop
 
 Pour vous aider, vous pouvez visualiser les 3 axes spatiales sur votre main.  
 Pour la Psycho-kinétique, ces axes nous servent de référenciel de rotation.
+![rc3a8gle-des-trois-doigts-de-la-main-droite](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/8b111fcf-97fa-4074-ae34-c9c3424f0b8c)
 
 ## Contexte avec soi-même et rien que soi-même
 Ensemble des circonstances décrites dans lesquelles se produit un fait.  
