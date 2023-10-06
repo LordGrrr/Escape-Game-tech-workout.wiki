@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-23:36
-vendredi 6 octobre 2023 (UTC+2)
+00:02
+samedi 7 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 _Big up à monsieur Gilles Martin_
