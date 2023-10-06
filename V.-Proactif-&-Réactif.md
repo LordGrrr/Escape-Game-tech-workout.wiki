@@ -65,5 +65,5 @@ Cogitium de soi-même à soi-même.
 nom masculin
 Ensemble des circonstances décrites dans lesquelles se produit un fait.
 
-immanent => transcendent = temps présent, transversal, champs-générations, tissus porteur du vivant, énergie, cosmique
-auto-réflectif => transitif
+immanent ⇔ transcendent
+auto-réflectif⇔ transitif
