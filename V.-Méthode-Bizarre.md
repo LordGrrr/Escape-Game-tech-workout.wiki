@@ -1,10 +1,19 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-00:51
+00:53
 samedi 7 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
+
+# La Méthode Bizarre
+Un ensemble de cuisine et de jardinage...
+
+## Cheminer par Conscience _(Consciensiser)_
+_Consciensiser_ permet à **soi-même** de stabiliser plein de combinaisons inhérentes à **sa propre** Psyché.
+
+> 📝 En opposition à **Conscientiser** (verbe transitif): _Faire prendre conscience à (qqn)._  
+> ⚠️ Attention au **Prosélytisme** (nom masculin): _Zèle déployé pour faire des prosélytes, recruter des adeptes._  
 
 ## Proactif
 _adjectif_ [PRINCIPE]
