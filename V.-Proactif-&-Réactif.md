@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-00:07
+00:43
 samedi 7 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -82,3 +82,4 @@ La psycho-kinétique à pour but de créer des _itérations_ cérébrale conscie
 Ensemble des circonstances décrites dans lesquelles se produit un fait.  
   
 Auto-réflectif ⇔ Transitif ⇒ Création, consolidation de tissu interne vers soi-même(1) où vers autrui(0.5).  
+![Decagon drawio (1)](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/9b1c6724-8d90-48d7-9951-901314c2c425)
