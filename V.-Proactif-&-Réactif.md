@@ -68,7 +68,7 @@ Le modèle de référence étant **l'oreille interne**. Le phénomène de **prop
 * Bivalence (2 sens par axe)
 
 Pour vous aider, vous pouvez visualiser les 3 axes spatiales sur votre main.  
-Pour la Psycho-kinétique, ces axes nous servent de référenciel de rotation.
+Pour la Psycho-kinétique, ces axes nous servent de référenciel de rotation.  
 ![rc3a8gle-des-trois-doigts-de-la-main-droite](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/8b111fcf-97fa-4074-ae34-c9c3424f0b8c)
 
 ## Contexte avec soi-même et rien que soi-même
