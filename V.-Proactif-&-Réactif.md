@@ -35,11 +35,10 @@ Sciences
 ## Cogitium
 Élaborer
 Préparer mûrement, par un lent travail de l'esprit.  
-Élaborer un plan. 
-Synonymes:  
-combiner, former
+Élaborer un plan.   
+Synonymes: combiner, former  
 
-**Cogitatum** désigne "ce qui est pensé" : une idée, un sentiment, un souvenir.
+cf. **Cogitatum** désignant "ce qui est pensé" : une idée, un sentiment, un souvenir.
 
 
 ## Situation
@@ -47,15 +46,21 @@ nom féminin
 1. Fait d'être dans un lieu ; place occupée dans un espace.
 2. Ensemble des circonstances dans lesquelles une personne se trouve.
 
-Synonymes:
-**condition**
-**position**
+Synonymes: Condition, Position.
 
 ## Transitif et Auto-réflectif
 ### Transitif
-Cogitiumde soi-même vers autre que soi-même.
+Cogitium de soi-même vers autre que soi-même.
 ### Auto-réflectif
+**⥀ et ⥁**  
 Cogitium de soi-même à soi-même.
+
+## La Psycho-kinétique
+La psycho-kinétique est l'art de consciensiser le mouvement dans son espace crânien.
+Le modèle de référence étant **l'oreille interne**. Le phénomène de **proprioception** combiné au mouvement dans l'espace offre des combinaisons infini à l'individu pour se parfaire dans cette technique.
+
+![oreille interne](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/226cb163-ea14-4ec4-8335-2505e1c63c8f)
+
 
 
 ## Contexte avec soi-même et rien que soi-même
