@@ -8,6 +8,7 @@ Heure (Paris)
 
 # La Méthode Bizarre
 Un ensemble de cuisine et de jardinage...
+La Méthode Bizarre tant à vouloir développer l'art de **comprendre** par **la déduction** chez l'individu, en opposition à l'induction (Induire autrui vers soi-même).
 
 ## L'Art Étrange & la Méthodes Bizarre
 L'**Art Étrange** est, comme tout les Arts dans le souci du détail. Il est **féminin** autant que **générationnel**.
