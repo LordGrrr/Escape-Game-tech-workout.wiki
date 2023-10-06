@@ -2,17 +2,10 @@
 ```ruby
 Last update:
 21:45
-jeudi 7 septembre 2023 (UTC+2)
+vendredi 6 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 _Big up à monsieur Gilles Martin_
-
-### Proactif & réactif rentre dans le champs proprioceptif.
-
-> Seed **(32)** under (33 or 44)   
-> Proactif (fil rouge) / Réactif (résultante)  
-> Stacks: 1st **in** Last Out & Last **in** 1st Out  (rotation)  
-> OneShot / FirstShot  
 
 ## Proactif
 _adjectif_ [PRINCIPE]
@@ -41,6 +34,7 @@ Catalyseur / Inhibiteur
 Sciences
   Physique - Chimie - Naturelle
 
+
 ## Cogitium
 Élaborer
 verbe transitif
@@ -60,6 +54,12 @@ nom féminin
 Synonymes:
 **condition**
 **position**
+
+## Transitif et Auto-réflectif
+### Transitif
+Cogitium de soi-même vers autre que soi-même.
+### Auto-réflectif
+Cogitium de soi-même à soi-même.
 
 ## Contexte
 nom masculin
