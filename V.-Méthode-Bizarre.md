@@ -95,7 +95,7 @@ Ceci est une gymnastique cérébrale et comme pour toutes gymnastiques, les effo
 La psycho-kinétique à pour but de créer des _itérations_ cérébrale consciente permettant par la suite de faire de la psycho-kinématique. De l'analyse inter-_itérative_ ou l'imagination garde tout ses droits.
 
 ## Contexte avec soi-même et rien que soi-même
-Ensemble des circonstances décrites dans lesquelles se produit un fait.  
+**Contexte**: Ensemble des circonstances décrites dans lesquelles se produit un fait.  
   
 Auto-réflectif ⇔ Transitif ⇒ Création, consolidation de tissu interne vers soi-même(1) où vers autrui(0.5).  
 ![Decagon drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/d9a7dc11-afac-4262-ac3e-77ad5cc95dbc)
