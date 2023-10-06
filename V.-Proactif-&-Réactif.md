@@ -82,4 +82,5 @@ La psycho-kinétique à pour but de créer des _itérations_ cérébrale conscie
 Ensemble des circonstances décrites dans lesquelles se produit un fait.  
   
 Auto-réflectif ⇔ Transitif ⇒ Création, consolidation de tissu interne vers soi-même(1) où vers autrui(0.5).  
-![Decagon drawio (1)](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/9b1c6724-8d90-48d7-9951-901314c2c425)
+![Decagon drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/d9a7dc11-afac-4262-ac3e-77ad5cc95dbc)
+
