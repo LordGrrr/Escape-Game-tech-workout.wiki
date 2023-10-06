@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-17:05
+23:31
 vendredi 6 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -9,9 +9,10 @@ _Big up à monsieur Gilles Martin_
 
 ## Proactif
 _adjectif_ [PRINCIPE]
-Qui anticipe les attentes, prend l'initiative de l'action.
+Qui anticipe les attentes, prend l'initiative de l'action.  
 
-
+Réfléchir à un "cas de figure" **par rapport** à un **axiome** se nomme "être pro-actif".  
+Un **axiome** étant un axe bi-valent, ayant 2 sens.  
 ## Réactif
 _adjectif_ [PRINCIPE]  
 
