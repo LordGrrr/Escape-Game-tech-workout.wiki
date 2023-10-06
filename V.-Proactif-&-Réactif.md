@@ -37,7 +37,7 @@ Sciences
 
 ## Cogitium
 Élaborer
-1. Préparer mûrement, par un lent travail de l'esprit.  
+Préparer mûrement, par un lent travail de l'esprit.  
 Élaborer un plan. 
 Synonymes:  
 combiner, former
@@ -56,13 +56,12 @@ Synonymes:
 
 ## Transitif et Auto-réflectif
 ### Transitif
-Cogitatum de soi-même vers autre que soi-même.
+Cogitiumde soi-même vers autre que soi-même.
 ### Auto-réflectif
-Cogitatum de soi-même à soi-même.
+Cogitium de soi-même à soi-même.
 
 
-## Contexte avec soi-même
-nom masculin
-Ensemble des circonstances décrites dans lesquelles se produit un fait.
-
-Auto-réflectif ⇔ Transitif ⇒ Création, consolidation de tissu interne vers soi-même où vers autrui.
+## Contexte avec soi-même et rien que soi-même
+Ensemble des circonstances décrites dans lesquelles se produit un fait.  
+  
+Auto-réflectif ⇔ Transitif ⇒ Création, consolidation de tissu interne vers soi-même où vers autrui.  
