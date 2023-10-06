@@ -13,7 +13,7 @@ Un ensemble de cuisine et de jardinage...
 L'**Art Étrange** est, comme tout les Arts dans le souci du détail. Il est **féminin** autant que **générationnel**.
 Il s'accompagne inévitablement de son pendant masculin, la **Méthode Bizarre**. Peu étrange, elle vise l'**efficience**, ensuite l'**efficacité** et pour finir le style.
 
-L'**Art Étrange** & la **Méthodes Bizarre** on pour but d'emmener les adolescents et les jeunes adultes dans la cité au fil des saisons, afin d'apporter la génèse culturelle d'une génération à une autre, dans le bouillon de Culture permanent qu'est le présent (superposition).
+L'**Art Étrange** & la **Méthodes Bizarre** on pour but d'emmener les adolescents et les jeunes adultes dans la cité au fil des saisons, afin d'apporter la génèse culturelle d'une génération à une autre dans le bouillon de Culture permanent qu'est le présent (superposition).
 
 ## Cheminer par Conscience _(Consciensiser)_
 _Consciensiser_ permet à **soi-même** de stabiliser plein de combinaisons inhérentes à **sa propre** Psyché.
