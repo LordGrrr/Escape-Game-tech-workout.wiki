@@ -5,7 +5,6 @@ Last update:
 samedi 7 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
-_Big up à monsieur Gilles Martin_
 
 ## Proactif
 _adjectif_ [PRINCIPE]
