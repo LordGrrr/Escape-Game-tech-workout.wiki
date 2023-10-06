@@ -69,7 +69,8 @@ Le modèle de référence étant **l'oreille interne**. Le phénomène de **prop
 
 Pour vous aider, vous pouvez visualiser les 3 axes spatiales sur votre main.  
 Pour la Psycho-kinétique, ces axes nous servent de référenciel de rotation.  
-![rc3a8gle-des-trois-doigts-de-la-main-droite](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/dd67c233-8fc6-4b31-b907-6d50eda0b870)
+![rc3a8gle-des-trois-doigts-de-la-main-droite](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/130c9ab3-5db5-4b12-83be-ee9358673841)
+
 
 La première des difficultés consiste à penser en mode stéréographique. C.à.d. hémisphère gauche et droite, dans un mouvement parallèle et symétrique.  
 Essayez de visualiser la trajectoire de chacun des 3 axes de rotation à travers 3 anneaux de chaque côté de votre crâne (ou niveau de l'oreille interne).  
