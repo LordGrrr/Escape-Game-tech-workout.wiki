@@ -76,6 +76,7 @@ La première des difficultés consiste à penser en mode stéréographique. C.à
 Essayez de visualiser la trajectoire de chacun des 3 axes de rotation à travers 3 anneaux de chaque côté de votre crâne (ou niveau de l'oreille interne).  
 Ceci est une gymnastique cérébrale et comme pour toutes gymnastiques, les efforts "paye" avec la l'effort. C'est une affaire volonté et de constance.
 
+La psycho-kinétique à pour but de créer des _itérations_ cérébrale consciente permettant par la suite de faire de la psycho-kinématique. De l'analyse inter-_itérative_.
 ## Contexte avec soi-même et rien que soi-même
 Ensemble des circonstances décrites dans lesquelles se produit un fait.  
   
