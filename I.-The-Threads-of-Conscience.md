@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-23:10
-vendredi 6 octobre 2023 (UTC+2)
+07:27
+samedi 7 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 # The Wires
@@ -54,12 +54,22 @@ alias le 22 des premières fois .
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/42ef6eef-8aac-4daf-af60-0a696fcc8222)  
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a72832ee-1eaf-415b-b267-1c07124ddc41)  
 
+## 💞💟 Le fil Sentimental, le fil Rose 💟💞
+_Tout commence après la première peine de Coeur..._  
+  
+Un **fil Conscient** entre un individu et un autre.  
+### Entre deux _Amours_, un troisième éléments émerge:
+Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'Enfant...  
 
+> Conscient de l'autre: _Qui a conscience de ce qu'il ou elle fait/partage à/avec autrui, où fait éprouver à autrui (s'oppose à inconscient) ._  
+> Dans tout les cas, autrui NE peut PAS dire où même choisir ce que ressent autrui.
+  
+![Inter-zone drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/b36169b3-ef21-4221-8326-47997e02887a)
 ## ♥️ Par Conscience (fil rouge) ♦️
 **Le fil Rouge est un fil Uni-personnel. Il est la barrière sanguine d'un individu face à un autre.**  
 **[[Security](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/·SECURITY#-red-wire-security)]**    
   
-![Inter-zone drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/b36169b3-ef21-4221-8326-47997e02887a)
+
 
 
 
@@ -111,16 +121,6 @@ Sensorielle ∩ Proprioception ⇝ Fil noir ∈ Psyché ⇝ Conscience.
 **Nous vivons une Réalité Causal où la légèreté de l'Intime devient un Bastion à Défendre coûte que coûte.  
 Une _Ebura Citadelo_ que rien ni personne ne peut entamer. (2023)**   
 
-## 💞💟 Le fil Sentimental, le fil Rose 💟💞
-_Tout commence après la première peine de Coeur..._  
-  
-Un **fil Conscient** entre un individu et un autre.  
-### Entre deux _Amours_, un troisième éléments émerge:
-Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'Enfant...  
-
-> Conscient de l'autre: _Qui a conscience de ce qu'il ou elle fait/partage à/avec autrui, où fait éprouver à autrui (s'oppose à inconscient) ._  
-> Dans tout les cas, autrui NE peut PAS dire où même choisir ce que ressent autrui.
-  
 
 *** 
 
