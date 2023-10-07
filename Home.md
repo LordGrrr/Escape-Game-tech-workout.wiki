@@ -5,7 +5,7 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-09:59
+10:00
 samedi 7 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -94,6 +94,9 @@ Elle combine à la fois physiologie et expérience du vécu.
 * **Société / Capitale (ici Paris):** Le réel, le transparent. Le playground où l'ensemble _générateur-diffuseur_ ventile la Culture.
 
 **Initiation au [domaine Scalaire](https://www.google.com/search?q=domaines+magn%C3%A9tique&tbm=isch&ved=2ahUKEwjl7s7r0Lr_AhVCpicCHUmaBzcQ2-cCegQIABAA&oq=domaines+magn%C3%A9tique&gs_lcp=CgNpbWcQAzIHCAAQGBCABDoFCAAQgARQmQxYmQxgxQ9oAHAAeACAATeIAWKSAQEymAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=S2-FZKWdBsLMnsEPybSeuAM&bih=792&biw=1346).** Agrégation des générations au sein de la cité.
+  
+![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/b041100a-6835-4afe-9c61-dff912b174a7)
+
 ###
 _A chacun son tempo_
 ***
