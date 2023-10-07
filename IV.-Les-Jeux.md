@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-21:05
-samedi 16 septembre 2023 (UTC+2)
+10:03
+samedi 07 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 
@@ -218,7 +218,7 @@ Lorsque la **somme** est Positive (>0), la discussion tend vers de la responsabi
 ##
 
 ## 🔧 Le jeux de l'Offre et de la Demande
-### Alias The Market Place 💰💰💰💰
+**Alias The Market Place 💰💰💰💰**
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
 ### 📐 Topologie selon les Configurations polarisées
