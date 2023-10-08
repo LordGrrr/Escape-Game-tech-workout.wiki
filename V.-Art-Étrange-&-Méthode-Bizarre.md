@@ -47,6 +47,7 @@ Ils sont un _outils_ de **transmission aussi bien pédagogique qu'affective**, a
 
 **Escape-Game-tech-workout et son applicatif digital ont donc pour ambition de l'intégrer dans le processus.** 
 
+## Lexique
 ### Proactif
 _adjectif_ [PRINCIPE]
 Qui anticipe les attentes, prend l'initiative de l'action.  
