@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-17:41
+17:43
 dimanchre 8 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -14,13 +14,13 @@ _Consciensiser_ permet à **soi-même** de stabiliser plein de combinaisons inh�
 > 📝 En opposition à **Conscientiser** (verbe transitif): _Faire prendre conscience à (qqn)._  
 > ⚠️ Attention au **Prosélytisme** (nom masculin): _Zèle déployé pour faire des prosélytes, recruter des adeptes._  
 
-## Proactif
+### Proactif
 _adjectif_ [PRINCIPE]
 Qui anticipe les attentes, prend l'initiative de l'action.  
 
 Réfléchir à un "cas de figure" **par rapport** à un **axiome** se nomme "être pro-actif".  
 Un **axiome** étant un axe bi-valent, ayant 2 sens.  
-## Réactif
+### Réactif
 _adjectif_ [PRINCIPE]  
 
 1. PHYSIOLOGIE / SENSORIEL
@@ -33,11 +33,11 @@ Force réactive.
 Substance qui prend part à une **réaction** chimique.  
 **Catalyseur / Inhibiteur**  
 
-## Sciences
+### Sciences
 Physique - Chimie - Naturelle
 
 
-## Cogitium
+### Cogitium
 Élaborer
 Préparer mûrement, par un lent travail de l'esprit.  
 Élaborer un plan.   
@@ -46,7 +46,7 @@ Synonymes: combiner, former
 cf. **Cogitatum** désignant "ce qui est pensé" : une idée, un sentiment, un souvenir.
 
 
-## Situation
+### Situation
 nom féminin
 1. Fait d'être dans un lieu ; place occupée dans un espace.
 2. Ensemble des circonstances dans lesquelles une personne se trouve.
