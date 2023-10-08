@@ -1,10 +1,11 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-17:53
+20:12
 dimanche 10 octobre 2023 (UTC+2)
 Heure (Paris) 
 ```
+### La Méthode Bizarre de LordGrrr (L.B.)
 ## La Psycho-kinétique
 La psycho-kinétique est l'art de **consciensiser** le mouvement dans son propre espace crânien. C'est une méthode dite [**fils rouge**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#%EF%B8%8F-par-conscience-fil-rouge-%EF%B8%8F). Elle a pour but de développer la représentation spatiale par Conscience.   
 Le modèle de référence étant **l'oreille interne**, le phénomène de **proprioception** combiné au mouvement dans l'espace offre des combinaisons infini à l'individu pour se parfaire dans cette technique.
