@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-17:47
+17:54
 dimanchre 8 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -13,6 +13,39 @@ _Consciensiser_ permet à **soi-même** de stabiliser plein de combinaisons inh�
 
 > 📝 En opposition à **Conscientiser** (verbe transitif): _Faire prendre conscience à (qqn)._  
 > ⚠️ Attention au **Prosélytisme** (nom masculin): _Zèle déployé pour faire des prosélytes, recruter des adeptes._  
+
+
+##  Rappel à toutes fins utiles  
+La **Culture** n'est pas ce que l'on trouve dans les livres ou ce que l'on apprend à l'école.  
+La **Culture** est ce qui anime les uns entre les autres autant en soi-même qu'au sein d'un groupe, d'une collectivité, d'une cité, d'une nation, d'un continent, de la planète...  
+  
+Du faite, elle ne se légifère pas, elle ne se défini pas, **elle se vit**.
+
+> Évidemment, dépasser 50~60ans elle rentre dans le champs de la transmission, à condition toutes fois d'avoir acquis de l'expérience dans un domaine clairement défini par soi-même.
+# La Méthode Bizarre
+Un ensemble de cuisine et de jardinage...
+La Méthode Bizarre tant à vouloir développer l'art de **comprendre** par **la déduction** chez l'individu, en opposition à l'induction (Induire autrui vers soi-même).
+
+## L'Art Étrange & la Méthodes Bizarre
+L'**Art Étrange** est, comme tout les Arts dans le souci du détail. Il est **féminin** autant que **générationnel**.
+Il s'accompagne inévitablement de son pendant masculin, la **Méthode Bizarre**. 
+Peu étrange elle se développement sur son fil rouge.  
+  
+**Ordination:** _(ne pas mettre la charue avant les boeufs)_
+1. **Efficiente** elle se doit d'être.
+_L'instant **T**, donc dans un contexte **C**._ 
+2. **Efficace** elle en devient.
+_Permet d'optimiser, de fluidifier en fonction de chaque situation._
+3. Avec **style** quand elle s'exprime. _**Le style n'étant que la cerise sur le gâteau,** à chacun son talent._
+
+> L' Étymologie du mot **Talent** venant du latin **talentum** (« poids, monnaie »), il décrit essentiellement la fonction d'un individu à pouvoir entreprendre.
+
+L'**Art Étrange** & la **Méthodes Bizarre** on pour but d'emmener les adolescents et les jeunes adultes dans la cité au fil des saisons, afin d'apporter la génèse culturelle d'une génération à une autre dans le bouillon de Culture permanent qu'est le présent (superposition).
+
+**À chacun son Art et à chacun sa Méthode.**
+Ils sont un _outils_ de **transmission aussi bien pédagogique qu'affective**, autant pour les parents, la famille, les enfants (n'oublions pas les orphelins), les amis que pour l'environnement dans lequel ils s'expriment (spatialité et temporalité). 
+
+**Escape-Game-tech-workout et son applicatif digital ont donc pour ambition de l'intégrer dans le processus.** 
 
 ### Proactif
 _adjectif_ [PRINCIPE]
@@ -58,35 +91,3 @@ Synonymes: Condition, Position.
 Cogitium de soi-même vers autre que soi-même.
 ### Auto-réflectif
 Cogitium de soi-même à soi-même.
-##  Rappel à toutes fins utiles  
-La **Culture** n'est pas ce que l'on trouve dans les livres ou ce que l'on apprend à l'école.  
-La **Culture** est ce qui anime les uns entre les autres autant en soi-même qu'au sein d'un groupe, d'une collectivité, d'une cité, d'une nation, d'un continent, de la planète...  
-  
-Du faite, elle ne se légifère pas, elle ne se défini pas, **elle se vit**.
-
-> Évidemment, dépasser 50~60ans elle rentre dans le champs de la transmission, à condition toutes fois d'avoir acquis de l'expérience dans un domaine clairement défini par soi-même.
-# La Méthode Bizarre
-Un ensemble de cuisine et de jardinage...
-La Méthode Bizarre tant à vouloir développer l'art de **comprendre** par **la déduction** chez l'individu, en opposition à l'induction (Induire autrui vers soi-même).
-
-## L'Art Étrange & la Méthodes Bizarre
-L'**Art Étrange** est, comme tout les Arts dans le souci du détail. Il est **féminin** autant que **générationnel**.
-Il s'accompagne inévitablement de son pendant masculin, la **Méthode Bizarre**. 
-Peu étrange elle se développement sur son fil rouge.  
-  
-**Ordination:** _(ne pas mettre la charue avant les boeufs)_
-1. **Efficiente** elle se doit d'être.
-_L'instant **T**, donc dans un contexte **C**._ 
-2. **Efficace** elle en devient.
-_Permet d'optimiser, de fluidifier en fonction de chaque situation._
-3. Avec **style** quand elle s'exprime. _**Le style n'étant que la cerise sur le gâteau,** à chacun son talent._
-
-> L' Étymologie du mot **Talent** venant du latin **talentum** (« poids, monnaie »), il décrit essentiellement la fonction d'un individu à pouvoir entreprendre.
-
-L'**Art Étrange** & la **Méthodes Bizarre** on pour but d'emmener les adolescents et les jeunes adultes dans la cité au fil des saisons, afin d'apporter la génèse culturelle d'une génération à une autre dans le bouillon de Culture permanent qu'est le présent (superposition).
-
-**À chacun son Art et à chacun sa Méthode.**
-Ils sont un _outils_ de **transmission aussi bien pédagogique qu'affective**, autant pour les parents, la famille, les enfants (n'oublions pas les orphelins), les amis que pour l'environnement dans lequel ils s'expriment (spatialité et temporalité). 
-
-**Escape-Game-tech-workout et son applicatif digital ont donc pour ambition de l'intégrer dans le processus.** 
-
