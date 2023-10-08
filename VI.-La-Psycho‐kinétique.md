@@ -28,7 +28,9 @@ Essayez de visualiser la trajectoire de chacun des 3 axes de rotation à travers
 Ceci est une gymnastique cérébrale et comme pour toutes gymnastiques, les efforts "paye" avec le temps. C'est une affaire volonté et de constance.
 
 La psycho-kinétique à pour but de créer des _itérations_ cérébrale consciente permettant par la suite de faire de la psycho-kinématique; de l'analyse inter-_itérative_ ou l'imagination garde tout ses droits.  
-En _itérant_ par la psycho-kinétique, et en aimant se faire, la psyché gère les superpositions de contextes, de problématiques et autre complexités. Conscience reste alors concentrée sur le Présent et peut à la fois être dans l'analyse abstraite autant que présente dans l'espace. Il est bien évidemment important de ne pas se mentir à soi-même et de fuir tout type de rapport par séduction.
+En _itérant_ par la psycho-kinétique, et en aimant se faire, la psyché gère les superpositions de contextes, de problématiques et autre complexités. Conscience reste alors concentrée sur le Présent et peut à la fois être dans l'analyse abstraite autant que présente dans l'espace. Il est bien évidemment important de ne pas se mentir à soi-même et de fuir tout type de rapport par séduction.  
+
+Le rapport à autrui se devant de rester Naturelle est sans préjuger quant à toutes certitudes anticipatoire injustifié.
 
 ## Contexte avec soi-même et rien que soi-même
 **Contexte**: Ensemble des circonstances décrites dans lesquelles se produit un fait.  
