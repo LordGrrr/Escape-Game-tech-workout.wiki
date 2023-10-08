@@ -90,32 +90,3 @@ Ils sont un _outils_ de **transmission aussi bien pédagogique qu'affective**, a
 
 **Escape-Game-tech-workout et son applicatif digital ont donc pour ambition de l'intégrer dans le processus.** 
 
-## La Psycho-kinétique
-La psycho-kinétique est l'art de **consciensiser** le mouvement dans son propre espace crânien. C'est une méthode dite [**fils rouge**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#%EF%B8%8F-par-conscience-fil-rouge-%EF%B8%8F). Elle a pour but de développer la représentation spatiale par Conscience.   
-Le modèle de référence étant **l'oreille interne**. Le phénomène de **proprioception** combiné au mouvement dans l'espace offre des combinaisons infini à l'individu pour se parfaire dans cette technique.
-
-![oreille interne](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/226cb163-ea14-4ec4-8335-2505e1c63c8f)
-
-Éléments à prendre en compte:
-* Bicéphalie
-* Stéréographie
-* 3 axes spatiales dans le volume (xyz)
-* Bivalence (2 sens par axe)
-
-Pour vous aider, vous pouvez visualiser les 3 axes spatiales sur votre main.  
-Pour la Psycho-kinétique, ces axes nous servent de référenciel de rotation:  
-![rc3a8gle-des-trois-doigts-de-la-main-droite](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/130c9ab3-5db5-4b12-83be-ee9358673841)
-
-
-La première des difficultés consiste à penser en mode stéréographique. C.à.d. hémisphère gauche et droite, dans un mouvement parallèle et symétrique.  
-Essayez de visualiser la trajectoire de chacun des 3 axes de rotation à travers 3 anneaux de chaque côté de votre crâne (ou niveau de l'oreille interne).  
-Ceci est une gymnastique cérébrale et comme pour toutes gymnastiques, les efforts "paye" avec la l'effort. C'est une affaire volonté et de constance.
-
-La psycho-kinétique à pour but de créer des _itérations_ cérébrale consciente permettant par la suite de faire de la psycho-kinématique. De l'analyse inter-_itérative_ ou l'imagination garde tout ses droits.
-
-## Contexte avec soi-même et rien que soi-même
-**Contexte**: Ensemble des circonstances décrites dans lesquelles se produit un fait.  
-  
-Auto-réflectif ⇔ Transitif ⇒ Création, consolidation de tissu interne vers soi-même(1) où vers autrui(0.5).  
-![Decagon drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/d9a7dc11-afac-4262-ac3e-77ad5cc95dbc)
-
