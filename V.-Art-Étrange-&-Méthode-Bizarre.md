@@ -38,7 +38,7 @@ _L'instant **T**, donc dans un contexte **C**._
 _Permet d'optimiser, de fluidifier en fonction de chaque situation._
 3. Avec **style** quand elle s'exprime. _**Le style n'étant que la cerise sur le gâteau,** à chacun son talent._
 
-> L' Étymologie du mot **Talent** venant du latin **talentum** (« poids, monnaie »), il décrit essentiellement la fonction d'un individu à pouvoir entreprendre.
+> L' Étymologie du mot **Talent** venant du latin **talentum** (« poids, monnaie »), il décrit essentiellement la fonction d'un individu à pouvoir entreprendre et subvenir à ses besoins sans _consommer autrui_.
 
 L'**Art Étrange** & la **Méthodes Bizarre** on pour but d'emmener les adolescents et les jeunes adultes dans la cité au fil des saisons, afin d'apporter la génèse culturelle d'une génération à une autre dans le bouillon de Culture permanent qu'est le présent (superposition).
 
