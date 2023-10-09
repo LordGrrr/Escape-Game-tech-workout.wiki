@@ -1,22 +1,23 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-12:55
-mercredi 13 septembre 2023 (UTC+2)
+14:02
+lundi 9 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 # 🚀 (22) War-head
 ## 🦋  (Aimer, Love) `x` (Détruire, Destroy)
 ### ⚠️ Only Humain can be the Security  ⚠️
 
+```ruby
+Aimer Aimer = Aimer² ❤️ 
+Détruire x Détruire = Protéger 🛡️ 
+```
 **A ne JAMAIS mélanger**  
 ```ruby
-Aimer = One;
-Détruire = minus Zero;
-Aimer x Love= Love²  
-Détruire x Destroy = Protection of what you Love. (Cost a bit of Ego-shit and tenderness)
+Aimer Détruire = 💀 
+Détruire Aimer = ☠️ 
 ```
-### Mix those two and it will spread like hell inside Nature it-self...
 
 ##
 ### ☮ Affective SECURITY
