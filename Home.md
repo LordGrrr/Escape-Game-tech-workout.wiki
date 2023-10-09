@@ -5,8 +5,8 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-10:00
-samedi 7 octobre 2023 (UTC+2)
+13:55
+lundi 9 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 ## Avant-Propos
@@ -66,12 +66,16 @@ Sur le plan **pédagogique**, L'approche du temps par **l'espace et le mouvement
  
 ## Psyché
 **Psyché nous rassemble autant qu'elle nous dissocie.**  
+_Le Tohubohu de la vie nous éloigne et Psyché nous rassemble._   
+_Chez les plantes, la thermodynamique éparpille le pollen et les insectes les rassemblent. Les insectes font ici office de psyché._ 
 ```ruby
 Psyché offre Cohérence, PAS Vérité.
 ```
 La **sphère de Psyché** est L'inter-zone de l'ensemble des processus psycho-cognitifs d'un individu à un autre.  
   
-![EGO drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/b50e7f4a-1f63-4c6b-a55f-51d86198c29c)
+![psyché drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c84cf3ad-01eb-402c-b2e1-2789809949a8)
+
+
 
 ## Réduction conceptuelle
 _**On ne peut pas réduire quelque chose qui n'existe pas...**_
