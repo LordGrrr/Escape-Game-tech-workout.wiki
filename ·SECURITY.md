@@ -13,7 +13,7 @@ _**"La cuisine, ça ne se fait pas tout seul. Par-contre le jardinage c'est si t
 ### ⚠️ Only Humain can be the Security  ⚠️
 
 ```ruby
-Aimer Aimer = Aimer² ❤️ 
+Aimer x Aimer = Aimer² ❤️ 
 Détruire x Détruire = Protéger 🛡️ 
 ```
 **A ne JAMAIS mélanger**  
