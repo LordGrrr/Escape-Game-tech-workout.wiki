@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-06:31
+06:48
 mardi 10 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -60,6 +60,11 @@ B: J'ai raison et je n'ai pas tord.
 > Critique: "_Plus on en écoute, plus on en voie. Ou alors l'inverse._"  
 > **LordGrrr**
 
+### Doute, Angoisse et Imagination
+Le Doute concerne l'instant d'après et donc la projection vers _l'avant du tempo_. Il se prête à Conscience et permet de naviguer, de faire des choix.  
+L'Angoisse se projette vers la physiologie. Elle passe par la proprioception et va chercher l'information qui permet à l'instant de continuer à cheminer.  
+Imagination freine autant qu'elle raccorde ce que l'on est à ce qui est.
+ 
 # Nexus minimal
 ## Relationnel
 ![triangle_cercle drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/4cabbba5-5bb7-405a-aea2-a9ce8035e667)
