@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-06:48
+06:51
 mardi 10 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -52,19 +52,13 @@ B: J'ai raison et je n'ai pas tord.
 ### Mais je fais TOUJOURS ce que je fais.
 
 ##
-# 🌌 Nurea 📺
-[![couleur-nurea-logo](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/78889774-3efd-4242-a9b8-81600b267916)](https://nurea.tv/)
-  
-[NureaTv](https://www.youtube.com/@NUREATV) "_La chaine de l'imaginaire_"
-### 🌳 Une personne, un arbre. Deux personnes, une forêt.
-> Critique: "_Plus on en écoute, plus on en voie. Ou alors l'inverse._"  
-> **LordGrrr**
-
-### Doute, Angoisse et Imagination
+##
+# Doute, Angoisse et Imagination
 Le Doute concerne l'instant d'après et donc la projection vers _l'avant du tempo_. Il se prête à Conscience et permet de naviguer, de faire des choix.  
 L'Angoisse se projette vers la physiologie. Elle passe par la proprioception et va chercher l'information qui permet à l'instant de continuer à cheminer.  
 Imagination freine autant qu'elle raccorde ce que l'on est à ce qui est.
  
+
 # Nexus minimal
 ## Relationnel
 ![triangle_cercle drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/4cabbba5-5bb7-405a-aea2-a9ce8035e667)
@@ -76,6 +70,13 @@ Imagination freine autant qu'elle raccorde ce que l'on est à ce qui est.
 **"_Professeur Tournesol? Comment ça je n'ai pas de parasol_!"**
   
 **"_Les toboggans se roulent dans le vide d'un train chantant sans tutu alors qu'avant c'était plutôt en retard de demain d'être du jaune vers le cercle._"**
+# 🌌 Nurea 📺
+[![couleur-nurea-logo](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/78889774-3efd-4242-a9b8-81600b267916)](https://nurea.tv/)
+  
+[NureaTv](https://www.youtube.com/@NUREATV) "_La chaine de l'imaginaire_"
+### 🌳 Une personne, un arbre. Deux personnes, une forêt.
+> Critique: "_Plus on en écoute, plus on en voie. Ou alors l'inverse._"  
+> **LordGrrr**
 
 # 🐍 What The Duck
 ## Nom commun masculin et féminin
