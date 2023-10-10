@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-06:51
+06:55
 mardi 10 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -54,6 +54,7 @@ B: J'ai raison et je n'ai pas tord.
 ##
 ##
 # Doute, Angoisse et Imagination
+_**"Nous vivons le future de la seconde d'avant."**_  
 Le Doute concerne l'instant d'après et donc la projection vers _l'avant du tempo_. Il se prête à Conscience et permet de naviguer, de faire des choix.  
 L'Angoisse se projette vers la physiologie. Elle passe par la proprioception et va chercher l'information qui permet à l'instant de continuer à cheminer.  
 Imagination freine autant qu'elle raccorde ce que l'on est à ce qui est.
