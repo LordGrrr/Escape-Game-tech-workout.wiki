@@ -5,7 +5,7 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-05:58
+06:00
 mardi 10 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -56,11 +56,11 @@ Un programme basé sur la **réduction conceptuelle** de l'imagination grâce et
 _**"Un présent constant dans lequel il y a tous les mouvements."**_
   
 Que ce soit ici ou à l'autre bout de l'Univers, c'est un présent constant. Tout à lieu en même temps. Le présent constant n'est ni plus ni moins que l'Espace.
-  
+ 
+Pourtant quelque chose se déplace, à commencer par Soi-même.
+ 
 _**"Nous vivons le Future de la seconde d'avant."**_  
   
-Pourtant quelque chose se déplace, à commencer par Soi-même.
-
 > * **Pourquoi un Postulat?**
 > * En Conception, un Postulat sert de Référenciel, de point de départ à une construction plus en amont. En cas d'échec de cheminement, la construction est [Entropié](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#entropie-fr-concept) et l'on recommence depuis le Postulat.
   
