@@ -5,8 +5,8 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-13:55
-lundi 9 octobre 2023 (UTC+2)
+05:58
+mardi 10 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 ## Avant-Propos
@@ -56,6 +56,8 @@ Un programme basé sur la **réduction conceptuelle** de l'imagination grâce et
 _**"Un présent constant dans lequel il y a tous les mouvements."**_
   
 Que ce soit ici ou à l'autre bout de l'Univers, c'est un présent constant. Tout à lieu en même temps. Le présent constant n'est ni plus ni moins que l'Espace.
+  
+_**"Nous vivons le Future de la seconde d'avant."**_  
   
 Pourtant quelque chose se déplace, à commencer par Soi-même.
 
