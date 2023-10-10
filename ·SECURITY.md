@@ -5,6 +5,9 @@ Last update:
 lundi 9 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
+
+_**"La cuisine, cela ne se fait pas tout seul. Par-contre le jardinage c'est si tu as le temps."**_  
+  
 # 🚀 (22) War-head
 ## 🦋  (Aimer, Love) `x` (Détruire, Destroy)
 ### ⚠️ Only Humain can be the Security  ⚠️
