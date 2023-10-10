@@ -59,7 +59,7 @@ Que ce soit ici ou à l'autre bout de l'Univers, c'est un présent constant. Tou
  
 Pourtant quelque chose se déplace, à commencer par Soi-même.
  
-_**"Nous vivons le Future de la seconde d'avant."**_  
+_**"Nous vivons le future de la seconde d'avant."**_  
   
 > * **Pourquoi un Postulat?**
 > * En Conception, un Postulat sert de Référenciel, de point de départ à une construction plus en amont. En cas d'échec de cheminement, la construction est [Entropié](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#entropie-fr-concept) et l'on recommence depuis le Postulat.
