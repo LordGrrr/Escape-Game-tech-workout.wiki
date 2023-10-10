@@ -75,9 +75,11 @@ Psyché offre Cohérence, PAS Vérité.
 ```
 La **sphère de Psyché** est L'inter-zone de l'ensemble des processus psycho-cognitifs _(passant par Conscience(0))_ d'un individu(1) et d'un individu à un autre(0.5 * distance).  
   
+
 ![psyché drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c84cf3ad-01eb-402c-b2e1-2789809949a8)
-
-
+  
+_A chacun son tempo_  
+  
 
 ## Réduction conceptuelle
 _**On ne peut pas réduire quelque chose qui n'existe pas...**_
@@ -102,9 +104,7 @@ Elle combine à la fois physiologie et expérience du vécu.
 **Initiation au [domaine Scalaire](https://www.google.com/search?q=domaines+magn%C3%A9tique&tbm=isch&ved=2ahUKEwjl7s7r0Lr_AhVCpicCHUmaBzcQ2-cCegQIABAA&oq=domaines+magn%C3%A9tique&gs_lcp=CgNpbWcQAzIHCAAQGBCABDoFCAAQgARQmQxYmQxgxQ9oAHAAeACAATeIAWKSAQEymAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=S2-FZKWdBsLMnsEPybSeuAM&bih=792&biw=1346).** Agrégation des générations au sein de la cité.
   
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/b041100a-6835-4afe-9c61-dff912b174a7)
-
-###
-_A chacun son tempo_
+  
 ***
 
 
