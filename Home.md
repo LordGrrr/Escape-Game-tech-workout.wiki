@@ -5,7 +5,7 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-06:00
+06:01
 mardi 10 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -69,7 +69,7 @@ Sur le plan **pédagogique**, L'approche du temps par **l'espace et le mouvement
 ## Psyché
 **Psyché nous rassemble autant qu'elle nous dissocie.**  
 _Le Tohubohu de la vie nous éloigne et Psyché nous rassemble._   
-_Chez les plantes, la thermodynamique éparpille le pollen et les insectes les rassemblent. Les insectes font ici office de psyché._ 
+_Chez les plantes, la thermodynamique éparpille le pollen et les insectes le rassemble. Les insectes font ici office de psyché._ 
 ```ruby
 Psyché offre Cohérence, PAS Vérité.
 ```
