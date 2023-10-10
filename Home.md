@@ -5,7 +5,7 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-06:08
+06:09
 mardi 10 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -73,7 +73,7 @@ _Chez les plantes, la thermodynamique éparpille le pollen et les insectes le ra
 ```ruby
 Psyché offre Cohérence, PAS Vérité.
 ```
-La **sphère de Psyché** est L'inter-zone de l'ensemble des processus psycho-cognitifs _(passant par Conscience)_ d'un individu et d'un individu(1) à un autre(0.5 * distance).  
+La **sphère de Psyché** est L'inter-zone de l'ensemble des processus psycho-cognitifs _(passant par Conscience(0))_ d'un individu et d'un individu(1) à un autre(0.5 * distance).  
   
 ![psyché drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c84cf3ad-01eb-402c-b2e1-2789809949a8)
 
