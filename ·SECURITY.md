@@ -18,8 +18,8 @@ Détruire x Détruire = Protéger 🛡️
 ```
 **A ne JAMAIS mélanger**  
 ```ruby
-Aimer Détruire = 💀💀💀
-Détruire Aimer = ☠️☠️☠️ 
+Aimer x Détruire = 💀💀💀
+Détruire x Aimer = ☠️☠️☠️ 
 ```
 
 ##
