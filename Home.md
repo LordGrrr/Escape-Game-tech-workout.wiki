@@ -5,7 +5,7 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-06:15
+06:18
 mardi 10 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -64,7 +64,7 @@ _**"Nous vivons le future de la seconde d'avant."**_
 > * **Pourquoi un Postulat?**
 > * En Conception, un Postulat sert de Référenciel, de point de départ à une construction plus en amont. En cas d'échec de cheminement, la construction est [Entropié](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#entropie-fr-concept) et l'on recommence depuis le Postulat.
   
-Sur le plan **pédagogique**, L'approche du temps par **l'espace et le mouvement** est bien plus intuitif que de l'aborder par des règles **Culturelles devenues beaucoup trop scolaire**, car elle passe par la [**proprioception**](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#proprioception-fr-physiologique) et elle est donc de **Nature** bien plus [**Universelle**](https://www.google.com/search?q=universelle&oq=universelle&aqs=chrome..69i57j46i175i199i512j0i512l5j46i175i199i512j0i512l2.2461j1j4&sourceid=chrome&ie=UTF-8) à l'espèce Humaine. 
+Sur le plan **pédagogique**, l'approche du temps par **l'espace et le mouvement** est bien plus intuitif que de l'aborder par des règles **Culturelles devenues beaucoup trop scolaire**, car elle passe par la [**proprioception**](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#proprioception-fr-physiologique), par le corps dans l'espace et elle est donc de **Nature** bien plus [**Universelle**](https://www.google.com/search?q=universelle&oq=universelle&aqs=chrome..69i57j46i175i199i512j0i512l5j46i175i199i512j0i512l2.2461j1j4&sourceid=chrome&ie=UTF-8) à l'espèce Humaine. 
  
 ## Psyché
 **Psyché nous rassemble autant qu'elle nous dissocie.**  
