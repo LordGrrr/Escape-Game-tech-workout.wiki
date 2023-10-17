@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-07:47
+07:51
 mardi 17 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -111,7 +111,7 @@ Part de la **Famille** et se mélange dans **Ethos**.
 
 ## ♠️ Par Conscience (fil noir) ♣️  
 ### _Tu te dois d'être toujours pour le moment d'après._  
- 
+_Car nous vivons le Futur de la seconde d'avant._  
 ![Brainstem-and-Cerebellum-1_small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/bb3df426-7fb0-4b2f-b0ed-3989c3cf7723)  
   
 > _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, tout ce qui ne peut pas ce représenter en proprioception, qui ne peut être **Transversalisé Verbalement**, qui ne peut pas s'exprimé par l'individuel. Tout ce qui lui est indicible. Comme, par exemple, le mélange d'un instant avec une _senteur, un goût_...
