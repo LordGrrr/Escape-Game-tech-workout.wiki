@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-07:27
-samedi 7 octobre 2023 (UTC+2)
+07:47
+mardi 17 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 # The Wires
@@ -55,8 +55,12 @@ alias le 22 des premières fois .
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a72832ee-1eaf-415b-b267-1c07124ddc41)  
 
 ## 💞💟 Le fil Sentimental, le fil Rose 💟💞
-_Tout commence après la première peine de Coeur..._  
   
+Les émotions sont la chose qui restera toujours et pour chacun le plus dur à appréhender au fil des saisons.
+
+Les émotions sont de nature intemporelle et viennent à nous en fonction de l'instant sous forme de sensations...
+
+_Tout commence après la première peine de Coeur..._    
 Un **fil Conscient** entre un individu et un autre.  
 ### Entre deux _Amours_, un troisième éléments émerge:
 Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'Enfant...  
