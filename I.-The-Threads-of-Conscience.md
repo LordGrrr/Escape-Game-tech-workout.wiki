@@ -57,12 +57,14 @@ alias le 22 des premières fois .
 ## 💞💟 Le fil Sentimental, le fil Rose 💟💞
   
 Les émotions sont la chose qui restera toujours et pour chacun le plus dur à appréhender au fil des saisons.
+Les émotions sont de nature intemporelle et viennent à nous en fonction de l'instant sous forme de sensations...  
+Du fait, les émotions sont un langage en soit, un langage non-verbale.
 
-Les émotions sont de nature intemporelle et viennent à nous en fonction de l'instant sous forme de sensations...
-
-_Tout commence après la première peine de Coeur..._    
-Un **fil Conscient** entre un individu et un autre.  
 ### Entre deux _Amours_, un troisième éléments émerge:
+_Tout commence après la première peine de Coeur..._  
+
+    
+Un **fil Conscient** entre un individu et un autre.  
 Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'Enfant...  
 
 > Conscient de l'autre: _Qui a conscience de ce qu'il ou elle fait/partage à/avec autrui, où fait éprouver à autrui (s'oppose à inconscient) ._  
