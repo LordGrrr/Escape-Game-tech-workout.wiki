@@ -6,7 +6,7 @@ _Qu'il en soit de même dans la Cité._
 ```ruby
 Last update:
 06:20
-mardi 10 octobre 2023 (UTC+2)
+mercredi 25 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 ## Avant-Propos
@@ -54,7 +54,6 @@ Un programme basé sur la **réduction conceptuelle** de l'imagination grâce et
 
 ## Postulat Maître
 _**"Un présent constant dans lequel il y a tous les mouvements."**_
-  
 Que ce soit ici ou à l'autre bout de l'Univers, c'est un présent constant. Tout à lieu en même temps. Le présent constant n'est ni plus ni moins que l'Espace.
  
 Pourtant quelque chose se déplace, à commencer par Soi-même.
@@ -66,6 +65,11 @@ _**"Nous vivons le future de la seconde d'avant."**_
   
 Sur le plan **pédagogique**, l'approche du temps par **l'espace et le mouvement** est bien plus intuitif que de l'aborder par des règles **Culturelles devenues beaucoup trop scolaire** car elle passe par la [**proprioception**](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#proprioception-fr-physiologique), par le corps dans l'espace et elle est donc de **Nature** bien plus [**Universelle**](https://www.google.com/search?q=universelle&oq=universelle&aqs=chrome..69i57j46i175i199i512j0i512l5j46i175i199i512j0i512l2.2461j1j4&sourceid=chrome&ie=UTF-8) à notre espèce. 
  
+## Proportions et Échelles
+Navigation tool:
+```
+Macro ⇔ Micro ⇔ Nano
+```
 ## Psyché
 **Psyché nous rassemble autant qu'elle nous dissocie.**  
 _Le Tohubohu de la vie nous éloigne et Psyché nous rassemble._   
