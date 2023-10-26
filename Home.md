@@ -70,6 +70,7 @@ Navigation tool:
 ```
 Macro ⇔ Micro ⇔ Nano
 ```
+
 ## Psyché
 **Psyché nous rassemble autant qu'elle nous dissocie.**  
 _Le Tohubohu de la vie nous éloigne et Psyché nous rassemble._   
