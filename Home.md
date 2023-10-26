@@ -5,7 +5,7 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-05:51
+06:00
 jeudi 26 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -86,6 +86,7 @@ Conceptuellement, Psyché représente une interzone entre Conscience soi-même e
   
 _A chacun son tempo_  
   
+_(todo: Crawlers & Dampers)
 
 ## Réduction conceptuelle
 _**On ne peut pas réduire quelque chose qui n'existe pas...**_
@@ -157,6 +158,7 @@ Root
 ### Chronologie Uni-personnel  
 Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. La Séquence est une combinaison unique (**équivalemment d'une clef de cryptage en informatique**), servant à Psyché pour renvoyer l'information de la **Chrono-sphère** à Conscience, au sein de l'**Holo-sphère**, au sein de l'instant présent.  
 
+Un raisonnement par **déduction** implique que l'information soit déjà existante au Présent. Si l'information est dans le vécu, cela demande donc à Psyché de la dissocier de l'ensemble _agrégé_ et de la proposer à Conscience. Du fait, on peut formuler qu'il y a un travail de **discernement** entre Conscience et Psyché et comme cela passe par Conscience, cela à toujours lieu au Présent.
 ##
 ## _Par le cœur, agrégateur de saveur._
 # Organisation Pédagogique 
