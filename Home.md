@@ -82,6 +82,8 @@ La **sphère de Psyché** est L'inter-zone de l'ensemble des processus psycho-co
 
 ![psyché drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c84cf3ad-01eb-402c-b2e1-2789809949a8)
   
+Conceptuellement, Psyché représente une interzone entre Conscience soi-même et autre que soi-même. Psyché est _générique_ à une éspèce et au-delà alors que Conscience est _spécifique_ à un individu.  
+  
 _A chacun son tempo_  
   
 
