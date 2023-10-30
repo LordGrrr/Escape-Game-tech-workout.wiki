@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-06:55
-mardi 10 octobre 2023 (UTC+2)
+16:11
+lundi 30 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 
@@ -35,7 +35,7 @@ Individualité = Indivisible Dualité
 ```ruby
 ☠️☠️☠️
 Contre-exemple de type 🦨Laurent ALEXANDRE🦨
-Individualité = Ego-Shit
+Dualisme = Ego-Shit
 A: J'aime et je n'aime pas.
 B: J'ai raison et je n'ai pas tord.
 ☠️☠️☠️
