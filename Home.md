@@ -53,7 +53,7 @@ Un programme basé sur la **réduction conceptuelle** de l'imagination grâce et
 ###
 
 
-## Hypothèse, Proportions et Échelles
+## Hypothèse, Proportion et Échelle
 Navigation tool:
 ```
 Macro ⇔ Micro ⇔ Nano
