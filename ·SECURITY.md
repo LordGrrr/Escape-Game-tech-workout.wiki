@@ -46,10 +46,10 @@ B: J'ai raison et je n'ai pas tord.
 ## _Never lie to your self_
 **_Ne te mens Jamais à toi-même._**  
 
-### Je ne fais JAMAIS ce que je dis!
+***Je ne fais JAMAIS ce que je dis!***
 * Je peux dire ce que **j'ai fait**.
-* Je peux dire ce que **je vais faire**.
-### Mais je fais TOUJOURS ce que je fais.
+* Je peux dire ce que **je vais faire**.  
+***Mais je fais TOUJOURS ce que je fais.***
 
 ##
 ##
