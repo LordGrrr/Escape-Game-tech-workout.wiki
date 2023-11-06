@@ -34,8 +34,8 @@ Individualité = Indivisible Dualité
  ⚠️
 ```ruby
 ☠️☠️☠️
-Contre-exemple de type 🦨Laurent ALEXANDRE🦨
-Dualisme = Ego-Shit
+Contre-exemple
+Dualisme = Ego-Shit (towards someone else)
 A: J'aime et je n'aime pas.
 B: J'ai raison et je n'ai pas tord.
 ☠️☠️☠️
