@@ -170,8 +170,8 @@ Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. 
 Un raisonnement par **déduction** implique que l'information soit déjà existante au Présent. Si l'information est dans le vécu, cela demande donc à Psyché de la dissocier de l'ensemble _agrégé_ et de la proposer à Conscience. Du fait, on peut formuler qu'il y a un travail de **discernement** entre Conscience et Psyché et comme cela passe par Conscience, cela à toujours lieu au Présent.
 ##
 ## _Par le cœur, agrégateur de saveur._
-# Organisation Pédagogique 
 **Logique n'est pas méthode.**
+# Organisation Pédagogique 
 ### Un Présent Constant dans lequel il y a tout les mouvements
   
 * La première marche c'est la physique (chimie [cf. Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.), thermodynamique et [entropie](https://fr.wikipedia.org/wiki/Entropie)).
