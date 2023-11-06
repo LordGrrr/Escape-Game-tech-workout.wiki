@@ -5,7 +5,7 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-03:45
+11:24
 lundi 6 novembre 2023 (UTC+1)
 Heure (Paris)
 ```
@@ -171,6 +171,7 @@ Un raisonnement par **déduction** implique que l'information soit déjà exista
 ##
 ## _Par le cœur, agrégateur de saveur._
 # Organisation Pédagogique 
+**Logique n'est pas méthode.**
 ### Un Présent Constant dans lequel il y a tout les mouvements
   
 * La première marche c'est la physique (chimie [cf. Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.), thermodynamique et [entropie](https://fr.wikipedia.org/wiki/Entropie)).
