@@ -90,6 +90,6 @@ Synonymes: Condition, Position.
 
 ## Transitif et Auto-réflectif
 ### Transitif
-Cogitium de soi-même vers autre que soi-même (+0.5).
+Cogitium de soi-même vers autre que soi-même (+0.5 ou -0.5).
 ### Auto-réflectif
-Cogitium de soi-même à soi-même (+0).
+Cogitium de soi-même à soi-même (+1 et +0).
