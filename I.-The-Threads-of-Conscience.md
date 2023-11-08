@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-07:51
-mardi 17 octobre 2023 (UTC+2)
+10:03
+mercredi 8 novembre 2023 (UTC+1)
 Heure (Paris)
 ```
 # The Wires
@@ -155,7 +155,7 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 ## 🌊 Apprendre à Naviguer (33)
 Grandir dans le Réel implique _avoir une partition_ sur laquelle s'écrit l'histoire de notre développement. Par La notion de Chronologie, la richesse du vécu se tisse sur l'expérience individuelle.
 
-Se sont les **fils de Conscience.**  
+Se sont les [**fils de Conscience**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#the-wires).   
   
 Le Tempo l'emmène seul et à plusieurs. Conscience se doit d'évoluer avec un [_Continuum_](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)).
 
