@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-09:46
+09:52
 mercredi  8 novembre 2023 (UTC+1)
 Heure (Paris) 
 ```
@@ -39,5 +39,8 @@ Le rapport à autrui se devant de rester Naturelle est sans préjuger quant à t
 **Contexte**: Ensemble des circonstances décrites dans lesquelles se produit un fait.  
   
 Auto-réflectif ⇔ Transitif ⇒ Création, consolidation de tissu interne vers soi-même(zéro ou 1) où vers autrui(+0.5 ou -0.5).  
+  
+_Il est à noté que autrui n'est pas forcement une autre personne si l'on prend la peine de personnifier les concepts comme le faisait les philosophes de la Nature de la Grèce antique._
+ 
 ![Decagon drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/d9a7dc11-afac-4262-ac3e-77ad5cc95dbc)
 
