@@ -38,6 +38,6 @@ Le rapport à autrui se devant de rester Naturelle est sans préjuger quant à t
 ## Contexte avec soi-même et rien que soi-même
 **Contexte**: Ensemble des circonstances décrites dans lesquelles se produit un fait.  
   
-Auto-réflectif ⇔ Transitif ⇒ Création, consolidation de tissu interne vers soi-même(1) où vers autrui(0.5).  
+Auto-réflectif ⇔ Transitif ⇒ Création, consolidation de tissu interne vers soi-même(zéro ou 1) où vers autrui(0.5).  
 ![Decagon drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/d9a7dc11-afac-4262-ac3e-77ad5cc95dbc)
 
