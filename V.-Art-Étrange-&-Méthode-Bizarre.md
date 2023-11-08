@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-01:32
+09:43
 mercredi 8 novembre 2023 (UTC+1)
 Heure (Paris)
 ```
@@ -24,8 +24,9 @@ Du faite, elle ne se légifère pas, elle ne se défini pas, **elle se vit**.
 > Évidemment, dépasser 50~60ans elle rentre dans le champs de la transmission, à condition toutes fois d'avoir acquis de l'expérience dans un domaine clairement défini par soi-même.
 # La Méthode Bizarre
 Un ensemble de cuisine et de jardinage...  
-La Méthode Bizarre tant à vouloir développer l'art de **comprendre** par **la déduction** chez l'individu, en opposition à l'induction (Induire autrui vers soi-même).
-
+La Méthode Bizarre tant à vouloir développer l'art de **comprendre** par **la déduction** chez l'individu, en opposition à l'induction (Induire autrui vers soi-même).  
+  
+Méthode bizarre de LordGrrr: [La psycho-kinétique](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/VI.-La-Psycho%E2%80%90kin%C3%A9tique#la-psycho-kin%C3%A9tique)
 ## L'Art Étrange & la Méthodes Bizarre
 L'**Art Étrange** est, comme tout les Arts dans le souci du détail. Il est **féminin** autant que **générationnel**.
 Il s'accompagne inévitablement de son pendant masculin, la **Méthode Bizarre**. 
