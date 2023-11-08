@@ -118,7 +118,7 @@ En cherchant une chose après une autre, le joueur tisse un fils d'histoire dans
  Alors le jeu cesse et **le joueur devient Observateur**.
 
 ## 🐑 Le Mouton dans le Poulailler 🐣🐤🐔
-Le joueur (mâle) est face à une complexité interactive totalement automatisé (un groupe de femelle).
+Le joueur (mâle) est face à une complexité interactive totalement automatisé par rapport à lui(un groupe de femelle).
 Seul ses sens sont nourris (Gratification).
 
 Le meilleur Score appartient à ceux qui se rendent compte qu'ils n'ont rien à faire dans ce processus. Suivi par ceux qui se lassent le plus vite...
