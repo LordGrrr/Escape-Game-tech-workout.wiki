@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-20:20
-dimanchre 8 octobre 2023 (UTC+2)
+01:32
+mercredi 8 novembre 2023 (UTC+1)
 Heure (Paris)
 ```
 
@@ -89,6 +89,6 @@ Synonymes: Condition, Position.
 
 ## Transitif et Auto-réflectif
 ### Transitif
-Cogitium de soi-même vers autre que soi-même.
+Cogitium de soi-même vers autre que soi-même (+0.5).
 ### Auto-réflectif
-Cogitium de soi-même à soi-même.
+Cogitium de soi-même à soi-même (+0).
