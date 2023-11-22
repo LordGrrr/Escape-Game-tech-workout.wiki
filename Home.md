@@ -33,7 +33,7 @@ Teaser: [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Cu
   
 * [**Algorithmie:**](https://fr.wiktionary.org/wiki/algorithmie)
 > Domaine d'étude de la résolution de **problèmes** par la **mise en œuvre** de suites d’opérations élémentaires selon un **processus défini** aboutissant à une **solution**.  
-> Porté par **l'imagination,** l'algorithmie n'est pas de **l'algorithmique**. On peut en faire **sans informatique**. La résolution des problèmes n'étant pas forcément d'importance majeur, voir absurde **par amusement**.   
+> Porté par **l'imagination,** l'algorithmie n'est pas de **l'algorithmique**. On peut en faire **sans informatique**. La résolution des problèmes n'étant pas forcément d'importance majeur, elle peut-être absurde **par amusement**.   
 > Tout commence par se raconter une histoire en décrivant **un contexte**...
 
 * [**Ethnographie:**](https://www.google.com/search?q=Ethnographie&sxsrf=APwXEde8KuxxohgfM4wKBwxKMF3r9Azixw%3A1686970360427&ei=-B-NZPbeGainkdUP176h0Ak&ved=0ahUKEwj2utGopsn_AhWoU6QEHVdfCJoQ4dUDCBA&uact=5&oq=Ethnographie&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIICAAQgAQQsQMyBQguEIAEMgUIABCABDIFCC4QgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYKQFaABwAXgAgAFFiAFFkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp)
