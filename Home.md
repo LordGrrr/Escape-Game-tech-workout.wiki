@@ -5,7 +5,7 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-17:26
+17:37
 mercredi 22 novembre 2023 (UTC+1)
 Heure (Paris)
 ```
@@ -54,17 +54,6 @@ Aidons les à créés leur [**fil rouge**](https://github.com/LordGrrr/Escape-Ga
 Un programme basé sur la **réduction conceptuelle** de l'imagination grâce et par **l'Informatique**, faisant un parallèle entre génération, famille, collectif, culture, trouple, couple et individu au sein de la **Cité**. Ayant pour but de **fabriquer** la paix [**(PAX)**](https://fr.wikipedia.org/wiki/Pax_(mythologie)#:~:text=Pax%20(mot%20latin%20d%C3%A9signant%20la,paix%20dans%20la%20Rome%20antique.)) dans l'esprit des **nouvelles générations**.
   
 ###
-
-
-## Hypothèse, Proportion et Échelle
-Scalable navigation tools:
-```
-Macro ⇔ Micro ⇔ Nano
-```
-Une **Hypothèse** se réfléchie en fonction des **proportions** connues dans les diverse **échelles** de représentation déjà établies et/ou observées et tant à vouloir cerner les relations inconnues où indiscernables entre elles.  
-De là il devient possible d'établir un **Postulat** servant de point d'Origine à un nouveau raisonnement.  
-Si le développé de ce nouveau raisonnement par, comme qui dirait, en _"sucette"_, on retombe alors sur le postulat de départ et l'on peut réviser son hypothèse de travail qui lui était lié.  
-Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q=tautologie), on afine l'hypothèse jusqu'au point ou l'on peut aller vérifier dans le **Réel**, soit par l'expérimentation (science-physique), soit par le déplacement (navigation) en allant voir par soi-même ce qui existe déjà (le Réel) et ainsi élaborer **progressivement** une **théorie** reliée à son **hypothèse** qui elle-même repose sur son postulat de départ, son **postulat de base**.
 ## Postulat Maître
 _**"Un présent constant dans lequel il y a tous les mouvements."**_
 Que ce soit ici ou à l'autre bout de l'Univers, c'est un présent constant. Tout à lieu en même temps. Le présent constant n'est ni plus ni moins que l'Espace.
@@ -78,6 +67,17 @@ _**"Nous vivons le future de la seconde d'avant."**_
   
 Sur le plan **pédagogique**, l'approche du temps par **l'espace et le mouvement** est bien plus intuitif que de l'aborder par des règles **Culturelles devenues beaucoup trop scolaire** car elle passe par la [**proprioception**](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#proprioception-fr-physiologique), par le corps dans l'espace et elle est donc de **Nature** bien plus [**Universelle**](https://www.google.com/search?q=universelle&oq=universelle&aqs=chrome..69i57j46i175i199i512j0i512l5j46i175i199i512j0i512l2.2461j1j4&sourceid=chrome&ie=UTF-8) à notre espèce. 
  
+
+## Hypothèse, Proportion et Échelle
+Scalable navigation tools:
+```
+Macro ⇔ Micro ⇔ Nano
+```
+Une **Hypothèse** se réfléchie en fonction des **proportions** connues dans les diverse **échelles** de représentation déjà établies et/ou observées et tant à vouloir cerner les relations inconnues où indiscernables entre elles.  
+De là il devient possible d'établir un **Postulat** servant de point d'Origine à un nouveau raisonnement.  
+Si le développé de ce nouveau raisonnement par, comme qui dirait, en _"sucette"_, on retombe alors sur le postulat de départ et l'on peut réviser son hypothèse de travail qui lui était lié.  
+Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q=tautologie), on afine l'hypothèse jusqu'au point ou l'on peut aller vérifier dans le **Réel**, soit par l'expérimentation (science-physique), soit par le déplacement (navigation) en allant voir par soi-même ce qui existe déjà (le Réel) et ainsi élaborer **progressivement** une **théorie** reliée à son **hypothèse** qui elle-même repose sur son postulat de départ, son **postulat de base**.
+
 ## Concept de Psyché
 [Concept](https://www.google.com/search?q=concept)  
 **Psyché nous rassemble autant qu'elle nous dissocie.**  
