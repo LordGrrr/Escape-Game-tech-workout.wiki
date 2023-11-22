@@ -89,7 +89,7 @@ _Chez les plantes, la thermodynamique éparpille le pollen et les insectes le ra
 Psyché offre Cohérence, PAS Vérité.
 ```
   
-La **sphère de Psyché** est L'inter-zone de l'ensemble des processus psycho-cognitifs _(passant par Conscience(0))_ d'un individu(1) et d'un individu à un autre(0.5 * distance).  
+La **sphère de Psyché** est L'inter-zone de l'ensemble des processus psycho-cognitifs _(passant par Conscience(0))_ d'un individu(1) et d'un individu à un autre (0.5).  
   
 
 ![psyché drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c84cf3ad-01eb-402c-b2e1-2789809949a8)
