@@ -5,7 +5,7 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-17:18
+17:20
 mercredi 22 novembre 2023 (UTC+1)
 Heure (Paris)
 ```
@@ -37,7 +37,8 @@ Teaser: [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Cu
 > Tout commence par se raconter une histoire en décrivant **un contexte**...
 
 * [**Ethnographie:**](https://www.google.com/search?q=Ethnographie&sxsrf=APwXEde8KuxxohgfM4wKBwxKMF3r9Azixw%3A1686970360427&ei=-B-NZPbeGainkdUP176h0Ak&ved=0ahUKEwj2utGopsn_AhWoU6QEHVdfCJoQ4dUDCBA&uact=5&oq=Ethnographie&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIICAAQgAQQsQMyBQguEIAEMgUIABCABDIFCC4QgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYKQFaABwAXgAgAFFiAFFkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp)
-> Étude descriptive des activités d'un groupe humain déterminé (techniques matérielles, organisation sociale, croyances religieuses, mode de transmission des instruments de travail, d'exploitation du sol, structures de la parenté).
+> Étude descriptive des activités d'un groupe humain déterminé (techniques matérielles, organisation sociale, croyances religieuses, mode de transmission des instruments de travail, d'exploitation du sol, structures de la parenté).  
+> Cette étude implique **obligatoirement** une participation **active** avec la Culture et/où le groupe observé avant étude.
 
 
 ***
