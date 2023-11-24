@@ -5,7 +5,7 @@ Last update:
 vendredi 24 novembre (UTC+1)
 Heure (Paris)
 ```
-**L'intelligence** permet de ne pas se mettre dans des situations ou il faut être **malin** pour s'en sortir.
+**L'intelligence** permet de _ne pas_ se mettre dans des situations ou il faut être **malin** pour s'en sortir.
 ##
 _**"La cuisine, ça ne se fait pas tout seul. Par-contre le jardinage c'est si tu as le temps."**_  
   
