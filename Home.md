@@ -74,7 +74,6 @@ Scalable navigation tools:
 Substrates ⇔   Me  ⇔ Supras
                XOR
   Macro    ⇔ Micro ⇔  Nano
-
 ```
 Une **Hypothèse** se réfléchie en fonction des **proportions** connues dans les diverse **échelles** de représentation déjà établies et/ou observées et tant à vouloir cerner les relations inconnues où indiscernables entre elles.  
 De là il devient possible d'établir un **Postulat** servant de point d'Origine à un nouveau raisonnement.  
