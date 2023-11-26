@@ -5,8 +5,8 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-17:45
-mercredi 22 novembre 2023 (UTC+1)
+08:00
+dimanche 26 novembre 2023 (UTC+1)
 Heure (Paris)
 ```
 ## Avant-Propos
@@ -71,7 +71,10 @@ Sur le plan **pédagogique**, l'approche du temps par **l'espace et le mouvement
 ## Hypothèse, Proportion et Échelle
 Scalable navigation tools:
 ```
-Macro ⇔ Micro ⇔ Nano
+Substrates ⇔   Me  ⇔ Supras
+               XOR
+  Macro    ⇔ Micro ⇔  Nano
+
 ```
 Une **Hypothèse** se réfléchie en fonction des **proportions** connues dans les diverse **échelles** de représentation déjà établies et/ou observées et tant à vouloir cerner les relations inconnues où indiscernables entre elles.  
 De là il devient possible d'établir un **Postulat** servant de point d'Origine à un nouveau raisonnement.  
