@@ -6,7 +6,7 @@ samedi 16 décembre (UTC+1)
 Heure (Paris)
 ```
 ##
-Les **enfants voient les choses telles quelles sont. Pas d'où elles viennent et comme tous le mondes, ils doivent apprendre où elles vont.
+Les **enfants** voient les choses telles quelles sont. Pas d'où elles viennent et comme tous le mondes, ils doivent apprendre où elles vont.
 ##
 **L'intelligence** permet de _ne pas_ se mettre dans des situations ou il faut être **malin** pour s'en sortir.
 ```ruby
