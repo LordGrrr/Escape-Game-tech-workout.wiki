@@ -6,7 +6,7 @@ samedi 16 décembre (UTC+1)
 Heure (Paris)
 ```
 **L'intelligence** permet de _ne pas_ se mettre dans des situations ou il faut être **malin** pour s'en sortir.
-```
+```ruby
 Intelligence, en dehors du contexte.
 Ruse, dans la navigation.
 Malin, dans l'opportunisme.
