@@ -1,11 +1,18 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-04:17 2023 
-vendredi 24 novembre (UTC+1)
+02:22 2023 
+samedi 16 décembre (UTC+1)
 Heure (Paris)
 ```
 **L'intelligence** permet de _ne pas_ se mettre dans des situations ou il faut être **malin** pour s'en sortir.
+```
+Intelligence, en dehors du contexte.
+Ruse, dans la navigation.
+Malin, dans l'opportunisme.
+```
+##
+S'écouter amène à s'oublier. Tout le contraire de s'observer...
 ##
 _**"La cuisine, ça ne se fait pas tout seul. Par-contre le jardinage c'est si tu as le temps."**_  
   
