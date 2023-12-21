@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-07:02
+07:21
 jeudi 21 décembre 2023 (UTC+1)
 Heure (Paris)
 ```
@@ -58,9 +58,9 @@ alias le 22 des premières fois .
   
 _Les émotions sont la chose qui restera toujours et pour chacun le plus dur à appréhender au fil des saisons._
 
-Les émotions sont **la** structure porteuse de l'instant présent pour Conscience. Elles permettent aux sensations de vibrer...  
-Les émotions se situent dans le cerveau qui leurs offrent structures et rémanence alors que les sensations vont dans tout le corps et plus loin encore quand, par exemple, on regarde l'horizon marin où bien encore un ciel étoilée.
-.
+Les émotions sont **la** structure porteuse de l'instant présent pour Conscience. Elles permettent aux sensations de vibrer.  
+Les émotions se situent dans le cerveau qui leurs offrent structures et rémanence alors que les sensations vont dans tout le corps et plus loin encore quand, par exemple, on regarde l'horizon marin où bien encore un ciel étoilée. Que dire d'un être aimé...  
+
 ### Entre deux _Amours_, un troisième éléments émerge:
 _Tout commence après la première peine de Coeur..._  
 
