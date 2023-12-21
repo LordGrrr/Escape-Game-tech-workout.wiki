@@ -68,8 +68,8 @@ _Tout commence après la première peine de Coeur..._
 Un **fil Conscient** entre un individu et un autre.  
 Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'Enfant...  
 
-> Conscient de l'autre: _Qui a conscience de ce qu'il ou elle fait/partage à/avec autrui, où fait éprouver à autrui (s'oppose à inconscient) ._  
-> Dans tout les cas, autrui NE peut PAS dire où même choisir ce que ressent autrui.
+> Conscient de l'autre: _Qui prend en considération ce qu'il ou elle fait/partage à/avec autrui, où fait éprouver à autrui (s'oppose à inconscient) ._  
+
   
 ![Inter-zone drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/b36169b3-ef21-4221-8326-47997e02887a)
 ## ♥️ Par Conscience (fil rouge) ♦️
