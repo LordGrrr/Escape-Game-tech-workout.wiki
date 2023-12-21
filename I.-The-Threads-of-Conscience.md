@@ -59,7 +59,7 @@ alias le 22 des premières fois .
 _Les émotions sont la chose qui restera toujours et pour chacun le plus dur à appréhender au fil des saisons._
 
 Les émotions sont **la** structure porteuse de l'instant présent pour Conscience. Elles permettent aux sensations de vibrer.  
-Les émotions se situent dans le cerveau qui leurs offrent structures et rémanence alors que les sensations vont dans tout le corps et plus loin encore quand, par exemple, on regarde l'horizon marin où bien encore un ciel étoilée. Que dire d'un être aimé?   
+Les émotions se situent dans le cerveau qui leurs offrent structures et rémanence alors que les sensations vont dans tout le corps et plus loin encore quand, par exemple, on regarde l'horizon marin où bien encore un ciel étoilée. Que dire du regard d'un être aimé?   
 
 ### Entre deux _Amours_, un troisième éléments émerge:
 _Tout commence après la première peine de Coeur..._  
