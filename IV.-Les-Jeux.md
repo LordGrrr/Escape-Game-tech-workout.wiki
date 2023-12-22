@@ -26,7 +26,7 @@ Une relation structurelle (c.à.d. articulable) se note ⇒ et un relation par i
 >  ⇒  relation structurelle: Qui peut se démontrer à travers l'articulation du discours.  
 >  ↭ relation par inférence: Qui peut être associé par propriétés.
 
-A ↭ B représente une _interaction_ entre A et B et l'élément C une propriété contenue dans l'interaction AB.
+A ↭ B représente une _interaction_ entre A et B et l'élément C une propriété contenue dans l'interaction AB, sachant que A à lieu avant B.
 ``` ruby 
 ⇒ = Dire, relier, articuler
 ⇝ = Inférence, [-1; +1]
@@ -36,7 +36,7 @@ L'équation partant du réel étant A ↭ B ⇒ (0) ⇒ (1) ⇒ (2) ⇒ (3) ↭ 
 Démontrer que C ∈ (A ↭ B):
   
 A ⇒ B ≠ B ⇒ A
-Séquence:
+exemple de séquences:
   A ⇒ B: (0)⇝(1)⇝(2)⇒[3] [intuitif]
   A ⇒ B: (0)⇒(1)⇝(2)⇒[3] [association]
   A ⇒ B: (0)⇝(1)⇒(2)⇒[3]  [contextuel]
@@ -45,7 +45,7 @@ Séquence:
   B ⇒ A: (0)⇝(1)⇝(2)⇝[3] [Inference]
   B ⇒ A: (0)⇝(1)⇝(2)⇒[0] [Post-Binding]
   B ⇒ A: (0)⇝(1)⇒(2)⇒[0] [Vector]
-  B ⇒ A: (0)⇒(1)⇒(2)⇒[0] [Structure/didactique] 
+  
 ```
 
 ### 🔮 Le Hasard
