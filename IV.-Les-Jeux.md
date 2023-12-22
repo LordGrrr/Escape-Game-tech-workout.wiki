@@ -40,12 +40,12 @@ Séquence:
   A ⇒ B: (0)⇝(1)⇝(2)⇒[3] [intuitif]
   A ⇒ B: (0)⇒(1)⇝(2)⇒[3] [association]
   A ⇒ B: (0)⇝(1)⇒(2)⇒[3]  [contextuel]
-  A ⇒ B: (0)⇒(1)⇒(2)⇒[3] [didactique]
+  A ⇒ B: (0)⇒(1)⇒(2)⇒[3] [didactique/Structure]
 
   B ⇒ A: (0)⇝(1)⇝(2)⇝[3] [Inference]
   B ⇒ A: (0)⇝(1)⇝(2)⇒[0] [Post-Binding]
   B ⇒ A: (0)⇝(1)⇒(2)⇒[0] [Vector]
-  B ⇒ A: (0)⇒(1)⇒(2)⇒[0] [Structure] 
+  B ⇒ A: (0)⇒(1)⇒(2)⇒[0] [Structure/didactique] 
 ```
 
 ### 🔮 Le Hasard
