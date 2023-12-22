@@ -3,11 +3,14 @@
 Last update:
 10:03
 samedi 07 octobre 2023 (UTC+2)
-Heure (Paris)
+Heure (Paris) 
 ```
 
-_Les équipes sont segmentées par genre (Fille/Garçon) et classé par génération de 20 à 50 ans  
-La pédagogie, elle, se doit de rester accessible de 7 à 77 ans._
+_Les équipes sont segmentées par genre (Fille/Garçon) et classé par génération de 20 à 50 ans   
+La pédagogie, elle, se doit de rester accessible de 7 à 77 ans afin que l'un comprenne l'autre._
+
+
+L'ensemble des jeux se déroulent dans un contexte temporel possédant un "Starting-point" et une "Dead-Line".
 
 ## 🎁 Probabilités et Statistiques
 _Where to?_  
@@ -23,12 +26,13 @@ Une relation structurelle (c.à.d. articulable) se note ⇒ et un relation par i
 >  ⇒  relation structurelle: Qui peut se démontrer à travers l'articulation du discours.  
 >  ↭ relation par inférence: Qui peut être associé par propriétés.
 
+A ↭ B représente une _interaction_ entre A et B et l'élément C une propriété contenue dans l'interaction AB.
 ``` ruby 
 ⇒ = Dire, relier, articuler
 ⇝ = Inférence, [-1; +1]
 (n) étapes
 
-L'équation du réel étant A ↭ B ⇒ (0) ⇒ (1) ⇒ (2) ⇒ (3) ↭ C
+L'équation partant du réel étant A ↭ B ⇒ (0) ⇒ (1) ⇒ (2) ⇒ (3) ↭ C
 Démontrer que C ∈ (A ↭ B):
   
 A ⇒ B ≠ B ⇒ A
