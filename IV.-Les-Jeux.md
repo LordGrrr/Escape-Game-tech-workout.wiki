@@ -30,7 +30,7 @@ A ↭ B représente une _interaction_ entre A et B et l'élément C une proprié
 ``` ruby 
 ⇒ = Dire, relier, articuler
 ⇝ = Inférence, [-1; +1]
-(n) étapes
+(n) étapes de cheminement (itérations)
 
 L'équation partant du réel étant A ↭ B ⇒ (0) ⇒ (1) ⇒ (2) ⇒ (3) ↭ C
 Démontrer que C ∈ (A ↭ B):
