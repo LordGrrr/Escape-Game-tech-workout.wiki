@@ -72,6 +72,7 @@ Soit 16 canaux bi-directionnel au total:
 > La première choses que voit une espèce c'est elle même. Ensuite il y a ce qu'il y a autour.
 ## Nexus minimal
 ### Relationnel
-![triangle_cercle drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/242ff4a7-8f3d-4df2-881c-cff79db1f2cc)
+![triangle_cercle drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/242ff4a7-8f3d-4df2-881c-cff79db1f2cc)  
+https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures#nexus-minimal  
 [Weight Division (A.P.A.)](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#priority-process)  
 https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#nexus-digital-44
