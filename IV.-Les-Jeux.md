@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-13:42
-vendredi 22 Décembre 2023 (UTC+1)
+16:42
+vendredi 2février 2024 (UTC+1)
 Heure (Paris) 
 ```
 
@@ -58,6 +58,8 @@ Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouve
   
 **Les Probabilités** offre une **lecture** quand aux **données quantifiées** et tendent à vouloir anticiper certains phénomènes liés au Hasard et donc de ses trajectoires. Elles sont implicitement reliées à un Contexte et peuvent permettent d'établir des **Corrélations** d'un Contexte à un autre.
   
+### L'Aléatoire
+_To do_
 ## 🖥️ Le Deep-Learning
  Le **Deep-Learning** utilise un calcul matriciel pour échantillonner les données et un calcul de statistique pour orienter l'apprentissage: [Backpropagation algorithm](https://en.wikipedia.org/wiki/Backpropagation)
 
