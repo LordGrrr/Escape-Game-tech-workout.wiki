@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-16:47
+16:50
 vendredi 2février 2024 (UTC+1)
 Heure (Paris) 
 ```
@@ -11,7 +11,9 @@ La pédagogie, elle, se doit de rester accessible de 7 à 77 ans afin que l'un c
 
 
 L'ensemble des jeux se déroulent dans un contexte temporel possédant un "Starting-point" et une "Dead-Line".
-
+```
+Chaos opposé à Cohérence...
+```
 ## 🎁 Probabilités et Statistiques
 _Where to?_  
 **Les probabilités tendent vers un résultat _probable_ (A).**  
@@ -60,6 +62,7 @@ Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouve
   
 ### 🎲 L'Aléatoire
 _To do_
+
 ## 🖥️ Le Deep-Learning
  Le **Deep-Learning** utilise un calcul matriciel pour échantillonner les données et un calcul de statistique pour orienter l'apprentissage: [Backpropagation algorithm](https://en.wikipedia.org/wiki/Backpropagation)
 
