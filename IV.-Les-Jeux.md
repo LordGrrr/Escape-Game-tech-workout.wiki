@@ -67,7 +67,7 @@ exemple d'outils de démonstration (notations):
 ```
 
 ### 🔮 Le Hasard
-Dans tout _PlayGround_ dans lequel on engendre une multitudes de trajectoires, la notion de **déterminisme** disparait (gradient). La notion de **prédictibilité tend à se perdre**, si ce n'est qu'on le sait. Donc à défaut de savoir _Quand_ ou même _Comment_, on peut déterminer _Où_ et dans quelle proportion relativement à l'échantillionnage, les problèmes peuvent arrivés et _Où_, au contraire, les evenements sont fluides.
+Dans tout _PlayGround_ dans lequel on engendre une multitudes de trajectoires, la notion de **déterminisme** disparait (gradient). La notion de **prédictibilité tend à se perdre**, si ce n'est qu'on le sait. L'on peut donc déterminer _Où_ et dans quelle proportion relativement à l'échantillionnage, les problèmes peuvent arrivés et _Où_, au contraire, les evenements sont fluides.
 
 ### 📷 La mesure du Hasard 
 Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouvement, et qui dit _mouvement_ implique des trajectoires...
