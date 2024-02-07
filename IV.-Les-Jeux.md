@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-11:49
+11:52
 mercredi 7 février 2024 (UTC+1)
 Heure (Paris) 
 ```
@@ -46,8 +46,8 @@ Une relation structurelle (c.à.d. articulable) se note ⇒ et un relation par i
 
 A ↭ B représente une _interaction_ entre A et B et l'élément C une propriété contenue dans l'interaction AB, sachant que A à lieu avant B.
 ``` ruby 
-⇒ = Dire, relier, articuler
-⇝ = Inférence, [-1; +1]
+⇒ = Dire, relier, articuler, linking
+⇝ = Inférence, [-1; +1], associer, binding
 (n) étapes de cheminement (itérations)
 
 L'équation partant du réel étant A ↭ B ⇒ (0) ⇒ (1) ⇒ (2) ⇒ (3) ↭ C
