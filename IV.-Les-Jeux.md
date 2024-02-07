@@ -1,19 +1,34 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-16:50
-vendredi 2février 2024 (UTC+1)
+11:38
+mercredi 7 février 2024 (UTC+1)
 Heure (Paris) 
 ```
 
-_Les équipes sont segmentées par genre (Fille/Garçon) et classé par génération de 20 à 50 ans   
+_Les équipes sont segmentées par genre (Fille/Garçon) et classé par génération de 20 à 40 (+où- 5) ans.    
 La pédagogie, elle, se doit de rester accessible de 7 à 77 ans afin que l'un comprenne l'autre._
 
 
-L'ensemble des jeux se déroulent dans un contexte temporel possédant un "Starting-point" et une "Dead-Line".
-```
-Chaos opposé à Cohérence...
-```
+L'ensemble des jeux se déroulent dans un contexte temporel possédant un "Starting-point" où une "Dead-Line".
+
+## 💥 L'Imprédictible et L'Aléatoire 🎲
+> **Mémo**  
+> Toujours dans un présent constant.  
+> Observation et analyses.  
+``` ruby
+#Reading_mode
+
+Domaines/Champs:                       Hazard 
+                        ┌─────────────────┼────────────────┐
+Environnement = [Imprédictible(I) ⇒ [Cohérence(C) ⇒ [Aléatoires(A) ⇒ [Probabilités et Statistiques(PS)]]]]
+     │                 │                 │                 │                         │   
+     │            (Instantané)     (Organisation)    (Trajectoires)             (Analyses)
+     │                                   │                 └── Imprédictible(I)
+     └───────────────────────────── [Structures]                   └── Cohérence(C) (articulations)
+                                                                            └── Stabilité/Statistiques(SS) (affinage)
+```    
+
 ## 🎁 Probabilités et Statistiques
 _Where to?_  
 **Les probabilités tendent vers un résultat _probable_ (A).**  
@@ -38,7 +53,7 @@ L'équation partant du réel étant A ↭ B ⇒ (0) ⇒ (1) ⇒ (2) ⇒ (3) ↭ 
 Démontrer que C ∈ (A ↭ B):
   
 A ⇒ B ≠ B ⇒ A
-exemple de séquences:
+exemple de séquences (notations):
   A ⇒ B: (0)⇝(1)⇝(2)⇒[3] [intuitif]
   A ⇒ B: (0)⇒(1)⇝(2)⇒[3] [association]
   A ⇒ B: (0)⇝(1)⇒(2)⇒[3]  [contextuel]
@@ -60,8 +75,6 @@ Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouve
   
 **Les Probabilités** offre une **lecture** quand aux **données quantifiées** et tendent à vouloir anticiper certains phénomènes liés au Hasard et donc de ses trajectoires. Elles sont implicitement reliées à un Contexte et peuvent permettent d'établir des **Corrélations** d'un Contexte à un autre.
   
-### 🎲 L'Aléatoire
-_To do_
 
 ## 🖥️ Le Deep-Learning
  Le **Deep-Learning** utilise un calcul matriciel pour échantillonner les données et un calcul de statistique pour orienter l'apprentissage: [Backpropagation algorithm](https://en.wikipedia.org/wiki/Backpropagation)
