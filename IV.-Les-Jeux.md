@@ -1,16 +1,17 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-11:41
+11:49
 mercredi 7 février 2024 (UTC+1)
 Heure (Paris) 
 ```
 
-_Les équipes sont segmentées par genre (Fille/Garçon) et classé par génération de 20 à 40 (+où- 5) ans.    
-La pédagogie, elle, se doit de rester accessible de 7 à 77 ans afin que l'un comprenne l'autre._
-
-
-L'ensemble des jeux se déroulent dans un contexte temporel possédant un "Starting-point" où une "Dead-Line".
+**L'ensemble des jeux se déroulent dans un contexte possédant un "Starting-Point"(projection-spatial) XOR une "Dead-Line"(projection-temporelle).**
+```
+spatial XOR 0 = spatial 
+0 XOR temporelle = temporelle 
+spatial XOR temporelle = spatio-temporelle 
+```
 
 ## 💥 L'Imprédictible et L'Aléatoire 🎲
 > **Mémo**  
