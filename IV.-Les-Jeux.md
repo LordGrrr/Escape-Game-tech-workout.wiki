@@ -36,7 +36,7 @@ _Where to?_
 **Les statistiques exprime un ensemble de possibles déjà mesurés (B).**   
 
 ### _Velocity Reading_
-Le but étant de trouver une lecture dans le réel **(C)**. Une Lecture kinétiques qui réponde à l'espace en mouvement.
+Le but étant de trouver une lecture dans le réel **Cohérente(C)**. Une Lecture kinétiques qui corresponde à l'espace en mouvement.
 
  
 Pour **démontrer** un raisonnement, on part du résultat _(théorique)_ et l'on met en **relations** les éléments qui nous amènes à ce résultat.  
@@ -44,17 +44,17 @@ Une relation structurelle (c.à.d. articulable) se note ⇒ et un relation par i
 >  ⇒  relation structurelle: Qui peut se démontrer à travers l'articulation du discours (langage).  
 >  ↭ relation par inférence: Qui peut être associé par propriétés (taxonomie).
 
-A ↭ B représente une _interaction_ entre A et B et l'élément C une propriété contenue dans l'interaction AB, **sachant que A à lieu avant B**.
+A ↭ B représente une _interaction_ entre un élément A et un élément B. L'élément C un ensemble de propriétés contenues dans l'interaction A∩B, **sachant que A à lieu avant B**.
 ``` ruby 
 ⇒ = Dire, relier, articuler, linking
 ⇝ = Inférence, [-1; +1], associer, binding
 (n) étapes de cheminement (itérations)
 
-L'équation partant du réel étant A ↭ B ⇒ (0) ⇒ (1) ⇒ (2) ⇒ (3) ↭ C
+L'équation partant du réel étant A ↭ B ⇒ (0) ⇒ (1) ⇒ (2) ⇒ (3) ↭ C(Cohérence)
 Démontrer que C ∈ (A ↭ B):
   
 A ⇒ B ≠ B ⇒ A
-exemple de séquences (notations):
+exemple d'outils de démonstration (notations):
   A ⇒ B: (0)⇝(1)⇝(2)⇒[3] [intuitif]
   A ⇒ B: (0)⇒(1)⇝(2)⇒[3] [association]
   A ⇒ B: (0)⇝(1)⇒(2)⇒[3]  [contextuel]
