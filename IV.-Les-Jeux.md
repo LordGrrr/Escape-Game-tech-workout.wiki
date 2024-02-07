@@ -44,7 +44,7 @@ Une relation structurelle (c.à.d. articulable) se note ⇒ et un relation par i
 >  ⇒  relation structurelle: Qui peut se démontrer à travers l'articulation du discours (langage).  
 >  ↭ relation par inférence: Qui peut être associé par propriétés (taxonomie).
 
-A ↭ B représente une _interaction_ entre A et B et l'élément C une propriété contenue dans l'interaction AB, sachant que A à lieu avant B.
+A ↭ B représente une _interaction_ entre A et B et l'élément C une propriété contenue dans l'interaction AB, **sachant que A à lieu avant B**.
 ``` ruby 
 ⇒ = Dire, relier, articuler, linking
 ⇝ = Inférence, [-1; +1], associer, binding
