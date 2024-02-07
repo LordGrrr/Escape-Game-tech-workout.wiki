@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-11:38
+11:41
 mercredi 7 février 2024 (UTC+1)
 Heure (Paris) 
 ```
@@ -40,8 +40,8 @@ Le but étant de trouver une lecture dans le réel **(C)**. Une Lecture kinétiq
  
 Pour **démontrer** un raisonnement, on part du résultat _(théorique)_ et l'on met en **relations** les éléments qui nous amènes à ce résultat.  
 Une relation structurelle (c.à.d. articulable) se note ⇒ et un relation par inférence ↭.  
->  ⇒  relation structurelle: Qui peut se démontrer à travers l'articulation du discours.  
->  ↭ relation par inférence: Qui peut être associé par propriétés.
+>  ⇒  relation structurelle: Qui peut se démontrer à travers l'articulation du discours (langage).  
+>  ↭ relation par inférence: Qui peut être associé par propriétés (taxonomie).
 
 A ↭ B représente une _interaction_ entre A et B et l'élément C une propriété contenue dans l'interaction AB, sachant que A à lieu avant B.
 ``` ruby 
