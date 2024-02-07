@@ -6,7 +6,7 @@ mercredi 7 février 2024 (UTC+1)
 Heure (Paris) 
 ```
 
-**L'ensemble des jeux se déroulent dans un contexte possédant un "Starting-Point"(projection-spatial) XOR une "Dead-Line"(projection-temporelle).**
+**L'ensemble des jeux se déroulent dans un contexte possédant un "Starting-Point"(projection-spatiale) XOR une "Dead-Line"(projection-temporelle).**
 ```
 spatial XOR 0 = spatial 
 0 XOR temporelle = temporelle 
