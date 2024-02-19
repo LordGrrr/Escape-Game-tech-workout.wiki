@@ -79,7 +79,7 @@ Substrates ⇔   Me  ⇔ Supras
 Une **Hypothèse** se réfléchie en fonction des **proportions** connues dans les diverse **échelles** de représentation déjà établies et/ou observées et tant à vouloir cerner les relations inconnues où indiscernables entre elles.  
 De là il devient possible d'établir un **Postulat** servant de point d'Origine à un nouveau raisonnement.  
 Si le développé de ce nouveau raisonnement par, comme qui dirait, en _"sucette"_, on retombe alors sur le postulat de départ et l'on peut réviser son hypothèse de travail qui lui était lié.  
-Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q=tautologie), on afine l'hypothèse jusqu'au point ou l'on peut aller vérifier dans le **Réel**, soit par l'expérimentation (science-physique), soit par le déplacement (navigation) en allant voir par soi-même ce qui existe déjà (le Réel) et ainsi élaborer **progressivement** une **théorie** reliée à son **hypothèse** qui elle-même repose sur son postulat de départ, son **postulat de base**.
+Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q=tautologie), on affine l'hypothèse jusqu'au point ou l'on peut aller vérifier dans le **Réel**, soit par l'expérimentation (science-physique), soit par le déplacement (navigation) en allant voir par soi-même ce qui existe déjà (le Réel) et ainsi élaborer **progressivement** une **théorie** reliée à son **hypothèse** qui elle-même repose sur son postulat de départ, son **postulat de base**.
 
 ## Concept de Psyché
 > ### Ensemble conceptuel de tout ce qui est de Nature psychique.
@@ -98,7 +98,7 @@ La **sphère de Psyché** est L'inter-zone de l'ensemble des processus psycho-co
 
 ![psyché drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c84cf3ad-01eb-402c-b2e1-2789809949a8)
   
-Conceptuellement, Psyché représente une interzone entre Conscience soi-même et autre que soi-même. Psyché est _générique_ à une éspèce et au-delà alors que Conscience est _spécifique_ à un individu, à un context.  
+Conceptuellement, Psyché représente une interzone entre Conscience soi-même et autre que soi-même. Psyché est _générique_ à une éspèce et au-delà alors que Conscience est _spécifique_ à un individu, à un contexte.  
   
 _A chacun son tempo_  
   
@@ -172,7 +172,7 @@ Root
                 └─ Amortir
 ```
 ### Chronologie Uni-personnel  
-Par rémanence, un _fil **topologique**_ étant passé par Conscience se tisse. La Séquence est une combinaison unique (**équivalemment d'une clef de cryptage en informatique**), servant à Psyché pour renvoyer l'information de la **Chrono-sphère** à Conscience, au sein de l'**Holo-sphère**, au sein de l'instant présent.  
+Par rémanence, [un _fil **topologique**_ étant passé par Conscience se tisse](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#-par-conscience-fil-transparent-). La Séquence est une combinaison unique (**équivalemment d'une clef de cryptage en informatique**), servant à Psyché pour renvoyer l'information de la **Chrono-sphère** à Conscience, au sein de l'**Holo-sphère**, au sein de l'instant présent.  
 
 Un raisonnement par **déduction** implique que l'information soit déjà existante au Présent. Si l'information est dans le vécu, cela demande donc à Psyché de la dissocier de l'ensemble _agrégé_ et de la proposer à Conscience. Du fait, on peut formuler qu'il y a un travail de **discernement** entre Conscience et Psyché et comme cela passe par Conscience, cela à toujours lieu au Présent.
 ##
