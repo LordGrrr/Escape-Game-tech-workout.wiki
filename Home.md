@@ -82,6 +82,7 @@ Si le développé de ce nouveau raisonnement par, comme qui dirait, en _"sucette
 Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q=tautologie), on afine l'hypothèse jusqu'au point ou l'on peut aller vérifier dans le **Réel**, soit par l'expérimentation (science-physique), soit par le déplacement (navigation) en allant voir par soi-même ce qui existe déjà (le Réel) et ainsi élaborer **progressivement** une **théorie** reliée à son **hypothèse** qui elle-même repose sur son postulat de départ, son **postulat de base**.
 
 ## Concept de Psyché
+> ### Ensemble conceptuel de tout ce qui est de Nature psychique.
 [Concept](https://www.google.com/search?q=concept)  
 **Psyché nous rassemble autant qu'elle nous dissocie.**  
 _Le Tohubohu de la vie nous éloigne et Psyché nous rassemble._   
