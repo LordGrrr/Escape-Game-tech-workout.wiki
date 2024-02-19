@@ -165,7 +165,7 @@ De la même manière que Conscience peut suivre Sensation. Sensation peut suivre
 Dans le cadre de l'informatique, il convient de trouver un tronc commun entre la Nature et l'algorithmique.  
 Le temps donner et le temps pris donnent une orientation de la sensation bénéfique ou non que peuvent apporter les Technologies Digitales.
 
-## Un Psyché Digitale, un _Chronographe_
+## Une Psyché Digitale, un _Chronographe_
 ### [The App](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/·The-App)
 ##
 ### Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
