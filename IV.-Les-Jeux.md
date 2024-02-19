@@ -19,6 +19,7 @@ Du point de vue de de la Circulation, les temporalités émergent de l'espace en
 > ### Étymologie  #  
 > **Hazard**:  (1200) hasart ; De l'ancien français hasart , de l'espagnol _azar_, venant de l'arabe andalou الزهر , az-zahr (« dé, jeu de dés »), nommé d'après l'arabe زهر , zahr (« fleur ») car la face gagnante du dé portait une fleur. [(Google)](https://www.google.com/search?q=ahazard+etimologie)   
 > **Aléatoire**: Emprunté du latin _aleatorius_, « qui concerne le jeu de hasard », dérivé de alea (voir Aléa). Soumis au hasard, incertain. Un résultat aléatoire. [(Google)](https://www.google.com/search?q=al%C3%A9atoire+etimologie)  
+>  
 > _Special thanks to Arthur_ ;)
 
 ## 💥 L'Imprédictible et L'Aléatoire 🎲
