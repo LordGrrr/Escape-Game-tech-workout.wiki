@@ -29,7 +29,8 @@ Teaser: [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Cu
 
 
 * [**Pédagogie:**](https://www.google.com/search?sca_esv=555675386&q=t%C3%A9l%C3%A9tubbies&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjbi-bwndOAAxUxUaQEHWQPC9oQ0pQJegQIChAB&biw=1423&bih=855&dpr=1)
-> [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.
+> [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.  
+> Est l'ensemble des Méthodes visant à un individu de pouvoir s'auto-organiser par l'apprentissage de l'auto-apprentissage seul **ET** à plusieurs (cf. A. Korzybski _auto-réflexivité_).
   
 * [**Algorithmie:**](https://fr.wiktionary.org/wiki/algorithmie)
 > Domaine d'étude de la résolution de **problèmes** par la **mise en œuvre** de suites d’opérations élémentaires selon un **processus défini** aboutissant à une **solution**.  
@@ -65,7 +66,7 @@ _**"Nous vivons le future de la seconde d'avant."**_
 > * **Pourquoi un Postulat?**
 > * En Conception, un Postulat sert de Référenciel, de point de départ à une construction plus en amont. En cas d'échec de cheminement, la construction est [Entropié](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#entropie-fr-concept) et l'on recommence depuis le Postulat.
   
-Sur le plan **pédagogique**, l'approche du temps par **l'espace et le mouvement** est bien plus intuitif que de l'aborder par des règles **Culturelles devenues beaucoup trop scolaire** car elle passe par la [**proprioception**](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#proprioception-fr-physiologique), par le corps dans l'espace et elle est donc de **Nature** bien plus [**Universelle**](https://www.google.com/search?q=universelle&oq=universelle&aqs=chrome..69i57j46i175i199i512j0i512l5j46i175i199i512j0i512l2.2461j1j4&sourceid=chrome&ie=UTF-8) à notre espèce. 
+Sur le plan **pédagogique**, l'approche du temps par **l'espace et le mouvement** est bien plus intuitif que de l'aborder par des règles **Culturelles devenues beaucoup trop scolaire**. Les trajectoires passent par la [**proprioception**](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#proprioception-fr-physiologique), par le corps dans l'espace et elle est donc de **Nature** bien plus [**Universelle**](https://www.google.com/search?q=universelle&oq=universelle&aqs=chrome..69i57j46i175i199i512j0i512l5j46i175i199i512j0i512l2.2461j1j4&sourceid=chrome&ie=UTF-8) à notre espèce, et par extension aux mammifères 
  
 
 ## Hypothèse, Proportion et Échelle
