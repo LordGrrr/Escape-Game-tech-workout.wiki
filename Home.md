@@ -5,8 +5,8 @@ _Qu'il en soit de même dans la Cité._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-08:00
-dimanche 26 novembre 2023 (UTC+1)
+11:10
+lundi 19 février 2024 (UTC+1)
 Heure (Paris)
 ```
 ## Avant-Propos
@@ -85,7 +85,7 @@ Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q
 [Concept](https://www.google.com/search?q=concept)  
 **Psyché nous rassemble autant qu'elle nous dissocie.**  
 _Le Tohubohu de la vie nous éloigne et Psyché nous rassemble._   
-_Chez les plantes, la thermodynamique éparpille le pollen et les insectes le rassemble. Les insectes font ici office de psyché pour les fleurs._  
+_Chez les plantes, la thermodynamique éparpille le pollen et les insectes le rassemble. Les insectes font ici office de psyché pour les fleurs qui font office de phisiologie pour ???..._  
 
 **Postulat:**
 ```ruby
