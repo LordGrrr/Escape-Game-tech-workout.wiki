@@ -9,7 +9,7 @@ Heure (Paris)
 # DigiCraft
 ```
 Google Translate iterations loops
-Entry :fr Digital Inter-Zones Builder > Constructeur numérique inter-zones
+>> Digital Inter-Zones Builder        > Constructeur numérique inter-zones
 Constructeur numérique inter-zones    > Cross-Zone Digital Builder
 Cross-Zone Digital Builder            > Générateur numérique inter-zones  
 Inter-zone digital generator          > Générateur numérique inter-zones
