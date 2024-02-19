@@ -51,7 +51,7 @@ Le but étant de trouver une lecture dans le réel **Cohérente(C)**. Une Lectur
 Pour **démontrer** un raisonnement, on part du résultat _(théorique)_ et l'on met en **relations** les éléments qui nous amènes à ce résultat.  
 Une relation structurelle (c.à.d. articulable) se note ⇒ et un relation par inférence ↭.  
 >  ⇒  relation structurelle: Qui peut se démontrer à travers l'articulation du discours (langage).  
->  ↭ relation par inférence: Qui peut être associé par propriétés (taxonomie).
+>  ↭ relation par inférence: Qui peut être associé par propriétés liées au langage (taxonomie).
 
 A ↭ B représente une _interaction_ entre un élément A et un élément B. L'élément C un ensemble de propriétés contenues dans l'interaction A∩B, **sachant que A à lieu avant B**.
 ``` ruby 
