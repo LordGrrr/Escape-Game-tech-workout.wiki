@@ -6,7 +6,7 @@ lundi 19 février 2024 (UTC+1)
 Heure (Paris) 
 ```
 # La Circulation de l'Information.
-**L'ensemble des jeux se déroulent dans un contexte possédant un "Starting-Point"(projection-spatiale) XOR une "Dead-Line"(projection-temporelle).**
+**L'ensemble des jeux se déroulent dans un contexte possédant un "Starting-Point"(représentation-spatiale) XOR une "Dead-Line"(projection-temporelle).**
 ```
 0 XOR 0 = spatio-temporelle 
 spatial XOR 0 = spatial 
