@@ -24,7 +24,7 @@ Du point de vue de de la Circulation, les temporalités émergent de l'espace en
 ## 💥 L'Imprédictible et L'Aléatoire 🎲
 > **Mémo**  
 > Toujours dans un présent constant.  
-> Observation et analyses.  
+> Observations et analyses.  
 
 ``` ruby
 #Reading_mode
