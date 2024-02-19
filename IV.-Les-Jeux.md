@@ -1,22 +1,28 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-12:16
-mercredi 7 février 2024 (UTC+1)
+09:43
+lundi 19 février 2024 (UTC+1)
 Heure (Paris) 
 ```
 # La Circulation de l'Information.
 **L'ensemble des jeux se déroulent dans un contexte possédant un "Starting-Point"(projection-spatiale) XOR une "Dead-Line"(projection-temporelle).**
 ```
+0 XOR 0 = spatio-temporelle 
 spatial XOR 0 = spatial 
 0 XOR temporelle = temporelle 
 spatial XOR temporelle = spatio-temporelle 
 ```
+> **Étymologie**  
+> **Hazard**:  (1200) hasart ; De l'ancien français hasart , de l'espagnol _azar_, venant de l'arabe andalou الزهر , az-zahr (« dé, jeu de dés »), nommé d'après l'arabe زهر , zahr (« fleur ») car la face gagnante du dé portait une fleur. [(Google)](https://www.google.com/search?q=ahazard+etimologie)   
+> **Aléatoire**: Emprunté du latin _aleatorius_, « qui concerne le jeu de hasard », dérivé de alea (voir Aléa). Soumis au hasard, incertain. Un résultat aléatoire.  
+> _Special thanks to Arthur_ ;)
 
 ## 💥 L'Imprédictible et L'Aléatoire 🎲
 > **Mémo**  
 > Toujours dans un présent constant.  
 > Observation et analyses.  
+
 ``` ruby
 #Reading_mode
 
