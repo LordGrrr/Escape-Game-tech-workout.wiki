@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-10:52
+10:58
 lundi 19 février 2024 (UTC+1)
 Heure (Paris) 
 ```
@@ -77,7 +77,8 @@ exemple d'outils de démonstration (notations):
 
 ### 🔮 Le Hasard
 
-Dans tout _PlayGround_ dans lequel il y a une multitudes de trajectoires donc une multitudes de croisements, la notion de **déterminisme** disparait (gradient). La notion de **prédictibilité tend à se perdre**. L'on peut donc déterminer _Où_ et dans quelle proportion, relativement au Contexte, les problèmes peuvent arrivés et _Où_, au contraire, les évènements sont fluides.
+Dans tout _PlayGround_ dans lequel il y a une multitudes de trajectoires donc une multitudes de croisements, la notion de **déterminisme** disparait (gradient). La notion de **prédictibilité tend à se perdre**. L'on peut donc déterminer _Où_ et dans quelles proportions, relativement au Contexte, les tensions-structurelles peuvent arrivés et _Où_ les évènements sont plus ou moins fluides.  
+> ### Les notions de Quand-Comment ne pouvant se substituer à l'expérience du terrain.
 
 ### 📷 La mesure du Hasard 
 Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouvement, et qui dit _mouvement_ implique des trajectoires...
