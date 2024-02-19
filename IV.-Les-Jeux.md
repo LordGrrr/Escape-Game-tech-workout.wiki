@@ -62,7 +62,7 @@ A ↭ B représente une _interaction_ entre un élément A et un élément B. L'
 L'équation partant du réel étant A ↭ B ⇒ (0) ⇒ (1) ⇒ (2) ⇒ (3) ↭ C(Cohérence)
 Démontrer que C ∈ (A ↭ B):
   
-A ⇒ B ≠ B ⇒ A
+A ⇒ B ≠ B ⇒ A /* A ayant eu lieu avant B. */
 exemple d'outils de démonstration (notations):
   A ⇒ B: (0)⇝(1)⇝(2)⇒[3] [intuitif]
   A ⇒ B: (0)⇒(1)⇝(2)⇒[3] [association]
