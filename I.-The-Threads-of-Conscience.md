@@ -98,10 +98,6 @@ Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'En
 **Le fil Rouge est un fil Uni-personnel. Il est la barrière sanguine d'un individu face à un autre.**  
 **[[Security](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/·SECURITY#-red-wire-security)]**    
   
-
-
-
-
 ### [**"Il faut savoir raison garder"**](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
  
 [**Falloir**](https://fr.wiktionary.org/wiki/falloir#fr)    
@@ -147,19 +143,19 @@ Sensorielle ∩ Proprioception ⇝ Fil noir ∈ Psyché ⇝ Conscience.
 
 > Le **mdma**, quand à lui amplifie la rémanence sensorielle en diminuant l'activité cérébrale global, poussant la physiologie à sur-activer la région reptilienne, l'instantané. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant **(l'Expérience)**. Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement. Le regard **conscient**  devient ici fondamental. 
    
-
- 
-> Le système nerveux central peut être décomposé en 4 sous parties:  (⚠️ segmentation-taxonomique)
-> > Le cortex  
-> > le système limbique  
-> > le cerveau reptilien  
-> > la colonne vertébrale  
-> ### Sans ne jamais oublier que le système cérébro-spinal (cerveau + colonne vertébrale) est de nature endosquelette. C.à.d. dans le squelette.  
-> En suite viens le système nerveux secondaire et l'ensemble de la physiologie.
+> > ### ⚠️ segmentation-taxonomique  
+> > Le système nerveux central peut être décomposé en 4 sous parties:  
+> > > Le cortex (périphérie) 
+> > > le système limbique (mammifère)
+> > > le cerveau reptilien (ancestrale)
+> > > la colonne vertébrale (séculaire) 
+> > **Sans ne jamais oublier que le système cérébro-spinal (cerveau + colonne vertébrale) est de nature endosquelette. C.à.d. dans le squelette.**  
+> > En suite viens le système nerveux secondaire et l'ensemble de la physiologie.
 
 [**<Oneway-direction>**](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
  
-
+**Nous vivons une Réalité Causale où la légèreté de l'Intime devient un Bastion à Défendre coûte que coûte.  
+Une _Ebura Citadelo_ que rien ni personne ne peut entamer. (2023)**  
 
 *** 
 
