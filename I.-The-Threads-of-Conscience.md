@@ -145,11 +145,20 @@ Sensorielle ∩ Proprioception ⇝ Fil noir ∈ Psyché ⇝ Conscience.
 ```
 > **Warning:** L'**ecstasy** procure des itérations blanches (Invariant, absence de variation) au système nerveux. Cela empêche de _Time-Binder_ les émotions d'un avant à un après. **Les Femelles sont nettement désavantagées. Cela les amènent à accepter tout et n'importe quoi des Mâles, là même ou leur tissu sensorielle est nettement plus dense que chez le mâle.**  Et c'est sans parler du sous-développement du cortex qui ne se sculpte que par l'expérience de faire, d'agir et cela constamment dans l'instant présent. Dans la forge des émotions, tout passe par la physiologie. En régulant l'esprit par la chimie de synthèse, on ne fait qu'empêcher le développement d'un individu à vivre son genre humain. La _note est salée_ pour l'individu quelques décennies après avoir commencé la consommation de drogues (légale où non).
 
-> Le **mdma**, quand à lui amplifie la rémanence sensorielle. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant **(l'Expérience)**. Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement. Le regard **conscient**  devient ici fondamental. 
+> Le **mdma**, quand à lui amplifie la rémanence sensorielle en diminuant l'activité cérébrale global, poussant la physiologie à sur-activer la région reptilienne, l'instantané. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant **(l'Expérience)**. Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement. Le regard **conscient**  devient ici fondamental. 
+   
+
+ 
+> Le système nerveux central peut être décomposé en 4 sous parties:  (⚠️ segmentation-taxonomique)
+> > Le cortex  
+> > le système limbique  
+> > le cerveau reptilien  
+> > la colonne vertébrale  
+> ### Sans ne jamais oublier que le système cérébro-spinal (cerveau + colonne vertébrale) est de nature endosquelette. C.à.d. dans le squelette.  
+> En suite viens le système nerveux secondaire et l'ensemble de la physiologie.
 
 [**<Oneway-direction>**](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
-**Nous vivons une Réalité Causal où la légèreté de l'Intime devient un Bastion à Défendre coûte que coûte.  
-Une _Ebura Citadelo_ que rien ni personne ne peut entamer. (2023)**   
+ 
 
 
 *** 
