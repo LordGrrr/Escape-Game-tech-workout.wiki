@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-12:00
+12:26
 mercredi 21 février 2024 (UTC+1)
 Heure (Paris)
 ```
@@ -56,16 +56,30 @@ alias le 22 des premières fois .
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a72832ee-1eaf-415b-b267-1c07124ddc41)  
 
 ## 💞💟 Le fil Sentimental, le fil Rose 💟💞
-```ruby
+>### "La vie est dure, c'est pour cela que nous n'en avons qu'une." (Un poète)
+
+```php
 LIGHT ⇒ Spirit ⇒ Emotional ⇒ Sentimental ⇒ Sensational ⇒ physiologic ⇒ HEAVY
+
+La physiologie offre  une rémanence  à la sensation.
+Sensation  qui à travers le temps  s'étoffe  dans un
+fil sentimental ou  la genèse émotionnel prend corps
+en nous connectant à soi-même autant qu'à l'Univers,
+au Spirituel...
 ```
 
-```ruby
+```php
 LEGÉ ⇒ Spirituel ⇒ Emotionnel ⇒ Sentimental ⇒ Sensationnel ⇒ physiologique ⇒ LOURD 
+
+Physiology offers a persistence to the sensation.
+Sensation which over time expands into a
+sentimental thread where the emotional genesis takes shape
+by connecting to ourselves as much as to the Universe,
+to the Spiritual...
 ```
 _Les émotions sont la chose qui restera toujours et pour chacun le plus dur à appréhender au fil des saisons._
 
-Les émotions sont **la** structure porteuse de l'instant présent pour Conscience. Elles permettent aux sensations de vibrer.  
+Les émotions sont **la** structure porteuse de l'instant présent pour Conscience. Elles sont la fabrique de se que nous sommes, nous les humains. Elles permettent aux sensations de faire vibrer notre physiologie afin de superposer toujours et encore plus de combinaisons émotionnelles.
 Les émotions se situent dans le cerveau qui leurs offrent structures et rémanence alors que les sensations vont dans tout le corps et plus loin encore quand, par exemple, on regarde l'horizon marin où bien encore un ciel étoilée. Que dire du regard d'un être aimé?   
 
 ### Entre deux _Amours_, un troisième éléments émerge:
