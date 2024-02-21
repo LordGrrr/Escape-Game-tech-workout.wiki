@@ -56,7 +56,8 @@ alias le 22 des premières fois .
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a72832ee-1eaf-415b-b267-1c07124ddc41)  
 
 ## 💞💟 Le fil Sentimental, le fil Rose 💟💞
->### "La vie est dure, c'est pour cela que nous n'en avons qu'une." (Un poète)
+> ### "La vie est dure, c'est pour cela que nous n'en avons qu'une."  
+> _(Un poète)_
 
 ```php
 LIGHT ⇒ Spirit ⇒ Emotional ⇒ Sentimental ⇒ Sensational ⇒ physiologic ⇒ HEAVY
@@ -79,7 +80,7 @@ to the Spiritual...
 ```
 _Les émotions sont la chose qui restera toujours et pour chacun le plus dur à appréhender au fil des saisons._
 
-Les émotions sont **la** structure porteuse de l'instant présent pour Conscience. Elles sont la fabrique de se que nous sommes, nous les humains. Elles permettent aux sensations de faire vibrer notre physiologie afin de superposer toujours et encore plus de combinaisons émotionnelles.
+Les émotions sont **la** structure porteuse de l'instant présent pour Conscience. Elles sont la fabrique de ce que nous sommes, nous les humains. Elles permettent aux sensations de faire vibrer notre physiologie afin de superposer toujours et encore plus de combinaisons émotionnelles.
 Les émotions se situent dans le cerveau qui leurs offrent structures et rémanence alors que les sensations vont dans tout le corps et plus loin encore quand, par exemple, on regarde l'horizon marin où bien encore un ciel étoilée. Que dire du regard d'un être aimé?   
 
 ### Entre deux _Amours_, un troisième éléments émerge:
