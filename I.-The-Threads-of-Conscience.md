@@ -185,7 +185,7 @@ _"La première chose que voit une espèce c'est elle-même. Ensuite il y a ce qu
 ## 🌊 Apprendre à Naviguer (33)
 Grandir dans le Réel implique _avoir une partition_ sur laquelle s'écrit l'histoire de notre développement. Par La notion de Chronologie, la richesse du vécu se tisse sur l'expérience individuelle.
 
-Se sont les [**fils de Conscience**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#the-wires).   
+Se sont les [**fils de Conscience**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience).   
   
 Le Tempo l'emmène seul et à plusieurs. Conscience se doit d'évoluer avec un [_Continuum_](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)).
 
