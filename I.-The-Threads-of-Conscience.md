@@ -57,11 +57,11 @@ alias le 22 des premières fois .
 
 ## 💞💟 Le fil Sentimental, le fil Rose 💟💞
 ```ruby
-LIGHT > Spirit > Emotional > Sentimental > Sensational > physiologic > HEAVY
+LIGHT ⇒ Spirit ⇒ Emotional ⇒ Sentimental ⇒ Sensational ⇒ physiologic ⇒ HEAVY
 ```
 
 ```ruby
-LEGÉ > Spirituel > Emotionnel > Sentimental > Sensationnel > physiologique > LOURD 
+LEGÉ ⇒ Spirituel ⇒ Emotionnel ⇒ Sentimental ⇒ Sensationnel ⇒ physiologique ⇒ LOURD 
 ```
 _Les émotions sont la chose qui restera toujours et pour chacun le plus dur à appréhender au fil des saisons._
 
