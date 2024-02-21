@@ -1,19 +1,20 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-07:21
-jeudi 21 décembre 2023 (UTC+1)
+12:00
+mercredi 21 février 2024 (UTC+1)
 Heure (Paris)
 ```
-# The Wires
+# The Wires / Les Fils
 
 * [Fil Transparent](#-par-conscience-fil-transparent-)
+* [Fil Sentimental, ou rose](#-le-fil-sentimental-le-fil-rose-)  
 * [Fil Rouge](#%EF%B8%8F-par-conscience-fil-rouge-%EF%B8%8F)
 * [Fil Blanc](#-par-conscience-fil-blanc-)
 * [Fil Noir](#%EF%B8%8F-par-conscience-fil-noir-%EF%B8%8F)
-* [Fil Sentimental, ou rose](#-le-fil-sentimental-le-fil-rose-)  
 
-Les **fils** représentent chacun une temporalité.
+
+Les **fils** représentent chacun une temporalité qui se mélange à une autre.
 # ⌚ Tempo
 Entre deux choses il y a toujours une différence. C'est entre cette difference que consciense chemine et marque un temps, une "articulation" dans le tempo.  
 Une naviguation **Inter-logos**, intelligible par le cheminement, intelligente.
@@ -55,7 +56,13 @@ alias le 22 des premières fois .
 ![download](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a72832ee-1eaf-415b-b267-1c07124ddc41)  
 
 ## 💞💟 Le fil Sentimental, le fil Rose 💟💞
-  
+```ruby
+LIGHT > Spirit > Emotional > Sentimental > Sensational > physiologic > HEAVY
+```
+
+```ruby
+LEGÉ > Spirituel > Emotionnel > Sentimental > Sensationnel > physiologique > LOURD 
+```
 _Les émotions sont la chose qui restera toujours et pour chacun le plus dur à appréhender au fil des saisons._
 
 Les émotions sont **la** structure porteuse de l'instant présent pour Conscience. Elles permettent aux sensations de vibrer.  
