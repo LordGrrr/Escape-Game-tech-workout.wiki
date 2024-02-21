@@ -145,10 +145,10 @@ Sensorielle ∩ Proprioception ⇝ Fil noir ∈ Psyché ⇝ Conscience.
    
 > > ### ⚠️ segmentation-taxonomique  
 > > Le système nerveux central peut être décomposé en 4 sous parties:  
-> > > Le cortex (périphérie) 
-> > > le système limbique (mammifère)
-> > > le cerveau reptilien (ancestrale)
-> > > la colonne vertébrale (séculaire) 
+> > > Le cortex (périphérie)   
+> > > le système limbique (mammifère)  
+> > > le cerveau reptilien (ancestrale)  
+> > > la colonne vertébrale (séculaire)   
 > > **Sans ne jamais oublier que le système cérébro-spinal (cerveau + colonne vertébrale) est de nature endosquelette. C.à.d. dans le squelette.**  
 > > En suite viens le système nerveux secondaire et l'ensemble de la physiologie.
 
