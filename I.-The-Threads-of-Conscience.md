@@ -62,21 +62,21 @@ alias le 22 des premières fois .
 ```php
 LIGHT ⇒ Spirit ⇒ Emotional ⇒ Sentimental ⇒ Sensational ⇒ physiologic ⇒ HEAVY
 
-La physiologie offre  une rémanence  à la sensation.
-Sensation  qui à travers le temps  s'étoffe  dans un
-fil sentimental ou  la genèse émotionnel prend corps
-en nous connectant à soi-même autant qu'à l'Univers,
-au Spirituel...
-```
-
-```php
-LEGÉ ⇒ Spirituel ⇒ Emotionnel ⇒ Sentimental ⇒ Sensationnel ⇒ physiologique ⇒ LOURD 
-
 Physiology offers a persistence to the sensation.
 Sensation which over time expands into a
 sentimental thread where the emotional genesis takes shape
 by connecting to ourselves as much as to the Universe,
 to the Spiritual...
+```
+
+```php
+LEGÉ ⇒ Spirituel ⇒ Emotionnel ⇒ Sentimental ⇒ Sensationnel ⇒ physiologique ⇒ LOURD 
+
+La physiologie offre  une rémanence  à la sensation.
+Sensation  qui à travers le temps  s'étoffe  dans un
+fil sentimental ou  la genèse émotionnel prend corps
+en nous connectant à soi-même autant qu'à l'Univers,
+au Spirituel..
 ```
 _Les émotions sont la chose qui restera toujours et pour chacun le plus dur à appréhender au fil des saisons._
 
