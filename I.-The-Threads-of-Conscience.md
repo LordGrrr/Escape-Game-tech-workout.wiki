@@ -143,14 +143,14 @@ Sensorielle ∩ Proprioception ⇝ Fil noir ∈ Psyché ⇝ Conscience.
 
 > Le **mdma**, quand à lui amplifie la rémanence sensorielle en diminuant l'activité cérébrale global, poussant la physiologie à sur-activer la région reptilienne, l'instantané. Dans la nature, cette amplification se fait au fil des saisons et de la division cellulaire, ce qui implique un _outillage organique_ implicite se faisant **(l'Expérience)**. Autrement dit, augmenté artificiellement la rémanence **ne** permet **pas** de l'outillé implicitement. Le regard **conscient**  devient ici fondamental. 
    
-> > ### ⚠️ segmentation-taxonomique  
-> > Le système nerveux central peut être décomposé en 4 sous parties:  
-> > > Le cortex (périphérie)   
-> > > le système limbique (mammifère)  
-> > > le cerveau reptilien (ancestrale)  
-> > > la colonne vertébrale (séculaire)   
-> > **Sans ne jamais oublier que le système cérébro-spinal (cerveau + colonne vertébrale) est de nature endosquelette. C.à.d. dans le squelette.**  
-> > En suite viens le système nerveux secondaire et l'ensemble de la physiologie.
+> ### ⚠️ segmentation-taxonomique  
+> Le système nerveux central peut être décomposé en 4 sous parties:  
+> > Le cortex (périphérie)   
+> > le système limbique (mammifère)  
+> > le cerveau reptilien (ancestrale)  
+> > la colonne vertébrale (séculaire)   
+> **Sans ne jamais oublier que le système cérébro-spinal (cerveau + colonne vertébrale) est de nature endosquelette. C.à.d. dans le squelette.**  
+> En suite viens le système nerveux secondaire et l'ensemble de la physiologie.
 
 [**<Oneway-direction>**](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
  
