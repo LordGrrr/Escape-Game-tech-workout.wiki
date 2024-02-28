@@ -32,7 +32,7 @@ Détruire x Détruire = Protéger 🛡️
 Aimer x Détruire = 💀💀💀
 Détruire x Aimer = ☠️☠️☠️ 
 ```
-### 🟦 Cas de figure (pout les smurfs)
+### 🟦 Cas de figure (prout les smurfs)
 > **Essayez des combinaisons sémantiques de ces 3 paires:**  
 > 1. Interdire-interdire.  
 > 2. Aimer-aimer.
@@ -136,7 +136,7 @@ Rouge est engrammer dans Vert
 > Attention toutefois de ne pas faire en sorte qu'il réapparaisse dû à une erreur de jugement de votre part par la suite. En effet, vous ayant oublié, une curieuse sensation de _déjà vu_ pourrait le saisir et faire en sorte qu'il ne vous lâche plus jamais...
 
 ***
-## 🟦 Solutions possibles des _Cas de figure (pout les smurfs)_
+## 🟦 Solutions possibles des _Cas de figure (pour les smurfs)_
 **Combinaisons sémantiques:**  
 Interdit d'aimer & aimer interdire.  
 Interdit de détruire & détruire interdire.  
