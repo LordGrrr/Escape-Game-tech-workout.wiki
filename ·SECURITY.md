@@ -15,7 +15,7 @@ Ruse, dans la navigation.
 Malin, dans l'opportunisme.
 ```
 ##
-S'écouter amène à s'oublier. Tout le contraire de s'observer...
+**S'écouter amène à s'oublier. Tout le contraire de s'observer...**
 ##
 _**"La cuisine, ça ne se fait pas tout seul. Par-contre le jardinage c'est si tu as le temps."**_  
   
@@ -32,8 +32,14 @@ Détruire x Détruire = Protéger 🛡️
 Aimer x Détruire = 💀💀💀
 Détruire x Aimer = ☠️☠️☠️ 
 ```
+> ### 🟦 Cas de figure (pout les smurfs)
+> **Essayez des combinaisons sémantiques de ces 3 paires:**  
+> 1. Interdit d'interdire.  
+> 2. Aimer aimer.
+> 3. Détruire détruire.  
+[[solutions possibles](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7SECURITY/_edit#-solutions-possibles-des-cas-de-figure-pout-les-smurfs)]
+***
 
-##
 ### ☮ Affective SECURITY
 ```ruby
 Individualité = Indivisible Dualité
@@ -127,3 +133,9 @@ Rouge est engrammer dans Vert
 **Vous pouvez demander au Diable de vous oublier.**
   
 > Attention toutefois de ne pas faire en sorte qu'il réapparaisse dû à une erreur de jugement de votre part par la suite. En effet, vous ayant oublié, une curieuse sensation de _déjà vu_ pourrait le saisir et faire en sorte qu'il ne vous lâche plus jamais...
+
+***
+## 🟦 Solutions possibles des _Cas de figure (pout les smurfs)_
+**Combinaisons sémantiques:**  
+Interdit d'aimer & aimer interdire.  
+Interdit de détruire & détruire interdire.  
