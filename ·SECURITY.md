@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-15:08 2024 
+15:16 2024 
 samedi 28 février (UTC+1)
 Heure (Paris)
 ```
@@ -32,14 +32,7 @@ Détruire x Détruire = Protéger 🛡️
 Aimer x Détruire = 💀💀💀
 Détruire x Aimer = ☠️☠️☠️ 
 ```
-### 🟦 Cas de figure (prout les smurfs)
-> **Essayez des combinaisons sémantiques de ces 3 paires:**  
-> 1. Interdire-interdire.  
-> 2. Aimer-aimer.
-> 3. Détruire-détruire.  
-  
-[[solutions possibles](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7SECURITY#-solutions-possibles-des-cas-de-figure-pout-les-smurfs)]
-***
+
 
 ### ☮ Affective SECURITY
 ```ruby
@@ -58,8 +51,15 @@ A: J'aime et je n'aime pas.
 B: J'ai raison et je n'ai pas tord.
 ☠️☠️☠️
 ```
+### 🟦 Cas de figure (prout les smurfs)
+> **Essayez des combinaisons sémantiques de ces 3 paires:**  
+> 1. Interdire-interdire.  
+> 2. Aimer-aimer.
+> 3. Détruire-détruire.  
+  
+[[solutions possibles](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7SECURITY#-solutions-possibles-des-cas-de-figure-pout-les-smurfs)]
+***
 
-##
 # 🔴 Red-Wire Security:
 ## _Never lie to your self_
 **_Ne te mens Jamais à toi-même._**  
