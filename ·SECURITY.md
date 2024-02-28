@@ -32,11 +32,12 @@ Détruire x Détruire = Protéger 🛡️
 Aimer x Détruire = 💀💀💀
 Détruire x Aimer = ☠️☠️☠️ 
 ```
-> ### 🟦 Cas de figure (pout les smurfs)
+### 🟦 Cas de figure (pout les smurfs)
 > **Essayez des combinaisons sémantiques de ces 3 paires:**  
 > 1. Interdire-interdire.  
 > 2. Aimer-aimer.
 > 3. Détruire-détruire.  
+  
 [[solutions possibles](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7SECURITY/_edit#-solutions-possibles-des-cas-de-figure-pout-les-smurfs)]
 ***
 
