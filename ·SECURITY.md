@@ -38,7 +38,7 @@ Détruire x Aimer = ☠️☠️☠️
 > 2. Aimer-aimer.
 > 3. Détruire-détruire.  
   
-[[solutions possibles](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7SECURITY/_edit#-solutions-possibles-des-cas-de-figure-pout-les-smurfs)]
+[[solutions possibles](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7SECURITY#-solutions-possibles-des-cas-de-figure-pout-les-smurfs)]
 ***
 
 ### ☮ Affective SECURITY
