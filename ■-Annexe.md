@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-19:34
+20:54
 vendredi 03 mars 2024 (UTC+1)
 Heure (Paris)
 ```
@@ -12,6 +12,11 @@ Heure (Paris)
 **Maman**: "Toute histoire à un début..."  
   
 ![image](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/7ba9b052-638e-4d4b-94cf-3e296c535afe)
+
+> La fleur représentant **la phisiologie**.  
+> L'abeille, **la Psyché**.  
+
+***
 ***
 
 > * _"...une puce qui attend une bête à poil au bout de sa branche."_
