@@ -1,10 +1,19 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-17:49
-mardi 26 septembre 2023 (UTC+2)
+19:34
+vendredi 03 mars 2024 (UTC+1)
 Heure (Paris)
 ```
+
+
+## Dit Maman, comment fait-on les bébés?
+  
+**Maman**: "Toute histoire à un début..."  
+  
+![image](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/7ba9b052-638e-4d4b-94cf-3e296c535afe)
+***
+
 > * _"...une puce qui attend une bête à poil au bout de sa branche."_
 > * _"Il ne faut pas se demander qui contrôle les médias, les médias sont un système de contrôle."_
   
@@ -17,7 +26,8 @@ Heure (Paris)
 ##
 > * L'espèce Humaine est **la seule [espèce](https://fr.wiktionary.org/wiki/eucaryote#:~:text=Organisme%20vivant%20caract%C3%A9ris%C3%A9%20par%20le,les%20Plantes%20sont%20des%20eucaryotes.) terrestre** à avoir colonisé la [planète Terre](https://www.google.com/search?q=earth+from+moon&tbm=isch) grâce à sa capacité de s'adapter à tout les climats qu'offre notre Habitat Planétaire.
 > * Également, elle est **la seule au Monde** à cuire sa nourriture.
-> * Sans oublier que toutes les ethnies ont développé **langage** et **économie**.
+> * Sans oublier que toutes les ethnies ont développé **langage** et **économie**.  
+> * Et bien plus encore...  
   
 [Claude Levi-strauss](https://fr.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
   
@@ -104,3 +114,5 @@ Comme _langue de pute_ par exemple.
 * * Cas d'exclusion/bannissement: **Usurpation d'identité afin de forcer l'accès.**
 >_absence de savoir-vivre_ qui peut-être défini comme un déni de conscience d'autrui.
 ***
+
+
