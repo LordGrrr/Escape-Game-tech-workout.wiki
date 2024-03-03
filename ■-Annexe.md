@@ -2,7 +2,7 @@
 ```ruby
 Last update:
 06:08
-dimanche 03 mars 2024 (UTC+1)
+dimanche 3 mars 2024 (UTC+1)
 Heure (Paris)
 ```
 
