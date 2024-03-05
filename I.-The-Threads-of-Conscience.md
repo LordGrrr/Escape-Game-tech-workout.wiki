@@ -1,12 +1,30 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-05:10
+14:04
 mardi 5 mars 2024 (UTC+1)
 Heure (Paris)
 ```
-### Qu'est-ce que n'est pas Conscience
-**Conscience n'est pas une chose dont nous n'en avons rien à faire!**
+## Qu'est-ce que n'est pas Conscience
+### Conscience n'est pas une chose dont nous n'en avons rien à faire!  
+
+A force de vivre dans le jugement constant, l'on vit en dehors du réel autant que nous le réduisons.  
+Les causes ne sont que très rarement linéaire, hormis dans l'instantané.   
+
+* Aboutir à une compréhension cinétique (opposition à statique).  
+
+* Comprendre comment "naviguer" dans la biologie de l'esprit.  
+
+* protection: en dehors de l'identification.  
+              en dehors de la segmentation.  
+              en dehors du jugement.  
+**Protection des mamans, qui elles protègent les enfants.**  
+
+Nous nous réduisons à l'autre à travers des "doxas" sans valeur qui forment nos systèmes de penser, lorsque nous jugeons autrui. En réduisant l'autre par nos projections "poutrelles" (linéaires), nous ne faisons que nous réduire nous-même.
+Le phénomène de projection nous leurre lorsque nous nous arrêtons à sa résultante, sans prendre en compte le phénomène lui-même, qui n'est le fruit que de son propre développent.
+
+Hors-jugement.
+
 # (11) The Wires / Les Fils
 
 * [Fil Transparent](#-par-conscience-fil-transparent-)
