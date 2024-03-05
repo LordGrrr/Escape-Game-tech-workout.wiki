@@ -1,10 +1,12 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-05:53
-dimanche 3 mars 2024 (UTC+1)
+05:10
+mardi 5 mars 2024 (UTC+1)
 Heure (Paris)
 ```
+### Qu'est-ce que n'est pas Conscience
+**Conscience n'est pas une chose dont nous n'en avons rien à faire!**
 # (11) The Wires / Les Fils
 
 * [Fil Transparent](#-par-conscience-fil-transparent-)
