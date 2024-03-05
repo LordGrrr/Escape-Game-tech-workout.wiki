@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-14:23
+17:32
 mardi 5 mars 2024 (UTC+1)
 Heure (Paris)
 ```
@@ -31,7 +31,7 @@ Le phénomène de projection nous leurre lorsque nous nous arrêtons à sa résu
 _Proprioception (crédit: Paula GUASTELLA)_
 
 ***
-**to do: les orphelins**
+**to do: les orphelins**, Alias de futur chefs de Famille.
 ***
 # (11) The Wires / Les Fils
 
