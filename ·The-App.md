@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-09:24
-lundi 19 février 2024 (UTC+1)
+11:07
+mercredi 6 mars 2024 (UTC+1)
 Heure (Paris)
 ```
 **La technologie est là pour nous porter et non pour faire les choses à notre place.**   
