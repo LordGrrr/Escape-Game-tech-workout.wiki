@@ -70,7 +70,7 @@ L'utilisateur fait les premières associations combinatoires. Dès que l'A.P.A. 
 # Représentation et Visualisation
 
 ## Histoires, Historique et Contextes
-### CANVAS
+### Scalable CANVAS 
 [![Canvas drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/9fd6a14a-ebfc-4c7a-9d5a-3f5fc18272fb)](https://github.com/LordGrrr/Cube-Kicker/blob/main/README.md#canvas-diagram-iteration-one)
 
 
