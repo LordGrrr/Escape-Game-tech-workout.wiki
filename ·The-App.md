@@ -18,8 +18,8 @@ Input sequence: "Inter-Zones Builder"
 Google Translate iterations loops
 0: <0> Digital Inter-Zones Builder              >p> Constructeur numérique inter-zones
 1: <SWAP> Constructeur numérique inter-zones    >p> Cross-Zone Digital Builder
-2: <SWAP> Cross-Zone Digital Builder            >p><1> Générateur numérique inter-zones   
-3: <SWAP> Inter-zone digital generator          >p><2> Générateur numérique inter-zones
+2: <SWAP> Cross-Zone Digital Builder            >p><x> Générateur numérique inter-zones   
+3: <SWAP> Inter-zone digital generator          >p><x> Générateur numérique inter-zones
 ```
 ## Digital Inter-Zones Builder  
 ![Education diagram drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c06db50d-41d6-4d5d-997a-03e746e1e571)
