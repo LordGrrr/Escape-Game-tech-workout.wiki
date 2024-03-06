@@ -53,51 +53,53 @@ L'utilisateur découvre les interactions [**magnétisme et gravité**](https://g
 
 L'utilisateur fait les premières associations combinatoires. Dès que l'A.P.A. à compris, il continue tout seul.
 
-
 ## Interface digitale mémoire, cheminement et navigation du protagoniste
 
 ![Inter-zone drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/0401c3ef-9634-4868-8d37-28bfc5992e7a)
 
 # Représentation et Visualisation
+## Scalable CANVAS 
+> From Physics, Towards A.P.A.  
+> **Conditionnelle d'Aristote; Ne bouge que si cela est décidable.**    
+  
+[![Canvas drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/9fd6a14a-ebfc-4c7a-9d5a-3f5fc18272fb)](https://github.com/LordGrrr/Cube-Kicker/blob/main/README.md#canvas-diagram-iteration-one)  
 
-### Input Selector
+
+
+## Input Selector
 ```
 [] => 4 elts (CANVAS)
 {} => 5 elts (MODE differential or sequential)
 
-Main (differential):
+************************************************
+Main Drive (differential):
  [·   ·  ↓   ·]       shift minus
 {-2; -1; 0; +1; +2}
      [·  ↑   ·   ·]   shift plus
 
+************************************************
 Differential ↔ Sequential:
-Shift minus subs:          │Shift plus subs: 
-#1                         │#1
-{-2; -1;  0; +1; +2}       │{-2; -1;  0; +1; +2} 
- [↕   ·   ·   ·]           │     [↕   ·   ·   ·]
-{ 0; +1; +2; +3; +4}       │{ 0; +1; +2; +3; +4} 
- [↕   ·   ·   ·]           │     [↕   ·   ·   ·]
-#2                         │#2
-{-2; -1;  0; +1; +2}       │{-2; -1;  0; +1; +2}
- [·   ↕   ·   ·]           │     [·   ↕   ·   ·]  
-{ 0; +1; +2; +3; +4}       │{ 0; +1; +2; +3; +4} 
- [·   ↕   ·   ·]           │     [·   ↕   ·   ·]
-#3                         │#3
-{-2; -1;  0; +1; +2}       │{-2; -1;  0; +1; +2}
- [·   ·   ↕   ·]           │     [·   ·   ↕   ·]
-{ 0; +1; +2; +3; +4}       │{ 0; +1; +2; +3; +4}
- [·   ·   ↕   ·]           │     [·   ·   ↕   ·]
-#4                         │#4
-{-2; -1;  0; +1; +2}       │{-2; -1;  0; +1; +2}
- [·   ·   ·   ↕]           │     [·   ·   ·   ↕]
-{ 0; +1; +2; +3; +4}       │{ 0; +1; +2; +3; +4}
- [·   ·   ·   ↕]           │     [·   ·   ·   ↕]
+Shift minus subs:          │ Shift plus subs: 
+#1                         │ #1
+{-2; -1;  0; +1; +2}       │ {-2; -1;  0; +1; +2} 
+ [↕   ·   ·   ·]           │      [↕   ·   ·   ·]
+{ 0; +1; +2; +3; +4}       │ { 0; +1; +2; +3; +4} 
+ [↕   ·   ·   ·]           │      [↕   ·   ·   ·]
+#2                         │ #2
+{-2; -1;  0; +1; +2}       │ {-2; -1;  0; +1; +2}
+ [·   ↕   ·   ·]           │      [·   ↕   ·   ·]  
+{ 0; +1; +2; +3; +4}       │ { 0; +1; +2; +3; +4} 
+ [·   ↕   ·   ·]           │      [·   ↕   ·   ·]
+#3                         │ #3
+{-2; -1;  0; +1; +2}       │ {-2; -1;  0; +1; +2}
+ [·   ·   ↕   ·]           │      [·   ·   ↕   ·]
+{ 0; +1; +2; +3; +4}       │ { 0; +1; +2; +3; +4}
+ [·   ·   ↕   ·]           │      [·   ·   ↕   ·]
+#4                         │ #4
+{-2; -1;  0; +1; +2}       │ {-2; -1;  0; +1; +2}
+ [·   ·   ·   ↕]           │      [·   ·   ·   ↕]
+{ 0; +1; +2; +3; +4}       │ { 0; +1; +2; +3; +4}
+ [·   ·   ·   ↕]           │      [·   ·   ·   ↕]
 ```
-### Scalable CANVAS 
-> Towards A.P.A.  
-  
-[![Canvas drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/9fd6a14a-ebfc-4c7a-9d5a-3f5fc18272fb)](https://github.com/LordGrrr/Cube-Kicker/blob/main/README.md#canvas-diagram-iteration-one)  
-
-> **Conditionnelle d'Aristote; Ne bouge que si cela est décidable.**  
 
 ## Contextes, Histoires et Historique 
