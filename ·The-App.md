@@ -75,7 +75,8 @@ L'utilisateur fait les premières associations combinatoires. Dès que l'A.P.A. 
 [![Canvas drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/9fd6a14a-ebfc-4c7a-9d5a-3f5fc18272fb)](https://github.com/LordGrrr/Cube-Kicker/blob/main/README.md#canvas-diagram-iteration-one)  
 
 > -1, you can know where it comes from.  
-> +1, you can look where it goes.
+> +1, you can look where it goes.  
+> **Conditionnelle d'Aristote; Ne bouge que si cela est décidable.**  
 
 _"Yes we can, but only together."_
 
