@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-11:07
+11:13
 mercredi 6 mars 2024 (UTC+1)
 Heure (Paris)
 ```
@@ -9,10 +9,12 @@ Heure (Paris)
 Cette application à pour but d'aider à l'auto-organisation de tout-type-de-collectif à travers une _représentation_-réseau de type Nexus. 
 # DigiCraft
 ```ruby
-n:  Iteration step.
+n:  Iteration step. 
 <n> Internal steps.
 >p> External process (step).
 
+Input sequence: "Inter-Zones Builder"
+  
 Google Translate iterations loops
 0: <0> Digital Inter-Zones Builder              >p> Constructeur numérique inter-zones
 1: <SWAP> Constructeur numérique inter-zones    >p> Cross-Zone Digital Builder
@@ -36,9 +38,6 @@ La Cosmogonie repose sur le Cosmos, _un espace vierge riche de milliards d'étoi
 
 ## Génèse d'une unité Nexus
 ![EGO75% drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/f647e9fa-31c5-427d-957f-b2c3eed3d40b)
-
-
-
 
 ## Fonction Modélisation de Concept
 La modélisation de Concept Cosmogonique est le point de départ de l'application.
@@ -71,6 +70,8 @@ L'utilisateur fait les premières associations combinatoires. Dès que l'A.P.A. 
 
 ## Histoires, Historique et Contextes
 ### Scalable CANVAS 
+> Towards A.P.A.  
+  
 [![Canvas drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/9fd6a14a-ebfc-4c7a-9d5a-3f5fc18272fb)](https://github.com/LordGrrr/Cube-Kicker/blob/main/README.md#canvas-diagram-iteration-one)
 
 
