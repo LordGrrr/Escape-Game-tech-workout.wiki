@@ -27,7 +27,7 @@ Le phénomène de projection nous leurre lorsque nous nous arrêtons à sa résu
 
 **Hors-jugement.**  
   
-![Open skies drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/74598352-d430-4986-a1ca-b4ecfa9a4891)
+![Open skies drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/74598352-d430-4986-a1ca-b4ecfa9a4891)   
 _Proprioception (crédit: Paula GUASTELLA)_
 
 ***
