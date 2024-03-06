@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-13:16
+13:19
 mercredi 6 mars 2024 (UTC+1)
 Heure (Paris)
 ```
@@ -21,7 +21,7 @@ Google Translate iteration loops
 2: <SWAP> Cross-Zone Digital Builder            >p> <OUT> Générateur numérique inter-zones <x> 
 3: <SWAP> Inter-zone digital generator          >p> <OUT> Générateur numérique inter-zones <x>
 ```
-## Digital Inter-Zones Builder  
+## Inter-zone Digital Generator  
 ![Education diagram drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c06db50d-41d6-4d5d-997a-03e746e1e571)
 ```
 (Education ⇔ (Pedagogy ⇔ (Playground ⇔ (Pedagogy ⇔ Resultant ⇔ (Authoring, Playing)))))
