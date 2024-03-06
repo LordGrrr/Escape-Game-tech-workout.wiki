@@ -68,8 +68,8 @@ L'utilisateur fait les premières associations combinatoires. Dès que l'A.P.A. 
 
 ## Input Selector
 ```
-[] => 4 elts (CANVAS)
-{} => 5 elts (MODE differential or sequential)
+[] => 4 elts (CANVAS)                           /* 4! = 24 */ 
+{} => 5 elts (MODE differential or sequential)  /* 5! = 120 */
 
 ************************************************
 Main Drive (differential):
@@ -78,8 +78,8 @@ Main Drive (differential):
      [·  ↑   ·   ·]   shift plus
 
 ************************************************
-Differential ↔ Sequential:
-Shift minus subs:          │ Shift plus subs: 
+Subs: Differential ↔ Sequential:
+Shift minus:               │ Shift plus: 
 #1                         │ #1
 {-2; -1;  0; +1; +2}       │ {-2; -1;  0; +1; +2} 
  [↕   ·   ·   ·]           │      [↕   ·   ·   ·]
