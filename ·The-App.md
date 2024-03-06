@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-13:15
+13:16
 mercredi 6 mars 2024 (UTC+1)
 Heure (Paris)
 ```
@@ -16,7 +16,7 @@ n:  Iteration step.
 Input sequence: "Inter-Zones Builder"
   
 Google Translate iteration loops
-0: <0> Digital Inter-Zones Builder              >p> Constructeur numérique inter-zones
+0: <IN> Digital Inter-Zones Builder              >p> Constructeur numérique inter-zones
 1: <SWAP> Constructeur numérique inter-zones    >p> Cross-Zone Digital Builder
 2: <SWAP> Cross-Zone Digital Builder            >p> Générateur numérique inter-zones <x> 
 3: <SWAP> Inter-zone digital generator          >p> Générateur numérique inter-zones <x>
