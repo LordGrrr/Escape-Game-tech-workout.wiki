@@ -70,6 +70,9 @@ L'utilisateur fait les premières associations combinatoires. Dès que l'A.P.A. 
 ```
 [] => 4 elts (CANVAS)                           /* 4! = 24 */ 
 {} => 5 elts (MODE differential or sequential)  /* 5! = 120 */
+↓ Cursor (Manuel)
+↕ Offset (Semi-Manuel)
+· Automatic
 
 ************************************************
 Main Drive (differential):
