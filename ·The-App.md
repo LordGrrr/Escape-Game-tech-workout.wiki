@@ -15,7 +15,7 @@ n:  Iteration step.
 
 Input sequence: "Inter-Zones Builder"
   
-Google Translate iterations loops
+Google Translate iteration loops
 0: <0> Digital Inter-Zones Builder              >p> Constructeur numérique inter-zones
 1: <SWAP> Constructeur numérique inter-zones    >p> Cross-Zone Digital Builder
 2: <SWAP> Cross-Zone Digital Builder            >p> Générateur numérique inter-zones <x> 
