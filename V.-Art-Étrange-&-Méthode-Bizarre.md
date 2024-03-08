@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-09:43
-mercredi 8 novembre 2023 (UTC+1)
+09:13
+vendredi 08 mars 2024 (UTC+1)
 Heure (Paris)
 ```
 
@@ -93,3 +93,7 @@ Synonymes: Condition, Position.
 Cogitium de soi-même vers autre que soi-même (+0.5 ou -0.5).
 ### Auto-réflectif
 Cogitium de soi-même à soi-même (+1 et +0).
+
+# COM
+## in Sync
+![COMinSync drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/5ba734b3-75c5-4a1e-92f6-2296b581af4d)
