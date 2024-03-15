@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-09:30
-mercredi 6 mars 2024 (UTC+1)
+13:11
+vendredi 15 mars 2024 (UTC+1)
 Heure (Paris)
 ```
 ## Qu'est-ce que n'est pas Conscience
@@ -221,6 +221,17 @@ De la même manière que Conscience peut suivre Sensation. Sensation peut suivre
 
 Dans le cadre de l'informatique, il convient de trouver un tronc commun entre la Nature et l'algorithmique.  
 Le temps donner et le temps pris donnent une orientation de la sensation bénéfique ou non que peuvent apporter les Technologies Digitales.
+
+```ruby
+Progression(21), Navigation(22) et Analyses(12)
+
+#0: Contexte(22)
+#1: Apprendre à naviguer pour Comprendre (21)
+#2: et ensuite, prendre le recul pour se rendre compte (12)
+#3: afin d'Intégrer, alias la résultante (21)
+#3bis: retour au Contexte(22)
+```
+![01PG](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/4cf8e53c-ac8b-4a8f-9f18-39c3162e9ef0)
 
 ## Une Psyché Digitale, un _Chronographe_
 ### [The App](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/·The-App)
