@@ -33,7 +33,7 @@ _Human Proprioception (crédit: Paula GUASTELLA & Laurent BEYSSON)_
 ***
 **to do: les orphelins**, Alias de futur chefs de Famille.
 ***
-# (11) The Wires / Les Fils
+# (10) The Wires / Les Fils
 
 * [Fil Transparent](#-par-conscience-fil-transparent-)
 * [Fil rose](#-le-fil-sentimental-le-fil-rose-)  
