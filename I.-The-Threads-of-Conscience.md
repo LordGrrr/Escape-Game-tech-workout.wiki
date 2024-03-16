@@ -225,7 +225,7 @@ Le temps donner et le temps pris donnent une orientation de la sensation bénéf
 
 ```ruby
 Progression(21), Navigation(22) et Analyses(12)
-
+(3 parties avec 3 niveaux de conscience différent dont 2 nécessitent 1 choix)
 #0: Contexte(22)
 #1: Apprendre à naviguer pour Comprendre (21)
 #2: et ensuite, prendre le recul pour se rendre compte (12)
