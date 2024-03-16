@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-13:14
-vendredi 15 mars 2024 (UTC+1)
+21:41
+samedi 16 mars 2024 (UTC+1)
 Heure (Paris)
 ```
 ## Qu'est-ce que n'est pas Conscience
@@ -224,8 +224,9 @@ Dans le cadre de l'informatique, il convient de trouver un tronc commun entre la
 Le temps donner et le temps pris donnent une orientation de la sensation bénéfique ou non que peuvent apporter les Technologies Digitales.
 
 ```ruby
-Progression(21), Navigation(22) et Analyses(12)
-(3 parties avec 3 niveaux de conscience différent dont 2 nécessitent 1 choix)
+Progression(21) + 1 choix, Navigation(22) et Analyses(12) + une rotation et un choix
+(3 parties avec 3 niveaux de conscience différents)
+
 #0: Contexte(22)
 #1: Apprendre à naviguer pour Comprendre (21)
 #2: et ensuite, prendre le recul pour se rendre compte (12)
