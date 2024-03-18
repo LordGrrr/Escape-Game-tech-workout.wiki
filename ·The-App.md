@@ -100,3 +100,4 @@ Shift minus:               │ Shift plus:
 ```
 
 ## Contextes, Histoires et Historique 
+### Métrique Temporelle à Représentation Spatiale
