@@ -1,10 +1,4 @@
-![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
-```ruby
-Last update:
-13:19
-mercredi 6 mars 2024 (UTC+1)
-Heure (Paris)
-```
+
 **La technologie est là pour nous porter et non pour faire les choses à notre place.**   
 Cette application à pour but d'aider à l'auto-organisation de tout-type-de-collectif à travers une _représentation_-réseau de type Nexus. 
 # DigiCraft
@@ -62,7 +56,7 @@ L'utilisateur fait les premières associations combinatoires. Dès que l'A.P.A. 
 > From Physics, Towards A.P.A.  
 > **Conditionnelle d'Aristote; Ne bouge que si cela est décidable.**    
   
-[![Canvas drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/9fd6a14a-ebfc-4c7a-9d5a-3f5fc18272fb)](https://github.com/LordGrrr/Cube-Kicker/blob/main/README.md#canvas-diagram-iteration-one)  
+[![Canvas_A P A drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/4419665f-3bf4-4051-b94f-414cb2310dd2)](https://github.com/LordGrrr/Cube-Kicker/blob/main/README.md#canvas-diagram-iteration-one)  
 
 
 
