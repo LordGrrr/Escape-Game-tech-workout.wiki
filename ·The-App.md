@@ -102,6 +102,5 @@ Shift minus:               │ Shift plus:
 ## Contextes, Histoires et Historique 
 ![curves drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/68b85e22-ca02-40de-8b0f-b7f21383ddac)  
 
-![TempsZero drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/de72e8e5-bb3d-46e6-93b5-378f0dd38d50)
-
 ### Métrique Temporelle à Représentation Spatiale
+![TempsZero drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/de72e8e5-bb3d-46e6-93b5-378f0dd38d50)
