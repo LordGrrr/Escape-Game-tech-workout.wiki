@@ -28,7 +28,7 @@ Le phénomène de projection nous leurre lorsque nous nous arrêtons à sa résu
 **Hors-jugement.**  
   
 ![Open skies drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/74598352-d430-4986-a1ca-b4ecfa9a4891)   
-_Human Proprioception (crédit: Paula GUASTELLA & Laurent BEYSSON)_
+_Human Proprioception_
 
 ***
 **to do: les orphelins**, Alias de futur chefs de Famille.
