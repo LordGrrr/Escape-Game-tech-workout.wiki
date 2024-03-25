@@ -126,6 +126,7 @@ Un **Inter-esprit**, une Entité. **Un tissu d'Harmonie** prêt à recevoir l'En
 **Le fil Rouge est un fil Uni-personnel. Il est la barrière sanguine d'un individu face à un autre.**  
 **[[Security](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/·SECURITY#-red-wire-security)]**    
   
+Chacun développe sa propre **Chronographie** au fil du temps. Se Fil de Conscience est **"le fil Rouge"**.
 ### [**"Il faut savoir raison garder"**](https://fr.wiktionary.org/wiki/il_faut_savoir_raison_garder)
  
 [**Falloir**](https://fr.wiktionary.org/wiki/falloir#fr)    
