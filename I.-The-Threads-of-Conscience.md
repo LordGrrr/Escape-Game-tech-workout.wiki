@@ -174,7 +174,7 @@ Sensorielle ∩ Proprioception ⇝ Fil noir ∈ Psyché ⇝ Conscience.
    
 > ### ⚠️ segmentation-taxonomique  
 > Le système nerveux central peut être décomposé en 4 sous parties:  
-> > Le cortex (fonctions dites "supérieurs" mais juste parce que cette partie en périphérie du cerveau).   
+> > Le cortex (fonctions dites "supérieurs" mais juste parce que cette partie est en périphérie du cerveau). L'accès au cortex par Conscience est détruit par les amphétamines.  
 > > le système limbique (émotionnel mammifère)  
 > > le cerveau reptilien  
 > > la colonne vertébrale    
