@@ -90,9 +90,9 @@ alias le 22 des premières fois .
 
 
 ```php
-LIGHT ⇒ Spirit ⇒ Emotional ⇒ Sentimental ⇒ Sensational ⇒ physiologic ⇒ HEAVY
+LIGHT ⇒ Spirit ⇒ Emotional ⇒ Sentimental ⇒ Sensational ⇒ phisiologic ⇒ HEAVY
 
-Physiology offers a persistence to the sensation.
+Phisiology offers a persistence to the sensation.
 Sensation which over time expands into a
 sentimental thread where the emotional genesis takes shape
 by connecting to ourselves as much as to the Universe,
