@@ -154,7 +154,7 @@ Chacun développe sa propre **Chronographie** au fil du temps. Se Fil de Conscie
 **Héritage Culturel.** Dépend des conditions Initiales de départ.
 
 Part de la **Famille** et se mélange dans **Ethos**.  
-[**Legacy**](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/%C2%B7Les-Origines-de-FakeLand%E2%80%90Paris#une-affaire-de-famille-beysson-bugeon)
+
 > _Personne ne choisi de naître._
 
 ## ♠️ Par Conscience (fil noir) ♣️  
