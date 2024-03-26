@@ -79,7 +79,15 @@ alias le 22 des premières fois .
 
 ## 💞💟 Le fil Sentimental, le fil Rose 💟💞
 > ### "La vie est dure, c'est pour cela que nous n'en avons qu'une."  
-> _(Un poète)_
+> _(Un poète)_  
+  
+> **Mon premier c'est désir.**  
+> **mon deuxième est plaisir.**  
+> **mon troisième c'est souffrir.**  
+> **et mon tout fait des souvenir.**  
+> [Laurent Voulzy](https://youtu.be/o8PGkVsT-mo?si=J9Ev9FIj8OrLHjnV)
+
+
 
 ```php
 LIGHT ⇒ Spirit ⇒ Emotional ⇒ Sentimental ⇒ Sensational ⇒ physiologic ⇒ HEAVY
