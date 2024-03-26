@@ -44,7 +44,7 @@ Une naviguation **Inter-logos**, intelligible par le cheminement, intelligente.
 Un Eveille emerge et nous ouvre vers une nouvelle perception.  Cette ouverture sensorielle est un **Coup-Unique** qui vient des sens, du réel.   
 
 ```ruby
-Physiologie ⇝ Psyché ⇒ Conscience.
+Phisiologie ⇝ Psyché ⇒ Conscience.
 ```
 
 ### Concept de la Première-fois
