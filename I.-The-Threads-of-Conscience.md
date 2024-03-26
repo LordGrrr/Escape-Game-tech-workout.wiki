@@ -82,9 +82,9 @@ alias le 22 des premières fois .
 > _(Un poète)_  
   
 > **Mon premier c'est désir.**  
-> **mon deuxième est plaisir.**  
-> **mon troisième c'est souffrir.**  
-> **et mon tout fait des souvenir.**  
+> **Mon deuxième est plaisir.**  
+> **Mon troisième c'est souffrir.**  
+> **Et mon tout fait des souvenir.**  
 > [Laurent Voulzy](https://youtu.be/o8PGkVsT-mo?si=J9Ev9FIj8OrLHjnV)
 
 
