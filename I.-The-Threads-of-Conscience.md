@@ -100,9 +100,9 @@ to the Spiritual...
 ```
 
 ```php
-LEGÉ ⇒ Spirituel ⇒ Emotionnel ⇒ Sentimental ⇒ Sensationnel ⇒ physiologique ⇒ LOURD 
+LEGÉ ⇒ Spirituel ⇒ Emotionnel ⇒ Sentimental ⇒ Sensationnel ⇒ phisiologique ⇒ LOURD 
 
-La physiologie offre  une rémanence  à la sensation.
+La phisiologie offre  une rémanence  à la sensation.
 Sensation  qui à travers le temps  s'étoffe  dans un
 fil sentimental ou  la genèse émotionnel prend corps
 en nous connectant à soi-même autant qu'à l'Univers,
