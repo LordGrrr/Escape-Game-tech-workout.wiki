@@ -104,3 +104,29 @@ Shift minus:               │ Shift plus:
 
 ### Métrique Temporelle à Représentation Spatiale
 ![TempsZero drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/de72e8e5-bb3d-46e6-93b5-378f0dd38d50)
+
+# Xor, Yor et Yand
+Construire dedans et valider dehors.
+Déplacé sans cesse des petits cailloux. 
+
+Scene: Y, acte: Fin du début.
+- It comes from Inside.
+- What?
+- The field!
+
+
+**Xor** free field, wich cells are block of cubes: 2x(2x2)=8 dots per cube.
+
+**Yor** trackable impulsion on topologie of Xor field.
+
+**Yand** vector construction on Xor + Yor fields. 
+
+La foi est une construction de sensations en soi-même. 
+
+La proprioception étant un invariant-iteratif musculaire. 
+
+![image](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/1c829bf0-45ee-4468-9153-4e4cbce5cb52)
+
+
+
+Il y a donc ce qu'il y a et ce qui l'a généré.
