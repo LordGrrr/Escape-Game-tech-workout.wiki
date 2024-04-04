@@ -126,6 +126,7 @@ Déplacé sans cesse des petits cailloux.
 La foi est une construction de sensations en soi-même. 
 
 La proprioception étant un invariant-iteratif musculaire. 
+![image](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/fcd1fe50-98e2-49f4-92a2-3e6a82a8917b)  
 
 ![image](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/1c829bf0-45ee-4468-9153-4e4cbce5cb52)
 
