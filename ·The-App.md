@@ -121,6 +121,7 @@ Scene: Y, acte: Fin du début.
 
 **Yand** vector construction on Xor + Yor fields. 
 
+## Yand
 La foi est une construction de sensations en soi-même. 
 
 La proprioception étant un invariant-iteratif musculaire. 
