@@ -109,10 +109,10 @@ Shift minus:               │ Shift plus:
 Construire dedans et valider dehors.
 Déplacé sans cesse des petits cailloux. 
 
-Scene: Y, acte: Fin du début.
-- It comes from Inside.
-- What?
-- The field! It flows all around.
+> **Scene: Y, acte: Fin du début.**  
+> - It comes from Inside.
+> - What?
+> - The field! It flows all around!
 
 
 
