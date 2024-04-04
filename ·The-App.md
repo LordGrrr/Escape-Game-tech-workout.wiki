@@ -112,7 +112,8 @@ Déplacé sans cesse des petits cailloux.
 Scene: Y, acte: Fin du début.
 - It comes from Inside.
 - What?
-- The field!
+- The field! It flows all around.
+
 
 
 **Xor** free field, wich cells are block of cubes: 2x(2x2)=8 dots per cube.
