@@ -1,10 +1,4 @@
-![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
-```ruby
-Last update:
-10:58
-lundi 19 février 2024 (UTC+1)
-Heure (Paris) 
-```
+
 # La Circulation de l'Information.
 **L'ensemble des jeux se déroulent dans un contexte possédant un "Starting-Point"(représentation-spatiale) XOR une "Dead-Line"(projection-temporelle).**
 ```
@@ -304,6 +298,8 @@ J'ai vu l'ours = +10
 
 ##
 # Cheminement dans l'Espace
+**Tu ne trouves pas les choses par hazard, tu les touvent par cheminement.**  
+_"Une, deux, trois. Pousse-toi le Quatre il est à moi."_  
 ## La Ville qui n'existait pas
 [![Couv_24495](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/74f123aa-9503-49eb-8959-34983a623cb1)](https://www.bedetheque.com/serie-1070-BD-Ville-qui-n-existait-pas.html)
 ###
