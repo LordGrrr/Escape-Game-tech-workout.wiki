@@ -80,6 +80,8 @@ alias le 22 des premières fois .
 ## 💞💟 Le fil Sentimental, le fil Rose 💟💞
 > ### "La vie est dure, c'est pour cela que nous n'en avons qu'une."  
 > _(Un poète)_  
+![20240103_165754](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/0a60d571-0639-4497-a5cf-b74d4ea174ca)
+
   
 > **Mon premier c'est désir.**  
 > **Mon deuxième est plaisir.**  
