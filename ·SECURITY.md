@@ -57,7 +57,7 @@ B: J'ai raison et je n'ai pas tord.
 > 2. Aimer-aimer.
 > 3. Détruire-détruire.  
   
-[[solutions possibles](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7SECURITY#-solutions-possibles-des-cas-de-figure-pout-les-smurfs)]
+[[solutions possibles](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7SECURITY#-solutions-possibles-des-cas-de-figure-pour-les-smurfs)]
 ***
 
 # 🔴 Red-Wire Security:
