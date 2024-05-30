@@ -127,7 +127,8 @@ Probabilité: 100%
 ```
 * Si l'épaisseur est élevée, les probabilités vont vers la tranche.
 * Si l'épaisseur est faible, les probabilités vont vers les statistiques pile ou face.  
-  
+
+![Pile-face-tranche drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/e9f8fa6e-d291-4de7-9f63-f40987aa5aeb)
 
 ## 🍀 Le Trèfle à 4 feuilles
 _"On ne prend que ce que l'on aime."_
@@ -264,6 +265,8 @@ Les domaines de l'Offre et de la demande appartiennent à 2 domaines Inertiels d
 > Le cheminement. 4 configurations possibles.  
 
 Le Magnétisme et le Flux sont le moteur qui permet au phénomène de la similitude d'émerger. En émergeant par Croissance, elle en vient à supplanté sont propre moteur et atteint inévitablement un **effet de seuils**. Lorsque cet effet se produit, une nouvelle structure a émergé dans l'environnement du jeu. Un troisième domaine a émerger, l'**inter-offre-et-demande**.
+
+![OFFRE1DEMANDE drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/5f8c44bf-c423-409a-8df9-9a8ca46932c9)
 
 ##
 
