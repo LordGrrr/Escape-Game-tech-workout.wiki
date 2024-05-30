@@ -1,6 +1,6 @@
 **NEXUS ZERO**
   
-Algo.Décagone (2D coding)[Interface]
+Algo.Décagone 4D (2D coding)[Interface]
   
 ![Decagon](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/81d8d084-2233-4c2a-81c9-7fa041560404)
 
