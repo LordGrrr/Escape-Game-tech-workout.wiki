@@ -134,7 +134,7 @@ Probabilité: 100%
 _"On ne prend que ce que l'on aime."_
 
 * I. Chercher un trèfle à 4 feuilles là ou il y a des trèfles.
-* II. Quand un trèfles à 4 feuilles est trouvé, recommencer à l'étape I.
+* II. Quand un trèfle à 4 feuilles est trouvé, recommencer à l'étape I.
 
 **On trouve à tous les coups** car se n'est qu'une question de patience. En voulant optimiser intuitivement les coups gagnants, **le joueur commence à perdre de plus en plus** patience. Le besoin d'une méthode s'impose...
 ## 💐 Le jeu de la Solution  
