@@ -40,7 +40,7 @@ _Where to?_
 **Les statistiques exprime un ensemble de possibles déjà mesurés (B).**   
 
 ### _Velocity Reading_
-Le but étant de trouver une lecture dans le réel **Cohérente(C)**. Une Lecture kinétique qui corresponde à l'espace en mouvement.
+Le but étant de trouver une lecture dans le réel **Cohérente(C)**. Une Lecture kinétique qui correspondre à l'espace en mouvement.
 
  
 Pour **démontrer** un raisonnement, on part du résultat _(théorique)_ et l'on met en **relations** les éléments qui nous amènes à ce résultat.  
