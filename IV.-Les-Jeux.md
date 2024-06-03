@@ -259,7 +259,7 @@ Les domaines de l'Offre et de la demande appartiennent à 2 domaines Inertiels d
 >
   
 **II. [La Similitude](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#recap)**
-> Attraction par similitude et Répulsion par complémentarité. L'Offre **attire** l'Offre et la Demande **attire** la Demande. L'Offre et la Demande se **repoussent**.
+> Attraction par similitude et Répulsion par complémentarité. L'Offre **attire** l'Offre et la Demande **attire** la Demande.
   
 **III. [Le Flux](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#recap)**
 > Le cheminement. 4 configurations possibles.  
