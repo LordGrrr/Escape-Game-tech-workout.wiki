@@ -72,7 +72,7 @@ exemple d'outils de démonstration (notations):
 
 ### 🔮 Le Hasard
 
-Dans tout _PlayGround_ dans lequel il y a une multitudes de trajectoires donc une multitudes de croisements, la notion de **déterminisme** disparait (gradient). La notion de **prédictibilité tend à se perdre**. L'on peut donc déterminer _Où_ et dans quelles proportions, relativement au Contexte, les tensions-structurelles peuvent arrivés et _Où_ les évènements sont plus ou moins fluides.  
+Dans tout _PlayGround_ dans lequel il y a une multitudes de trajectoires donc une multitudes de croisements, la notion de **déterminisme** disparait (gradient). La notion de **prédictibilité tend à se perdre**. L'on peut donc déterminer _Ou_ et dans quelles proportions, relativement au Contexte, les tensions-structurelles peuvent arrivés et _Où_ les évènements sont plus ou moins fluides.  
 > ### Les notions de Quand-Comment ne pouvant se substituer à l'expérience du terrain.
 
 ### 📷 La mesure du Hasard 
