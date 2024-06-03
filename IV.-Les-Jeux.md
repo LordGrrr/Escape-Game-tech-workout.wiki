@@ -350,7 +350,7 @@ Le jeu tend vers l'Équilibre et ne s'arrête pas, [le jeu de l'Annihilation Tot
 
 ***Disclamer/Warning:*** Le jeu de la mort est un jeu pour les 50 ans et plus et nous amène _inévitablement_ à **Mourir**.
   
-Ce jeu ce présente conforme au réel et nous impose une mo(r)t inévitable. Comme pour les naissances, le but est de préservé un espace temps asynchrone, c.à.d. de ne pas mourir tous en même temps.
+Ce jeu ce présente conforme au réel et nous impose une mo(r)t inévitable. Comme pour les naissances, le but est de préservé un espace-temps asynchrone, c.à.d. de ne pas mourir tous en même temps.
 ```
 todoux:
 Seed(22) (look'n'say)
