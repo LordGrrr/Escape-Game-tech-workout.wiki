@@ -28,7 +28,7 @@ Pour la Psycho-kinétique, ces axes nous servent de référenciel de rotation:
 
 La première des difficultés consiste à penser en mode stéréographique. C.à.d. hémisphère gauche et droite, dans un mouvement parallèle et symétrique.  
 Essayez de visualiser la trajectoire de chacun des 3 axes de rotation à travers 3 anneaux de chaque côté de votre crâne (ou niveau de l'oreille interne). Les trajectoires s'exprime selon une symétrie axiale.  
-Ceci est une gymnastique cérébrale et comme pour toutes gymnastiques, les efforts "paye" avec le temps. C'est une affaire volonté et de constance.
+Ceci est une gymnastique cérébrale et comme pour toutes gymnastiques, les efforts "paye" avec le temps. C'est une affaire volonté et de constance. Psyché sans Conscience voulant faire un effort et du faite, l'amortie lorsque l'effort se relâche.
 
 La psycho-kinétique à pour but de créer des _itérations_ cérébrale consciente permettant par la suite de faire de la psycho-kinématique; de l'analyse inter-_itérative_ ou l'imagination garde tout ses droits.  
 En _itérant_ par la psycho-kinétique, et en aimant se faire, la psyché gère les superpositions de contextes, de problématiques et autre complexités. Conscience reste alors concentrée sur le Présent et peut à la fois être dans l'analyse abstraite autant que présente dans l'espace. Il est bien évidemment important de ne pas se mentir à soi-même et de fuir tout type de rapport par séduction.  
