@@ -27,7 +27,7 @@ Pour la Psycho-kinétique, ces axes nous servent de référenciel de rotation:
 
 
 La première des difficultés consiste à penser en mode stéréographique. C.à.d. hémisphère gauche et droite, dans un mouvement parallèle et symétrique.  
-Essayez de visualiser la trajectoire de chacun des 3 axes de rotation à travers 3 anneaux de chaque côté de votre crâne (ou niveau de l'oreille interne).  
+Essayez de visualiser la trajectoire de chacun des 3 axes de rotation à travers 3 anneaux de chaque côté de votre crâne (ou niveau de l'oreille interne). Les trajectoires s'exprime selon une symétrie axiale.
 Ceci est une gymnastique cérébrale et comme pour toutes gymnastiques, les efforts "paye" avec le temps. C'est une affaire volonté et de constance.
 
 La psycho-kinétique à pour but de créer des _itérations_ cérébrale consciente permettant par la suite de faire de la psycho-kinématique; de l'analyse inter-_itérative_ ou l'imagination garde tout ses droits.  
