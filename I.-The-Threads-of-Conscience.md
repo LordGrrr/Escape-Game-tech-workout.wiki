@@ -58,7 +58,7 @@ alias le 22 des premières fois .
 ### 🎯 Pour plus d'abstraction:  
 [_Modèle d'agrégation et de stockage dynamique_. **Oneway Direction** section.](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#oneway-direction)
 
-## 💎 Par Conscience (fil transparent) 💎
+## 💎 Par Conscience (fil transparent) (10) 💎
 **Conscience** choisie l'orientation et **Psyché** lui répond en naviguant dans la représentation de l'espace superposé au réel. C'est le **Champs conscient**. Il est implicitement relatif à l'instant.  
   
 ![red-eye-17](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/e69c4480-123f-4c94-b114-046389d31fe2)  
