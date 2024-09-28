@@ -50,6 +50,11 @@ Eco (oikos)
   ├─ Logie (lógos) persistant et lucide
   └─ Nomie (nomos) qui signifie « la loi de la maison » 
 ```
+
+## Let's speak about daddy
+Il y a papa animal & il y a papa Conscience.
+Parfois cela est le même... 
+
 ***
 ***
 
