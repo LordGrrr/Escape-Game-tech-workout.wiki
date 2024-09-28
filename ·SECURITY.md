@@ -15,9 +15,22 @@ Ruse, dans la navigation.
 Malin, dans l'opportunisme.
 ```
 ##
+1 Présent  
+1 Cogitium  
+1 Timeline  
+1 Continium  
+ONE LOVE  
+##
 **S'écouter amène à s'oublier. Tout le contraire de s'observer...**
 ##
 _**"La cuisine, ça ne se fait pas tout seul. Par-contre le jardinage c'est si tu as le temps."**_  
+
+##
+**J'accepte TOUT.**  
+Ensuite je procède par élimination.  
+La **Tolérance** définissant le curseur de l'instant.    
+
+_"... D'abord je dis NON et ensuite je réfléchie." (Simone Veil)_
   
 # 🚀 (22) Pax-head
 ## 🦋  (Aimer, Love) `x` (Détruire, Destroy)
