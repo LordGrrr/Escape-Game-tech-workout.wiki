@@ -24,7 +24,7 @@ _Partant du **Postulat**, que **Conscience** est de **Nature Immatériel** (Bioc
 Conscience
   ├─ Immatériel, Psyché
   │    ├─ Versatile
-  │    │    ├─ Chimie Supra-conductive
+  │    │    ├─ Biohimie Supra-conductive
   │    │    └─ électromagnétisme
   │    └─ Présent
   │         ├─ Endogène
