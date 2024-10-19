@@ -77,9 +77,10 @@ Scalable navigation tools:
 ```
 Substrates ⇔   Me  ⇔ Supras
                XOR
-  Macro    ⇔ Micro ⇔  Nano
+   Nano    ⇔ Micro ⇔ Macro    
 ```
-Une **Hypothèse** se réfléchie en fonction des **proportions** connues dans les diverses **échelles** de représentation déjà établies et/où observées et tant à vouloir cerner les relations inconnues où indiscernables entre elles.  
+Une **Hypothèse** se réfléchie en fonction des **proportions** connues dans les diverses **échelles** de représentation déjà établies et/où observées et tant à vouloir cerner les relations inconnues où indiscernables entre elles. 
+Sa synthèse s'exprime sous forme d'un **principe** ou de plusieurs si l'on veut augmenter la complexité. 
 De là il devient possible d'établir un **Postulat** servant de point d'Origine à un nouveau raisonnement.  
 Si le développé de ce nouveau raisonnement par, comme qui dirait, en _"sucette"_, on retombe alors sur le postulat de départ et l'on peut réviser son hypothèse de travail qui lui était lié.  
 Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q=tautologie), on affine l'hypothèse jusqu'au point ou l'on peut aller vérifier dans le **Réel**, soit par l'expérimentation (science-physique), soit par le déplacement (navigation) en allant voir par soi-même ce qui existe déjà (le Réel) et ainsi élaborer **progressivement** une **théorie** reliée à son **hypothèse** qui elle-même repose sur son postulat de départ, son **postulat de base**.
