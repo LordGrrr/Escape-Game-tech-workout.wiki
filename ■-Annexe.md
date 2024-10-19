@@ -45,11 +45,17 @@ Eco (oikos)
   └─ Nomie (nomos) qui signifie « la loi de la maison » 
 ```
 
+
+## Physio & Conscience
+Physiologie et Conscience _cherchent_ des **automatismes** pour un peu près tout et n'importe quoi, afin d'évoluer "naturellement*" à l'échelle **MACRO**.
+Cela se joue à l'échelle **NANO** là ou Conscience représente l'échelle **MICRO**, l'instant présent.
+
+_* "Naturellement" sous-entendu sans préméditation des évènements avenir._
+***
 ## Let's speak about daddy
 Il y a papa animal & il y a papa Conscience.
 Parfois cela est le même... 
 
-***
 ***
 
 ## Decagon (2D coding on 3 slots) 
