@@ -13,7 +13,6 @@ C'est tout ce qui passe par Conscience (11) et qui est porté par Nature [(22)](
 > L'abeille, **la Psyché**.  
 
 ***
-***
 
 > * _"...une puce qui attend une bête à poil au bout de sa branche."_
 > * _"Il ne faut pas se demander qui contrôle les médias, les médias sont un système de contrôle."_
