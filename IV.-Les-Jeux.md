@@ -142,6 +142,8 @@ _"On ne prend que ce que l'on aime."_
 * II. Quand un trèfle à 4 feuilles est trouvé, recommencer à l'étape I.
 
 **On trouve à tous les coups** car ce n'est qu'une question de patience. En voulant optimiser intuitivement les coups gagnants, **le joueur commence à perdre de plus en plus** patience. Le besoin d'une méthode s'impose...
+
+> _Témoignage: Étant petit, un ami et moi-même cherchions ensemble des trèfles à 4 feuilles pour la première fois. Après quelques minutes, mon ami fu le premier à en trouver un (first shot). Quelques secondes plus tard, il en trouva un deuxième (2nd shot). A partir de là, il en trouvé pleins d'autres..._
 ## 💐 Le jeu de la Solution  
 La découverte d'un lieu, de son détail, donc de son histoire, par les traces du passé portées au Présent.
 
@@ -213,9 +215,9 @@ Set (22)
   │         └─ vers Dedans (-1)
   └─ Actions
        ├─ Attaquer
-       │    └─ [-] (Coût énergétique)
+       │    └─ [-] (dépense énergétique)
        └─ Défendre
-            └─ [+] (Équilibre énergétique)
+            └─ [+] (préserver l'équilibre énergétique)
 ```
 
 ```
