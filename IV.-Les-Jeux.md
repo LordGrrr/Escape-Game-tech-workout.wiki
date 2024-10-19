@@ -103,6 +103,11 @@ Une information est un éléments qui _se déplace_ vers une autre information _
 ##
 # 🔓 First Game
 _Les 'jeux' représentent des algorithmies._ 
+
+## temp chapiter
+diff entre giraffe et caillou?  
+find 1 diff and it s a win
+
 ## Pile ou Face
 Les Statistiques, pour que ce soit _pile ou face_, sont de 50% pour pile et 50% pour face. Soit une probabilité de 1 chance sur 2 pour chaque côté.
 ```
