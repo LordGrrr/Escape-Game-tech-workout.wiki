@@ -232,7 +232,7 @@ Elle intervient inévitablement après une construction Conceptuelle.
 
 ## Le jeu de la Bite, de la Chatte et de la couille
 > Jeu à somme mixte (nulle et non-nulle).
-Alias le Bite, Chatte, couille.
+Alias "le Bite, Chatte, couille".
   
 Ce jeu pourrait également s'appeler le jeu de _où va cette discussion?_
 
