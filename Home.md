@@ -46,7 +46,17 @@ Aidons les à créés leur [**fil rouge**](https://github.com/LordGrrr/Escape-Ga
   
 Un programme basé sur la **réduction conceptuelle** de l'imagination grâce et par **l'Informatique**, faisant un parallèle entre génération, famille, collectif, culture, trouple, couple et individu au sein de la **Cité**. Ayant pour but de **fabriquer** la paix [**(PAX)**](https://fr.wikipedia.org/wiki/Pax_(mythologie)#:~:text=Pax%20(mot%20latin%20d%C3%A9signant%20la,paix%20dans%20la%20Rome%20antique.)) dans l'esprit des **nouvelles générations**.
   
-###
+
+## [Structures scalaire]](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures#structures-coding-2d)
+### Sujet (12)
+```
+1 ensemble de certitudes + 1 ensemble de de doutes.
+
+{'+': <combinatoire> "signifiant que la somme des 2 forment un nouvel ensemble."}
+
+⚠️ Sécurité ⚠️ 
+Retro-raisonnement anticipatoire (postulat): "L'ensemble résultant préexister au raisonnement lui-même." 
+```
 ## Postulat Maître
 _**"Un présent constant dans lequel il y a tous les mouvements."**_
 Que ce soit ici ou à l'autre bout de l'Univers, c'est un présent constant. Tout à lieu en même temps. Le présent constant n'est ni plus ni moins que l'Espace.
