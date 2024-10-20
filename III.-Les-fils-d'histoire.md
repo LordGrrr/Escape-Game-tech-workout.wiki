@@ -1,6 +1,6 @@
 
 ## [_"Une preuve est une histoire"_](https://inria.hal.science/hal-01333581)
-_"...qui repose sur une connivence entre la structure des preuves en logique linéaire et la structure d'histoires interactives."_  
+_"...qui repose sur une connivence entre la structure des preuves en logique linéaire (démontrable dans un sens et dans un autre étape par étape) et la structure d'histoires interactives."_  
 [Maître de Conférences](http://cedric.cnam.fr/lab/en/author/courtieu/) - [Pierre Courtieu](http://cedric.cnam.fr/~courtiep/index.fr.html)
 ***
 
