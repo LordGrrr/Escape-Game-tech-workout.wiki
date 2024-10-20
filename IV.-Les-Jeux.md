@@ -277,7 +277,7 @@ Le Magnétisme et le Flux sont le moteur qui permet au phénomène de la similit
 
 ##
 
-[_"Une preuve est une histoire"_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-fils-d'histoire#une-preuve-est-une-histoire).
+[_"Une preuve est une histoire"_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/III.-Les-fils-d'histoire).
 # La Qualité de l'Information
 ## Le Jeu de l'Ours
 Jeu de Piste.
