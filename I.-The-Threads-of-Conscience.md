@@ -1,7 +1,7 @@
 # Work in progress
 ## Qu'est-ce que n'est pas Conscience
 ### Conscience n'est pas une chose dont nous n'en avons rien à faire!  
-https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29/_edit#the-seed-conventional  
+https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29#the-seed-conventional  
   
 A force de vivre dans le jugement constant, l'on vit en dehors du réel autant que nous le réduisons.  
 Les causes ne sont que très rarement linéaire, hormis dans l'instantané.   
