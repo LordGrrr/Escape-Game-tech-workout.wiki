@@ -36,7 +36,7 @@ Environnement = [Imprédictible(I) ⇒ [Cohérence(C) ⇒ [Aléatoires(A) ⇒ [P
 
 ## 🎁 Probabilités et Statistiques
 _Where to?_  
-**Les probabilités tendent vers un résultat _probable_ (A).**  
+**Les probabilités tendent vers un résultat _probable_, possible (A).**  
 **Les statistiques exprime un ensemble de possibles déjà mesurés (B).**   
 
 ### _Velocity Reading_
