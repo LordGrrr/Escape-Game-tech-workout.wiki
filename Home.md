@@ -1,14 +1,6 @@
 _Dans la Nature, tout participe à tout._  
 _Qu'il en soit de même dans la Cité._   
   
-
-![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
-```ruby
-Last update:
-11:10
-lundi 19 février 2024 (UTC+1)
-Heure (Paris)
-```
 ## Avant-Propos
 _Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cet esprit, que j'exprime mes idées, ou que les idées viennent à mon Esprit._
   
