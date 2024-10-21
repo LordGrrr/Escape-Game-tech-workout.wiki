@@ -12,7 +12,7 @@ C'est tout ce qui passe par Conscience (11) et qui est porté par Nature [(22)](
   
 ![image](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/7ba9b052-638e-4d4b-94cf-3e296c535afe)
 
-> La fleur représentant **la phisiologie**.  
+> La fleur représentant **la physiologie**.  
 > L'abeille, **la Psyché**.  
 
 ***
