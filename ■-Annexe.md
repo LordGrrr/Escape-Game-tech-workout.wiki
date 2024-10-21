@@ -1,6 +1,6 @@
 
 ## "Psyché nous aime."
-Psyché **_automatise_ le cheminement** de Conscience. Ainsi Mémoire émerge.
+Psyché **_automatise_ le cheminement** de Conscience. Ainsi Conscience peut se **re**connaitre et Mémoire émerge…
 
 ## Qu'est-ce que Culture?
 C'est tout ce qui passe par Conscience (11) et qui est porté par Nature [(22)](https://en.wikipedia.org/wiki/Look-and-say_sequence).
