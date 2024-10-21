@@ -1,6 +1,6 @@
 
 ## "Psyché nous aime."
-Psyché **_automatise_ le cheminement** de Conscience. Ainsi Conscience peut se **re**connaitre et Mémoire émerge…
+Psyché **_automatise_ le cheminement** de Conscience. Ainsi Conscience peut se **re**connaitre et Mémoire émerge…  
 "L'information-spinal" doit prendre un chemin pour être une information. Sinon, c'est juste une vibration.
 
 ## Qu'est-ce que Culture?
