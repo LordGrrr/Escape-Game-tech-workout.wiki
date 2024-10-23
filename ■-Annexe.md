@@ -59,7 +59,10 @@ Il y a papa animal & il y a papa Conscience.
 Parfois cela est le même... 
 
 ***
-
+```
+Partir de A, prendre son opposé B et déterminer son pivot C.
+```
+***
 ## Decagon (2D coding on 3 slots) 
 
 ![Decagon drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/ceae1672-f037-47fb-886c-589a90bb5ef2)
