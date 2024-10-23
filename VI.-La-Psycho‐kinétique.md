@@ -2,7 +2,7 @@
 ### La Méthode Bizarre de LordGrrr (L.B.)
 ## La Psycho-kinétique
 **Le but de la psycho-kinématique est d'offrir à sa propre Psyché un itérateur auto-crypteur aux combinaisons-infinis.**  
-L'idée met venue en regardant le vole des oiseaux...  
+L'idée met venue en regardant le vol des oiseaux...  
   
 La psycho-kinétique est l'art de **consciensiser** le mouvement dans son propre espace crânien. C'est une méthode dite [**fils rouge**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#%EF%B8%8F-par-conscience-fil-rouge-%EF%B8%8F). Elle a pour but de développer la représentation spatiale par Conscience.   
 Le modèle de référence étant **l'oreille interne**, le phénomène de **proprioception** combiné au mouvement dans l'espace offre des combinaisons infini à l'individu pour se parfaire dans cette technique.
