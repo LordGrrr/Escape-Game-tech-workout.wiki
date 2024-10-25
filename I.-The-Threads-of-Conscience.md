@@ -45,7 +45,7 @@ Une naviguation **Inter-logos**, intelligible par le cheminement, intelligente.
 Un Eveille emerge et nous ouvre vers une nouvelle perception.  Cette ouverture sensorielle est un **Coup-Unique** qui vient des sens, du réel.   
 
 ```ruby
-Phisiologie ⇝ Psyché ⇒ Conscience.
+Physiologie ⇝ Psyché ⇒ Conscience.
 ```
 
 ### Concept de la Première-fois
@@ -93,9 +93,9 @@ alias le 22 des premières fois .
 
 
 ```php
-LIGHT ⇒ Spirit ⇒ Emotional ⇒ Sentimental ⇒ Sensational ⇒ phisiologic ⇒ HEAVY
+LIGHT ⇒ Spirit ⇒ Emotional ⇒ Sentimental ⇒ Sensational ⇒ physiologic ⇒ HEAVY
 
-Phisiology offers a persistence to the sensation.
+Physiology offers a persistence to the sensation.
 Sensation which over time expands into a
 sentimental thread where the emotional genesis takes shape
 by connecting to ourselves as much as to the Universe,
@@ -103,9 +103,9 @@ to the Spiritual...
 ```
 
 ```php
-LEGÉ ⇒ Spirituel ⇒ Emotionnel ⇒ Sentimental ⇒ Sensationnel ⇒ phisiologique ⇒ LOURD 
+LEGÉ ⇒ Spirituel ⇒ Emotionnel ⇒ Sentimental ⇒ Sensationnel ⇒ physiologique ⇒ LOURD 
 
-La phisiologie offre  une rémanence  à la sensation.
+La physiologie offre  une rémanence  à la sensation.
 Sensation  qui à travers le temps  s'étoffe  dans un
 fil sentimental ou  la genèse émotionnel prend corps
 en nous connectant à soi-même autant qu'à l'Univers,
