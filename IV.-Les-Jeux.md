@@ -15,7 +15,7 @@ Les parenthèses beYssonniennes {#0:'|', #1:'(',#2:')'}
 #1 and #2 define a time-range
 
 Possible cases:
-Impulse: possible choices takeItOrLeaveIt OR forced2Take 
+Impulse: possible choices are takeItOrLeaveIt OR forced2Take 
 IF (takeItOrLeaveIt AND Uwant2TakeIt) OR forced2Take, impulse becomes a parenthesis. Cmd: new Buffer('(') OR new Buffer(')') is executed.
 IF NOT, Cmd: new Buffer('|') is executed (sent to the upper active buffer Encatapusion process which is a larger time scale).
 END IF!
