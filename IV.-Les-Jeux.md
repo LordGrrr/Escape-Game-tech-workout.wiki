@@ -8,7 +8,18 @@
 #0: (0) XOR temporelle = temporelle 
 #1: spatial XOR temporelle = spatio-temporelle 
 ```
+### memo
+```
+Les Parenthèses beYssonniennes {#0:'|', #1:'(',#2:')'}
+#0 is an Event
+#1 and #2 define a time-range
 
+Possible cases:
+Impulse: possible choices takeItOrLeaveIt OR forced2Take 
+IF (takeItOrLeaveIt AND Uwant2TakeIt) OR forced2Take, impulse becomes a parenthesis. Cmd: new Buffer('(') OR new Buffer(')') is executed.
+IF NOT, Cmd: new Buffer('|') is executed (sent to the upper active buffer Encatapusion process which is a larger time scale).
+END IF!
+```
 Du point de vue de de la Circulation, les temporalités émergent de l'espace en formant des trajectoires. L'analogie avec la croissance du végétales y est ici très porteuse...
 
 > ### Étymologie  #  
