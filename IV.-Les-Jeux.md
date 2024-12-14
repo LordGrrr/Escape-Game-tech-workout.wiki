@@ -104,12 +104,14 @@ Une information est un éléments qui _se déplace_ vers une autre information _
 # 🔓 First Games
 _Les 'jeux' représentent des algorithmies._ 
 
-## temp chapiter
+# Pour les pré-ados
+## Dissocier
 Diff entre giraffe et caillou?  
-Find 1 diff and it s a win.
+Find 1 diff and it s a win.  
+Le but de ce jeux consiste à faire prendre conscience à l'enfant qu'il sait dissocier ce qui est vivant du reste **Naturellement**.
 
 ## Le serpent ki se mord la queue
-Pour apprendre aux enfants à **identifier** les idées versatiles aux idées concrètes. 
+Pour apprendre aux enfants à **identifier** les idées versatiles aux idées concrètes.  
 Versatile, le serpent disparait.  
 Concrète, le processus s'arrête.
  
@@ -118,6 +120,7 @@ L'objectif de se jeux est d'emmener l'enfant vers le jeux du "doigt dans le rayo
 ## Le doigt dans le rayon
 Contexte: un roue tourne, quoi qui l'arrive toute seule. Le but du jeux est d'arriver à arrêter la roue de de l'empêcher de repartir grâce à un doigt.
 
+# A partir de l'adolescence
 ## Pile ou Face
 Les Statistiques, pour que ce soit _pile ou face_, sont de 50% pour pile et 50% pour face. Soit une probabilité de 1 chance sur 2 pour chaque côté.
 ```
@@ -212,7 +215,7 @@ Commandes (22)
 _**Indivisible dualité, l'Individualité.**_  
 [Red wire](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#%EF%B8%8F-par-conscience-fil-rouge-%EF%B8%8F)  
   
-Le jeu de _Tout-ce-que-j'aime contre_ _Biais Esthétiques_ est un jeu **scalair**. C.à.d. qu'il fonctionne de la même manière avec soi-même qu'à plusieurs.
+Le jeu de _Tout-ce-que-j'aime contre_ _Biais Esthétiques_ est un jeu **scalair (101)**. C.à.d. qu'il fonctionne de la même manière avec soi-même qu'à plusieurs.
 
 Les idées se mélangent par affinité, mais le rendu ne donne pas toujours une saveur apréciée...
 
