@@ -131,7 +131,7 @@ Concrète, le processus s'arrête.
 L'objectif de se jeux est d'emmener l'enfant vers le jeux du "doigt dans le rayon".
 
 ## Le doigt dans le rayon
-Contexte: un roue tourne, quoi qui l'arrive toute seule. Le but du jeux est d'arriver à arrêter la roue de de l'empêcher de repartir grâce à un doigt.
+Contexte: Une roue tourne, quoi qui l'arrive toute seule. Le but du jeux est d'arriver à arrêter la roue de de l'empêcher de repartir grâce à un doigt.
 
 # A partir de l'adolescence
 ## Pile ou Face
