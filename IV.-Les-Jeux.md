@@ -101,12 +101,22 @@ Un aspect génératif s'en dégage immédiatement. La mise en relation d'idées 
 ## 🔎 Qu'est-ce qu'une information dans le Vivant?
 Une information est un éléments qui _se déplace_ vers une autre information _en générant_ de l'information _parmis une miriades_ d'informations...
 ##
-# 🔓 First Game
+# 🔓 First Games
 _Les 'jeux' représentent des algorithmies._ 
 
 ## temp chapiter
-diff entre giraffe et caillou?  
-find 1 diff and it s a win
+Diff entre giraffe et caillou?  
+Find 1 diff and it s a win.
+
+## Le serpent ki se mord la queue
+Pour apprendre aux enfants à **identifier** les idées versatiles aux idées concrètes. 
+Versatile, le serpent disparait.  
+Concrète, le processus s'arrête.
+ 
+L'objectif de se jeux est d'emmener l'enfant vers le jeux du "doigt dans le rayon".
+
+## Le doigt dans le rayon
+Contexte: un roue tourne, quoi qui l'arrive toute seule. Le but du jeux est d'arriver à arrêter la roue de de l'empêcher de repartir grâce à un doigt.
 
 ## Pile ou Face
 Les Statistiques, pour que ce soit _pile ou face_, sont de 50% pour pile et 50% pour face. Soit une probabilité de 1 chance sur 2 pour chaque côté.
