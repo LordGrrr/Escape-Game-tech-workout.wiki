@@ -2,7 +2,7 @@
 # La Circulation de l'Information.
 **L'ensemble des jeux se déroulent dans un contexte possédant un "Starting-Point"(représentation-spatiale) XOR une "Dead-Line"(projection-temporelle).**
 ```
-(0): processus (out of the calculation. Need to wait before having a value)
+(0): processus (out of the calculation. Need to wait before having a result)
 (0) XOR (0) = spatio-temporelle 
 spatial XOR (0) = spatial 
 (0) XOR temporelle = temporelle 
