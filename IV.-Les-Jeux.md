@@ -1,12 +1,12 @@
 
-# La Circulation de l'Information.
+# La Circulation de l'Information (101).
 **L'ensemble des jeux se déroulent dans un contexte possédant un "Starting-Point"(représentation-spatiale) XOR une "Dead-Line"(projection-temporelle).**
 ```
-(0): processus (out of the calculation. Need to wait before having a result)
-(0) XOR (0) = spatio-temporelle 
-spatial XOR (0) = spatial 
-(0) XOR temporelle = temporelle 
-spatial XOR temporelle = spatio-temporelle 
+(0) is a process (out of the calculation. Need to wait before having a result)
+#1: (0) XOR (0) = spatio-temporelle 
+#0: spatial XOR (0) = spatial 
+#0: (0) XOR temporelle = temporelle 
+#1: spatial XOR temporelle = spatio-temporelle 
 ```
 
 Du point de vue de de la Circulation, les temporalités émergent de l'espace en formant des trajectoires. L'analogie avec la croissance du végétales y est ici très porteuse...
