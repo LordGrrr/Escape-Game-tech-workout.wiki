@@ -17,6 +17,7 @@ Les parenthèses beYssonniennes {#0:'|', #1:'(',#2:')'}
 Possible cases:
 Impulse: possible choices are takeItOrLeaveIt OR forced2Take 
 IF (takeItOrLeaveIt AND Uwant2TakeIt) OR forced2Take, impulse becomes a parenthesis. Cmd: new Buffer('(') OR new Buffer(')') is executed.
+/* if it's takeItOrLeaveIt, action will depends on a pre-defined action. */
 IF NOT, Cmd: new Buffer('|') is executed (sent to the upper active buffer Encatapusion process which is a larger time scale).
 END IF!
 ```
