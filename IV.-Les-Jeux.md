@@ -10,7 +10,7 @@
 ```
 ### memo
 ```
-Les Parenthèses beYssonniennes {#0:'|', #1:'(',#2:')'}
+Les parenthèses beYssonniennes {#0:'|', #1:'(',#2:')'}
 #0 is an Event
 #1 and #2 define a time-range
 
