@@ -281,6 +281,7 @@ Lorsque la **somme** est Positive (>0), la discussion tend vers de la responsabi
 ##
 
 ## 🔧 Le jeux de l'Offre et de la Demande
+> (Offre et Demande) se dissocie de  (Besoin et Envie) (22)
 **Alias The Market Place 💰💰💰💰**
 * L'Offre est **Plus (+)**
 * La Demande est **Moins (-)**
