@@ -56,6 +56,7 @@ Un programme basé sur la **réduction conceptuelle** de l'imagination grâce et
 
 ⚠️ Sécurité ⚠️ 
 Retro-raisonnement anticipatoire (postulat): "L'ensemble résultant préexister au raisonnement lui-même." 
+C.à.d. que l'on part du réel (source), que l'on part du véçu.
 ```
 ## Postulat Maître
 _**"Un présent constant dans lequel il y a tous les mouvements."**_
