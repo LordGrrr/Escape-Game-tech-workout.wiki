@@ -9,6 +9,7 @@ _Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans c
 Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sens, ne servent que **d'amorce à un raisonnement plus personnel** (C.à.d. relatif à [sa propre Chronologie](#chronologie-uni-personnel)).  
 > Chronologie en tant qu'ensemble de Chronographie.
 
+## Philosopher, aimer penser 
 ### _« La philosophie est l’art de former, d’inventer, de fabriquer des concepts. »_.  
 [Gilles Deleuze](https://www.scienceshumaines.com/gilles-deleuze-et-felix-guattari-l-art-du-concept_fr_32194.html)  
   
