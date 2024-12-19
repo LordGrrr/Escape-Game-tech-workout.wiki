@@ -47,7 +47,7 @@ Aidons les à créés leur [**fil rouge**](https://github.com/LordGrrr/Escape-Ga
 Un programme basé sur la **réduction conceptuelle** de l'imagination grâce et par **l'Informatique**, faisant un parallèle entre génération, famille, collectif, culture, trouple, couple et individu au sein de la **Cité**. Ayant pour but de **fabriquer** la paix [**(PAX)**](https://fr.wikipedia.org/wiki/Pax_(mythologie)#:~:text=Pax%20(mot%20latin%20d%C3%A9signant%20la,paix%20dans%20la%20Rome%20antique.)) dans l'esprit des **nouvelles générations**.
   
 
-### [Structures scalaire](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures) (101)
+### [Structures scalaire](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures) 
 **Sujet (12)**
 ```
 1 ensemble de certitudes + 1 ensemble de de doutes.
@@ -71,14 +71,14 @@ _**"Nous vivons le future de la seconde d'avant."**_
   
 Sur le plan **pédagogique**, l'approche du temps par **l'espace et le mouvement** est bien plus intuitif que de l'aborder par des règles **Culturelles devenues beaucoup trop scolaire**. Les trajectoires passent par la [**proprioception**](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#proprioception-fr-physiologique), par le corps dans l'espace et elle est donc de **Nature** bien plus [**Universelle**](https://www.google.com/search?q=universelle&oq=universelle&aqs=chrome..69i57j46i175i199i512j0i512l5j46i175i199i512j0i512l2.2461j1j4&sourceid=chrome&ie=UTF-8) à notre espèce, et par extension aux mammifères 
 
-## Postulat Second
+## Postulat Second 
 * Pas d'échelle dans **la Douleur**.  
 * Pas d'échelle dans **la Souffrance**.
 * Pas d'échelle dans **l'Amour**.
   
 > Personne ne connais la proportion de l'inter!  
 
-## Hypothèse, Proportion et Échelle
+## Hypothèse, Proportion et Échelle (101)
 Scalable navigation tools:
 ```
 Substrates ⇔   Me  ⇔ Supras
