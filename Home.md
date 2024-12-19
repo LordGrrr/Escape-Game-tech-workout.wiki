@@ -126,8 +126,8 @@ _(todo: Crawlers & Dampers)
 └─────────────────────────────────────────────────────────────────────────────────────  
  ⚠️
 ```
-_**On ne peut pas réduire quelque chose qui n'existe pas...**_
-_C'est là que rentre en jeu le serpent qui se mord la queue!_  
+_**On ne peut pas réduire quelque chose qui n'existe pas...**_  
+_C'est là que rentre en jeu le-serpent-qui-se-mord-la-queue!_  
 
 * Tend vers redécouvrir, adapter et/ou créer.
 * Todo: "Le doigt dans le rayon."  
