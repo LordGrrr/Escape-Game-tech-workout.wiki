@@ -127,8 +127,11 @@ _(todo: Crawlers & Dampers)
  ⚠️
 ```
 _**On ne peut pas réduire quelque chose qui n'existe pas...**_
-> * Tend vers redécouvrir, adapter et/ou créer.
-  
+_C'est là que rentre en jeu le serpent qui se mord la queue!_  
+
+* Tend vers redécouvrir, adapter et/ou créer.
+* Todo: "le doigt dans le rayon."  
+
 **Le Support c'est Soi-même.**
 > Physiologie avant Psyché. Psyché avant Conscience et Conscience avant Volonté. 
   
