@@ -116,6 +116,12 @@ _A chacun son tempo_
 _(todo: Crawlers & Dampers)
 
 ## Réduction conceptuelle
+```
+⚠️ 
+└───────────────────────────────────────────── 
+│Arithmétique algorithmique et non-algébrique.│  
+└─────────────────────────────────────────────  
+```
 _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 > * Tend vers redécouvrir, adapter et/ou créer.
   
