@@ -85,7 +85,7 @@ Substrates ⇔   Me  ⇔ Supras
                XOR
    Nano    ⇔ Micro ⇔ Macro    
 ```
-Une **Hypothèse** se réfléchie en fonction des **proportions** connues dans les diverses **échelles** (relations) de représentation déjà établies et/où observées et tant à vouloir cerner les relations inconnues où indiscernables entre elles. On parle ici de **domaine** de définition.
+Une **Hypothèse** se réfléchie en fonction des **proportions** connues dans les diverses **échelles** de représentation déjà établies et/où observées et tant à vouloir cerner **les relations** inconnues où indiscernables entre elles. On parle ici de **domaine** de définition.
 Sa synthèse s'exprime sous forme d'un **principe** ou de plusieurs si l'on veut augmenter la complexité. 
 De là il devient possible d'établir un **Postulat** servant de point d'Origine à un nouveau raisonnement.  
 Si le développé de ce nouveau raisonnement par, comme qui dirait, _"en sucette"_, on retombe alors sur le postulat de départ et l'on peut réviser son hypothèse de travail qui lui était lié.  
