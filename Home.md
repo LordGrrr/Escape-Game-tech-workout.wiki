@@ -136,7 +136,7 @@ La réduction conceptuelle est le processus précèdent l'émergence d'un concep
 Elle combine à la fois physiologie et expérience du vécu.
   
 ![Femelle   Male drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/7fe869c4-cfd6-4494-86ef-269afc3af753)
-
+_Premier schéma vu de profil et le second vu d'au dessus._
 [Les Jeux - Construction et Réduction conceptuelle](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#construction-et-r%C3%A9duction-conceptuelle)  
 
 ## Environnements & Terrains
