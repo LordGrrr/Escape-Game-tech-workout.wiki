@@ -57,7 +57,7 @@ Un programme basé sur la **réduction conceptuelle** de l'imagination grâce et
 
 ⚠️ Sécurité ⚠️ 
 Retro-raisonnement anticipatoire (postulat): "L'ensemble résultant préexister au raisonnement lui-même." 
-C.à.d. que l'on part du réel (source), que l'on part du véçu.
+C.à.d. que l'on part du réel (source), que l'on part du vécu.
 ```
 ## Postulat Maître
 _**"Un présent constant dans lequel il y a tous les mouvements."**_
@@ -117,10 +117,14 @@ _(todo: Crawlers & Dampers)
 
 ## Réduction conceptuelle
 ```
-⚠️ 
-└───────────────────────────────────────────── 
-│Arithmétique algorithmique et non-algébrique.│  
-└─────────────────────────────────────────────  
+ ⚠️
+┌─────────────────────────────────────────────────────────────────────────────────────┐
+│                                                                                     │
+│ Arithmétique algorithmique et non-algébrique ayant lieu dans l'ensemble Naturel(ℕ). │ 
+│ Un process étant une synthèse, il est INDIVISIBLE.                                  │ 
+│                                                                                     │
+└─────────────────────────────────────────────────────────────────────────────────────  
+ ⚠️
 ```
 _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 > * Tend vers redécouvrir, adapter et/ou créer.
