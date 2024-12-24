@@ -1,5 +1,6 @@
 
-![459071291_7914255255351716_2918205454340982728_n](https://github.com/user-attachments/assets/993e3475-0cd0-4971-b5f5-eff65ff55116)
+![Vive](https://github.com/user-attachments/assets/9c0bdfc2-1e9e-4190-9905-a1aa721a2e10)
+
 
 **La technologie est là pour nous porter et non pour faire les choses à notre place.**   
 Cette application à pour but d'aider à l'auto-organisation de tout-type-de-collectif à travers une _représentation_-réseau de type Nexus. 
