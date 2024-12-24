@@ -167,7 +167,7 @@ Part de la **Famille** et se mélange dans **Ethos**.
 _Car nous vivons le Futur de la seconde d'avant._  
 ![Brainstem-and-Cerebellum-1_small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/bb3df426-7fb0-4b2f-b0ed-3989c3cf7723)  
   
-> _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, tout ce qui ne peut pas ce représenter en proprioception, qui ne peut être **Transversalisé Verbalement**, qui ne peut pas s'exprimé par l'individuel. Tout ce qui lui est indicible. Comme, par exemple, le mélange d'un instant avec une _senteur, un goût_...
+> _**"L'énergie du noir"** nous enrobe et nous répare_. L'énergie du noir, tout ce qui ne peut pas ce représenter en proprioception, qui ne peut être **Transversalisé Verbalement**, qui ne peut pas s'exprimé par l'individuel. Tout ce qui lui est indicible. Comme, par exemple, le mélange d'un instant avec une _senteur, un goût_..., avec [une mémonique](https://en.wikipedia.org/wiki/Dreamachine).
   
 Le **fil noir** émerge par l'Inter de **Sensorielle** et de **Proprioception**. Il nourrit **Conscience**, il l'alimente.  
 ```ruby
