@@ -1,5 +1,8 @@
 
 # La Circulation de l'Information (101).
+![PickelRick](https://github.com/user-attachments/assets/7c71b3b2-9745-4b2f-928a-0848c554ca6a)  
+**(Rick & Morty S3.E3)**
+
 **L'ensemble des jeux se déroulent dans un contexte possédant un "Starting-Point"(représentation-spatiale) XOR une "Dead-Line"(projection-temporelle).**
 ```
 (0) is a process (out of the calculation. Need to wait before having a result)
