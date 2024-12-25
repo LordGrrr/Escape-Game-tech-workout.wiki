@@ -47,6 +47,8 @@ _Il est à noté que autrui n'est pas forcement une autre personne si l'on prend
 ### Résultante
 _"C'est Psyché qui gère!"_  
   
-![image](https://github.com/user-attachments/assets/442f4333-e00e-48fb-ad5f-c1c2655dc8e6)
+![image](https://github.com/user-attachments/assets/442f4333-e00e-48fb-ad5f-c1c2655dc8e6)  
+
+***Psyché nous aime. Elle amplifie ce que l'on aime.***
 
 
