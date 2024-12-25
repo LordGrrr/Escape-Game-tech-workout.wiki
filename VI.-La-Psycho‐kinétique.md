@@ -45,6 +45,7 @@ _Il est à noté que autrui n'est pas forcement une autre personne si l'on prend
 ![kinetique-itératif drawio](https://github.com/user-attachments/assets/b715f72c-101a-4882-809b-5a20c9c00a72)  
   
 ### Résultante
+_"C'est Psyché qui gère!"_  
 ![image](https://github.com/user-attachments/assets/442f4333-e00e-48fb-ad5f-c1c2655dc8e6)
 
 
