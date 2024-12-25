@@ -38,7 +38,7 @@ _Il est à noté que autrui n'est pas forcement une autre personne si l'on prend
  
 ![Decagon drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/d9a7dc11-afac-4262-ac3e-77ad5cc95dbc)
 
-## De Kinétique à Itératif
+## De Kinétique à Itératif, de Séquence à Causalité
 
 ***D'un ensemble psycho-kinétique à séquence psycho-itératives.***  
 
