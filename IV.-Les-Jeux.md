@@ -128,7 +128,8 @@ _Les 'jeux' représentent des algorithmies._
 Diff entre giraffe et caillou?  
 Find 1 diff and it s a win.  
 Le but de ce jeux consiste à faire prendre conscience à l'enfant qu'il sait dissocier ce qui est vivant du reste **Naturellement**.
-
+## 🦋 Les (22) commutatifs et non-commutatifs
+_to doux_
 ## Le serpent ki se mord la queue
 Pour apprendre aux enfants à **identifier** les idées versatiles aux idées concrètes.  
 Versatile, le serpent disparait.  
