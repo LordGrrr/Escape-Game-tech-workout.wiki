@@ -130,14 +130,14 @@ Find 1 diff and it s a win.
 Le but de ce jeux consiste à faire prendre conscience à l'enfant qu'il sait dissocier ce qui est vivant du reste **Naturellement**.
 ## 🦋 Les (22) commutatifs et non-commutatifs
 _to doux_
-## Le serpent ki se mord la queue
+## 🐍 Le serpent ki se mord la queue
 Pour apprendre aux enfants à **identifier** les idées versatiles aux idées concrètes.  
 Versatile, le serpent disparait.  
 Concrète, le processus s'arrête.
  
 L'objectif de se jeux est d'emmener l'enfant vers le jeux du "doigt dans le rayon".
 
-## Le doigt dans le rayon
+## 🎡 Le doigt dans le rayon
 Contexte: Une roue tourne quoi qui arrive toute seule. Le but du jeux est d'arriver à arrêter la roue de de l'empêcher de repartir grâce à un doigt.
 
 # A partir de l'adolescence
