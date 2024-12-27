@@ -12,6 +12,9 @@
 #1: spatial XOR temporelle = spatio-temporelle 
 ```
 ### memo
+> **Face à l'impossible, 2 cas de figures.**  
+> **Endogène**: Plus d'imagination!  
+> **Exogène**: Nul n'est tenu!
 ```
 Les parenthèses beYssonniennes {#0:'|', #1:'(',#2:')'}
 #0 is an Event
