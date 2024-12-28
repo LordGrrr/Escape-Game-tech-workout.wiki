@@ -401,4 +401,7 @@ Security: "Put the shit into a fucking bubble beforte you start!" 'cause this on
 3 things minus one can occur. First, the seed takes root and you'll go to the burn out if it wasn't in a bubble.
 Second, the bubble will grow and become as _alive_ as you are. Meaning, can be part of you permanently.
 Third thing minus one is nothing happen or it already did.
+
+Slayer Progress Marks:
+[#0: First-Blood, #1: Head-Shot, #2: Unstoppable, #3: Rampage] 
 ```
