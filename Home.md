@@ -92,6 +92,27 @@ De là il devient possible d'établir un **Postulat** servant de point d'Origine
 Si le développé de ce nouveau raisonnement par, comme qui dirait, _"en sucette"_, on retombe alors sur le postulat de départ et l'on peut réviser son hypothèse de travail qui lui était lié.  
 Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q=tautologie), on affine l'hypothèse jusqu'au point ou l'on peut aller vérifier dans le **Réel**, soit par l'expérimentation (science-physique), soit par le déplacement (navigation) en allant voir par soi-même ce qui existe déjà (le Réel) et ainsi élaborer **progressivement** une **théorie** reliée à son **hypothèse** qui elle-même repose sur son postulat de départ, son **postulat de base**.
 
+## Le Concept de non-ensemble, l'ensemble non-A (Ã)
+
+**Soit l'ensemble A contenant un nombre fini d'éléments.**  
+```
+Ã = ∞ ⊂ A
+```
+En mathématique, un non-ensemble représente tout ce que ne contient pas l'ensemble défini par ses sous-éléments (⊂).  
+La subtilité repose sur le fait qu'un ensemble ne se contenant pas lui-même est dit **non-auto-réflectif**.  
+L'ensemble défini fait donc partie du non-ensemble lui correspondant sans les éléments le constituant.
+
+### Exemple algorythmé 
+Si tout dans l'Univers peut se séparer en 2 catégories:
+* **Itération #1** La catégorie **A** et la catégorie **tout_le_reste (Ã)**.  
+Du coup, dans la catégorie **tout_le_reste (Ã)**, on peut aller chercher **autre_chose (Inter-zone)**.  
+* **Itération #2** La catégorie **A**, la catégorie **B** et la catégorie **tout_le_reste**.  
+
+**Ici, une graine (22) émerge avec laquelle on peut réfléchir ensemble:**  
+**({A, B}, {Ã, Inter-zone}) ou l'ensemble B est issu de l'ensemble Ã passant par une inter-zone lui correspondant.**  
+
+### L'<ins>inter-zone</ins> étant le cheminement pour aller chercher quelque chose dans l'ensemble Ã, étant la méthode proprement dite.
+
 ## Concept de Psyché
 > ### Ensemble conceptuel de tout ce qui est de Nature psychique.
 [Concept](https://www.google.com/search?q=concept)  
@@ -113,22 +134,6 @@ Conceptuellement, Psyché représente une interzone entre Conscience soi-même e
   
 _A chacun son tempo_  
   
-## Le Concept de non-ensemble, l'ensemble non-A (Ã)
-
-En mathématique, un non-ensemble représente tout ce que ne contient pas l'ensemble.  
-La subtilité repose sur le fait qu'un ensemble ne se contenant pas lui-même (non-auto-réflectif), ne contient qu'uniquement des sous-éléments.
-L'ensemble défini fait donc partie du non-ensemble lui correspondant, c.à.d. sans les éléments le constituant.
-
-### Exemple algorythmé 
-Si tout dans l'Univers peut se séparer en 2 catégories:
-* **Itération #1** La catégorie **A** et la catégorie **tout_le_reste (Ã)**.  
-Du coup, dans la catégorie **tout_le_reste (Ã)**, on peut aller chercher **autre_chose (Inter-zone)**.  
-* **Itération #2** La catégorie **A**, la catégorie **B** et la catégorie **tout_le_reste**.  
-
-**Donc de là une graine (22) émerge avec laquelle on peut réfléchir ensemble:**  
-**({A, B}, {Ã, Inter-zone})**  
-
-### L'inter-zone étant le cheminement pour aller chercher qql chose dans l'ensemble Ã, étant la méthode proprement dite.
 
 ## Réduction conceptuelle
 ```
