@@ -113,7 +113,22 @@ Conceptuellement, Psyché représente une interzone entre Conscience soi-même e
   
 _A chacun son tempo_  
   
-_(todo: Crawlers & Dampers)
+## Le Concept de non-ensemble, l'ensemble non-A (Ã)
+
+En mathématique, un non-ensemble représente tout ce que ne contient pas l'ensemble.  
+La subtilité repose sur le fait qu'un ensemble ne se contenant pas lui-même (non-auto-réflectif), ne contient qu'uniquement des sous-éléments.
+L'ensemble défini fait donc partie du non-ensemble lui correspondant, c.à.d. sans les éléments le constituant.
+
+### Exemple algorythmé 
+Si tout dans l'Univers peut se séparer en 2 catégories:
+* **Itération #1** La catégorie **A** et la catégorie **tout_le_reste (Ã)**.  
+Du coup, dans la catégorie **tout_le_reste (Ã)**, on peut aller chercher **autre_chose (Inter-zone)**.  
+* **Itération #2** La catégorie **A**, la catégorie **B** et la catégorie **tout_le_reste**.  
+
+**Donc de là une graine (22) émerge avec laquelle on peut réfléchir ensemble:**  
+**({A, B}, {Ã, Inter-zone})**  
+
+### L'inter-zone étant le cheminement pour aller chercher qql chose dans l'ensemble Ã, étant la méthode proprement dite.
 
 ## Réduction conceptuelle
 ```
