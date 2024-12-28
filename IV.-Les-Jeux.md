@@ -333,7 +333,7 @@ Principe de déplacement:
    Faire un pas de côté quand on est bloqué(e) afin de trouvé une nouvelle voix ou un nouveau regard (latéral +1 et/ou -1).
 * * Génération de fils narratifs, avancer de (+1) sur un nouveau fil, auto-réflexivité engagée.
 ```
-
+[_"Une preuve est une histoire"_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/III.-Les-fils-d'histoire).
 ***
 # Serious Gaming
 ![BlowIndustry Project small](https://github.com/user-attachments/assets/f40ddc29-3982-4c48-b4ed-695f8b5fd0da)
@@ -359,10 +359,6 @@ Les domaines de l'Offre et de la demande appartiennent à 2 domaines Inertiels d
 Le Magnétisme et le Flux sont le moteur qui permet au phénomène de la similitude d'émerger. En émergeant par Croissance, elle en vient à supplanté sont propre moteur et atteint inévitablement un **effet de seuils**. Lorsque cet effet se produit, une nouvelle structure a émergé dans l'environnement du jeu. Un troisième domaine a émerger, l'**inter-offre-et-demande**.
 
 ![OFFRE1DEMANDE drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/5f8c44bf-c423-409a-8df9-9a8ca46932c9)
-
-##
-
-[_"Une preuve est une histoire"_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/III.-Les-fils-d'histoire).
 
 
 # 💣 Le Jeu de la Guerre
