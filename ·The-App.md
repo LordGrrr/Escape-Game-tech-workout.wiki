@@ -4,20 +4,7 @@
 
 **La technologie est là pour nous porter et non pour faire les choses à notre place.**   
 Cette application à pour but d'aider à l'auto-organisation de tout-type-de-collectif à travers une _représentation_-réseau de type Nexus. 
-# DigiCraft
-```ruby
-n:  Iteration step. 
-<n> Internal steps.
->p> External process (step).
 
-Input sequence: "Inter-Zones Builder"
-  
-Google Translate iteration loops
-0: <IN> Digital Inter-Zones Builder             >p> <OUT> Constructeur numérique inter-zones
-1: <SWAP> Constructeur numérique inter-zones    >p> <OUT> Cross-Zone Digital Builder
-2: <SWAP> Cross-Zone Digital Builder            >p> <OUT> Générateur numérique inter-zones <x> 
-3: <SWAP> Inter-zone digital generator          >p> <OUT> Générateur numérique inter-zones <x>
-```
 ## Inter-zone Digital Generator  
 ![Education diagram drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c06db50d-41d6-4d5d-997a-03e746e1e571)
 ```
