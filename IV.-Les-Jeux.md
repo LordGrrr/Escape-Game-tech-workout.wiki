@@ -286,32 +286,6 @@ Elements
 ```
 Lorsque la **somme** est Positive (>0), la discussion tend vers de la responsabilité et de la bienveillance alors que lorsque elle tend vers le **Négatif** (<0), la discussion tend **INEVITABLEMENT** vers du **délétère**.
 ##
-
-## 🔧 Le jeux de l'Offre et de la Demande
-> (Offre et Demande) se dissocie de  (Besoin et Envie) (22)
-**Alias The Market Place 💰💰💰💰**
-* L'Offre est **Plus (+)**
-* La Demande est **Moins (-)**
-### 📐 Topologie selon les Configurations polarisées
-Les domaines de l'Offre et de la demande appartiennent à 2 domaines Inertiels différents et engendre en **résultante** un 3ème domaine lié à leurs interactions.
-    
-**I. [Le Magnétisme](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#recap)**
-> Attraction par complémentarité et Répulsion par similitude. L'Offre **attire** la Demande et la Demande **attire** l'Offre. l'Offre **repousse** l'Offre et la Demande **repousse** la Demande.
->
-  
-**II. [La Similitude](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#recap)**
-> Attraction par similitude et Répulsion par complémentarité. L'Offre **attire** l'Offre et la Demande **attire** la Demande.
-  
-**III. [Le Flux](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#recap)**
-> Le cheminement. 4 configurations possibles.  
-
-Le Magnétisme et le Flux sont le moteur qui permet au phénomène de la similitude d'émerger. En émergeant par Croissance, elle en vient à supplanté sont propre moteur et atteint inévitablement un **effet de seuils**. Lorsque cet effet se produit, une nouvelle structure a émergé dans l'environnement du jeu. Un troisième domaine a émerger, l'**inter-offre-et-demande**.
-
-![OFFRE1DEMANDE drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/5f8c44bf-c423-409a-8df9-9a8ca46932c9)
-
-##
-
-[_"Une preuve est une histoire"_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/III.-Les-fils-d'histoire).
 # La Qualité de l'Information
 ## Le Jeu de l'Ours
 Jeu de Piste.
@@ -340,10 +314,10 @@ J'ai vu l'ours = +10
   
 [**Tarabistouille**](https://www.google.com/search?q=tarabistouille&oq=tarabistouille&aqs=chrome..69i57j0i10i433i512j0i10i512l2j46i10i512j0i10i512j46i10i512j0i10i512j46i10i175i199i512j0i10i512.1776j0j7&sourceid=chrome&ie=UTF-8)
 
-##
 # Cheminement dans l'Espace
-**Tu ne trouves pas les choses par hazard, tu les touvent par cheminement.**  
+**Tu ne trouves pas les choses par hasard, tu les trouvent par cheminement.**  
 _"Une, deux, trois. Pousse-toi le Quatre il est à moi."_  
+
 ## La Ville qui n'existait pas
 [![Couv_24495](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/74f123aa-9503-49eb-8959-34983a623cb1)](https://www.bedetheque.com/serie-1070-BD-Ville-qui-n-existait-pas.html)
 ###
@@ -359,7 +333,36 @@ Principe de déplacement:
    Faire un pas de côté quand on est bloqué(e) afin de trouvé une nouvelle voix ou un nouveau regard (latéral +1 et/ou -1).
 * * Génération de fils narratifs, avancer de (+1) sur un nouveau fil, auto-réflexivité engagée.
 ```
+
+***
+![BlowIndustry Project small](https://github.com/user-attachments/assets/f40ddc29-3982-4c48-b4ed-695f8b5fd0da)
+
+## 🔧 Le jeux de l'Offre et de la Demande
+> (Offre et Demande) se dissocie de  (Besoin et Envie) (22)
+**Alias The Market Place 💰💰💰💰**
+* L'Offre est **Plus (+)**
+* La Demande est **Moins (-)**
+### 📐 Topologie selon les Configurations polarisées
+Les domaines de l'Offre et de la demande appartiennent à 2 domaines Inertiels différents et engendre en **résultante** un 3ème domaine lié à leurs interactions.
+    
+**I. [Le Magnétisme](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#recap)**
+> Attraction par complémentarité et Répulsion par similitude. L'Offre **attire** la Demande et la Demande **attire** l'Offre. l'Offre **repousse** l'Offre et la Demande **repousse** la Demande.
+>
+  
+**II. [La Similitude](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#recap)**
+> Attraction par similitude et Répulsion par complémentarité. L'Offre **attire** l'Offre et la Demande **attire** la Demande.
+  
+**III. [Le Flux](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#recap)**
+> Le cheminement. 4 configurations possibles.  
+
+Le Magnétisme et le Flux sont le moteur qui permet au phénomène de la similitude d'émerger. En émergeant par Croissance, elle en vient à supplanté sont propre moteur et atteint inévitablement un **effet de seuils**. Lorsque cet effet se produit, une nouvelle structure a émergé dans l'environnement du jeu. Un troisième domaine a émerger, l'**inter-offre-et-demande**.
+
+![OFFRE1DEMANDE drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/5f8c44bf-c423-409a-8df9-9a8ca46932c9)
+
 ##
+
+[_"Une preuve est une histoire"_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/III.-Les-fils-d'histoire).
+
 
 # 💣 Le Jeu de la Guerre
 ## 🌋 Annihilation Total 
