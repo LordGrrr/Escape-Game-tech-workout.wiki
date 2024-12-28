@@ -98,7 +98,7 @@ Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q
 ```
 Ã = ∞ ⊄ A
 ```
-En mathématique, un non-ensemble représente tout ce que ne contient pas l'ensemble défini par ses sous-éléments (⊂).  
+En mathématique, un non-ensemble représente tout ce que ne contient pas l'ensemble défini par ses sous-éléments (⊄).  
 La subtilité repose sur le fait qu'un ensemble ne se contenant pas lui-même est dit **non-auto-réflectif**.  
 L'ensemble défini fait donc partie du non-ensemble lui correspondant sans les éléments le constituant.
 
