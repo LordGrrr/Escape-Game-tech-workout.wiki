@@ -244,3 +244,49 @@ De la même manière, on pourrait dire que la mémoire dans l'espace d'un arbre 
 ![Potentiel_humain drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c280ba65-f565-43c9-86a9-54e6ad1e8df6)  
 ### Chrono-sphères _illustration_
 ![il_794xN 2993266120_hea4](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/0de74069-287c-4ba0-b9e4-b6092925fca7)
+
+## Inspiration
+* [Jean-Pierre PETIT](https://www.jp-petit.org/)
+* [Maksaens Denis](https://www.maksaens-denis.com/) [`Prime monitor`](https://www.google.com/search?q=haiti+actualit%C3%A9&tbm=isch)
+* [Blowfactory](https://blowfactory.com)
+* [www.inter-zone.org](https://www.inter-zone.org/)
+* * [interzone-news.blogspot.com](https://interzone-news.blogspot.com/2023/02/alfred-korzybski-les-mathematiques-un.html)
+##
+> (fr) _"La complexité évolue avec l'extension du champs/chant relationnel."_ 
+>  
+> (en) _"The complexity evolves with the extension of the relational field."_  
+> [JPP](https://www.jp-petit.org/humour/humour.htm)
+
+##
+> _"human knowledge of the world is limited both by the human nervous system and the languages humans have developed, and thus no one can have direct access to reality, given that the most we can know is that which is filtered through the brain's responses to reality."_
+
+[Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski)
+##
+> (fr) _"L'avenir, tu n'as pas à le prévoir, mais à le permettre."_
+>  
+> (en) _"The future, you don't have to foresee it, but to allow it."_
+  
+[Antoine de Saint Exupéry](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
+##
+> (fr) _"En France, des chercheurs on en trouve mais [des trouveurs](https://www.jp-petit.org/humour_2014/humour_2014.htm) on en cherche."_
+>  
+> (en) _"In France, we find researchers but we are looking for finders."_
+  
+> (fr) _"Je vous ai compris!"_ [(oops)](https://fr.wikipedia.org/wiki/Guerre_d%27Alg%C3%A9rie)
+>  
+> (en) _"I got you!"_ [(oops)](https://en.wikipedia.org/wiki/Algerian_War)
+  
+[Charles de Gaulle](https://fr.wikipedia.org/wiki/Charles_de_Gaulle)
+##
+> (fr) _"La Mémoire défini l'humanité et nul ne sait définir ce qu'est la Mémoire."_
+  
+> (en) _"Memory defines humanity and no one knows how to define what Memory is."_ 
+  
+[Ghost in the shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell)
+##
+> (fr) _"Les rêves sont porteur de réel."_
+  
+> (en) _"Dreams are  reality carrier."_
+  
+[cf. Gaston BACHELARD](https://fr.wikipedia.org/wiki/Gaston_Bachelard)
+***
