@@ -389,8 +389,11 @@ Le jeu tend vers l'Équilibre et ne s'arrête pas, [le jeu de l'Annihilation Tot
 # ☠️ Le Jeu de la Mo(r)t ☠️
 ## 💀 The D(e)ad Match 💀
 
-***Disclamer/Warning:*** Le jeu de la mort est un jeu pour les 50 ans et plus et nous amène _inévitablement_ à **Mourir**.
-  
+***Disclamer/Warning:*** Le jeu de la mort est un jeu pour les 50 ans et plus et nous amène _inévitablement_ à **Mourir**.  
+```
+⚠️ Jeu interdit au moins de 30 ans qui doivent pouvoir se développer le plus naturellement possible avant de devenir joueur/joueuse potentiel.
+Cette condition implique un environnement en PAIX pour tout le monde.
+```  
 Ce jeu se présente conforme au réel et nous impose une mo(r)t inévitable. Comme pour les naissances, le but est de préservé un espace-temps asynchrone, c.à.d. de ne pas mourir tous en même temps.
 ```
 todoux:
