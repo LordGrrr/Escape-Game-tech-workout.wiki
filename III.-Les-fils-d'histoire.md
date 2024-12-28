@@ -42,7 +42,7 @@ Conscience
             └─ Proprioception
 ```
 
-## Conscience, dit la _Tricoteuse_
+## Conscience, dit la _Tricoteuse_ (11)
 Conscience ne fait qu'une seule chose à la fois. Se faisant, elle engendre une multitude de _fils_. Ce sont les **Fils Temporelles**.
 ### les Fils Temporels
 > Issu de l'Instant Présent.
