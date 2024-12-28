@@ -335,6 +335,7 @@ Principe de déplacement:
 ```
 
 ***
+# Serious Gaming
 ![BlowIndustry Project small](https://github.com/user-attachments/assets/f40ddc29-3982-4c48-b4ed-695f8b5fd0da)
 
 ## 🔧 Le jeux de l'Offre et de la Demande
