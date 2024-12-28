@@ -150,7 +150,7 @@ _**On ne peut pas réduire quelque chose qui n'existe pas...**_
 _C'est là que rentre en jeu [le-serpent-qui-se-mord-la-queue!](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#-le-serpent-ki-se-mord-la-queue)_  
 
 * Tend vers redécouvrir, adapter et/ou créer.
-* Todo: "Le doigt dans le rayon."  
+* _Missing (101)_ ⇒ [Le doigt dans le rayon.](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#-le-doigt-dans-le-rayon)  
 
 **Le Support c'est Soi-même.**
 > Physiologie avant Psyché. Psyché avant Conscience et Conscience avant Volonté. 
