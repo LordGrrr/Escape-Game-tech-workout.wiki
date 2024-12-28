@@ -137,6 +137,7 @@ Chacun développe sa propre **Chronographie** au fil du temps. Se Fil de Conscie
 [**Falloir**](https://fr.wiktionary.org/wiki/falloir#fr)    
 > * _"Si **tu** ne veux pas échouer, il va falloir que **tu** fasses quelque chose."_  
 > * * _"Oui mais quoi?" (falloir-faire)_   
+> * _"Commence par **mesures** et **proportions**..."_
   
 [**Savoir**](https://fr.wiktionary.org/wiki/savoir#fr)
 > * Relatif à l'expérience vécue.
