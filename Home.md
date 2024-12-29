@@ -101,6 +101,7 @@ Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q
 **Soit l'ensemble A contenant un nombre fini d'éléments.**  
 ```
 Ã = ∞ ⊄ A
+Ã = A - son_contenu 
 ```
 En mathématique, un non-ensemble représente tout ce que **ne contient pas** l'ensemble défini par son contenu (⊄).  
 La subtilité repose sur le fait qu'un ensemble ne se contenant pas lui-même est dit **non-auto-réflectif**.  
