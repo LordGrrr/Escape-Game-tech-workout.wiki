@@ -88,8 +88,12 @@ Substrates ⇔   Me  ⇔ Supras
 ```
 Une **Hypothèse** se réfléchie en fonction des **proportions** connues dans les diverses **échelles** de représentation déjà établies et/où observées et tant à vouloir cerner **les relations** inconnues où indiscernables entre elles. On parle ici de **domaine** de définition.
 Sa synthèse s'exprime sous forme d'un **principe** ou de plusieurs si l'on veut augmenter la complexité. 
-De là il devient possible d'établir un **Postulat** servant de point d'Origine à un nouveau raisonnement.  
-Si le développé de ce nouveau raisonnement par, comme qui dirait, _"en sucette"_, on retombe alors sur le postulat de départ et l'on peut réviser son hypothèse de travail qui lui était lié.  
+De là il devient possible d'établir un **Postulat** servant de point d'Origine à un nouveau raisonnement. 
+
+Si le développé de ce nouveau raisonnement part, comme qui dirait, _"en sucette"_, on retombe alors sur le postulat de départ et l'on peut réviser son hypothèse de travail qui lui était lié.  
+> **La notion d'erreur**  
+> Une erreur peut-être, dans le cadre de la réflexion, considérée comme une solution en devenir...
+
 Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q=tautologie), on affine l'hypothèse jusqu'au point ou l'on peut aller vérifier dans le **Réel**, soit par l'expérimentation (science-physique), soit par le déplacement (navigation) en allant voir par soi-même ce qui existe déjà (le Réel) et ainsi élaborer **progressivement** une **théorie** reliée à son **hypothèse** qui elle-même repose sur son postulat de départ, son **postulat de base**.
 
 ## Le Concept de non-ensemble, l'ensemble non-A (Ã)
@@ -134,8 +138,7 @@ Conceptuellement, Psyché représente une interzone entre Conscience soi-même e
   
 _A chacun son tempo_  
   
-## La notion d'erreur
-Une erreur peut-être, dans le cadre de la réflexion, considérée comme une solution en devenir...
+
 
 ## Réduction conceptuelle
 ```
