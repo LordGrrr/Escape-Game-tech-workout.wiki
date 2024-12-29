@@ -134,6 +134,8 @@ Conceptuellement, Psyché représente une interzone entre Conscience soi-même e
   
 _A chacun son tempo_  
   
+## La notion d'erreur
+Une erreur peut-être, dans le cadre de la réflexion, considérée comme une solution en devenir...
 
 ## Réduction conceptuelle
 ```
