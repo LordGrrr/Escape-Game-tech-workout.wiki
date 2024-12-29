@@ -72,7 +72,7 @@ _**"Nous vivons le future de la seconde d'avant."**_
   
 Sur le plan **pédagogique**, l'approche du temps par **l'espace et le mouvement** est bien plus intuitif que de l'aborder par des règles **Culturelles devenues beaucoup trop scolaire**. Les trajectoires passent par la [**proprioception**](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#proprioception-fr-physiologique)<sup>*</sup>, par le corps dans l'espace et elle est donc de **Nature** bien plus [**Universelle**](https://www.google.com/search?q=universelle&oq=universelle&aqs=chrome..69i57j46i175i199i512j0i512l5j46i175i199i512j0i512l2.2461j1j4&sourceid=chrome&ie=UTF-8) à notre espèce, et par extension aux mammifères 
   
-**<sup>*</sup>Proprioception** permettant à un ensemble de rotation (articulations) d'effectuer un déplacement linéaire dans l'espace.
+**<sup>*</sup>Proprioception** permettant à un ensemble de rotations (articulations) d'effectuer un déplacement linéaire dans l'espace.
 
 ## Postulat Second 
 * Pas d'échelle dans **la Douleur**.  
