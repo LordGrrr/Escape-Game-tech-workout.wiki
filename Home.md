@@ -109,7 +109,7 @@ La subtilité repose sur le fait qu'un ensemble ne se contenant pas lui-même es
 L'ensemble défini fait donc partie du non-ensemble lui correspondant sans les éléments le constituant.
 
 ### Exemple algorythmé 
-Si tout dans l'Univers peut se séparer en 2 catégories:
+**Postulat:** Si tout dans l'Univers peut se séparer en 2 catégories:
 * **Itération #1** La catégorie **A** et la catégorie **tout_le_reste (Ã)**.  
 Du coup, dans la catégorie **tout_le_reste (Ã)**, on peut aller chercher **autre_chose (Inter-zone)**.  
 * **Itération #2** La catégorie **A**, la catégorie **B** et la catégorie **tout_le_reste**.  
