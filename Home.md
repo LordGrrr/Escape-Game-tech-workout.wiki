@@ -254,7 +254,7 @@ De la même manière, on pourrait dire que la mémoire dans l'espace d'un arbre 
 ## Inspiration
 * [Jean-Pierre PETIT](https://www.jp-petit.org/)
 * [Maksaens Denis](https://www.maksaens-denis.com/) [`Prime monitor`](https://www.google.com/search?q=haiti+actualit%C3%A9&tbm=isch)
-* [Blowfactory](https://blowfactory.com)
+* [Blowfactory](https://blowfactory.com/project/nuit-blanche/)
 * [www.inter-zone.org](https://www.inter-zone.org/)
 * * [interzone-news.blogspot.com](https://interzone-news.blogspot.com/2023/02/alfred-korzybski-les-mathematiques-un.html)
 ##
