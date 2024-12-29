@@ -10,7 +10,7 @@ Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sen
 > Chronologie en tant qu'ensemble de Chronographie.
 
 ## Philosopher, aimer penser 
-### _« La philosophie est l’art de former, d’inventer, de fabriquer des concepts. »_.  
+### _« La philosophie est l’art de former, d’inventer, de fabriquer des concepts. »_  
 [Gilles Deleuze](https://www.scienceshumaines.com/gilles-deleuze-et-felix-guattari-l-art-du-concept_fr_32194.html)  
   
 **L'application [Escape-game-tech-workout](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7The-App) à pour but d'aider à la mise en œuvre des concepts dans le réel.**
