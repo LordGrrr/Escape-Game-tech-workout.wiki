@@ -101,7 +101,7 @@ Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q
 
 **Soit l'ensemble A contenant un nombre fini d'éléments.**  
 ```
-Ã = ∞ ⊄ A
+Ã = ∞ ⊄ A  (∞-1)
 Ã = A - son_contenu c.à.d ne_reste_que_l_enveloppe_de_A.
 ```
 En mathématique, un non-ensemble représente tout ce que **ne contient pas** l'ensemble défini par son contenu (⊄).  
