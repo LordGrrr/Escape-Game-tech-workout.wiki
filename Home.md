@@ -61,7 +61,7 @@ Un programme basé sur la [**réduction conceptuelle**](/LordGrrr/Escape-Game-te
 **Sujet (21) à (12)**
 ```
 Soit une série d'ensemble A,B,C contenant des éléments fini ou non-fini. (Exhaustif ou non-exhaustif)
-fonction: ∪ (union), (0) processus.
+fonction: ∪ (union), (0) processus, #n index.
 
 Exemple #1: 1 ensemble de certitudes (A) + 1 ensemble de de doutes (B).
    C = A ∪ B
