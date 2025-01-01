@@ -99,6 +99,17 @@ Si le développé de ce nouveau raisonnement part, comme qui dirait, _"en sucett
 
 Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q=tautologie), on affine l'hypothèse jusqu'au point ou l'on peut aller vérifier dans le **Réel**, soit par l'expérimentation (science-physique), soit par le déplacement (navigation) en allant voir par soi-même ce qui existe déjà (le Réel) et ainsi élaborer **progressivement** une **théorie** reliée à son **hypothèse** qui elle-même repose sur son postulat de départ, son **postulat de base**.
 
+## Concept de Logique Aristotélicienne (A) et non-Aristotélicienne (Ã)
+### Logique Aristotélicienne
+> **Soit A et B deux éléments comparables.**  
+> **Postulat:** Si A est différent de B et que A est vrai, alors l'on peut déduire que B est faux.
+> Cela implique que A et B ne peuvent-être que vrai où faux.
+### non-Logique Aristotélicienne (Ã)
+> **Soit A et B deux éléments comparables.**  
+> A peut-être vrai où faux et B peut-être autre chose.  
+> **Postulat:** Si A est différent de B et que A est vrai où faux, alors l'on peut déduire que B est **autre chose**.  
+> A l'inverse, si A est ni vrai ni faux, l'on peut déduire que, peut-être que B est vrai où faux.
+
 ## Le Concept de non-ensemble, l'ensemble non-A (Ã)
 
 **Soit l'ensemble A contenant un nombre fini d'éléments.**  
@@ -120,7 +131,7 @@ Du coup, dans la catégorie **tout_le_reste (Ã)**, on peut aller chercher **aut
 **Ici, une graine (22) émerge avec laquelle on peut réfléchir ensemble:**  
 **({A, B}, {Ã, Inter-zone}) ou l'ensemble B est issu de l'ensemble Ã passant par une inter-zone lui correspondant.**  
 
-### L'<ins>inter-zone</ins> étant le cheminement pour aller chercher quelque chose dans l'ensemble Ã, étant la méthode proprement dite.
+### <ins>L'inter-zone</ins> étant le cheminement pour aller chercher quelque chose dans l'ensemble Ã, étant la méthode proprement dite.
 
 ## Concept de Psyché
 > ### Ensemble conceptuel de tout ce qui est de Nature psychique.
