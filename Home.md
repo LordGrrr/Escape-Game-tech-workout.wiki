@@ -206,6 +206,7 @@ Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cer
 
 ### Résonnement par Abstraction de la [cognition<sup>*</sup>](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) mesuré
 [**<sup>*</sup>Cognition:**](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) Processus par lequel un organisme acquiert la conscience des évènements et objets de son environnement.
+
 ## Observation
 Partant du principe que la consommation sanguine dans la cellule nourrit la cellule au profit de l'organe et au détriment des échange électro-chimiques, transformant le fonctionnement électronique des échanges dans le volume de l'organe en **inhibant le processus électronique des cellules** <sup>(neurones et synapses)</sup>, **l'action musculaire peut opérer** pour résoudre une tâche autant spécifique que concrète.  
   
