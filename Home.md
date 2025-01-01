@@ -61,6 +61,7 @@ Un programme basé sur la [**réduction conceptuelle**](/LordGrrr/Escape-Game-te
 **Sujet (21) à (12)**
 ```
 Soit une série d'ensemble A,B,C contenant des éléments fini ou non-fini. (Exhaustif ou non-exhaustif)
+fonction: ∪ (union)
 
 Exemple #1: 1 ensemble de certitudes (A) + 1 ensemble de de doutes (B).
    C = A ∪ B
@@ -163,8 +164,9 @@ Du coup, dans la catégorie **tout_le_reste (Ã)**, on peut aller chercher **aut
 ### <ins>L'inter-zone</ins> étant le cheminement pour aller chercher quelque chose dans l'ensemble Ã, étant la méthode proprement dite.
 
 ```
+fonction: ∩ (inter)
 C = A ∩ B
-où ∩ (inter) est la méthodes des attributs communs à A et B
+où ∩ est la méthodes des attributs communs à A et B constituant C.
 ```
 ## Concept de Psyché
 > ### Ensemble conceptuel de tout ce qui est de Nature psychique.
