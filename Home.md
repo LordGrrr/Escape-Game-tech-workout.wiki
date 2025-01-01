@@ -58,7 +58,7 @@ Un programme basé sur la [**réduction conceptuelle**](/LordGrrr/Escape-Game-te
   
 
 ### [Structures scalaire](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures) (101)
-**Sujet (21)**
+**Sujet (21) à (12)**
 ```
 Soit une série d'ensemble A,B,C contenant des éléments fini ou non-fini. (Exhaustif ou non-exhaustif)
 
@@ -162,6 +162,10 @@ Du coup, dans la catégorie **tout_le_reste (Ã)**, on peut aller chercher **aut
 
 ### <ins>L'inter-zone</ins> étant le cheminement pour aller chercher quelque chose dans l'ensemble Ã, étant la méthode proprement dite.
 
+```
+C = A ∩ B
+où ∩ (inter) est la méthodes des attributs communs à A et B
+```
 ## Concept de Psyché
 > ### Ensemble conceptuel de tout ce qui est de Nature psychique.
 [Concept](https://www.google.com/search?q=concept)  
