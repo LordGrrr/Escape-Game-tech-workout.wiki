@@ -6,7 +6,7 @@ _Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans c
   
 **Laurent BEYSSON**
 
-Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sens, ne servent que **d'amorce à un raisonnement plus personnel** (C.à.d. relatif à [sa propre Chronologie](#chronologie-uni-personnel)).  
+Tout les propos exprimés dans ce document ont pour but **d'aider** et, en ce sens, ne servent que **d'amorce à un raisonnement plus personnel** (C.à.d. relatif à [sa propre Chronologie](#chronologie-uni-personnel)).  
 > Chronologie en tant qu'ensemble de Chronographie.
 
 ## Philosopher, aimer penser 
