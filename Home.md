@@ -131,7 +131,7 @@ Si le développé de ce nouveau raisonnement part, comme qui dirait, _"en sucett
 Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q=tautologie), on affine l'hypothèse jusqu'au point ou l'on peut aller vérifier dans le **Réel**, soit par l'expérimentation (science-physique), soit par le déplacement (navigation) en allant voir par soi-même ce qui existe déjà (le Réel) et ainsi élaborer **progressivement** une **théorie** reliée à son **hypothèse** qui elle-même repose sur son postulat de départ, son **postulat de base**.
 
 ## Concept de Logique Aristotélicienne (A) et non-Aristotélicienne (Ã)
-### Logique Aristotélicienne
+### Logique Aristotélicienne (A)
 > **Soit A et B deux éléments comparables.**  
 > **Postulat:** Si A est différent de B et que A est vrai, alors l'on peut déduire que B est faux.
 > Cela implique que A et B ne peuvent-être que vrai où faux.
