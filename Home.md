@@ -293,6 +293,11 @@ Un raisonnement par **déduction** implique que l'information soit déjà exista
 ##
 ## _Par le cœur, agrégateur de saveur._
 **Logique n'est pas méthode.**
+  
+> Sur un plan générationnel, c'est le plus intelligent qui **s'adapte** à l'autre.  
+> Le plus grand s'adapte au plus petit.  
+> Le plus petit mimétise le plus grand.  
+  
 # Organisation Pédagogique 
 ### Un Présent Constant dans lequel il y a tout les mouvements
   
