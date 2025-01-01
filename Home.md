@@ -202,7 +202,7 @@ Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cer
 > ⚠️ Mouvement!  
 > La **Mesure** obtient une activité organique de séries de crépitements plus ou moins larges sur une résolution<sup>pixel</sup> et une rémanence<sup>msec</sup> donnée, offrant une navigation scalaire aussi bien dans les 3 axes spatiales <sup>(x, y, z)</sup> que l'axe temporel<sup>(t)</sup>.
   
-**Dans le cadre de recherche cognitifs, on observe une augmentation de la consommation sanguine de l'organe cerveau d'une personne en fonction de la complexité de la tâche cognitive à accomplir lors de la mesure.**  
+**Dans le cadre de recherche cognitives, on observe une augmentation de la consommation sanguine de l'organe cerveau d'une personne en fonction de la complexité de la tâche cognitive à accomplir lors de la mesure.**  
 
 ### Résonnement par Abstraction de la [cognition<sup>*</sup>](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) mesuré
 [**<sup>*</sup>Cognition:**](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) Processus par lequel un organisme acquiert la conscience des évènements et objets de son environnement.
