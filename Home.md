@@ -171,7 +171,7 @@ Du coup, dans la catégorie **tout_le_reste (Ã)**, on peut aller chercher **aut
 ```
 fonction: ∩ (inter)
 C = A ∩ B
-où ∩ est la méthode des attributs communs à A et B constituant C.
+où ∩ est la méthode permettant d'avoir des attributs communs à A et B constituant C.
 ```
 **La logique Aristotélicienne étant la dernière étape d'un résonnement avant validation, afin de pouvoir _décider ou non_ selon le contexte donné.**  
 
