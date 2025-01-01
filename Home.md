@@ -12,14 +12,16 @@ Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sen
 ## Philosopher, aimer penser 
 ### _« La philosophie est l’art de former, d’inventer, de fabriquer des concepts. »_  
 [Gilles Deleuze](https://www.scienceshumaines.com/gilles-deleuze-et-felix-guattari-l-art-du-concept_fr_32194.html)  
-  
-**L'application [Escape-game-tech-workout](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7The-App) à pour but d'aider à la mise en œuvre des concepts dans le réel.**
+ 
 
 ### Philosopher ou l'art de construire des systèmes
 Un système n'étant qu'un ensemble de **structures et d'informations**.  
 Stucture étant un ensemble de points et de lignes.  
 Informations étant ce qui constitue, ce qui se déplace, ce qui émerge de la structure.  
+
 # Escape Game
+**L'application [Escape-game-tech-workout](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7The-App) à pour but d'aider à la mise en œuvre des concepts dans le réel.**  
+  
 Un **Playground** pour les 15 ~35 ans.  
 Teaser: [_Euh, elle est où la porte d'entrée?_](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))
 
