@@ -207,9 +207,9 @@ Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cer
 ### Résonnement par Abstraction de la [cognition<sup>*</sup>](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) mesuré
 [**<sup>*</sup>Cognition:**](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) Processus par lequel un organisme acquiert la conscience des évènements et objets de son environnement.
 ## Observation
-Partant du principe que la consommation sanguine dans la cellule nourrit la cellule au profit de l'organe et au détriment du processus cognitif <sup>(résultante)</sup>, transformant le fonctionnement électronique des échanges dans le volume de l'organe en **inhibant le processus électronique des cellules** <sup>(neurones et synapses)</sup> et **l'action musculaire peut opérer** pour résoudre une tâche.  
+Partant du principe que la consommation sanguine dans la cellule nourrit la cellule au profit de l'organe et au détriment des échange électro-chimiques, transformant le fonctionnement électronique des échanges dans le volume de l'organe en **inhibant le processus électronique des cellules** <sup>(neurones et synapses)</sup>, **l'action musculaire peut opérer** pour résoudre une tâche autant spécifique que concrète.  
   
-Si par analogie je postule que la Conscience s'élève dans l'instant<sup>(présence)</sup> par une notion de légèreté-structurelle<sup>(efficience)</sup>, la transformation du potentiel organique/éléctronique <ins>**augmente l'un et l'autre**</ins> car cellule étant nourrie, _Conscience s'allège_<sup>Structurellement</sup>.
+Si par analogie je postule que la Conscience s'élève dans l'instant<sup>(présence)</sup> par une notion de légèreté-structurelle<sup>(efficience)</sup>, la transformation du potentiel organique/électronique <ins>**augmente l'un et l'autre**</ins> car cellule étant nourrie, _Conscience s'allège_<sup>Structurellement</sup>.
 
 **Sophistication** appartenant au fruit-du-développement<sup>(la-forme-que-l'on-observe)</sup> propre à la croissance <sup>(fils-temporels)</sup> de l'individu <sup>(tout au long de sa Vie)</sup>. 
 
