@@ -1,3 +1,5 @@
+⚠️ Document en cours de réalisation avec absence de relecteur.
+
 _Dans la Nature, tout participe à tout._  
 _Qu'il en soit de même dans la Cité._   
   
