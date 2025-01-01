@@ -56,19 +56,35 @@ Un programme basé sur la [**réduction conceptuelle**](/LordGrrr/Escape-Game-te
   
 
 ### [Structures scalaire](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures) (101)
-**Sujet (12)**
+**Sujet (21)**
 ```
-Soit une série d'ensemble A,B,C
+Soit une série d'ensemble A,B,C contenant des éléments fini ou non-fini. (Exhaustif ou non-exhaustif)
 
-Exemple #1: 1 ensemble de certitudes + 1 ensemble de de doutes.
+Exemple #1: 1 ensemble de certitudes (A) + 1 ensemble de de doutes (B).
    C = A ∪ B
-Exemple #2: 1 ensemble de quantités  + 1 ensemble d'événements.
+Exemple #2: 1 ensemble de quantités (A)  + 1 ensemble d'événements (B).
    C = A ∪ B
+
+A B  (20)
+ Y    ∪
+ C   (01)
+     ----
+     (21)
+A l'inverse (sous-entendu par-rotation):
+ C   (10)
+ ⅄    ∪
+A B  (02)
+     ----
+     (12)
 
 ⚠️ Sécurité ⚠️ 
-Retro-raisonnement anticipatoire (postulat): "L'ensemble résultant (C) préexister au raisonnement lui-même (A + B)." 
-C.à.d. que l'on part du réel (source), que l'on part du vécu.
+Retro-raisonnement anticipatoire (postulat): "L'ensemble résultant (C) préexister au raisonnement lui-même de type A ∪ B." 
+C.à.d. que l'on part du réel (source C), que l'on part du vécu, du connu.
 ```
+> **Observations:**  
+> Le sujet (21) représente l'analyse partant de l'étude.  
+> Le sujet (12) lui étant lié à sa synthèse, sa transversalisassions vers autre chose.
+
 ## Postulat Maître
 _**"Un présent constant dans lequel il y a tous les mouvements."**_
 Que ce soit ici ou à l'autre bout de l'Univers, c'est un présent constant. Tout à lieu en même temps. Le présent constant n'est ni plus ni moins que l'Espace.
@@ -95,7 +111,7 @@ Sur le plan **pédagogique**, l'approche du temps par **l'espace et le mouvement
 Scalable navigation tools:
 ```
 Substrates ⇔   Me  ⇔ Supras
-               XOR
+            XOR / XAND
    Nano    ⇔ Micro ⇔ Macro    
 ```
 Une **Hypothèse** se réfléchie en fonction des **proportions** connues dans les diverses **échelles** de représentation déjà établies et/où observées et tant à vouloir cerner **les relations** inconnues où indiscernables entre elles. On parle ici de **domaine** de définition.
