@@ -58,12 +58,15 @@ Un programme basé sur la [**réduction conceptuelle**](/LordGrrr/Escape-Game-te
 ### [Structures scalaire](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures) (101)
 **Sujet (12)**
 ```
-1 ensemble de certitudes + 1 ensemble de de doutes.
+Soit une série d'ensemble A,B,C
 
-{'+': <combinatoire> "signifiant que la somme des 2 forment un nouvel ensemble."}
+Exemple #1: 1 ensemble de certitudes + 1 ensemble de de doutes.
+   C = A ∪ B
+Exemple #2: 1 ensemble de quantités  + 1 ensemble d'événements.
+   C = A ∪ B
 
 ⚠️ Sécurité ⚠️ 
-Retro-raisonnement anticipatoire (postulat): "L'ensemble résultant préexister au raisonnement lui-même." 
+Retro-raisonnement anticipatoire (postulat): "L'ensemble résultant (C) préexister au raisonnement lui-même (A + B)." 
 C.à.d. que l'on part du réel (source), que l'on part du vécu.
 ```
 ## Postulat Maître
