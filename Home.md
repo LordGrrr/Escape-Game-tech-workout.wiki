@@ -200,7 +200,7 @@ _A chacun son tempo_
 Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cerveau à une fréquence image donnée <sup>(i/s)</sup>.  
   
 > ⚠️ Mouvement!  
-> La **Mesure** obtient une activité organique de séries de crépitements plus ou moins larges sur une résolution<sup>pixel</sup> et une rémanence<sup>msec</sup> donnée, offrant une navigation scalaire aussi bien dans les 3 axes spatiales <sup>(x, y, z)</sup> que l'axe temporel<sup>(t)</sup>.
+> La **Mesure** obtient une activité organique de séries de crépitements plus ou moins larges sur une résolution<sup>pixel</sup> et une rémanence<sup>msec</sup> données, offrant une navigation scalaire aussi bien dans les 3 axes spatiales <sup>(x, y, z)</sup> que l'axe temporel<sup>(t)</sup>.
   
 **Dans le cadre de recherche cognitives, on observe une augmentation de la consommation sanguine de l'organe cerveau d'une personne en fonction de la complexité de la tâche cognitive à accomplir lors de la mesure.**  
 
