@@ -61,24 +61,26 @@ Un programme basé sur la [**réduction conceptuelle**](/LordGrrr/Escape-Game-te
 **Sujet (21) à (12)**
 ```
 Soit une série d'ensemble A,B,C contenant des éléments fini ou non-fini. (Exhaustif ou non-exhaustif)
-fonction: ∪ (union)
+fonction: ∪ (union), (0) processus.
 
 Exemple #1: 1 ensemble de certitudes (A) + 1 ensemble de de doutes (B).
    C = A ∪ B
 Exemple #2: 1 ensemble de quantités (A)  + 1 ensemble d'événements (B).
    C = A ∪ B
 
-A B  (20)
- Y    ∪
- C   (01)
-     ----
-     (21)
+#0: A B  (20)
+#1:  Y    ∪
+#2:  C   (01)
+(0)      ----
+#3:      (21)
+
 A l'inverse (sous-entendu par-rotation):
- C   (10)
- ⅄    ∪
-A B  (02)
-     ----
-     (12)
+
+#0:  C   (10)
+#1:  ⅄    ∪
+#2: A B  (02)
+(0)      ----
+#3:      (12)
 
 ⚠️ Sécurité ⚠️ 
 Retro-raisonnement anticipatoire (postulat): "L'ensemble résultant (C) préexister au raisonnement lui-même de type A ∪ B." 
