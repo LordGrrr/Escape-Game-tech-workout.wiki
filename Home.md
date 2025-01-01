@@ -140,7 +140,7 @@ Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q
 > **Soit A et B deux éléments comparables.**  
 > A peut-être vrai ou faux et B peut-être autre chose.  
 > **Postulat:** Si A est différent de B et que A est vrai ou faux, alors l'on peut déduire que B est **autre chose**.  
-> A l'inverse, si A est ni vrai ni faux, l'on peut déduire que, peut-être que B est vrai où faux.
+> A l'inverse, si A est ni vrai ni faux, l'on peut déduire que, peut-être, B est vrai où faux.
 
 ## Le Concept de non-ensemble, l'ensemble non-A (Ã)
 
