@@ -170,6 +170,8 @@ fonction: ∩ (inter)
 C = A ∩ B
 où ∩ est la méthodes des attributs communs à A et B constituant C.
 ```
+**La logique Aristotélicienne étant la dernière étapes d'un résonnement avant validation afin de pouvoir _décider_ selon le contexte donné.**  
+
 ## Concept de Psyché
 > ### Ensemble conceptuel de tout ce qui est de Nature psychique.
 [Concept](https://www.google.com/search?q=concept)  
