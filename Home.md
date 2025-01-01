@@ -85,6 +85,14 @@ A l'inverse (sous-entendu par-rotation):
 ⚠️ Sécurité ⚠️ 
 Retro-raisonnement anticipatoire (postulat): "L'ensemble résultant (C) préexister au raisonnement lui-même de type A ∪ B." 
 C.à.d. que l'on part du réel (source C), que l'on part du vécu, du connu.
+
+Exemple #3: 1 ensemble d'événements (B) constituant une ensemble de faits (A)
+   C = B ∈ A
+#0:  A   (10)
+#1:  |    ∈
+#2:  B   (01)
+(0)      ----
+#3:  C   (11)
 ```
 > **Observations:**  
 > Le sujet (21) représente l'analyse partant de l'étude.  
