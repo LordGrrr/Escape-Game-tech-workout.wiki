@@ -409,3 +409,5 @@ Third thing minus one is nothing happen or it already did.
 Slayer Progress Marks:
 [#0: First-Blood, #1: Head-Shot, #2: Unstoppable, #3: Rampage] 
 ```
+## Loran's weapons
+![DSF0089-Web](https://github.com/user-attachments/assets/ce297a31-b922-465e-9f8a-4409ae5d2369)
