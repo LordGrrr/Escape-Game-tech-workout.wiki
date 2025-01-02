@@ -139,7 +139,7 @@ Par **itérations** successives [_(tautologie)_](https://www.google.com/search?q
 > **Postulat:** Si A est différent de B et que A est vrai, alors l'on peut déduire que B est faux.
 > Cela implique que A et B ne peuvent-être que vrai où faux.
 
-### non-Logique Aristotélicienne (Ã)
+### Logique non-Aristotélicienne (Ã)
 > **Soit A et B deux éléments comparables.**  
 > A peut-être vrai ou faux et B peut-être autre chose.  
 > **Postulat:** Si A est différent de B et que A est vrai ou faux, alors l'on peut déduire que B est **autre chose**.  
