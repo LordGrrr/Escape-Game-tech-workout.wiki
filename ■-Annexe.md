@@ -131,14 +131,17 @@ Comme _langue de pute_ par exemple.
 * * Cas d'exclusion/bannissement: **Usurpation d'identité afin de forcer l'accès.**
 >_absence de savoir-vivre_ qui peut-être défini comme un déni de conscience d'autrui.
 ***
-## Composante d'un billet de banque
+## Composantes d'un billet de banque
 * Papier
 * Energie
 * Engramme
 * Virtuel
 
-## Composante d'un vecteur
+## Composantes d'un vecteur
 * Origine
 * Direction
 * Intensité
+
+## Composante de mon Cul
+* Le cerveau
 
