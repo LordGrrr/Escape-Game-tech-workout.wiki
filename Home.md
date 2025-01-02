@@ -162,7 +162,7 @@ L'ensemble défini fait donc partie du non-ensemble lui correspondant sans les �
 **Postulat:** Si tout dans l'Univers peut se séparer en 2 catégories:  
 **Contexte:** Partant d'un ensemble A.  
 * **Itération #1** L'ensemble **(A)** et l'ensemble **tout_le_reste (Ã)**.  
-Du coup, dans la ensemble **tout_le_reste (Ã)**, on peut aller chercher **autre_chose (Inter-zone)** comme, par exemple l'ensemble (B).  
+Du coup, dans l'ensemble **tout_le_reste (Ã)**, on peut aller chercher **autre_chose (Inter-zone)** comme, par exemple l'ensemble (B).  
 * **Itération #2** L'ensemble **(A)**, l'ensemble **(B)** et l'ensemble **tout_le_reste (Ã)**.  
 
 **Ici, une graine (22) émerge avec laquelle on peut réfléchir ensemble:**  
