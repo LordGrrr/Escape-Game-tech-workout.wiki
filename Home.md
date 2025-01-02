@@ -99,6 +99,7 @@ Que ce soit ici ou à l'autre bout de l'Univers, c'est un présent constant. Tou
 Pourtant quelque chose se déplace, à commencer par Soi-même.
  
 _**"Nous vivons le future de la seconde d'avant."**_  
+<sup>Vecteurs anticipateurs</sup>  
   
 > * **Pourquoi un Postulat?**
 > * En Conception, un Postulat sert de Référenciel, de point de départ à une construction plus en amont. En cas d'échec de cheminement, la construction est [Entropié](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%A0Lexique#entropie-fr-concept) et l'on recommence depuis le Postulat.
@@ -174,7 +175,7 @@ fonction: ∩ (inter)
 C = A ∩ B
 où ∩ est la méthode permettant d'avoir des attributs communs à A et B constituant C.
 ```
-**La logique Aristotélicienne étant la dernière étape d'un résonnement avant validation, afin de pouvoir _décider ou non_ selon le contexte donné.**  
+**La logique Aristotélicienne étant la dernière étape d'un raisonnement avant validation, afin de pouvoir _décider ou non_ selon le contexte donné.**  
 
 ## Concept de Psyché
 > ### Ensemble conceptuel de tout ce qui est de Nature psychique.
@@ -208,7 +209,7 @@ Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cer
   
 **Dans le cadre de recherche cognitives, on observe une augmentation de la consommation sanguine de l'organe cerveau d'une personne en fonction de la complexité de la tâche cognitive à accomplir lors de la mesure.**  
 
-### Résonnement par Abstraction de la [cognition<sup>*</sup>](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) mesuré
+### Raisonnement par Abstraction de la [cognition<sup>*</sup>](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) mesuré
 [**<sup>*</sup>Cognition:**](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) Processus par lequel un organisme acquiert la conscience des évènements et objets de son environnement.
 
 ## Observation
