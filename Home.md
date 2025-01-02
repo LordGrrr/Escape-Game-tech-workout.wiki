@@ -6,7 +6,7 @@ _Qu'il en soit de même dans la Cité._
 ## Avant-Propos
 _Les Philosophes de la Grèce Antique personnifiaient les Concepts. C'est dans cet esprit, que j'exprime mes idées, ou que les idées viennent à mon Esprit._
   
-**Laurent BEYSSON**
+_**Laurent BEYSSON**_
 
 Tout les propos exprimés dans ce document ont pour but **d'aider** et, en ce sens, ne servent que **d'amorce à un raisonnement plus personnel** (C.à.d. relatif à [sa propre Chronologie](#chronologie-uni-personnel)).  
 > Chronologie en tant qu'ensemble de Chronographie.
