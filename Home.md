@@ -166,14 +166,14 @@ Du coup, dans l'ensemble **tout_le_reste (Ã)**, on peut aller chercher **autre_
 * **Itération #2** L'ensemble **(A)**, l'ensemble **(B)** et l'ensemble **tout_le_reste (Ã)**.  
 
 **Ici, une graine (22) émerge avec laquelle on peut réfléchir ensemble:**  
-**({A, B}, {Ã, Inter-zone}) ou l'ensemble B est issu de l'ensemble Ã passant par une inter-zone lui correspondant.**  
+**({A, B}, {Ã, Inter-zone}) ou l'ensemble (B) est issu de l'ensemble (Ã) passant par une inter-zone lui correspondant.**  
 
-### <ins>L'inter-zone</ins> étant le cheminement pour aller chercher quelque chose dans l'ensemble Ã, étant la méthode proprement dite.
+### <ins>L'inter-zone</ins> étant le cheminement pour aller chercher quelque chose dans l'ensemble (Ã), étant la méthode proprement dite.
 
 ```
 fonction: ∩ (inter)
 C = A ∩ B
-où ∩ est la méthode permettant d'avoir des attributs communs à A et B constituant C.
+où ∩ est la méthode permettant d'avoir des attributs communs à (A) et (B) constituant (C).
 ```
 **La logique Aristotélicienne étant la dernière étape d'un raisonnement avant validation, afin de pouvoir _décider ou non_ selon le contexte donné.**  
 
