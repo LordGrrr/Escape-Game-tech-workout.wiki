@@ -109,6 +109,9 @@ Sur le plan **pédagogique**, l'approche du temps par **l'espace et le mouvement
 **<sup>*</sup>Proprioception** permettant à un ensemble de rotations (articulations) d'effectuer un déplacement linéaire dans l'espace.
 
 ## Postulat Second 
+### L'Équation du bonheur
+Fuir la **Douleur**, amortir la **Souffrance**.  
+  
 * Pas d'échelle dans **la Douleur**.  
 * Pas d'échelle dans **la Souffrance**.
 * Pas d'échelle dans **l'Amour**.
