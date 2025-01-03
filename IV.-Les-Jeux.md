@@ -134,17 +134,21 @@ Le but de ce jeux consiste à faire prendre conscience à l'enfant qu'il sait di
 _to doux_
 ## 🐍 Le serpent ki se mord la queue
 Pour apprendre aux enfants à **identifier** les idées versatiles aux idées concrètes.  
-Versatile, le serpent disparait.  
-Concrète, le processus s'arrête. On constate une évidence.
+> **Versatile**, Le serpent **disparait**, le devant de la tête arrivant derrière elle, le serpent disparait n'ayant plus de corps.  
+> **Concrète**, Le serpent arrête de **s'auto-manger**, le processus s'arrête.
+> * On constate une évidence.
  
-**L'objectif de ce jeu est d'emmener l'enfant vers le jeux du "doigt dans le rayon" si le serpent n'a pas disparue.**
+**L'objectif de ce jeu est d'emmener l'enfant vers le jeu du ["doigt dans le rayon"](#-le-doigt-dans-le-rayon-) si le serpent n'a pas disparue.**
 
 ## 🎡 Le doigt dans le rayon 🖕 
 ### Contexte
-**Une roue tourne quoi qui arrive toute seule. Le but du jeux est d'arriver à arrêter la roue de de l'empêcher de repartir grâce à un doigt.**  
-Grâce à une _astuce_ simple et légère.  
-  
-**Le principe étant que la force motrice est faible et l'accumulation de mouvement important.**
+**Une roue tourne quoi qui arrive toute seule. Le but du jeux est d'arriver à arrêter la roue de de l'empêcher de repartir grâce à la force d'un seul doigt.**   
+ 
+### Objectif   
+**Le principe étant que la force motrice est faible et l'accumulation de mouvement important,**  une _astuce_ simple et légère doit pouvoir:  
+> #1: Stopper l'accumulation de mouvement. 
+> AND ou OR
+> #2: Freiner la roue avant de pouvoir la maintenir à l'arrêt.
 
 # A partir de l'adolescence
 ## Pile ou Face
