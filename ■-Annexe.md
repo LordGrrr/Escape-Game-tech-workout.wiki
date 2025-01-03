@@ -145,3 +145,26 @@ Comme _langue de pute_ par exemple.
 ## Composante de mon Cul
 * Le cerveau
 
+# Économie et écologie
+## L'allégorie du lac à îlot
+### Les réactifs et les pro-actifs
+**Alias les îlotiers et les riverains.**
+### Les outils et leur fabrications
+### Les modes de pêches
+* De la rive.
+* Sur l'eau.
+* Sous l'eau.
+### Les moyens
+* Cannes à pêche.
+* Barques, bateaux.
+* plongée sous-marine, sous-marins
+## L'impact technologique sur les rendements
+### les curseurs fondamentaux
+* Démographie du poisson.
+* Démographie de la population:
+* * Limites spatiale.
+* * Limite de ressources:
+
+
+
+## Un système basé sur la démographie du poisson
