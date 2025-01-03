@@ -120,8 +120,8 @@ Un aspect génératif s'en dégage immédiatement. La mise en relation d'idées 
 ## 🔎 Qu'est-ce qu'une information dans le Vivant? (Intel)
 Une information est un éléments qui _se déplace_ vers une autre information _en générant_ de l'information _parmis une miriades_ d'informations...
 ## Énigme pour la BCE
-Qu'est ce qu'un _engramme_ _papier_ _d'energie_ _virtuel_?  
-[Réponse](#IV.-Les-Jeux#r%C3%A9ponse-pour-la-bce)
+Qu'est ce qu'un _engramme_ _papier_ _d'énergie_ _virtuel_?  
+[Réponse](#r%C3%A9ponse-pour-la-bce)
 # 🔓 First Games
 _Les 'jeux' représentent des algorithmies._ 
 
