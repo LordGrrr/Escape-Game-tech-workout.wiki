@@ -145,7 +145,8 @@ Comme _langue de pute_ par exemple.
 ## Composante de mon Cul
 * Le cerveau
 
-# Économie et écologie
+# Économie et Écologie
+
 ## L'allégorie du lac à îlot
 ### Les réactifs et les pro-actifs
 **Alias les îlotiers et les riverains.**
