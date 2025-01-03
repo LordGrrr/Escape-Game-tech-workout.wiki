@@ -417,3 +417,4 @@ Slayer Progress Marks:
 
 ## Réponse pour la BCE
 **Un billet de banque.**
+[Go back](#%C3%A9nigme-pour-la-bce)
