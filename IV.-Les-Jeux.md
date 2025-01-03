@@ -137,11 +137,14 @@ Pour apprendre aux enfants à **identifier** les idées versatiles aux idées co
 Versatile, le serpent disparait.  
 Concrète, le processus s'arrête. On constate une évidence.
  
-L'objectif de se jeux est d'emmener l'enfant vers le jeux du "doigt dans le rayon".
+**L'objectif de se jeux est d'emmener l'enfant vers le jeux du "doigt dans le rayon" si le serpent n'a pas disparue.**
 
-## 🎡 Le doigt dans le rayon
-Contexte: Une roue tourne quoi qui arrive toute seule. Le but du jeux est d'arriver à arrêter la roue de de l'empêcher de repartir grâce à un doigt.  
-Grâce à une _astuce_ simple et légère.
+## 🎡 Le doigt dans le rayon 🖕 
+### Contexte
+**Une roue tourne quoi qui arrive toute seule. Le but du jeux est d'arriver à arrêter la roue de de l'empêcher de repartir grâce à un doigt.**  
+Grâce à une _astuce_ simple et légère.  
+  
+**Le principe étant que la force motrice est faible et l'accumulation de mouvement important.**
 
 # A partir de l'adolescence
 ## Pile ou Face
