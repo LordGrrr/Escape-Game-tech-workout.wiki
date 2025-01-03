@@ -419,4 +419,4 @@ Slayer Progress Marks:
 **Un billet de banque.**  
 ![png-clipart-500-euro-note-100-euro-note-russian-ruble-money-euro-saving-bank-thumbnail](https://github.com/user-attachments/assets/a4998dcf-93fc-495a-93c7-121c3375fe78)  
 
-[Go back](#%C3%A9nigme-pour-la-bce)
+[Go back](#%EF%B8%8F-%C3%A9nigme-pour-la-bce)
