@@ -64,7 +64,5 @@ Le fil rose est enrobé de noir par l'affect. Ce sont **les Structures du Pathos
 Dans l'Escape-Game, les Artefacts sont tels des _**"clous temporels"**_, servants de repères spatiales à la navigation des joueurs.
 
 # L'apprentissage
-![courbe de progression_ drawio](https://github.com/user-attachments/assets/668681ba-5fbf-4d88-961f-abd420c7c995)
-
-
+![courbe de progression__ drawio](https://github.com/user-attachments/assets/7f1909e4-afc2-4a97-9954-6519b1e7c2da)
 
