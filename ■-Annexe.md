@@ -161,9 +161,9 @@ Comme _langue de pute_ par exemple.
 * plongée sous-marine, sous-marins
 ## Un système basé sur la démographie du poisson
 ## L'impact technologique sur les rendements
-### les curseurs fondamentaux
-* Démographie du poisson.
-* Démographie de la population:
+### les curseurs fondamentaux (12)
+* #1: Démographie du poisson.
+* #2: Démographie de la population:
 * * Limites spatiale.
 * * Limite de ressources pour obtenir du poisson.
 
