@@ -137,7 +137,7 @@ Pour apprendre aux enfants à **identifier** les idées versatiles aux idées co
 Versatile, le serpent disparait.  
 Concrète, le processus s'arrête. On constate une évidence.
  
-**L'objectif de se jeux est d'emmener l'enfant vers le jeux du "doigt dans le rayon" si le serpent n'a pas disparue.**
+**L'objectif de ce jeu est d'emmener l'enfant vers le jeux du "doigt dans le rayon" si le serpent n'a pas disparue.**
 
 ## 🎡 Le doigt dans le rayon 🖕 
 ### Contexte
