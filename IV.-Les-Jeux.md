@@ -133,7 +133,7 @@ Le but de ce jeux consiste à faire prendre conscience à l'enfant qu'il sait di
 ## 🦋 Les (22) commutatifs et non-commutatifs
 _to doux_
 ## 🐍 Le serpent ki se mord la queue
-Pour apprendre aux enfants à **identifier** les idées versatiles aux idées concrètes.  
+Pour apprendre aux enfants à **identifier** les idées **versatiles** aux idées **concrètes**.  
 > **Versatile**, Le serpent **disparait**, le devant de la tête arrivant derrière elle, le serpent disparait n'ayant plus de corps.  
 > **Concrète**, Le serpent arrête de **s'auto-manger**, le processus s'arrête.
 > * On constate une évidence.
