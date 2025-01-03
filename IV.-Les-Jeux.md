@@ -119,7 +119,9 @@ Un aspect génératif s'en dégage immédiatement. La mise en relation d'idées 
 [c.f. La Cosmogonie](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7The-App#la-cosmogonie)
 ## 🔎 Qu'est-ce qu'une information dans le Vivant? (Intel)
 Une information est un éléments qui _se déplace_ vers une autre information _en générant_ de l'information _parmis une miriades_ d'informations...
-##
+## Énigme pour la BCE
+Qu'est ce qu'un _engramme_ _papier_ _d'energie_ _virtuel_?
+[Reponse]
 # 🔓 First Games
 _Les 'jeux' représentent des algorithmies._ 
 
@@ -412,3 +414,6 @@ Slayer Progress Marks:
 ## Loran's weapons
 ![DSF0089-Web](https://github.com/user-attachments/assets/ce297a31-b922-465e-9f8a-4409ae5d2369)  
 <sup>Un [Glock 17](https://eu.glock.com/en/products/pistols/g17) pour la main gauche de LordGrr et un [Glock 19](https://eu.glock.com/en/products/pistols/g19) pour la main droite de BEYSSON</sup>
+
+## Réponse pour la BCE
+**Un billet de banque.**
