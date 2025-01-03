@@ -167,6 +167,10 @@ Comme _langue de pute_ par exemple.
 * * Limites spatiale.
 * * Limite de ressources:
 
+## Point de vue Holistique
+** Qui prend tout en compte.** 
+Pas juste sa petite vanité de bâtard. 
+
 
 
 
