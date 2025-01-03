@@ -172,8 +172,8 @@ Comme _langue de pute_ par exemple.
 Pas juste sa petite vanité de bâtard. 
 
 ## Qu'est-ce qu'une vieille sorcière?
-**C'est une méchante sorcière de plus de 40 ans!**  
-![bg,f8f8f8-flat,750x,075,f-pad,750x1000,f8f8f8 u6](https://github.com/user-attachments/assets/f2642c24-b243-4bd4-afc3-553d817e70c5)
+![bg,f8f8f8-flat,750x,075,f-pad,750x1000,f8f8f8 u6](https://github.com/user-attachments/assets/f2642c24-b243-4bd4-afc3-553d817e70c5)  
+La différence étant dans l'entretient de la _matrice affective_.
 
 
 
