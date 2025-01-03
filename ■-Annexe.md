@@ -165,7 +165,7 @@ Comme _langue de pute_ par exemple.
 * Démographie du poisson.
 * Démographie de la population:
 * * Limites spatiale.
-* * Limite de ressources:
+* * Limite de ressources pour obtenir du poisson.
 
 ## Point de vue Holistique
 **Qui prend tout en compte.** 
