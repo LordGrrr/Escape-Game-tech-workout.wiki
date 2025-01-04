@@ -64,5 +64,8 @@ Le fil rose est enrobé de noir par l'affect. Ce sont **les Structures du Pathos
 Dans l'Escape-Game, les Artefacts sont tels des _**"clous temporels"**_, servants de repères spatiales à la navigation des joueurs.
 
 # L'apprentissage
+> Apprendre par le mouvement c'est **inné**.  
+> Le mouvement, cela s'apprend. Ce sont **les acquis**.  
+  
 ![courbe de progression__ drawio](https://github.com/user-attachments/assets/7f1909e4-afc2-4a97-9954-6519b1e7c2da)
 
