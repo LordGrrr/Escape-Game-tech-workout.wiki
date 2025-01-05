@@ -61,12 +61,11 @@ Le binding devient structurel à Conscience. Conscience ne peut donc plus le per
 ## Synchronicité
 De tout les Cycles en fonctions, la Synchronicité représente la mise en **Phase** des éléments entre eux.
 # Mise en relation des Evènements
-## 4 fils de 2
-Soit 16 canaux bi-directionnel au total:
-* 2 pour soi et soi-même (auto réfléctif).
-* 2 pour l'hémisphère gauche
-* 2 pour l'hémisphère droit
-* 2 pour comme soi-même mais pas soi-même (transitif). Passe obligatoirement par les sens et face à autrui.
+## 4 fils bi-directionnel
+* 1 pour soi et soi-même (auto réfléctif).
+* 1 pour l'hémisphère gauche
+* 1 pour l'hémisphère droit
+* 1 pour comme soi-même mais pas soi-même (transitif). Passe obligatoirement par les sens et face à autrui.
 > La première choses que voit une espèce c'est elle même. Ensuite il y a ce qu'il y a autour.
 ## Nexus minimal
 ### Relationnel
