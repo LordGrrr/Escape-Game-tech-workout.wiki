@@ -1,7 +1,7 @@
 
 ### La Méthode Bizarre de LordGrrr (L.B.)
 ## La Psycho-kinétique
-### 3 itérateurs circulaires x, y, Z
+### 3 itérateurs circulaires x, y, Z, 3 canaux pour évoluer librement dans l'espace
 **Le but de la psycho-kinématique est d'offrir à sa propre Psyché un itérateur auto-crypteur aux combinaisons-infinis.**  
 L'idée met venue en regardant le vol des oiseaux...  
   
