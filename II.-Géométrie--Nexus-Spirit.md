@@ -53,7 +53,11 @@ Relie les points Nodaux entre eux relativement aux événements.
 * Conscience avec psyché **link**. Elles lient les idées, les concepts entre eux d'un point de vue **magnétique supraconducteur**. Les idées et concepts peuvent donc évoluer librement avec le reste du tissus cognitif qui est en perpétuel mouvement avec la physiologie (division cellulaire).
 
 * Conscience avec physiologie **bind**. Elles relient les idées avec la sensation, avec la physiologie. Du coup, les idées ne se déplacent plus avec les concepts mais avec la sensation physiologique. L'intellect n'est plus rattaché au cogitum (penser, méditer, considérer) mais à la proprioception, à sa propre physiologie, à la sensation du moment.
-Le binding devient structurel à Conscience. Conscience ne peut donc plus le percevoir si elle n'a pas été alerté du phénomène préalablement. 
+Le binding devient structurel à Conscience. Conscience ne peut donc plus le percevoir si elle n'a pas été alerté du phénomène préalablement.  
+  
+![Link-bind drawio](https://github.com/user-attachments/assets/9cc0d144-b4d1-4c82-858b-89918869e9d0)
+
+
 ## Synchronicité
 De tout les Cycles en fonctions, la Synchronicité représente la mise en **Phase** des éléments entre eux.
 # Mise en relation des Evènements
@@ -67,6 +71,3 @@ Soit 16 canaux bi-directionnel au total:
 ## Nexus minimal
 ### Relationnel
 ![triangle_cercle drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/242ff4a7-8f3d-4df2-881c-cff79db1f2cc)  
-https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures#nexus-minimal  
-[Weight Division (A.P.A.)](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#priority-process)  
-https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#nexus-digital-44
