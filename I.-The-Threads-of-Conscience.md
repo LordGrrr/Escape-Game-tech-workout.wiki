@@ -246,12 +246,9 @@ Progression(21) + 1 choix, Navigation(22) et Analyses(12) + une rotation et un c
 #3bis: retour au Contexte(22)
 ```
 
-## 
-![20250105_021546](https://github.com/user-attachments/assets/30b03827-f372-4c97-9ab9-3b797c103150)
-Une Psyché Digitale, un _Chronographe_, une Interface
-![20250105_021546](https://github.com/user-attachments/assets/30b03827-f372-4c97-9ab9-3b797c103150)
+## Une Psyché Digitale, un _Chronographe_, une Interface
 ### [The App](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/·The-App)
-##
+![20250105_021546](https://github.com/user-attachments/assets/30b03827-f372-4c97-9ab9-3b797c103150)
 ### Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
 * dialoguer 
 * discuter 
