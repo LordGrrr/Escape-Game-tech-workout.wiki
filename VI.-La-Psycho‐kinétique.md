@@ -33,7 +33,7 @@ En _itérant_ par la psycho-kinétique, et en aimant se faire, la psyché gère 
 **Le rapport à autrui se devant de rester Naturelle et sans préjuger quant à toutes certitudes anticipatoire injustifié.**
 
 ## Contexte avec soi-même et rien que soi-même
-**Contexte**: Ensemble des circonstances décrites dans lesquelles se produit un fait.  
+**Contexte**: Ensemble des circonstances décrites dans lesquelles se produit un fait. Un fait étant constitué d'un ensemble d'évènements.    
   
 Auto-réflectif ⇔ Transitif ⇒ Création, consolidation de tissu interne vers soi-même(zéro ou 1) où vers autrui(+0.5 ou -0.5).  
   
