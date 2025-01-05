@@ -34,11 +34,6 @@ Cela permet de se représenter soi-même comme un seul tout d'espace et au même
 Comme il ne s'agit pas de matière mais de magnétisme, rien n'interdit d'avoir un lien dans le présent, une synchronicité, qui soit de l'ordre de l'instantané. C.à.d d'une liaison sans distance, sans _delay_ donc sans vitesse...
 
 # Interaction Conscience ⇔ Psyché
-## Lier (to link) et Relier (to bind)
-* Conscience avec psyché **link**. Elles lient les idées, les concepts entre eux d'un point de vue **magnétique supraconducteur**. Les idées et concepts peuvent donc évoluer librement avec le reste du tissus cognitif qui est en perpétuel mouvement avec la physiologie (division cellulaire).
-
-* Conscience avec physiologie **bind**. Elles relient les idées avec la sensation, avec la physiologie. Du coup, les idées ne se déplacent plus avec les concepts mais avec la sensation physiologique. L'intellect n'est plus rattaché au cogitum (penser, méditer, considérer) mais à la proprioception, à sa propre physiologie, à la sensation du moment.
-Le binding devient structurel à Conscience. Conscience ne peut donc plus le percevoir si elle n'a pas été alerté du phénomène préalablement. 
 
 ## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps?**
@@ -54,6 +49,11 @@ Le binding devient structurel à Conscience. Conscience ne peut donc plus le per
 Relie les événements entre eux relativement à un point Nodal.  
   
 Relie les points Nodaux entre eux relativement aux événements.
+## Lier (to link) et Relier (to bind)
+* Conscience avec psyché **link**. Elles lient les idées, les concepts entre eux d'un point de vue **magnétique supraconducteur**. Les idées et concepts peuvent donc évoluer librement avec le reste du tissus cognitif qui est en perpétuel mouvement avec la physiologie (division cellulaire).
+
+* Conscience avec physiologie **bind**. Elles relient les idées avec la sensation, avec la physiologie. Du coup, les idées ne se déplacent plus avec les concepts mais avec la sensation physiologique. L'intellect n'est plus rattaché au cogitum (penser, méditer, considérer) mais à la proprioception, à sa propre physiologie, à la sensation du moment.
+Le binding devient structurel à Conscience. Conscience ne peut donc plus le percevoir si elle n'a pas été alerté du phénomène préalablement. 
 ## Synchronicité
 De tout les Cycles en fonctions, la Synchronicité représente la mise en **Phase** des éléments entre eux.
 # Mise en relation des Evènements
