@@ -34,7 +34,7 @@ Cela permet de se représenter soi-même comme un seul tout d'espace et au même
 Comme il ne s'agit pas de matière mais de magnétisme, rien n'interdit d'avoir un lien dans le présent, une synchronicité, qui soit de l'ordre de l'instantané. C.à.d d'une liaison sans distance, sans _delay_ donc sans vitesse...
 
 # Interaction Conscience ⇔ Psyché
-
+### Les FAITS sont un ensemble d'ÉVENEMENTS
 ## Ordination dans le tempo
 **Dans quel ordre ce posent les éléments avant de n'être qu'un et de fonctionner ensemble, c.a.d. en même temps?**
 * Ordination **commutative**. Peut importe l'ordre dans lequel les éléments s'agrègent ensemble.
