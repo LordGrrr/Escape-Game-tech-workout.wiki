@@ -55,9 +55,7 @@ Relie les points Nodaux entre eux relativement aux événements.
 * Conscience avec physiologie **bind**. Elles relient les idées avec la sensation, avec la physiologie. Du coup, les idées ne se déplacent plus avec les concepts mais avec la sensation physiologique. L'intellect n'est plus rattaché au cogitum (penser, méditer, considérer) mais à la proprioception, à sa propre physiologie, à la sensation du moment.
 Le binding devient structurel à Conscience. Conscience ne peut donc plus le percevoir si elle n'a pas été alerté du phénomène préalablement.  
   
-![Link-bind drawio](https://github.com/user-attachments/assets/cdeea92e-640a-4734-bf21-7d75083b6575)
-
-
+![Link-bind drawio](https://github.com/user-attachments/assets/390f96fd-fca6-409e-9781-bdbc3c0d6285)
 
 ## Synchronicité
 De tout les Cycles en fonctions, la Synchronicité représente la mise en **Phase** des éléments entre eux.
