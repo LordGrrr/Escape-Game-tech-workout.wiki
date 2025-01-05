@@ -2,7 +2,8 @@
 ## La technologie est là pour nous porter et non pour faire les choses à notre place.  
 ### Cette application à pour but d'aider à l'auto-organisation de tout-type-de-collectif à travers une _représentation_-réseau de type Nexus. 
 # Avant tout un Chronographe
-![20250105_021546](https://github.com/user-attachments/assets/30b03827-f372-4c97-9ab9-3b797c103150)
+![20250105_021546](https://github.com/user-attachments/assets/30b03827-f372-4c97-9ab9-3b797c103150)  
+**Les faits sont un ensemble d'évènements**
 ## Inter-zone Digital Generator  
 ![Education diagram drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c06db50d-41d6-4d5d-997a-03e746e1e571)
 ```
@@ -117,4 +118,3 @@ La proprioception étant un invariant-iteratif musculaire.
 
 ![image](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/1c829bf0-45ee-4468-9153-4e4cbce5cb52)  
 
-Il y a donc ce qu'il y a (Fact) et ce qui l'a généré (Event).
