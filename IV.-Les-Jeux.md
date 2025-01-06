@@ -151,6 +151,8 @@ Pour apprendre aux enfants à **identifier** les idées **versatiles** aux idée
 > #2: Freiner la roue avant de pouvoir la maintenir à l'arrêt.
 
 # A partir de l'adolescence
+![LEGO_logo svg](https://github.com/user-attachments/assets/92f2af86-c2bb-43fd-bab5-9fa2e73d541b)  
+***L'ego emmène l'enfant dans l'âge adulte...***
 ## Pile ou Face
 Les Statistiques, pour que ce soit _pile ou face_, sont de 50% pour pile et 50% pour face. Soit une probabilité de 1 chance sur 2 pour chaque côté.
 ```
