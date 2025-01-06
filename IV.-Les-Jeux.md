@@ -419,7 +419,7 @@ Slayer Progress Marks:
 [#0: First-Blood, #1: Head-Shot, #2: Unstoppable, #3: Rampage] 
 ```
 ## Loran's weapons
-![Sans titre_b](https://github.com/user-attachments/assets/d404c0eb-e449-496b-a034-23d108f33bd8)  
+![Sans titdgre](https://github.com/user-attachments/assets/10b18d44-9ec9-46af-8c90-602c6b4d39e1)   
 <sup>Un [Glock 17](https://eu.glock.com/en/products/pistols/g17) pour la main gauche de LordGrr et un [Glock 19](https://eu.glock.com/en/products/pistols/g19) pour la main droite de BEYSSON</sup>
 
 ## Réponse pour la BCE
