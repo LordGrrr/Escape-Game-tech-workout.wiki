@@ -146,8 +146,8 @@ Pour apprendre aux enfants à **identifier** les idées **versatiles** aux idée
  
 ### Objectif   
 **Le principe étant que la force motrice est faible et l'accumulation de mouvement important,**  une _astuce_ simple et légère doit pouvoir:  
-> #1: Stopper l'accumulation de mouvement. 
-> AND ou OR
+> #1: Stopper l'accumulation de mouvement.  
+> AND ou OR  
 > #2: Freiner la roue avant de pouvoir la maintenir à l'arrêt.
 
 # A partir de l'adolescence
