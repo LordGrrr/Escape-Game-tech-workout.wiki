@@ -114,7 +114,7 @@ Tout bouge dans l'Univers et il n'y a pas de Centre. La Vie, le Cosmos est mouve
 Mise à part ce petit effet de _ritournelle_: _"Si il est vrai que tout soit relatif alors il est vrai qu'il est relatif que tout soit relatif..."_  
 Il est important de **postuler** que **N'EST RELATIF QUE LES CHOSES MISES EN RELATION.**  
 
-Un aspect génératif s'en dégage immédiatement. La mise en relation d'idées et/où de concepts engendre de nouvelles idées et donc de nouveaux concepts en les faisant **évoluer**. Les idées étant ici **le cheminement** qui décrit en même temps qu'il dévoile un concept, d'où une notion de _Topologie_ qui se combine à la notion de _Morphisme_, de _Morpho-génèse_.
+Un aspect génératif s'en dégage immédiatement. La mise en relation d'idées et/où de concepts engendre de nouvelles idées et donc de nouveaux concepts en les faisant **évoluer**. Les idées étant ici **le cheminement** qui décrit en même temps qu'il dévoile un concept, d'où une notion de _Topologie_ qui se combine à la notion de _Morphisme_, de _Morpho-génèse_. _Morpho-génèse_ qui était un sujet cher à A. Turing.
   
 [c.f. La Cosmogonie](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7The-App#la-cosmogonie)
 ## 🔎 Qu'est-ce qu'une information dans le Vivant? (Intel)
