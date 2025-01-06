@@ -13,7 +13,7 @@ La **Culture** est ce qui anime les uns entre les autres autant en soi-même qu'
   
 Du faite, elle ne se légifère pas, elle ne se défini pas, **elle se vit**.
 
-> Évidemment, dépasser 50~60ans elle rentre dans le champs de la transmission, à condition toutes fois d'avoir acquis de l'expérience dans un domaine clairement défini par soi-même.
+> Évidemment, dépasser 50~60 ans elle rentre dans le champs de la transmission, à condition toutes fois d'avoir acquis de l'expérience dans un domaine clairement défini par soi-même.
 # La Méthode Bizarre
 Un ensemble de cuisine et de jardinage...  
 La Méthode Bizarre tant à vouloir développer l'art de **comprendre** par **la déduction** pour l'individu, en opposition à l'induction (Induire autrui vers soi-même). Il ne s'agit ni plus ni moins que d'apprendre à apprendre.    
