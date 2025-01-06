@@ -16,8 +16,12 @@ Du faite, elle ne se légifère pas, elle ne se défini pas, **elle se vit**.
 > Évidemment, dépasser 50~60ans elle rentre dans le champs de la transmission, à condition toutes fois d'avoir acquis de l'expérience dans un domaine clairement défini par soi-même.
 # La Méthode Bizarre
 Un ensemble de cuisine et de jardinage...  
-La Méthode Bizarre tant à vouloir développer l'art de **comprendre** par **la déduction** chez l'individu, en opposition à l'induction (Induire autrui vers soi-même).  
+La Méthode Bizarre tant à vouloir développer l'art de **comprendre** par **la déduction** pour l'individu, en opposition à l'induction (Induire autrui vers soi-même). Il ne s'agit ni plus ni moins que d'apprendre à apprendre.    
   
+> _Je m'accroche à tout ce que j'aime._  
+> _Je fonce tout droit._  
+> _Et j'évite TOUT._  
+
 Méthode bizarre de LordGrrr: [La psycho-kinétique](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/VI.-La-Psycho%E2%80%90kin%C3%A9tique#la-psycho-kin%C3%A9tique)
 ## L'Art Étrange & la Méthodes Bizarre
 L'**Art Étrange** est, comme tout les Arts dans le souci du détail. Il est **féminin** autant que **générationnel**.
