@@ -189,15 +189,6 @@ _"On ne prend que ce que l'on aime."_
 **On trouve à tous les coups** car ce n'est qu'une question de patience. En voulant optimiser intuitivement les coups gagnants, **le joueur commence à perdre de plus en plus** patience. Le besoin d'une méthode s'impose...
 
 > _Témoignage: Étant petit, un ami et moi-même cherchions ensemble des trèfles à 4 feuilles pour la première fois. Après quelques minutes, mon ami fu le premier à en trouver un (first shot). Quelques secondes plus tard, il en trouva un deuxième (2nd shot). A partir de là, il en trouvé pleins d'autres..._
-## 💐 Le jeu de la Solution  
-La découverte d'un lieu, de son détail, donc de son histoire, par les traces du passé portées au Présent.
-
-### 🌈 Tout était présent depuis le début
-> Découverte de l'environnement par le cheminement.
-  
-En cherchant une chose après une autre, le joueur tisse un fils d'histoire dans son environnement de recherche. Au fur et à mesure, les choses et autres se combinent vers Conscience jusqu'à leur **intégration physiologique** sous la sensation d'une **réduction conceptuelle**, d'une **Synthèse**.
-### 👓 Le joueur à juste appris à voir
- Alors le jeu cesse et **le joueur devient Observateur**.
 
 ## 🐑 Le Mouton dans le Poulailler 🐣🐤🐔
 Le joueur (mâle) est face à une complexité interactive totalement automatisé par rapport à lui (un groupe de femelle).
@@ -334,7 +325,16 @@ _"Une, deux, trois. Pousse-toi le Quatre il est à moi."_
 [![Couv_24495](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/74f123aa-9503-49eb-8959-34983a623cb1)](https://www.bedetheque.com/serie-1070-BD-Ville-qui-n-existait-pas.html)
 ###
 Jeu de piste dans le réel à cheval entre quotidien et apprentissage.
-Choix thématique de cheminement dans l'espace nécessitant curiosité et débrouillardise.
+Choix thématique de cheminement dans l'espace nécessitant curiosité et débrouillardise.  
+## 💐 Le jeu de la Solution  
+La découverte d'un lieu, de son détail, donc de son histoire, par les traces du passé portées au Présent.
+
+### 🌈 Tout était présent depuis le début
+> Découverte de l'environnement par le cheminement.
+  
+En cherchant une chose après une autre, le joueur tisse un fils d'histoire dans son environnement de recherche. Au fur et à mesure, les choses et autres se combinent vers Conscience jusqu'à leur **intégration physiologique** sous la sensation d'une **réduction conceptuelle**, d'une **Synthèse**.
+### 👓 Le joueur à juste appris à voir
+ Alors le jeu cesse et **le joueur devient Observateur**.
 ###
 **(A.P.A.) Interface digitale mémoire, cheminement et navigation du protagoniste:**
 ```
@@ -348,8 +348,6 @@ Principe de déplacement:
 [_"Une preuve est une histoire"_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/III.-Les-fils-d'histoire).
 ***
 # Serious Gaming
-![BlowIndustry Project small](https://github.com/user-attachments/assets/f40ddc29-3982-4c48-b4ed-695f8b5fd0da)
-
 ## 🔧 Le jeux de l'Offre et de la Demande
 > (Offre et Demande) se dissocie de  (Besoin et Envie) (22)
 **Alias The Market Place 💰💰💰💰**
