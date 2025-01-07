@@ -67,6 +67,7 @@ Dans l'Escape-Game, les Artefacts sont tels des _**"clous temporels"**_, servant
 > Apprendre par le mouvement c'est **inné**.  
 > Le mouvement, cela s'apprend. Ce sont **les acquis**.  
   
-![courbe de progression drawio](https://github.com/user-attachments/assets/8767db5c-e475-4bda-818e-19aa6c532262)
+![courbe de progression drawio](https://github.com/user-attachments/assets/daea3452-0636-49aa-ba07-0eac0e0a85b4)
+
 
 
