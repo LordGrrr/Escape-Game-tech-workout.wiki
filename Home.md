@@ -195,7 +195,7 @@ Psyché offre Cohérence, PAS Vérité.
 La **sphère de Psyché** est L'inter-zone de l'ensemble des processus psycho-cognitifs _(passant par Conscience(0))_ d'un individu(1) et d'un individu à un autre (0.5).  
   
 
-![psyché drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c84cf3ad-01eb-402c-b2e1-2789809949a8)
+![psyché drawio](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c84cf3ad-01eb-402c-b2e1-2789809949a8)  
   
 Conceptuellement, Psyché représente une interzone entre Conscience soi-même et autre que soi-même. Psyché est _générique_ à une éspèce et au-delà alors que Conscience est _spécifique_ à un individu, à un contexte.  
   
@@ -204,7 +204,7 @@ _A chacun son tempo_
 ## Réduction conceptuelle
 ## Outil
 ### Imagerie fonctionnelle (IRMf)
-![allfiguresconcent](https://github.com/user-attachments/assets/8ee8c54b-1845-4526-b8e2-aec355ab2355)   
+![472525138_8710994982344402_6739299435498228420_n](https://github.com/user-attachments/assets/7ef05fe4-2162-4ec0-b6a3-46b6d46cd7d7)  
 Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cerveau à une fréquence image donnée <sup>(i/s)</sup>.  
 
 ### Raisonnement par Abstraction de la [cognition<sup>*</sup>](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) mesuré
