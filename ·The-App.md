@@ -2,6 +2,7 @@
 ## La technologie est là pour nous porter et non pour faire les choses à notre place.  
 ### Cette application à pour but d'aider à l'auto-organisation de tout-type-de-collectif à travers une _représentation_-réseau de type Nexus. 
 # Avant tout un Chronographe
+![0](https://github.com/user-attachments/assets/860f8047-308e-40fe-9b4e-1aafcc5b1e06)  
 ![20250105_021546](https://github.com/user-attachments/assets/30b03827-f372-4c97-9ab9-3b797c103150)  
 ## Les faits sont un ensemble d'évènements
 ![image](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/1c829bf0-45ee-4468-9153-4e4cbce5cb52)  
