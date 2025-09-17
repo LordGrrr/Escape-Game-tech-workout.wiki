@@ -15,6 +15,7 @@
 
 # la Cosmogonie
 ### l'Origine de l'origine
+_**"Quelque chose là ou avant il n'y avait rien..."**_  
 En cosmogonie, on fait ce que l'on veut, on ne peut pas se tromper. On part d'un espace à soi, rien qu'à soi et on le _peuple_ de représentations et d'abstraction, de planètes et de constellations.  
 La Cosmogonie repose sur le Cosmos, _un espace vierge riche de milliards d'étoiles._  
   
